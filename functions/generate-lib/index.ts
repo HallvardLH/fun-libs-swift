@@ -94,7 +94,11 @@ async function writeStory(client: OpenAI, idea: string, kidFriendly: boolean): P
       text: { format: { type: "json_schema", name: "story", schema: OUTPUT_SCHEMA, strict: true } },
     });
   } catch (e) {
-    if (e instanceof OpenAI.RateLimitError) throw new HttpError(503, "Lots of people are writing stories right now. Try again in a minute.");
+    if (e instanceof OpenAI.RateLimitError) {
+      // OpenAI also uses 429 for an account without credits (code "insufficient_quota").
+      console.error("OpenAI rate limit", e.code, e.message);
+      throw new HttpError(503, "Lots of people are writing stories right now. Try again in a minute.");
+    }
     if (e instanceof OpenAI.APIError) {
       console.error("OpenAI API error", e.status, e.message);
       throw new HttpError(502, "Couldn't write a story right now. Try again in a moment.");
