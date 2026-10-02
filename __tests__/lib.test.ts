@@ -12,6 +12,7 @@ import {
 	wordCount,
 } from '../lib';
 import { playerForWord } from '../party';
+import { isLowQuality, lettersNeeded } from '../quality';
 
 describe('parseTextToLib', () => {
 	it('splits text and blanks, matching the v4 stored format', () => {
@@ -82,5 +83,27 @@ describe('party turns', () => {
 	it('rotates players every N words', () => {
 		expect([0, 1, 2, 3, 4, 5].map((i) => playerForWord(i, 3, 1))).toEqual([0, 1, 2, 0, 1, 2]);
 		expect([0, 1, 2, 3, 4].map((i) => playerForWord(i, 2, 2))).toEqual([0, 0, 1, 1, 0]);
+	});
+});
+
+describe('low-quality stories', () => {
+	it('hides stories that are only blanks or a few letters', () => {
+		expect(isLowQuality(parseTextToLib('(Noun) (Verb) (Name)'))).toBe(true);
+		expect(isLowQuality(parseTextToLib('Alphonse asked (Noun)'))).toBe(true);
+	});
+
+	it('hides stories that are mostly blanks', () => {
+		const text = 'Once upon a time there was a dragon who '.concat('(Noun) '.repeat(20));
+		expect(isLowQuality(parseTextToLib(text))).toBe(true);
+	});
+
+	it('keeps real stories visible', () => {
+		const text = 'One (Adjective) afternoon, (Name) and their cousin (Name) were exploring the (Adjective) woods near their house.';
+		expect(lettersNeeded(parseTextToLib(text))).toBe(0);
+	});
+
+	it('counts letters in any language but not emoji or digits', () => {
+		expect(lettersNeeded(parseTextToLib('Ein Spitznasenbäär der sich (Name) nennt und gerne Kuchen isst'))).toBe(0);
+		expect(isLowQuality(parseTextToLib('😄😄😄 12345 (Noun)'))).toBe(true);
 	});
 });
