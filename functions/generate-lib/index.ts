@@ -1,13 +1,13 @@
 // Function: generate-lib
-// Writes a new Fun Libs story from a short idea with Claude. Used by the app and the website.
+// Writes a new Fun Libs story from a short idea with OpenAI. Used by the app and the website.
 // POST { idea: string, kidFriendly?: boolean } with the user's access token.
 // Returns { title, text, left } where `text` uses the editor's "(Adjective)" blank syntax.
-// Needs the ANTHROPIC_API_KEY secret: `npx supabase secrets set ANTHROPIC_API_KEY=...`
+// Needs the OPENAI_API_KEY secret: `npx supabase secrets set OPENAI_API_KEY=...`
 
-import Anthropic from "npm:@anthropic-ai/sdk@0.131.0";
+import OpenAI from "npm:openai@7.24.0";
 import { createClient } from "npm:@supabase/supabase-js@2.117.2";
 
-const MODEL = "claude-sonnet-5-5";
+const MODEL = "gpt-5.5";
 const MAX_IDEA_LENGTH = 300;
 
 // Keep in sync with src/game/quality.ts, so generated stories are never hidden as low quality.
@@ -83,37 +83,34 @@ function checkStory(story: string): string | null {
   return null;
 }
 
-async function writeStory(client: Anthropic, idea: string, kidFriendly: boolean): Promise<StoryOutput> {
+async function writeStory(client: OpenAI, idea: string, kidFriendly: boolean): Promise<StoryOutput> {
   let response;
   try {
-    response = await client.beta.messages.create({
+    response = await client.responses.create({
       model: MODEL,
-      max_tokens: 16000,
-      betas: ["server-side-fallback-2026-07-01"],
-      fallbacks: "default",
-      output_config: { effort: "medium", format: { type: "json_schema", schema: OUTPUT_SCHEMA } },
-      system: SYSTEM_PROMPT + (kidFriendly ? KID_FRIENDLY_NOTE : ""),
-      messages: [{ role: "user", content: `Story idea: ${idea}` }],
+      reasoning: { effort: "medium" },
+      instructions: SYSTEM_PROMPT + (kidFriendly ? KID_FRIENDLY_NOTE : ""),
+      input: `Story idea: ${idea}`,
+      text: { format: { type: "json_schema", name: "story", schema: OUTPUT_SCHEMA, strict: true } },
     });
   } catch (e) {
-    if (e instanceof Anthropic.RateLimitError) throw new HttpError(503, "Lots of people are writing stories right now. Try again in a minute.");
-    if (e instanceof Anthropic.APIError) {
-      console.error("Claude API error", e.status, e.message);
+    if (e instanceof OpenAI.RateLimitError) throw new HttpError(503, "Lots of people are writing stories right now. Try again in a minute.");
+    if (e instanceof OpenAI.APIError) {
+      console.error("OpenAI API error", e.status, e.message);
       throw new HttpError(502, "Couldn't write a story right now. Try again in a moment.");
     }
     throw e;
   }
 
-  if (response.stop_reason === "refusal") {
+  const content = response.output.flatMap((item) => (item.type === "message" ? item.content : []));
+  if (content.some((c) => c.type === "refusal")) {
     return { declined: true, message: "That idea can't be turned into a Fun Libs story. Try a different one.", title: "", story: "" };
   }
-  if (response.stop_reason !== "end_turn") {
-    console.error("Unexpected stop reason", response.stop_reason);
+  if (response.status !== "completed" || !response.output_text) {
+    console.error("Unexpected response status", response.status, response.incomplete_details);
     throw new HttpError(502, "The story came out wrong. Try again.");
   }
-  const text = response.content.find((b) => b.type === "text");
-  if (!text || text.type !== "text") throw new HttpError(502, "The story came out wrong. Try again.");
-  return JSON.parse(text.text) as StoryOutput;
+  return JSON.parse(response.output_text) as StoryOutput;
 }
 
 Deno.serve(async (req: Request) => {
@@ -142,10 +139,10 @@ Deno.serve(async (req: Request) => {
     if (claimed == null) return json({ error: "You've used this month's AI stories. More next month!", left: 0 }, 429);
     claimId = claimed as number;
 
-    const anthropic = new Anthropic({ apiKey: Deno.env.get("ANTHROPIC_API_KEY") });
-    let output = await writeStory(anthropic, idea, kidFriendly);
+    const openai = new OpenAI({ apiKey: Deno.env.get("OPENAI_API_KEY") });
+    let output = await writeStory(openai, idea, kidFriendly);
     // One retry if the story doesn't meet the game's rules; the claim covers both attempts.
-    if (!output.declined && checkStory(output.story)) output = await writeStory(anthropic, idea, kidFriendly);
+    if (!output.declined && checkStory(output.story)) output = await writeStory(openai, idea, kidFriendly);
 
     const left = await admin.rpc("ai_generations_left_for", { p_user: user.id }).then((r) => (r.data as number | null) ?? 0);
     if (output.declined) {
