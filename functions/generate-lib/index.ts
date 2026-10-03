@@ -1,14 +1,21 @@
 // Function: generate-lib
 // Writes a new Fun Libs story from a short idea with OpenAI. Used by the app and the website.
-// POST { idea: string, kidFriendly?: boolean } with the user's access token.
-// Returns { title, text, left } where `text` uses the editor's "(Adjective)" blank syntax.
-// Needs the OPENAI_API_KEY secret: `npx supabase secrets set OPENAI_API_KEY=...`
+// GET with the user's access token: { plus, limit, left } for the user's plan.
+// POST { idea: string, kidFriendly?: boolean, length?: "short" | "medium" | "long" }:
+//   { title, text, left, plus } where `text` uses the editor's "(Adjective)" blank syntax.
+// Secrets: OPENAI_API_KEY, and REVENUECAT_SECRET_KEY to recognise Fun Libs Plus subscribers.
 
 import OpenAI from "npm:openai@7.24.0";
-import { createClient } from "npm:@supabase/supabase-js@2.117.2";
+import { createClient, type SupabaseClient } from "npm:@supabase/supabase-js@2.117.2";
 
 const MODEL = "gpt-5.5";
 const MAX_IDEA_LENGTH = 300;
+
+// Free accounts get one AI story ever; Plus subscribers get 30 per calendar month (UTC).
+const FREE_LIMIT = 1;
+const PLUS_LIMIT = 30;
+// The RevenueCat entitlement that Fun Libs Plus unlocks.
+const PLUS_ENTITLEMENT = "plus";
 
 // Keep in sync with src/game/quality.ts, so generated stories are never hidden as low quality.
 const MIN_LETTERS = 40;
@@ -16,9 +23,17 @@ const MIN_LETTERS_PER_BLANK = 4;
 const MIN_BLANKS = 4;
 const MAX_BLANKS = 30;
 
+const LENGTHS = {
+  short: "60 to 110 words, with 6 to 9 blanks",
+  medium: "100 to 170 words, with 10 to 14 blanks",
+  long: "160 to 260 words, with 16 to 22 blanks",
+} as const;
+type Length = keyof typeof LENGTHS;
+
 const corsHeaders = {
   "Access-Control-Allow-Origin": "*",
   "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
+  "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
 };
 
 const SYSTEM_PROMPT = `You write stories for Fun Libs, a fill-in-the-blank word game like Mad Libs. Players are asked for words (an adjective, a name, a food…) without seeing the story, then read the finished story out loud and laugh at how their random words fit.
@@ -32,7 +47,7 @@ How blanks work:
 - Never use round brackets for anything other than blanks. The title has no blanks.
 
 What makes a good story:
-- 90 to 180 words, with 8 to 15 blanks spread evenly through it.
+- Blanks spread evenly through the story, at the length given below.
 - The story's own words carry the plot; blanks are the punchlines. Put blanks where any word makes the sentence funnier, not where the story needs a specific word to make sense.
 - Real names and details from the idea go straight into the text, not into blanks.
 - Warm, silly humour that's fun to read aloud at a party. No mean jokes about real people.
@@ -62,6 +77,13 @@ interface StoryOutput {
   story: string;
 }
 
+interface Plan {
+  plus: boolean;
+  limit: number;
+  /** Generations count from here: the start of time for free accounts, the start of the month for Plus. */
+  since: string;
+}
+
 class HttpError extends Error {
   constructor(public status: number, message: string) {
     super(message);
@@ -70,6 +92,45 @@ class HttpError extends Error {
 
 function json(body: unknown, status = 200) {
   return new Response(JSON.stringify(body), { status, headers: { ...corsHeaders, "Content-Type": "application/json" } });
+}
+
+/** Whether the user has an active Fun Libs Plus entitlement in RevenueCat (app and web purchases). */
+async function isPlus(userId: string): Promise<boolean> {
+  const key = Deno.env.get("REVENUECAT_SECRET_KEY");
+  if (!key) {
+    console.error("REVENUECAT_SECRET_KEY is not set; treating everyone as free");
+    return false;
+  }
+  try {
+    const res = await fetch(`https://api.revenuecat.com/v1/subscribers/${encodeURIComponent(userId)}`, {
+      headers: { Authorization: `Bearer ${key}` },
+    });
+    if (!res.ok) {
+      console.error("RevenueCat lookup failed", res.status);
+      return false;
+    }
+    const body = await res.json();
+    const entitlement = body?.subscriber?.entitlements?.[PLUS_ENTITLEMENT];
+    if (!entitlement) return false;
+    return entitlement.expires_date == null || new Date(entitlement.expires_date).getTime() > Date.now();
+  } catch (e) {
+    console.error("RevenueCat lookup failed", e);
+    return false;
+  }
+}
+
+async function planFor(userId: string): Promise<Plan> {
+  if (await isPlus(userId)) {
+    const now = new Date();
+    return { plus: true, limit: PLUS_LIMIT, since: new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), 1)).toISOString() };
+  }
+  return { plus: false, limit: FREE_LIMIT, since: "-infinity" };
+}
+
+async function leftOn(admin: SupabaseClient, userId: string, plan: Plan): Promise<number> {
+  const { data, error } = await admin.rpc("ai_generations_since", { p_user: userId, p_since: plan.since });
+  if (error) throw error;
+  return Math.max(0, plan.limit - ((data as number | null) ?? 0));
 }
 
 /** The same checks the editor and the low-quality rule apply, so a generated story is publishable as is. */
@@ -83,13 +144,13 @@ function checkStory(story: string): string | null {
   return null;
 }
 
-async function writeStory(client: OpenAI, idea: string, kidFriendly: boolean): Promise<StoryOutput> {
+async function writeStory(client: OpenAI, idea: string, kidFriendly: boolean, length: Length): Promise<StoryOutput> {
   let response;
   try {
     response = await client.responses.create({
       model: MODEL,
       reasoning: { effort: "medium" },
-      instructions: SYSTEM_PROMPT + (kidFriendly ? KID_FRIENDLY_NOTE : ""),
+      instructions: `${SYSTEM_PROMPT}\n\nLength: ${LENGTHS[length]}.${kidFriendly ? KID_FRIENDLY_NOTE : ""}`,
       input: `Story idea: ${idea}`,
       text: { format: { type: "json_schema", name: "story", schema: OUTPUT_SCHEMA, strict: true } },
     });
@@ -119,7 +180,7 @@ async function writeStory(client: OpenAI, idea: string, kidFriendly: boolean): P
 
 Deno.serve(async (req: Request) => {
   if (req.method === "OPTIONS") return new Response(null, { headers: corsHeaders, status: 204 });
-  if (req.method !== "POST") return json({ error: "Use POST." }, 405);
+  if (req.method !== "POST" && req.method !== "GET") return json({ error: "Use GET or POST." }, 405);
 
   const admin = createClient(Deno.env.get("SUPABASE_URL") ?? "", Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") ?? "", {
     auth: { autoRefreshToken: false, persistSession: false },
@@ -132,27 +193,39 @@ Deno.serve(async (req: Request) => {
     const { data: { user } } = await admin.auth.getUser(token);
     if (!user || user.is_anonymous) throw new HttpError(401, "Sign in to write stories with AI.");
 
+    const plan = await planFor(user.id);
+    if (req.method === "GET") return json({ plus: plan.plus, limit: plan.limit, left: await leftOn(admin, user.id, plan) });
+
     const body = await req.json().catch(() => ({}));
     const idea = typeof body.idea === "string" ? body.idea.trim() : "";
     const kidFriendly = body.kidFriendly === true;
+    const length: Length = body.length in LENGTHS ? body.length : "medium";
     if (idea.length < 3) throw new HttpError(400, "Describe what the story should be about.");
     if (idea.length > MAX_IDEA_LENGTH) throw new HttpError(400, `Keep the idea under ${MAX_IDEA_LENGTH} characters.`);
 
-    const { data: claimed, error: claimError } = await admin.rpc("claim_ai_generation", { p_user: user.id, p_prompt: idea });
+    const { data: claimed, error: claimError } = await admin.rpc("claim_ai_generation", {
+      p_user: user.id,
+      p_prompt: idea,
+      p_limit: plan.limit,
+      p_since: plan.since,
+    });
     if (claimError) throw claimError;
-    if (claimed == null) return json({ error: "You've used this month's AI stories. More next month!", left: 0 }, 429);
+    if (claimed == null) {
+      const error = plan.plus ? "You've used this month's AI stories. More next month!" : "You've used your free AI story. Get Fun Libs Plus for more.";
+      return json({ error, left: 0, plus: plan.plus }, 429);
+    }
     claimId = claimed as number;
 
     const openai = new OpenAI({ apiKey: Deno.env.get("OPENAI_API_KEY") });
-    let output = await writeStory(openai, idea, kidFriendly);
+    let output = await writeStory(openai, idea, kidFriendly, length);
     // One retry if the story doesn't meet the game's rules; the claim covers both attempts.
-    if (!output.declined && checkStory(output.story)) output = await writeStory(openai, idea, kidFriendly);
+    if (!output.declined && checkStory(output.story)) output = await writeStory(openai, idea, kidFriendly, length);
 
-    const left = await admin.rpc("ai_generations_left_for", { p_user: user.id }).then((r) => (r.data as number | null) ?? 0);
     if (output.declined) {
       // A declined idea still counts, so it can't be retried for free.
       claimId = null;
-      return json({ error: output.message || "That idea can't be turned into a Fun Libs story. Try a different one.", left }, 422);
+      const left = await leftOn(admin, user.id, plan);
+      return json({ error: output.message || "That idea can't be turned into a Fun Libs story. Try a different one.", left, plus: plan.plus }, 422);
     }
     const problem = checkStory(output.story);
     if (problem) {
@@ -161,7 +234,8 @@ Deno.serve(async (req: Request) => {
     }
 
     claimId = null;
-    return json({ title: output.title.replace(/[()]/g, "").trim().slice(0, 80), text: output.story.trim(), left });
+    const left = await leftOn(admin, user.id, plan);
+    return json({ title: output.title.replace(/[()]/g, "").trim().slice(0, 80), text: output.story.trim(), left, plus: plan.plus });
   } catch (e) {
     if (!(e instanceof HttpError)) console.error("generate-lib failed", e);
     return json({ error: e instanceof HttpError ? e.message : "Something went wrong. Try again." }, e instanceof HttpError ? e.status : 500);
