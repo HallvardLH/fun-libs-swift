@@ -149,6 +149,8 @@ async function writeStory(client: OpenAI, idea: string, kidFriendly: boolean, le
   try {
     response = await client.responses.create({
       model: MODEL,
+      // Don't keep users' ideas at OpenAI: we never fetch a response again (the default stores it for 30+ days).
+      store: false,
       reasoning: { effort: "medium" },
       instructions: `${SYSTEM_PROMPT}\n\nLength: ${LENGTHS[length]}.${kidFriendly ? KID_FRIENDLY_NOTE : ""}`,
       input: `Story idea: ${idea}`,
