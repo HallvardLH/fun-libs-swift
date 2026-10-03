@@ -3,7 +3,8 @@
 // GET with the user's access token: { plus, limit, left } for the user's plan.
 // POST { idea: string, kidFriendly?: boolean, length?: "short" | "medium" | "long" }:
 //   { title, text, left, plus } where `text` uses the editor's "(Adjective)" blank syntax.
-// Secrets: OPENAI_API_KEY, and REVENUECAT_SECRET_KEY to recognise Fun Libs Plus subscribers.
+// Secrets: OPENAI_API_KEY, REVENUECAT_SECRET_KEY to recognise Fun Libs Plus subscribers, and optionally
+// AI_TESTER_EMAILS (comma-separated) for accounts that get the Plus limit without subscribing.
 
 import OpenAI from "npm:openai@7.24.0";
 import { createClient, type SupabaseClient } from "npm:@supabase/supabase-js@2.117.2";
@@ -119,8 +120,15 @@ async function isPlus(userId: string): Promise<boolean> {
   }
 }
 
-async function planFor(userId: string): Promise<Plan> {
-  if (await isPlus(userId)) {
+/** Testers get the Plus plan without a subscription: a comma-separated list of emails in the AI_TESTER_EMAILS secret. */
+function isTester(email: string | undefined): boolean {
+  if (!email) return false;
+  const testers = (Deno.env.get("AI_TESTER_EMAILS") ?? "").split(",").map((e) => e.trim().toLowerCase());
+  return testers.includes(email.toLowerCase());
+}
+
+async function planFor(userId: string, email: string | undefined): Promise<Plan> {
+  if (isTester(email) || (await isPlus(userId))) {
     const now = new Date();
     return { plus: true, limit: PLUS_LIMIT, since: new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), 1)).toISOString() };
   }
@@ -195,7 +203,7 @@ Deno.serve(async (req: Request) => {
     const { data: { user } } = await admin.auth.getUser(token);
     if (!user || user.is_anonymous) throw new HttpError(401, "Sign in to write stories with AI.");
 
-    const plan = await planFor(user.id);
+    const plan = await planFor(user.id, user.email);
     if (req.method === "GET") return json({ plus: plan.plus, limit: plan.limit, left: await leftOn(admin, user.id, plan) });
 
     const body = await req.json().catch(() => ({}));
