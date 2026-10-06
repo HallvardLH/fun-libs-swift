@@ -199,7 +199,7 @@ export const PROMPT_FILLS: Record<string, string[]> = {
 		'yodeling',
 		'dabing',
 		'moonwalking',
-		'boogiing',
+		'boogieing',
 		'twerking',
 		'high-fiving',
 		'whooping',

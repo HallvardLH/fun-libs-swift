@@ -4,6 +4,7 @@ import nlp from 'compromise';
 import { articleFor } from './articles';
 import { PROMPT_EXPLANATIONS, PROMPT_FILLS } from './dictionaries';
 import { levenshtein } from './levenshtein';
+import { MORE_EXPLANATIONS, MORE_FILLS } from './promptWords';
 
 /** One prompt and the indices in `parsed_text` where its answer is inserted. */
 export type PromptEntry = Record<string, number[]>;
@@ -140,20 +141,185 @@ function rootForm(prompt: string): string {
 	return (nlp(cleaned).out('root' as never) as unknown as string).toLowerCase();
 }
 
+// v4's hints and wand words, with this project's additions on top. Keys are lowercase.
+const EXPLANATIONS: Record<string, string> = { ...lowerKeys(PROMPT_EXPLANATIONS), ...MORE_EXPLANATIONS };
+const FILLS: Record<string, string[]> = { ...lowerKeys(PROMPT_FILLS), ...MORE_FILLS };
+
+function lowerKeys<T>(o: Record<string, T>): Record<string, T> {
+	return Object.fromEntries(Object.entries(o).map(([k, v]) => [k.toLowerCase(), v]));
+}
+
+/** Common ways of writing a prompt, mapped to one key: "Past tense verb" → "verb -ed". */
+const ALIASES: [RegExp, string][] = [
+	[/^(verb|action).*\b-?ing\b|^-?ing verb$/, 'verb -ing'],
+	[/^(verb|action).*\b(-?ed|past( tense)?)\b|^past[- ]?tense (verb|action)$/, 'verb -ed'],
+	[/^verb ?-?ers$/, 'verb -ers'],
+	[/^verb ?-?er$/, 'verb -er'],
+	[/^verb.*\b(-?s|present( tense)?)\b|^present( tense)? verb$/, 'verb -s'],
+	[/\bfull name\b/, 'full name'],
+	[/\b(man|men|male|boy|guy|dude)('?s)?\b.*\bname\b/, 'male name'],
+	[/\b(woman|women|female|girl|lady)('?s)?\b.*\bname\b/, 'female name'],
+	[/^(adjective|adverb).*\bly\b/, 'adverb -ly'],
+	[/^adjective.*\best\b/, 'superlative'],
+	[/rhym/, 'rhyming words'],
+	[/^(part of (the )?body|bodypart)$/, 'body part'],
+	[/^(parts of (the )?body|bodyparts)$/, 'body part plural'],
+	[/letter of the alphabet/, 'letter'],
+	[/^colou?r$/, 'color'],
+	[/^(time measurement|measurements? of time|unit of time|length of time|period of time|amount of time)$/, 'amount of time'],
+	[/^rooms? (in|of) (a |the )?house$/, 'room'],
+	[/^(piece of clothing|clothing item|clothes)$/, 'clothing'],
+	[/^(clothing items|clothing plural|pieces of clothing)$/, 'article of clothing plural'],
+	[/^(disease|illness)( or (disease|illness))?$/, 'disease'],
+	[/^(bad|naughty|rude) words?$/, 'silly word'],
+	[/^(explicative|expletive|curse( word)?|swear( word)?)$/, 'exclamation'],
+	[/^(pluralnoun|noun s|nouns plural)$/, 'plural noun'],
+	[/^(word phrase|random phrase|short phrase|saying|catchphrase)$/, 'phrase'],
+	[/^letter word$/, 'word'],
+	[/^(film|famous film|famous movie|movie title|film title)$/, 'movie'],
+	[/^(song title|famous song|song name)$/, 'song'],
+	[/^(tv show|television show|show)$/, 'tv show'],
+	[/^(transportation|transport|mode of transport|means of transportation)$/, 'mode of transportation'],
+	[/^(celebrity|famous person|famous celebrity)( name)?$/, 'celebrity'],
+	[/^(company|brand)( name)?$/, 'brand name'],
+	[/^(team|sports team)( name)?$/, 'sports team'],
+	[/^(candy|sweets?)$/, 'candy'],
+	[/^(beverage|drink)s?$/, 'drink'],
+	[/^(sound|noise|sound effect)s?$/, 'sound effect'],
+	[/^(planet|planet name)$/, 'planet'],
+	[/^(utensil|kitchen tool)$/, 'kitchen utensil'],
+	[/^(device|gadget|electronic|electronics)$/, 'electronic device'],
+	[/^(feeling|feelings|mood)$/, 'feeling'],
+	[/^(place|places|location|locations)$/, 'place'],
+	[/^(shoes|footwear|type of shoes)$/, 'shoe'],
+	[/^(adjective|adj)\b.*\ber\b/, 'comparative'],
+	[/^(he|she|his|her|him|they)\b.*\b(she|he|her|his|they)\b|^gender\b/, 'he or she'],
+	[/^(singer|pop star|actor|actress|youtuber|influencer|athlete)$/, 'celebrity'],
+	[/^(organ|internal organ)$/, 'body part'],
+	[/^(onomatopoeia|sounding)$/, 'sound effect'],
+	[/^(interjection|what you say)$/, 'exclamation'],
+	[/^(dessert|desserts)$/, 'sweet'],
+	[/^(sickness|illness)$/, 'disease'],
+	[/^(sauce|dip)$/, 'condiment'],
+	[/^dance move/, 'dance'],
+	[/^(breed of dog|dog type)$/, 'dog breed'],
+	[/^noun ending (with |in )?s$/, 'plural noun'],
+	[/^(type of makeup|makeup)$/, 'makeup product'],
+	[/^character trait$/, 'personality trait'],
+	[/^time frame$/, 'amount of time'],
+	[/^(type of music|music)$/, 'music genre'],
+	[/^surname$/, 'last name'],
+	[/^(river|lake|ocean|sea)$/, 'body of water'],
+	[/^vill?ai?n$/, 'villain'],
+	[/^(contury|county|nation)$/, 'country'],
+	[/^(famous last words|funny sentence|sentence)$/, 'funny phrase'],
+	[/^(drug|type of drug|pill)$/, 'medicine'],
+	[/^(gross substance|goo)$/, 'substance'],
+	[/^(activity|pastime|hobbies)$/, 'hobby'],
+	[/^(action)$/, 'verb'],
+	[/^(title|respected title)$/, 'title'],
+	// Broad fallbacks, after the specific ones: "Name B", "Number 1-10", "Animal you picked".
+	[/^number\b/, 'number'],
+	[/^(girl)$/, 'female name'],
+	[/^(boy|guy)$/, 'male name'],
+	[/^name\b|\bname$/, 'name'],
+	[/^city\b/, 'city'],
+	[/^fruit\b/, 'fruit'],
+	[/^animal\b/, 'animal'],
+	[/^adjective\b/, 'adjective'],
+	[/^noun\b/, 'noun'],
+	[/^verb\b/, 'verb'],
+];
+// Leading words that don't change what kind of word is asked for: "Same name", "Your favorite food".
+const FILLER = /^(same|the|a|an|your|my|his|her|their|another|other|previous|favou?rite|random|any|some|one|two|three|syllable|type of|kind of|sort of|name of( a| an)?)\s+/;
+
+/** The dictionary key for a prompt, and whether the answer should be plural. */
+function tidyPrompt(prompt: string): string {
+	let t = prompt
+		.normalize('NFKC')
+		.toLowerCase()
+		.replace(/\//g, ' or ')
+		.replace(/\b\d+(st|nd|rd|th)\b/g, ' ')
+		.replace(/[0-9()[\]{}"“”#:!?.*]/g, ' ')
+		.replace(/,/g, ' ')
+		.replace(/\s+/g, ' ')
+		.trim();
+	for (let prev = ''; prev !== t; ) {
+		prev = t;
+		t = t.replace(FILLER, '');
+	}
+	return t;
+}
+
+function promptKey(prompt: string, dict: Record<string, unknown>): { key: string; plural: boolean } | null {
+	const t = tidyPrompt(prompt);
+	if (!t) return null;
+	const found = (k: string) => (k && k in dict ? k : null);
+	const tryAll = (s: string): string | null => {
+		const alias = ALIASES.find(([re]) => re.test(s))?.[1];
+		return found(s) ?? (alias ? found(alias) : null) ?? found(rootForm(s));
+	};
+
+	// "Noun (an animal)": what's in the brackets is usually the more specific ask.
+	const inner = prompt.match(/\(([^)]+)\)?/)?.[1];
+	if (inner) {
+		const k = found(tidyPrompt(inner)) ?? found(rootForm(tidyPrompt(inner)));
+		if (k) return { key: k, plural: false };
+	}
+	// "Fruit plural", "plural fruit": a plural entry if there is one, else the singular one, pluralised.
+	const pl = t.match(/^plural (.+)$/) ?? t.match(/^(.+?) plural$/);
+	if (pl) {
+		const base = pl[1].trim();
+		const k = found(`${base} plural`) ?? found(`plural ${base}`);
+		if (k) return { key: k, plural: false };
+		const single = tryAll(base);
+		if (single) return { key: single, plural: !single.endsWith('s') };
+	}
+
+	let key = tryAll(t);
+	if (key) return { key, plural: false };
+	// "Insects": the singular entry, pluralised.
+	if (/s$/.test(t)) {
+		// The grammar library sometimes reads a plural as a verb ("objects"), so also try dropping the s.
+		const singulars = [(nlp(t).nouns().toSingular().text() as string).toLowerCase(), t.replace(/es$/, ''), t.replace(/s$/, '')];
+		for (const singular of singulars) {
+			if (!singular || singular === t) continue;
+			key = tryAll(singular);
+			if (key) return { key, plural: !key.endsWith('s') };
+		}
+	}
+	// "One syllable body part", "Famous landmark name": drop words from the front, then a trailing "name".
+	const words = t.split(' ');
+	for (let i = 1; i < words.length; i++) {
+		key = tryAll(words.slice(i).join(' '));
+		if (key) return { key, plural: false };
+	}
+	if (t.endsWith(' name')) {
+		key = tryAll(t.slice(0, -5));
+		if (key) return { key, plural: false };
+	}
+	// Last resort: v4's fuzzy match.
+	key = closestKey(rootForm(prompt), Object.keys(dict)).toLowerCase();
+	return key && key in dict ? { key, plural: false } : null;
+}
+
 /** Help text for a prompt, e.g. "A word that describes something." */
 export function getPromptDescription(prompt: string): string {
 	if (!prompt) return '';
-	const key = closestKey(rootForm(prompt), Object.keys(PROMPT_EXPLANATIONS));
-	return PROMPT_EXPLANATIONS[key.toLowerCase()] ?? '';
+	const match = promptKey(prompt, EXPLANATIONS);
+	return match ? EXPLANATIONS[match.key] : '';
 }
 
 /** A random suggestion for the wand button, or '' when there is none. */
 export function getPromptFill(prompt: string): string {
 	if (!prompt || prompt === 'NaN') return '';
-	const key = closestKey(rootForm(prompt), Object.keys(PROMPT_FILLS));
-	const list = PROMPT_FILLS[key];
+	const match = promptKey(prompt, FILLS);
+	const list = match ? FILLS[match.key] : undefined;
 	if (!list?.length) return '';
-	return list[Math.floor(Math.random() * list.length)] ?? '';
+	const word = list[Math.floor(Math.random() * list.length)] ?? '';
+	if (!match?.plural) return word;
+	const plural = (nlp(word).nouns().toPlural().text() as string) || `${word}s`;
+	return plural;
 }
 
 export function hasAvailableFill(prompt: string): boolean {
