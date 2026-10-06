@@ -12,9 +12,10 @@ import { createClient, type SupabaseClient } from "npm:@supabase/supabase-js@2.1
 const MODEL = "gpt-5.5";
 const MAX_IDEA_LENGTH = 300;
 
-// Free accounts get one AI story ever; Plus subscribers get 30 per calendar month (UTC).
-const FREE_LIMIT = 1;
-const PLUS_LIMIT = 30;
+// Free accounts get 2 AI stories and Plus subscribers 100, per calendar month (UTC).
+// Keep in sync with FREE_AI_LIMIT and PLUS_AI_LIMIT in both clients' ai.ts.
+const FREE_LIMIT = 2;
+const PLUS_LIMIT = 100;
 // The RevenueCat entitlement that Fun Libs Plus unlocks.
 const PLUS_ENTITLEMENT = "plus";
 
@@ -81,7 +82,7 @@ interface StoryOutput {
 interface Plan {
   plus: boolean;
   limit: number;
-  /** Generations count from here: the start of time for free accounts, the start of the month for Plus. */
+  /** Generations count from here: the start of this month (UTC). */
   since: string;
 }
 
@@ -128,11 +129,10 @@ function isTester(email: string | undefined): boolean {
 }
 
 async function planFor(userId: string, email: string | undefined): Promise<Plan> {
-  if (isTester(email) || (await isPlus(userId))) {
-    const now = new Date();
-    return { plus: true, limit: PLUS_LIMIT, since: new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), 1)).toISOString() };
-  }
-  return { plus: false, limit: FREE_LIMIT, since: "-infinity" };
+  const now = new Date();
+  const since = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), 1)).toISOString();
+  const plus = isTester(email) || (await isPlus(userId));
+  return { plus, limit: plus ? PLUS_LIMIT : FREE_LIMIT, since };
 }
 
 async function leftOn(admin: SupabaseClient, userId: string, plan: Plan): Promise<number> {
@@ -221,7 +221,7 @@ Deno.serve(async (req: Request) => {
     });
     if (claimError) throw claimError;
     if (claimed == null) {
-      const error = plan.plus ? "You've used this month's AI stories. More next month!" : "You've used your free AI story. Get Fun Libs Plus for more.";
+      const error = plan.plus ? "You've used this month's AI stories. More next month!" : "You've used this month's free AI stories. Get Fun Libs Plus for more.";
       return json({ error, left: 0, plus: plan.plus }, 429);
     }
     claimId = claimed as number;
