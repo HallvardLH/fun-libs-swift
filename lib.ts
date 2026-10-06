@@ -1,6 +1,7 @@
 // Core Fun Libs game logic, ported from v4 with the same behaviour.
 // Pure functions only: no React, no network.
 import nlp from 'compromise';
+import { articleFor } from './articles';
 import { PROMPT_EXPLANATIONS, PROMPT_FILLS } from './dictionaries';
 import { levenshtein } from './levenshtein';
 
@@ -86,7 +87,7 @@ export type StorySegment = { kind: 'text'; text: string } | { kind: 'word'; text
  * Unfilled blanks fall back to the prompt label.
  */
 export function storySegments(lib: ParsedLib, userInput?: string[]): StorySegment[] {
-	return lib.parsed_text.map((text, index) => {
+	const segments: StorySegment[] = lib.parsed_text.map((text, index) => {
 		if (index % 2 === 0) return { kind: 'text', text };
 		for (let i = 0; i < lib.parsed_prompts.length; i++) {
 			const key = Object.keys(lib.parsed_prompts[i])[0];
@@ -96,6 +97,16 @@ export function storySegments(lib: ParsedLib, userInput?: string[]): StorySegmen
 		}
 		return { kind: 'word', text, promptIndex: -1 };
 	});
+	// "a (Adjective)" becomes "an awful": the article before a blank follows the word that fills it.
+	for (let i = 1; i < segments.length; i++) {
+		const prev = segments[i - 1];
+		if (segments[i].kind !== 'word' || prev.kind !== 'text') continue;
+		prev.text = prev.text.replace(/(^|[^\p{L}])(an?)(\s+)$/iu, (_, before: string, article: string, space: string) => {
+			const fixed = articleFor(segments[i].text);
+			return before + (article[0] === 'A' ? fixed[0].toUpperCase() + fixed.slice(1) : fixed) + space;
+		});
+	}
+	return segments;
 }
 
 /** The finished story as plain text. */
