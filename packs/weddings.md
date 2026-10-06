@@ -111,7 +111,7 @@ Food: There will be (Food), (Snack) and a cake shaped like a (Animal). Please te
 
 Activities: Karaoke, (Verb -ing) competitions and a bouncy castle in the shape of (Famous person)'s head.
 
-Please bring: A present (optional, but not really), a (Article of clothing) and your best dance moves.
+Please bring: A present, which is optional but not really, a (Article of clothing) and your best dance moves.
 
 Please do not bring: Uncle (Name 2). He knows why.
 
