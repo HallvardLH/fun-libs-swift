@@ -1,0 +1,4559 @@
+[
+ {
+  "deleted": false,
+  "id": 66,
+  "pack": "christmas",
+  "parsed_prompts": [
+   {
+    "Adjective": [
+     1
+    ]
+   },
+   {
+    "Year": [
+     3
+    ]
+   },
+   {
+    "Name 1": [
+     5
+    ]
+   },
+   {
+    "Adjective": [
+     7
+    ]
+   },
+   {
+    "Occupation": [
+     9
+    ]
+   },
+   {
+    "Adjective": [
+     11
+    ]
+   },
+   {
+    "Adjective": [
+     13
+    ]
+   },
+   {
+    "Adjective": [
+     15
+    ]
+   },
+   {
+    "Name 2": [
+     17
+    ]
+   },
+   {
+    "Noun": [
+     19
+    ]
+   },
+   {
+    "Adjective": [
+     21
+    ]
+   },
+   {
+    "Adjective": [
+     23
+    ]
+   },
+   {
+    "Noun": [
+     25
+    ]
+   },
+   {
+    "Name 3": [
+     27,
+     39
+    ]
+   },
+   {
+    "Adjective": [
+     29
+    ]
+   },
+   {
+    "Name 4": [
+     31,
+     41
+    ]
+   },
+   {
+    "Adjective": [
+     33
+    ]
+   },
+   {
+    "Verb -ed": [
+     35
+    ]
+   },
+   {
+    "Noun": [
+     37
+    ]
+   },
+   {
+    "Verb -ed": [
+     43
+    ]
+   },
+   {
+    "Adjective": [
+     45
+    ]
+   },
+   {
+    "Adjective": [
+     47
+    ]
+   }
+  ],
+  "parsed_text": [
+   "Based on the 1843 novella by Charles Dickens\n\nOnce upon a ",
+   "Adjective",
+   " winter evening in London, ",
+   "Year",
+   ", there lived a miserly old man named ",
+   "Name 1",
+   " Scrooge. His heart was as ",
+   "Adjective",
+   " as the icy winds that swept through the streets. Scrooge, an ",
+   "Occupation",
+   ", despised everything about Christmas, often muttering, \"",
+   "Adjective",
+   " humbug!\"\n\nOn Christmas Eve, as Scrooge sat in his ",
+   "Adjective",
+   " office, an ",
+   "Adjective",
+   " apparition appeared. It was the ghost of his former partner, ",
+   "Name 2",
+   " Marley, bound in ",
+   "Noun",
+   " chains. Marley warned Scrooge of three spirits that would visit him: the Ghosts of Christmas Past, Present, and Yet to Come.\n\nThat night, the first spirit, an ",
+   "Adjective",
+   " figure, showed Scrooge scenes from his past, reminding him of a time when he was more ",
+   "Adjective",
+   ". Next, the Ghost of Christmas Present, a jolly giant clad in ",
+   "Noun",
+   " robes, revealed to Scrooge the joys and hardships of the present, highlighting the struggles of his underpaid clerk, ",
+   "Name 3",
+   " Cratchit, and his ",
+   "Adjective",
+   " son, Tiny ",
+   "Name 4",
+   ".\n\nFinally, the Ghost of Christmas Yet to Come, an ",
+   "Adjective",
+   " specter, confronted Scrooge with a grim future if he did not change his ways. Terrified, Scrooge pledged to embrace the spirit of Christmas and transform his life.\n\nAwakening on Christmas morning, Scrooge was a changed man. He joyfully ",
+   "Verb -ed",
+   " through the streets, spreading ",
+   "Noun",
+   " and kindness. He increased ",
+   "Name 3",
+   "'s salary, assisted the needy, and became like a second father to Tiny ",
+   "Name 4",
+   ", who miraculously ",
+   "Verb -ed",
+   ".\n\nAnd so, Ebenezer Scrooge kept the spirit of Christmas in his heart, always remembering that to be ",
+   "Adjective",
+   " and ",
+   "Adjective",
+   " was the true meaning of the season."
+  ],
+  "plays": 0,
+  "title": "A Christmas Carol"
+ },
+ {
+  "deleted": false,
+  "id": 67,
+  "pack": "christmas",
+  "parsed_prompts": [
+   {
+    "Noun 1": [
+     1
+    ]
+   },
+   {
+    "Noun 2": [
+     3
+    ]
+   },
+   {
+    "Noun 3": [
+     5
+    ]
+   },
+   {
+    "Verb -ing": [
+     7
+    ]
+   },
+   {
+    "Noun 4": [
+     9
+    ]
+   },
+   {
+    "Adjective": [
+     11
+    ]
+   },
+   {
+    "Verb": [
+     13
+    ]
+   },
+   {
+    "Noun 5": [
+     15,
+     17,
+     23,
+     25,
+     39,
+     41,
+     47,
+     49
+    ]
+   },
+   {
+    "Verb 1": [
+     19,
+     43
+    ]
+   },
+   {
+    "Adjective 1": [
+     21,
+     29,
+     45,
+     53
+    ]
+   },
+   {
+    "Verb 2": [
+     27,
+     51
+    ]
+   },
+   {
+    "Verb": [
+     31
+    ]
+   },
+   {
+    "Last name": [
+     33
+    ]
+   },
+   {
+    "Noun": [
+     35
+    ]
+   },
+   {
+    "Adjective": [
+     37
+    ]
+   }
+  ],
+  "parsed_text": [
+   "Dashing through the ",
+   "Noun 1",
+   ",\nIn a one-",
+   "Noun 2",
+   " open sleigh,\nO'er the ",
+   "Noun 3",
+   " we go,\n",
+   "Verb -ing",
+   " all the way.\nBells on ",
+   "Noun 4",
+   " ring,\nMaking spirits ",
+   "Adjective",
+   ",\nWhat fun it is to ",
+   "Verb",
+   " and sing\nA sleighing song tonight! Oh,\n\nJingle ",
+   "Noun 5",
+   ", jingle ",
+   "Noun 5",
+   ",\nJingle all the way!\nOh, what fun it is to ",
+   "Verb 1",
+   "\nIn a one-",
+   "Adjective 1",
+   " open sleigh, hey!\nJingle ",
+   "Noun 5",
+   ", jingle ",
+   "Noun 5",
+   ",\nJingle all the way!\nOh, what fun it is to ",
+   "Verb 2",
+   "\nIn a one-",
+   "Adjective 1",
+   " open sleigh.\n\nA day or two ago,\nI thought I'd ",
+   "Verb",
+   " a ride,\nAnd soon Miss ",
+   "Last name",
+   "\nWas seated by my side.\nThe ",
+   "Noun",
+   " was ",
+   "Adjective",
+   " and rank,\nMisfortune seemed his lot,\nWe ran into a snowbank,\nAnd then we got upset! Oh,\n\nJingle ",
+   "Noun 5",
+   ", jingle ",
+   "Noun 5",
+   ",\nJingle all the way!\nOh, what fun it is to ",
+   "Verb 1",
+   "\nIn a one-",
+   "Adjective 1",
+   " open sleigh, hey!\nJingle ",
+   "Noun 5",
+   ", jingle ",
+   "Noun 5",
+   ",\nJingle all the way!\nOh, what fun it is to ",
+   "Verb 2",
+   "\nIn a one-",
+   "Adjective 1",
+   " open sleigh."
+  ],
+  "plays": 0,
+  "title": "Jingle Bells"
+ },
+ {
+  "deleted": false,
+  "id": 68,
+  "pack": "christmas",
+  "parsed_prompts": [
+   {
+    "Town 1": [
+     1,
+     21,
+     23
+    ]
+   },
+   {
+    "Verb -ing": [
+     3
+    ]
+   },
+   {
+    "Adjective": [
+     5
+    ]
+   },
+   {
+    "Verb": [
+     7
+    ]
+   },
+   {
+    "Animal": [
+     9
+    ]
+   },
+   {
+    "Name 1": [
+     11,
+     15
+    ]
+   },
+   {
+    "Adjective": [
+     13
+    ]
+   },
+   {
+    "Adjective 1": [
+     17
+    ]
+   },
+   {
+    "Verb -ing": [
+     19
+    ]
+   }
+  ],
+  "parsed_text": [
+   "In the chilly village of ",
+   "Town 1",
+   ", there resided a notoriously grumpy creature known as Grumbly the Grinch. One Christmas morning, Grumbly awoke feeling strangely cheerful. Alarmed, he embarked on a quest to reclaim his trademark grumpiness.\n\nFirst, Grumbly tried ",
+   "Verb -ing",
+   " down at the town square, scowling at each festive decoration and twinkling light. But, to his dismay, the ",
+   "Adjective",
+   " children's laughter and holiday spirit only made his smile grow.\n\nFor his second attempt, Grumbly concocted a more extreme plan. He decided to ",
+   "Verb",
+   " atop the highest hill, hoping the cold wind would wipe the smile off his face. But as he reached the peak, he found a group of ",
+   "Animal",
+   "s having a snowball fight. Unable to resist, Grumbly joined in, laughing heartily as he ducked and dodged.\n\nIn his final, most outlandish attempt, Grumbly visited the local wizard, ",
+   "Name 1",
+   ", who was known for his ",
+   "Adjective",
+   " potions. Grumbly demanded a potion to restore his grumpiness. ",
+   "Name 1",
+   " handed him a bubbling, ",
+   "Adjective 1",
+   " concoction. After drinking it, Grumbly started ",
+   "Verb -ing",
+   " uncontrollably, turning his grump into a series of hilarious, uncharacteristic dance moves.\n\nIn the end, Grumbly's efforts to regain his grumpiness only led him to become the heart and soul of Christmas in ",
+   "Town 1",
+   ". He was no longer Grumbly the Grinch, but Groovy the Grinch, bringing laughter and joy to all. His transformation became a legendary tale in ",
+   "Town 1",
+   ", a reminder that even the sourest disposition can be sweetened by the magic of Christmas cheer.\n"
+  ],
+  "plays": 0,
+  "title": "The Grinch Who Lost his Grump"
+ },
+ {
+  "deleted": false,
+  "id": 69,
+  "pack": "christmas",
+  "parsed_prompts": [
+   {
+    "Town 1": [
+     1
+    ]
+   },
+   {
+    "Name 1": [
+     3,
+     13,
+     15,
+     29,
+     41,
+     57
+    ]
+   },
+   {
+    "Adjective 1": [
+     5
+    ]
+   },
+   {
+    "Adjective 2": [
+     7
+    ]
+   },
+   {
+    "Surname 1": [
+     9,
+     11,
+     25,
+     35,
+     47,
+     59
+    ]
+   },
+   {
+    "Verb 1": [
+     17,
+     23
+    ]
+   },
+   {
+    "Adjective 3": [
+     19
+    ]
+   },
+   {
+    "Name 2": [
+     21
+    ]
+   },
+   {
+    "Dish 1": [
+     27,
+     31
+    ]
+   },
+   {
+    "Noun 8": [
+     33
+    ]
+   },
+   {
+    "Name 3": [
+     37
+    ]
+   },
+   {
+    "Name 4": [
+     39
+    ]
+   },
+   {
+    "Noun 2": [
+     43,
+     53
+    ]
+   },
+   {
+    "Noun 3": [
+     45,
+     55
+    ]
+   },
+   {
+    "Adjective 5": [
+     49
+    ]
+   },
+   {
+    "Noun 1": [
+     51
+    ]
+   }
+  ],
+  "parsed_text": [
+   "In the snowy town of ",
+   "Town 1",
+   ", a notorious Christmas elf named ",
+   "Name 1",
+   " was known for his ",
+   "Adjective 1",
+   " pranks. This year, he decided to visit the ",
+   "Adjective 2",
+   " home of the ",
+   "Surname 1",
+   " family for a bit of holiday chaos.\n\nAs Christmas Eve approached, the ",
+   "Surname 1",
+   " family was busy with their usual traditions. Little did they know, ",
+   "Name 1",
+   " had sneaked into their home with a plan to “improve” their festive preparations.\n\nFirst, ",
+   "Name 1",
+   " found the family's Christmas tree. With a mischievous grin, he ",
+   "Verb -ed 1",
+   " with the tree decorations, making them ",
+   "Adjective 3",
+   ". The family cat, ",
+   "Name 2",
+   ", watched in amazement as the ornaments began to ",
+   "Verb 1",
+   " around.\n\nNext, the elf set his sights on the kitchen, where Mrs. ",
+   "Surname 1",
+   " was baking her famous Christmas ",
+   "Dish 1",
+   ". With a snap of his fingers, ",
+   "Name 1",
+   " turned the ",
+   "Dish 1",
+   " into ",
+   "Noun 8",
+   " shapes, leaving Mrs. ",
+   "Surname 1",
+   " both baffled and amused.\n\nThe children, ",
+   "Name 3",
+   " and ",
+   "Name 4",
+   ", discovered ",
+   "Name 1",
+   " in the act of stuffing the stockings with ",
+   "Noun 2",
+   "s and ",
+   "Noun 3",
+   "s. They couldn't help but join in the laughter as their stockings bulged with the absurd contents.\n\nAs the night progressed, the ",
+   "Surname 1",
+   " family found themselves enjoying the elf's ",
+   "Adjective 5",
+   " pranks. They danced around the Christmas tree, marveled at the bizarre ",
+   "Noun 1",
+   ", and played with the ",
+   "Noun 2",
+   "s and ",
+   "Noun 3",
+   "s from their stockings.\n\nWhen it was time for ",
+   "Name 1",
+   " to leave, he winked and promised to return next year with new tricks up his sleeve. The ",
+   "Surname 1",
+   " family, now fans of the elf's antics, looked forward to his future visits with eager anticipation. Christmas has never been so unpredictably fun!"
+  ],
+  "plays": 0,
+  "title": "The Mischievous Christmas Elf"
+ },
+ {
+  "deleted": false,
+  "id": 70,
+  "pack": "christmas",
+  "parsed_prompts": [
+   {
+    "Town 1": [
+     1
+    ]
+   },
+   {
+    "Adjective 1": [
+     3
+    ]
+   },
+   {
+    "Surname 1": [
+     5,
+     11,
+     17,
+     23,
+     45
+    ]
+   },
+   {
+    "Color": [
+     7
+    ]
+   },
+   {
+    "Noun 1": [
+     9
+    ]
+   },
+   {
+    "Occupation": [
+     13
+    ]
+   },
+   {
+    "Dish": [
+     15
+    ]
+   },
+   {
+    "Name 1": [
+     19
+    ]
+   },
+   {
+    "Name 2": [
+     21
+    ]
+   },
+   {
+    "Name 3": [
+     25,
+     31,
+     41
+    ]
+   },
+   {
+    "Adjective 3": [
+     27
+    ]
+   },
+   {
+    "Adjective 4": [
+     29
+    ]
+   },
+   {
+    "Noun 3": [
+     33
+    ]
+   },
+   {
+    "Adjective 5": [
+     35
+    ]
+   },
+   {
+    "Noun 4": [
+     37
+    ]
+   },
+   {
+    "Adjective 6": [
+     39
+    ]
+   },
+   {
+    "Place": [
+     43
+    ]
+   }
+  ],
+  "parsed_text": [
+   "It was Christmas Eve in the cozy town of ",
+   "Town 1",
+   ", and the ",
+   "Adjective 1",
+   " ",
+   "Surname 1",
+   " family was bustling with preparations. The Christmas tree stood tall in the living room, covered in ",
+   "Color",
+   " lights and ",
+   "Noun 1",
+   "s.\n\nMrs. ",
+   "Surname 1",
+   ", a renowned ",
+   "Occupation",
+   ", was in the kitchen, making her famous ",
+   "Dish",
+   ", while Mr. ",
+   "Surname 1",
+   " and their two kids, ",
+   "Name 1",
+   " and ",
+   "Name 2",
+   ", were decorating the last cookies.\n\nSuddenly, there was a loud knock on the door. The family exchanged puzzled looks; they weren't expecting any visitors. Mr. ",
+   "Surname 1",
+   " cautiously opened the door, only to find Uncle ",
+   "Name 3",
+   ", the family's most ",
+   "Adjective 3",
+   " relative, standing there with a ",
+   "Adjective 4",
+   " grin.\n\n\"I was in the neighborhood and thought I'd surprise you!\" Uncle ",
+   "Name 3",
+   " exclaimed, stepping into the house with his oversized ",
+   "Noun 3",
+   " in tow. The kids cheered, having always enjoyed his ",
+   "Adjective 5",
+   " stories and the ",
+   "Noun 4",
+   "s he would bring as gifts.\n\nThe evening turned into one of laughter and ",
+   "Adjective 6",
+   " tales, as Uncle ",
+   "Name 3",
+   " regaled them with stories from his travels to ",
+   "Place",
+   ". The unexpected visit, though brief, left a lasting impression, making this Christmas one of the most memorable for the ",
+   "Surname 1",
+   " family.\n"
+  ],
+  "plays": 0,
+  "title": "The Unexpected Christmas Guest"
+ },
+ {
+  "deleted": false,
+  "id": 71,
+  "pack": "christmas",
+  "parsed_prompts": [
+   {
+    "Name 1": [
+     1,
+     9
+    ]
+   },
+   {
+    "Adjective 1": [
+     3
+    ]
+   },
+   {
+    "Place 1": [
+     5
+    ]
+   },
+   {
+    "Occupation 1": [
+     7,
+     11
+    ]
+   },
+   {
+    "Place 2": [
+     13
+    ]
+   },
+   {
+    "Place 3": [
+     15
+    ]
+   },
+   {
+    "Adjective 2": [
+     17
+    ]
+   }
+  ],
+  "parsed_text": [
+   "On a chilly Christmas Eve at the North Pole, Santa Claus and his helper ",
+   "Name 1",
+   " was gearing up for his annual gift-delivery marathon. This year, he had a special addition: a brand-new GPS system, touted to be the best in the business. \"Let's see how this ",
+   "Adjective 1",
+   " gadget performs,\" Santa mused, his eyes twinkling with curiosity.\n\nAs the sleigh lifted off, guided by the shimmering stars and the new GPS, something peculiar happened. Instead of directing him to the rooftops of ",
+   "Place 1",
+   ", the GPS confidently instructed, \"Turn left at the next cloud.\" Before Santa could react, he found himself hovering above a bustling ",
+   "Occupation 1",
+   " convention. With a hearty laugh, he thought, \"Well, everyone deserves a bit of Christmas cheer!\" and swiftly dropped a few presents. ",
+   "Name 1",
+   " joined the ",
+   "Occupation 1",
+   " convention.\n\nBack on course, Santa was determined to stick to his list. But the GPS had other plans. It led him on a merry chase - from the sandy beaches of ",
+   "Place 2",
+   " to the bustling streets of ",
+   "Place 3",
+   ", where Santa had to move like a ninja to avoid being spotted.\n\nFinally, as dawn approached, Santa completed his deliveries the old-fashioned way, following the stars and his age-old instincts. As he parked his sleigh back at the North Pole, he chuckled to himself, \"Next year, it's back to the map and compass for me!\"\n\nThe elves gathered around, eager to hear about his adventures. Santa, with a mischievous glint in his eye, began recounting his ",
+   "Adjective 2",
+   " night, courtesy of the GPS that had a mind of its own. The North Pole echoed with laughter, ringing in a Christmas morning filled with joy and the promise of many more stories to come."
+  ],
+  "plays": 0,
+  "title": "Santa’s GPS Misadventure"
+ },
+ {
+  "deleted": false,
+  "id": 72,
+  "pack": "christmas",
+  "parsed_prompts": [
+   {
+    "Year": [
+     1
+    ]
+   },
+   {
+    "Town 1": [
+     3,
+     17,
+     31,
+     45
+    ]
+   },
+   {
+    "Name 1": [
+     5,
+     13
+    ]
+   },
+   {
+    "Occupation": [
+     7
+    ]
+   },
+   {
+    "Noun 1": [
+     9,
+     15,
+     35
+    ]
+   },
+   {
+    "Occupation 2": [
+     11,
+     37
+    ]
+   },
+   {
+    "Name 2": [
+     19,
+     27
+    ]
+   },
+   {
+    "Occupation 3": [
+     21
+    ]
+   },
+   {
+    "Noun 2": [
+     23
+    ]
+   },
+   {
+    "Occupation 4": [
+     25
+    ]
+   },
+   {
+    "Emotion": [
+     29
+    ]
+   },
+   {
+    "Adjective": [
+     33
+    ]
+   },
+   {
+    "Adjective": [
+     39
+    ]
+   },
+   {
+    "Noun 4": [
+     41
+    ]
+   },
+   {
+    "Occupation 5": [
+     43
+    ]
+   },
+   {
+    "Adjective": [
+     47
+    ]
+   }
+  ],
+  "parsed_text": [
+   "On the chilly Christmas Eve of ",
+   "Year",
+   ", the air in ",
+   "Town 1",
+   " was filled with excitement and the sweet aroma of gingerbread. Santa, however, was in a bit of a hurry. With a mix-up in his magical list, gifts were about to land in the most unexpected places!\n\n",
+   "Name 1",
+   ", an ",
+   "Occupation",
+   ", woke up to find a peculiar package under their tree. Instead of the usual tools, there lay a ",
+   "Noun 1",
+   " meant for an ",
+   "Occupation 2",
+   " from the next town over. Surprised but amused, ",
+   "Name 1",
+   " decided to make the best of it and spent the day learning about ",
+   "Noun 1",
+   ".\n\nMeanwhile, at the edge of ",
+   "Town 1",
+   ", little ",
+   "Name 2",
+   ", who dreamed of becoming an ",
+   "Occupation 3",
+   ", discovered a ",
+   "Noun 2",
+   " under their Christmas tree. It was clearly intended for the town's famous ",
+   "Occupation 4",
+   ", this gift made ",
+   "Name 2",
+   " very ",
+   "Emotion",
+   ".\n\nAs the day went on, stories of the gift mix-up spread throughout ",
+   "Town 1",
+   ". The ",
+   "Adjective",
+   " baker found a set of ",
+   "Noun 1",
+   " meant for the ",
+   "Occupation 2",
+   ", and the ",
+   "Adjective",
+   " librarian was puzzled by the ",
+   "Noun 4",
+   " suited for a ",
+   "Occupation 5",
+   ".\n\nIn the end, the townspeople of ",
+   "Town 1",
+   " gathered in the main square, each holding their mismatched gifts. They shared stories, swapped presents, and enjoyed an ",
+   "Adjective",
+   " Christmas together, learning about each other's lives and dreams.\n\nAnd on the North Pole, Santa chuckled to himself, knowing that sometimes, a little mix-up can bring a whole lot of joy."
+  ],
+  "plays": 0,
+  "title": "The Gift Mix-up"
+ },
+ {
+  "deleted": false,
+  "id": 73,
+  "pack": "christmas",
+  "parsed_prompts": [
+   {
+    "Body part 1": [
+     1,
+     17,
+     29
+    ]
+   },
+   {
+    "Adjective 1": [
+     3,
+     19
+    ]
+   },
+   {
+    "Body Part 1": [
+     5
+    ]
+   },
+   {
+    "Animal plural 1": [
+     7,
+     23
+    ]
+   },
+   {
+    "Verb": [
+     9
+    ]
+   },
+   {
+    "Adjective": [
+     11
+    ]
+   },
+   {
+    "Verb -ing": [
+     13
+    ]
+   },
+   {
+    "Adjective": [
+     15
+    ]
+   },
+   {
+    "Verb": [
+     21
+    ]
+   },
+   {
+    "Verb -ed": [
+     25
+    ]
+   },
+   {
+    "Verb -ed": [
+     27
+    ]
+   }
+  ],
+  "parsed_text": [
+   "Rudolph the red-",
+   "Body part 1",
+   "-ed reindeer\nHad a very ",
+   "Adjective 1",
+   " ",
+   "Body Part 1",
+   "\nAnd if you ever saw it\nYou would even say it glows\nAll of the other ",
+   "Animal plural 1",
+   "\nUsed to ",
+   "Verb",
+   " and call him ",
+   "Adjective",
+   "\nThey never let poor Rudolph\nJoin in any reindeer ",
+   "Verb -ing",
+   " games\n\nThen one ",
+   "Adjective",
+   " Christmas Eve\nSanta came to say,\n\"Rudolph with your ",
+   "Body part 1",
+   " so ",
+   "Adjective 1",
+   ",\nWon't you ",
+   "Verb",
+   " my sleigh tonight?\"\nThen how the ",
+   "Animal plural 1",
+   " ",
+   "Verb -ed",
+   " him\nAs they ",
+   "Verb -ed",
+   " out with glee,\n\"Rudolph the red-",
+   "Body part 1",
+   "-ed reindeer,\nYou'll go down in history!\""
+  ],
+  "plays": 0,
+  "title": "Rudolph the Red-Nosed Reindeer"
+ },
+ {
+  "deleted": false,
+  "id": 38,
+  "pack": "easter",
+  "parsed_prompts": [
+   {
+    "Adjective 1": [
+     1
+    ]
+   },
+   {
+    "Town 1": [
+     3,
+     31,
+     35
+    ]
+   },
+   {
+    "Adjective 2": [
+     5
+    ]
+   },
+   {
+    "Adjective 3": [
+     7
+    ]
+   },
+   {
+    "Proper Noun 1": [
+     9
+    ]
+   },
+   {
+    "Adjective 4": [
+     11,
+     29
+    ]
+   },
+   {
+    "Random Word": [
+     13
+    ]
+   },
+   {
+    "Verb": [
+     15
+    ]
+   },
+   {
+    "Place 1": [
+     17
+    ]
+   },
+   {
+    "Noun 2": [
+     19
+    ]
+   },
+   {
+    "Noun 1": [
+     21
+    ]
+   },
+   {
+    "Verb 1": [
+     23
+    ]
+   },
+   {
+    "Adjective 5": [
+     25
+    ]
+   },
+   {
+    "Adjective 6": [
+     27
+    ]
+   },
+   {
+    "Adjective 7": [
+     33
+    ]
+   }
+  ],
+  "parsed_text": [
+   "In the ",
+   "Adjective 1",
+   " woods near the town of ",
+   "Town 1",
+   ", a group of ",
+   "Adjective 2",
+   " children were on their annual Easter egg hunt. Their adventure took a surprising turn when they discovered a ",
+   "Adjective 3",
+   " spacecraft, hidden among the trees. Inside, they found Eggo, a friendly alien from the distant planet of ",
+   "Proper Noun 1",
+   ". Eggo explained that he was tasked with delivering ",
+   "Adjective 4",
+   " Easter eggs across the universe, but his spacecraft had unexpectedly malfunctioned.\n\n\nTo the children's amazement, Eggo revealed his ",
+   "Random Word",
+   ", a device capable of repairing his ship and creating magical portals. With this gadget, they embarked on a mission to ",
+   "Verb",
+   " Easter, not just on Earth, but across the galaxies.\n\n\nTheir first destination was ",
+   "Place 1",
+   ", known for its tradition of celebrating Easter with ",
+   "Noun 2",
+   "s instead of eggs. As they traveled, each child had a chance to use the ",
+   "Noun 1",
+   " to ",
+   "Verb 1",
+   ", experiencing the diverse customs of interstellar Easter celebrations.\n\n\nThey encountered ",
+   "Adjective 5",
+   " aliens and came across ",
+   "Adjective 6",
+   " creatures, each sharing their unique Easter traditions. With every new world, the children helped Eggo distribute his ",
+   "Adjective 4",
+   " Easter eggs, spreading joy and wonder.\n\n\nUpon their return to ",
+   "Town 1",
+   ", the children kept their incredible journey a secret. Yet, every Easter, they would reminisce about their ",
+   "Adjective 7",
+   " adventure with Eggo and the cosmic Easter eggs. The tale of The Egg-straterrestrial Encounter became a cherished legend in ",
+   "Town 1",
+   ", inspiring all to look up at the stars and imagine the vast possibilities of friendship and celebration beyond our world.\n"
+  ],
+  "plays": 0,
+  "title": "The Egg-straterrestrial Encounter"
+ },
+ {
+  "deleted": false,
+  "id": 39,
+  "pack": "easter",
+  "parsed_prompts": [
+   {
+    "Town 1": [
+     1
+    ]
+   },
+   {
+    "Name 1": [
+     3,
+     9,
+     23
+    ]
+   },
+   {
+    "Name 2": [
+     5,
+     15,
+     25
+    ]
+   },
+   {
+    "Color 1": [
+     7
+    ]
+   },
+   {
+    "Ability 1": [
+     11
+    ]
+   },
+   {
+    "Color 2": [
+     13
+    ]
+   },
+   {
+    "Ability 2": [
+     17
+    ]
+   },
+   {
+    "Color 3": [
+     19
+    ]
+   },
+   {
+    "Ability 3": [
+     21
+    ]
+   }
+  ],
+  "parsed_text": [
+   "In the sleepy town of ",
+   "Town 1",
+   ", just beyond the ancient, weathered walls of the oldest church, lies a hidden marvel that comes to life only on the morning of Easter. This secret garden, discovered by siblings ",
+   "Name 1",
+   " and ",
+   "Name 2",
+   ", was a place of enchantment and wonders, where the spirit of Easter was not just celebrated but palpably felt.\n\n\nThe first magical encounter in the garden was with a ",
+   "Color 1",
+   " tulip. Upon ",
+   "Name 1",
+   "’s gentle touch, the flower bloomed spectacularly, granting them the ability to ",
+   "Ability 1",
+   ". This unexpected magic filled them with laughter and amazement, as they explored the newfound joy it brought.\n\n\nVenturing deeper, they found a ",
+   "Color 2",
+   " daffodil that seemed to beckon with its vibrant hue. When ",
+   "Name 2",
+   " caressed its petals, the daffodil bestowed upon them the power to ",
+   "Ability 2",
+   ", an ability so whimsical and delightful that it seemed to embody the very essence of Easter joy and mischief.\n\n\nThe final treasure was a ",
+   "Color 3",
+   " hyacinth, hiding shyly among its lush companions. With a whisper of hope, the siblings awakened its magic, and were granted the ability to ",
+   "Ability 3",
+   ". This power, perhaps the most enchanting of all, allowed them to experience the garden’s mysteries in a way they never thought possible.\n\n\nWith each discovery, ",
+   "Name 1",
+   " and ",
+   "Name 2",
+   " understood that the garden was a guardian of magic, a keeper of Easter’s most cherished secrets. They promised to protect this magical place from those who would seek to misuse its wonders, ensuring its magic would continue to bring joy and surprise for many Easters to come.\n\n\nAs the sun dipped low, signaling the end of the enchanted morning, the garden whispered of its return next year, with new magic to explore and new lessons to impart. The siblings departed, their hearts alight with memories of the day and the magic they had shared, knowing that the secret garden of Easter would always hold a special place in their lives.\n"
+  ],
+  "plays": 0,
+  "title": "The Secret Garden of Easter"
+ },
+ {
+  "deleted": false,
+  "id": 40,
+  "pack": "easter",
+  "parsed_prompts": [
+   {
+    "Bunny themed town 1": [
+     1,
+     27,
+     39
+    ]
+   },
+   {
+    "Name 1": [
+     3,
+     9,
+     31
+    ]
+   },
+   {
+    "Name 2": [
+     5,
+     11,
+     33
+    ]
+   },
+   {
+    "Adjective": [
+     7
+    ]
+   },
+   {
+    "Noun": [
+     13
+    ]
+   },
+   {
+    "Place": [
+     15
+    ]
+   },
+   {
+    "Place": [
+     17
+    ]
+   },
+   {
+    "Adjective": [
+     19
+    ]
+   },
+   {
+    "Adjective": [
+     21
+    ]
+   },
+   {
+    "Noun": [
+     23
+    ]
+   },
+   {
+    "Verb -ing": [
+     25
+    ]
+   },
+   {
+    "Adjective": [
+     29
+    ]
+   },
+   {
+    "Noun": [
+     35
+    ]
+   },
+   {
+    "Noun": [
+     37
+    ]
+   },
+   {
+    "Adjective": [
+     41
+    ]
+   }
+  ],
+  "parsed_text": [
+   "In ",
+   "Bunny themed town 1",
+   ", the Easter Bunny's stash of magical carrots — the secret to his boundless energy for Easter egg delivery — goes missing. A detective duo, a clever rabbit named ",
+   "Name 1",
+   " and a keen-eyed squirrel named ",
+   "Name 2",
+   ", take on the case. Their investigation leads them through a series of ",
+   "Adjective",
+   " mishaps and encounters with various woodland creatures, only to discover the carrots were taken by a group of mischievous mice planning to start their own Easter delivery service.\n\n\nThe story begins as ",
+   "Name 1",
+   " and ",
+   "Name 2",
+   " follow a trail of ",
+   "Noun",
+   "s that leads them past ",
+   "Place",
+   ", down ",
+   "Place",
+   ", and finally to the hidden lair of the mice. Along the way, they meet an ",
+   "Adjective",
+   " owl who offers ",
+   "Adjective",
+   " clues, and a ",
+   "Noun",
+   " that almost derails their quest.\n\n\nJust when all seems lost, the duo uncovers the secret entrance to the mice's hideout. Inside, they find the mice ",
+   "Verb -ing",
+   " over a map of ",
+   "Bunny themed town 1",
+   ", plotting their next big delivery. With quick thinking and a ",
+   "Adjective",
+   " negotiation, ",
+   "Name 1",
+   " and ",
+   "Name 2",
+   " convince the mice to join forces with the Easter bunny, resulting in the first-ever woodland creature Easter delivery team.\n\n\nTheir adventure concludes with a grand Easter egg delivery, where ",
+   "Noun",
+   "s and ",
+   "Noun",
+   "s are hidden with care, bringing joy to the children of ",
+   "Bunny themed town 1",
+   " and proving that teamwork and a little bit of ",
+   "Adjective",
+   " thinking can overcome any challenge.\n"
+  ],
+  "plays": 0,
+  "title": "The Great Easter carrot heist"
+ },
+ {
+  "deleted": false,
+  "id": 41,
+  "pack": "easter",
+  "parsed_prompts": [
+   {
+    "Place 1": [
+     1
+    ]
+   },
+   {
+    "Adjective 1": [
+     3
+    ]
+   },
+   {
+    "Food": [
+     5
+    ]
+   },
+   {
+    "Name 1": [
+     7,
+     17
+    ]
+   },
+   {
+    "Adjective 2": [
+     9
+    ]
+   },
+   {
+    "Movement verb -ed": [
+     11
+    ]
+   },
+   {
+    "Name 2": [
+     13,
+     19
+    ]
+   },
+   {
+    "Adjective 3": [
+     15
+    ]
+   }
+  ],
+  "parsed_text": [
+   "Just moments after their daring departure from the carton, Sunny Side-Up and his fellow eggs found themselves perched precariously on the edge of a fridge shelf in ",
+   "Place 1",
+   ". Their freedom lay just beyond the kitchen counter, but first, they had to conquer the descent from their chilly ledge.\n\n\nSunny Side-Up, always the leader, eyed the drop with a ",
+   "Adjective 1",
+   " grin. \"Fear not, my friends! Watch and learn.\" With that, he leaned forward and, to the amazement of the others, began to float down gently. It was as if he had invisible wings, descending with a grace that belied his oval form. He landed softly on a pile of ",
+   "Food",
+   ", laughing. \"Come on, the salad's fine!\"\n\n\nEncouraged, ",
+   "Name 1",
+   ", known for being the most ",
+   "Adjective 2",
+   " egg of the lot, decided to follow. But instead of floating, he chose a more direct route. With a determined wiggle, he ",
+   "Movement verb -ed",
+   " off the edge, picking up speed. The other eggs watched with bated breath as he executed a perfect landing—right in the middle of a salad bowl. \"Refreshing!\" he exclaimed, nestled among the lettuce and tomatoes.\n\n\nNext up was ",
+   "Name 2",
+   ", the ",
+   "Adjective 3",
+   " egg of the group. He hesitated at the brink, mustered up all his courage, and jumped. Unfortunately, his trajectory was less than ideal. With a splat that echoed through the kitchen, he didn't quite make it to the safety of the salad. Instead, he found himself spread out, a bit worse for wear, on the kitchen floor.\n\n\nThe rest of the eggs, witnessing the varied fates of their compatriots, were suddenly struck by a wave of fear. They shuffled back from the edge, murmuring excuses and casting nervous glances at each other. The brave acts of Sunny Side-Up, ",
+   "Name 1",
+   ", and the unfortunate splat of ",
+   "Name 2",
+   " had taught them one thing: not all escapes are created equal.\n\n\nSo there they remained, too scared to attempt the descent, their dreams of freedom temporarily paused on the fridge shelf. Meanwhile, Sunny Side-Up, still buoyant in his salad bed, called up with a chuckle, \"We'll find another way down for you all. Until then, enjoy the view!\"\n"
+  ],
+  "plays": 0,
+  "title": "The Egg-cellent Escape"
+ },
+ {
+  "deleted": false,
+  "id": 42,
+  "pack": "easter",
+  "parsed_prompts": [
+   {
+    "Town": [
+     1
+    ]
+   },
+   {
+    "Adjective": [
+     3
+    ]
+   },
+   {
+    "Noun": [
+     5
+    ]
+   },
+   {
+    "Body part": [
+     7
+    ]
+   },
+   {
+    "Occupation": [
+     9
+    ]
+   },
+   {
+    "Adjective": [
+     11
+    ]
+   },
+   {
+    "Verb -s": [
+     13
+    ]
+   },
+   {
+    "Adjective": [
+     15
+    ]
+   },
+   {
+    "Noun": [
+     17
+    ]
+   },
+   {
+    "Adjective": [
+     19
+    ]
+   },
+   {
+    "Verb -ed": [
+     21
+    ]
+   },
+   {
+    "Place": [
+     23
+    ]
+   }
+  ],
+  "parsed_text": [
+   "During the annual Easter fair, eight-year-old Mia loses sight of her parents. Amidst the colorful egg stalls and cheerful Easter bunny mascots of ",
+   "Town",
+   ", she feels a mix of excitement and fear. Distracted by a ",
+   "Adjective",
+   " magician pulling ",
+   "Noun",
+   "s out of his hat, Mia wanders further away, her ",
+   "Body part",
+   " pounding with each step.\n\n\nDetermined to find her parents, Mia approaches an ",
+   "Occupation",
+   " at a nearby stall, who gifts her an ",
+   "Adjective",
+   " chocolate egg. \"Don't worry, little one,\" he says, \"We'll find them.\" With the chocolate egg in one hand, she ",
+   "Verb -s",
+   " through the fair, looking at every face in hopes of spotting her ",
+   "Adjective",
+   " parents.\n\n\nNext, she meets a group of performers dressed as Easter bunnies practicing their ",
+   "Noun",
+   " dance. They are adorned in ",
+   "Adjective",
+   " costumes, sparkling under the spring sun. \"Lost, are you?\" one asks before leading Mia atop a small stage for a better view. From there, she ",
+   "Verb -ed",
+   " across the fairgrounds, hoping to spot her parents.\n\n\nFinally, near the ",
+   "Place",
+   ", adorned with Easter decorations and vibrant flowers, she hears her name being called. Turning around, she sees her parents rushing towards her, relief and joy in their eyes. The kindness of the fair's people and the Easter-themed adventure she embarked on fills Mia with a newfound appreciation for her community.\n\n\n\"Thank you,\" Mia whispers to her new friends, clutching her parents' hands tightly. The Easter fair, a place of wonder and kindness, had brought them back together.\n"
+  ],
+  "plays": 0,
+  "title": "Lost at the Easter fair"
+ },
+ {
+  "deleted": false,
+  "id": 43,
+  "pack": "easter",
+  "parsed_prompts": [
+   {
+    "Town 1": [
+     1
+    ]
+   },
+   {
+    "Name 1": [
+     3,
+     15,
+     23,
+     33,
+     43
+    ]
+   },
+   {
+    "Name 2": [
+     5,
+     17,
+     27,
+     35,
+     45
+    ]
+   },
+   {
+    "Adjective 1": [
+     7
+    ]
+   },
+   {
+    "Noun plural 1": [
+     9
+    ]
+   },
+   {
+    "Adjective 2": [
+     11
+    ]
+   },
+   {
+    "Name 3": [
+     13
+    ]
+   },
+   {
+    "Noun": [
+     19
+    ]
+   },
+   {
+    "Adjective 3": [
+     21
+    ]
+   },
+   {
+    "Noun 1": [
+     25
+    ]
+   },
+   {
+    "Color": [
+     29
+    ]
+   },
+   {
+    "Verb -ing 1": [
+     31
+    ]
+   },
+   {
+    "Name 4": [
+     37
+    ]
+   },
+   {
+    "Town 2": [
+     39
+    ]
+   },
+   {
+    "Adjective 4": [
+     41
+    ]
+   },
+   {
+    "Verb -ing": [
+     47
+    ]
+   }
+  ],
+  "parsed_text": [
+   "Once upon a spring morning in the quaint village of ",
+   "Town 1",
+   ", ",
+   "Name 1",
+   " and her little brother ",
+   "Name 2",
+   " were bustling with excitement. Today, they had a special mission: to deliver handcrafted Easter baskets to every doorstep in their neighborhood. Filled with ",
+   "Adjective 1",
+   " chocolate eggs, ",
+   "Noun plural 1",
+   ", and a rainbow of jelly beans, each basket promised a burst of joy.\n\n\nBut as they got their wagon out the door, a ",
+   "Adjective 2",
+   " surprise awaited them. A group of bunnies, meant to be the stars of Mrs. ",
+   "Name 3",
+   "'s garden party, had escaped and were now hopping merrily across the village square!\n\n\nWithout missing a beat, ",
+   "Name 1",
+   " and ",
+   "Name 2",
+   " set a plan into motion. Using a trail of ",
+   "Noun",
+   ", they lured the bunnies back into their cozy hutch, laughing as they went. Yet, just as they resumed their journey, the sky turned ",
+   "Adjective 3",
+   ", and a gentle rain began to fall.\n\n\nUnperturbed, ",
+   "Name 1",
+   " draped her ",
+   "Noun 1",
+   " over the baskets, protecting them from the droplets, while ",
+   "Name 2",
+   " led the way with his ",
+   "Color",
+   " umbrella. Together, they navigated through puddles and ",
+   "Verb -ing 1",
+   " raindrops, their spirits undampened.\n\n\nBy the end of the day, as the last rays of sunshine peeked through the parting clouds, ",
+   "Name 1",
+   " and ",
+   "Name 2",
+   " reached their final stop. Mrs. ",
+   "Name 4",
+   ", the oldest resident of ",
+   "Town 2",
+   ", greeted them with a warm smile, her eyes twinkling at the sight of the Easter basket.\n\n\n\"Thank you, my dears,\" she said, her voice as ",
+   "Adjective 4",
+   " as the spring breeze. \"You've brought so much happiness today, not just to me, but to our entire village.\"\n\n\nAs they headed home, ",
+   "Name 1",
+   " and ",
+   "Name 2",
+   " couldn't help but feel a sense of accomplishment. Despite the runaway bunnies and unexpected showers, they had worked together, spreading Easter joy with every step.\n\n\nAnd in that moment, they realized that Easter wasn't just about the baskets and candies; it was about the surprises along the way and the joy of ",
+   "Verb -ing",
+   ".\n"
+  ],
+  "plays": 0,
+  "title": "A Basket of Surprises"
+ },
+ {
+  "deleted": false,
+  "id": 44,
+  "pack": "easter",
+  "parsed_prompts": [
+   {
+    "Place 1": [
+     1,
+     27
+    ]
+   },
+   {
+    "Adjective": [
+     3
+    ]
+   },
+   {
+    "Surname 1": [
+     5,
+     7,
+     23,
+     29
+    ]
+   },
+   {
+    "Name 1": [
+     9
+    ]
+   },
+   {
+    "Name 2": [
+     11
+    ]
+   },
+   {
+    "Noun 1": [
+     13
+    ]
+   },
+   {
+    "Noun": [
+     15
+    ]
+   },
+   {
+    "Occupation": [
+     17
+    ]
+   },
+   {
+    "City": [
+     19
+    ]
+   },
+   {
+    "Food": [
+     21
+    ]
+   },
+   {
+    "Adjective": [
+     25
+    ]
+   },
+   {
+    "Adjective 1": [
+     31
+    ]
+   }
+  ],
+  "parsed_text": [
+   "Once upon a time, in a cozy little house nestled in the heart of ",
+   "Place 1",
+   ", there lived a fluffy, ",
+   "Adjective",
+   " bunny named Bella. Bella was not just any bunny; she was the beloved pet of the ",
+   "Surname 1",
+   " family, known for her lively hops and joyful spirit. However, one sunny morning, right before Easter, Bella discovered she had lost her ability to hop.\n\n\nDistraught, the ",
+   "Surname 1",
+   " children, ",
+   "Name 1",
+   " and ",
+   "Name 2",
+   ", embarked on a creative quest to help Bella regain her hop. They first tried the traditional remedy of feeding her ",
+   "Noun 1",
+   ", hoping it would bring back her bounce, but to no avail. Next, they attempted more hilarious methods, like creating a mini trampoline out of ",
+   "Noun",
+   ", but Bella just sat there, looking puzzled.\n\n\nDetermined not to give up, the siblings consulted the wise ",
+   "Occupation",
+   " from the neighboring ",
+   "City",
+   ", who suggested they teach Bella how to hop again with love and patience. Day by day, they encouraged Bella, using a trail of her favorite food ",
+   "Food",
+   "s to motivate her. Slowly but surely, Bella began to regain her confidence.\n\n\nOn Easter morning, the ",
+   "Surname 1",
+   " family woke up to a wonderful surprise. Bella was hopping around, hiding Easter eggs in the most ",
+   "Adjective",
+   " places. The children's creative efforts and unwavering support had paid off. Through this adventure, they learned valuable lessons about empathy, resilience, and the joy of helping others. Bella's hop was not just restored; their bond with her was stronger than ever.\n\n\nAnd so, in the heart of ",
+   "Place 1",
+   ", the ",
+   "Surname 1",
+   " family celebrated the most memorable Easter, filled with laughter, love, and lots of hopping, thanks to their ",
+   "Adjective 1",
+   " bunny, Bella.\n"
+  ],
+  "plays": 0,
+  "title": "The Bunny who lost her hop"
+ },
+ {
+  "deleted": false,
+  "id": 45,
+  "pack": "easter",
+  "parsed_prompts": [
+   {
+    "Name 1": [
+     1,
+     7,
+     11,
+     23,
+     45
+    ]
+   },
+   {
+    "Adjective": [
+     3
+    ]
+   },
+   {
+    "Adjective": [
+     5
+    ]
+   },
+   {
+    "Noun": [
+     9
+    ]
+   },
+   {
+    "Noun": [
+     13
+    ]
+   },
+   {
+    "Adjective": [
+     15
+    ]
+   },
+   {
+    "Adjective": [
+     17
+    ]
+   },
+   {
+    "Time of day 1": [
+     19,
+     25
+    ]
+   },
+   {
+    "Noun": [
+     21
+    ]
+   },
+   {
+    "Adjective": [
+     27
+    ]
+   },
+   {
+    "Adjective": [
+     29
+    ]
+   },
+   {
+    "Noun": [
+     31
+    ]
+   },
+   {
+    "Emotion": [
+     33
+    ]
+   },
+   {
+    "Verbin (-ing": [
+     35
+    ]
+   },
+   {
+    "Noun": [
+     37
+    ]
+   },
+   {
+    "Emotion": [
+     39
+    ]
+   },
+   {
+    "Adjective": [
+     41
+    ]
+   },
+   {
+    "Noun": [
+     43
+    ]
+   },
+   {
+    "Emotion": [
+     47
+    ]
+   },
+   {
+    "Adjective": [
+     49
+    ]
+   },
+   {
+    "Adjective": [
+     51
+    ]
+   }
+  ],
+  "parsed_text": [
+   "",
+   "Name 1",
+   " worked in an ",
+   "Adjective",
+   " theme park where preparations for the great annual Easter egg hunt were underway. When all the eggs had been hidden after an ",
+   "Adjective",
+   " day of hard labor, ",
+   "Name 1",
+   " decided to celebrate by finding an egg and eating all the ",
+   "Noun",
+   "-tasting candy inside. But to the ",
+   "Name 1",
+   "’s surprise, the egg contained no candy, just a whole bunch of ",
+   "Noun",
+   "s.\n\n\nSurprised, they told the ",
+   "Adjective",
+   " manager, and soon they realized all the eggs were filled with everything but candy. It was an ",
+   "Adjective",
+   " disaster. It was, however, too late. The children would be there at ",
+   "Time of day 1",
+   " on Easter day, and there was no time to hide new eggs. “Oh my ",
+   "Noun",
+   "!” ",
+   "Name 1",
+   " yelled, “we have a HUGE problem”!\n\n\n",
+   "Time of day 1",
+   ", on the dot, a mass of children arrive at the gates to the amusement park, followed by their ",
+   "Adjective",
+   " parents. Children were running around the park, looking in every nook and cranny. Little Suzie was one of the first children to find an egg, inside was an ",
+   "Adjective",
+   " ",
+   "Noun",
+   ". Suzie felt really ",
+   "Emotion",
+   " and her father could not stop ",
+   "Verbin (-ing",
+   ").\n\n\nAll over the park, children were pulling out eggs with the weirdest prizes. Timmy found a ",
+   "Noun",
+   " that made him squeal with ",
+   "Emotion",
+   ", while another group of kids discovered eggs filled with ",
+   "Adjective",
+   " ",
+   "Noun",
+   "s, leaving them bewildered yet oddly excited. The park echoed with a mixture of laughter and gasps as each new find was revealed.\n\n\n",
+   "Name 1",
+   ", watching the chaos unfold, couldn't help but feel a ",
+   "Emotion",
+   " mix of panic and amusement. The ",
+   "Adjective",
+   " manager, trying to maintain order, announced over the loudspeaker, \"Attention, dear visitors! Today's Easter egg hunt comes with a special twist – unique treasures await you!\" This clever spin turned the ",
+   "Adjective",
+   " disaster into an unexpected adventure.\n"
+  ],
+  "plays": 0,
+  "title": "The Easter egg mix-up"
+ },
+ {
+  "deleted": false,
+  "id": 46,
+  "pack": "historic",
+  "parsed_prompts": [
+   {
+    "Superlative adjective 1": [
+     1,
+     45
+    ]
+   },
+   {
+    "Place 1": [
+     3
+    ]
+   },
+   {
+    "Name 1": [
+     5,
+     15,
+     27,
+     41
+    ]
+   },
+   {
+    "Occupation 1": [
+     7,
+     13
+    ]
+   },
+   {
+    "Adjective 1": [
+     9
+    ]
+   },
+   {
+    "Adjective 2": [
+     11
+    ]
+   },
+   {
+    "Adjective 3": [
+     17
+    ]
+   },
+   {
+    "Verb -ed": [
+     19
+    ]
+   },
+   {
+    "Historical figure 1": [
+     21,
+     25,
+     37
+    ]
+   },
+   {
+    "Adjective 4": [
+     23
+    ]
+   },
+   {
+    "Body part 1": [
+     29,
+     39
+    ]
+   },
+   {
+    "Noun 2": [
+     31
+    ]
+   },
+   {
+    "Adjective 6": [
+     33
+    ]
+   },
+   {
+    "Adjective 7": [
+     35
+    ]
+   },
+   {
+    "Emotion": [
+     43
+    ]
+   }
+  ],
+  "parsed_text": [
+   "Aboard the grand Titanic, the ",
+   "Superlative adjective 1",
+   " ship ever built, bound for ",
+   "Place 1",
+   ", was ",
+   "Name 1",
+   ", an ",
+   "Occupation 1",
+   " with an ",
+   "Adjective 1",
+   " sense of humor. This voyage was to be their most ",
+   "Adjective 2",
+   " adventure yet, far beyond the routine of their daily life as a ",
+   "Occupation 1",
+   ".\n\n",
+   "Name 1",
+   " spent days exploring the Titanic's many wonders. They marveled at the opulent dining rooms, laughed with passengers over ",
+   "Adjective 3",
+   " dinner conversations, and even ",
+   "Verb -ed",
+   " with the infamous ",
+   "Historical figure 1",
+   ", who had surprisingly ",
+   "Adjective 4",
+   " dance moves.\n\nHowever, the adventure took a splashy turn when the ship struck an iceberg. Amidst the chaos, ",
+   "Historical figure 1",
+   " fell overboard, but ",
+   "Name 1",
+   " managed to pull them up, holding on to their ",
+   "Body part 1",
+   ". With a ",
+   "Noun 2",
+   " in hand and a ",
+   "Adjective 6",
+   " expression, they helped guide passengers to the lifeboats, cracking ",
+   "Adjective 7",
+   " jokes to keep spirits high.\n\n",
+   "Historical figure 1",
+   " had some pain in their ",
+   "Body part 1",
+   ", but were mostly fine. ",
+   "Name 1",
+   " watched with ",
+   "Emotion",
+   "-ness as the ",
+   "Superlative adjective 1",
+   " sank into the icy sea. "
+  ],
+  "plays": 0,
+  "title": "The Last Voyage of the Titanic"
+ },
+ {
+  "deleted": false,
+  "id": 47,
+  "pack": "historic",
+  "parsed_prompts": [
+   {
+    "Place 1": [
+     1,
+     25,
+     43
+    ]
+   },
+   {
+    "Name 1": [
+     3,
+     11,
+     19,
+     27,
+     29,
+     33,
+     39,
+     41
+    ]
+   },
+   {
+    "Occupation 1": [
+     5
+    ]
+   },
+   {
+    "Adjective 1": [
+     7
+    ]
+   },
+   {
+    "Relative 1": [
+     9,
+     15,
+     35,
+     37
+    ]
+   },
+   {
+    "Adjective 2": [
+     13
+    ]
+   },
+   {
+    "Adjective 3": [
+     17
+    ]
+   },
+   {
+    "Verb -ing 3": [
+     21
+    ]
+   },
+   {
+    "Noun 1": [
+     23
+    ]
+   },
+   {
+    "Adjective": [
+     31
+    ]
+   }
+  ],
+  "parsed_text": [
+   "In the small, Puritan village of ",
+   "Place 1",
+   ", there lived a young woman named ",
+   "Name 1",
+   " who worked as a ",
+   "Occupation 1",
+   ". Known for her ",
+   "Adjective 1",
+   " ways, she lived with her ",
+   "Relative 1",
+   ". ",
+   "Name 1",
+   " had a knack for planting Aloe Vera and making ",
+   "Adjective 2",
+   " remedies, a skill taught by her ",
+   "Relative 1",
+   ".\n\nOne day, while tending to her garden, she was noticed by a ",
+   "Adjective 3",
+   " neighbor. The neighbor saw ",
+   "Name 1",
+   " ",
+   "Verb -ing 3",
+   " with a ",
+   "Noun 1",
+   ", which in those times was considered unusual for a woman. Rumors quickly spread through ",
+   "Place 1",
+   " that ",
+   "Name 1",
+   " possessed strange powers.\n\nThe situation escalated when ",
+   "Name 1",
+   " helped a sunburnt child with her ",
+   "Adjective",
+   " Aloe Vera. The child recovered quickly, but the villagers saw this as a sign of witchcraft. Soon, whispers of her being a witch filled the air.\n\nFaced with suspicion, ",
+   "Name 1",
+   " and her ",
+   "Relative 1",
+   " were troubled. \"In another time, your knowledge would be celebrated,\" her ",
+   "Relative 1",
+   " lamented. \"But now, it brings us danger.\"\n\nAs the witch trials began, ",
+   "Name 1",
+   " realized the gravity of her situation. Her once-valued skills were now a source of fear and misunderstanding. She had to choose between defending her practices or concealing her talents to protect herself and her family.\n\nDespite the fear, ",
+   "Name 1",
+   " stood firm, determined to prove that her abilities were not of witchcraft, but simply ahead of her time. Her journey through the trials would test her strength and challenge the beliefs of ",
+   "Place 1",
+   "."
+  ],
+  "plays": 0,
+  "title": "The Wicked Witch of Salem"
+ },
+ {
+  "deleted": false,
+  "id": 48,
+  "pack": "historic",
+  "parsed_prompts": [
+   {
+    "Adjective": [
+     1
+    ]
+   },
+   {
+    "Adjective": [
+     3
+    ]
+   },
+   {
+    "Adjective": [
+     5
+    ]
+   },
+   {
+    "Occupation": [
+     7
+    ]
+   },
+   {
+    "Body part plural": [
+     9
+    ]
+   },
+   {
+    "Color": [
+     11
+    ]
+   },
+   {
+    "Name 1": [
+     13
+    ]
+   },
+   {
+    "Verb": [
+     15
+    ]
+   },
+   {
+    "Adjective": [
+     17
+    ]
+   },
+   {
+    "Name 2": [
+     19
+    ]
+   },
+   {
+    "Verb -ing": [
+     21
+    ]
+   },
+   {
+    "Adjective": [
+     23
+    ]
+   },
+   {
+    "Noun": [
+     25
+    ]
+   },
+   {
+    "Noun": [
+     27
+    ]
+   },
+   {
+    "Color": [
+     29
+    ]
+   },
+   {
+    "Country": [
+     31
+    ]
+   },
+   {
+    "Place": [
+     33
+    ]
+   },
+   {
+    "Adjective": [
+     35
+    ]
+   }
+  ],
+  "parsed_text": [
+   "In the year 1773, in the port of Boston, a group of ",
+   "Adjective",
+   " colonists hatched a plan. Tired of the ",
+   "Adjective",
+   " taxes imposed by the British, they decided to take an ",
+   "Adjective",
+   " stand.\n\nUnder the cover of night, they dressed as ",
+   "Occupation",
+   "s, their ",
+   "Body part plural",
+   " covered in ",
+   "Color",
+   " paint. They crept aboard three ships docked at Boston Wharf. Their leader, known only as ",
+   "Name 1",
+   ", whispered, \"",
+   "Verb",
+   " quietly, friends. We must not be caught.\"\n\nAs the moon shone over the water, they began tossing crates of tea into the sea. The sound of splashing echoed through the night, an ",
+   "Adjective",
+   " symphony of defiance.\n\nMeanwhile, a British soldier named ",
+   "Name 2",
+   " was ",
+   "Verb -ing",
+   " nearby. He couldn't believe his eyes. \"What are these ",
+   "Adjective",
+   " rebels doing?\" he wondered, as he called for support. Once the British soldiers arrived aboard the ships, however, the rebels had vanished like ",
+   "Noun",
+   " in ",
+   "Noun",
+   ".\n\nThe next morning, the people of Boston woke up to a sea turned ",
+   "Color",
+   " by the tea. This act of rebellion, now known as the Boston Tea Party, would forever change the course of ",
+   "Country",
+   "’s history.\n\nAs the news spread, one could hear the murmurs in every ",
+   "Place",
+   ": \"Did you hear what happened at the Wharf? Those ",
+   "Adjective",
+   " colonists have set us on a path to freedom!\""
+  ],
+  "plays": 0,
+  "title": "The Boston Tea Party"
+ },
+ {
+  "deleted": false,
+  "id": 49,
+  "pack": "historic",
+  "parsed_prompts": [
+   {
+    "Number 1": [
+     1,
+     49
+    ]
+   },
+   {
+    "Name 1": [
+     3,
+     21,
+     31
+    ]
+   },
+   {
+    "Name 2": [
+     5
+    ]
+   },
+   {
+    "Name 3": [
+     7
+    ]
+   },
+   {
+    "Adjective": [
+     9
+    ]
+   },
+   {
+    "Place": [
+     11
+    ]
+   },
+   {
+    "Place": [
+     13
+    ]
+   },
+   {
+    "Name 4": [
+     15
+    ]
+   },
+   {
+    "Adjective": [
+     17
+    ]
+   },
+   {
+    "Noun 1": [
+     19,
+     29
+    ]
+   },
+   {
+    "Adjective": [
+     23
+    ]
+   },
+   {
+    "Adjective": [
+     25
+    ]
+   },
+   {
+    "Noun": [
+     27
+    ]
+   },
+   {
+    "Adjective": [
+     33
+    ]
+   },
+   {
+    "Noun": [
+     35
+    ]
+   },
+   {
+    "Adjective": [
+     37
+    ]
+   },
+   {
+    "Noun": [
+     39
+    ]
+   },
+   {
+    "Adjective": [
+     41
+    ]
+   },
+   {
+    "Word beginning with N": [
+     43
+    ]
+   },
+   {
+    "Word beginning with A": [
+     45
+    ]
+   },
+   {
+    "Word beginning with S": [
+     47
+    ]
+   }
+  ],
+  "parsed_text": [
+   "On July 16, 1969, the world watched as Apollo ",
+   "Number 1",
+   " stood ready on the launch pad at Kennedy Space Center. Aboard were astronauts ",
+   "Name 1",
+   ", ",
+   "Name 2",
+   ", and ",
+   "Name 3",
+   ", poised for an ",
+   "Adjective",
+   " mission that would change history.\n\nThe rocket launched, carrying them from ",
+   "Place",
+   " into the vastness of space. At Mission Control in ",
+   "Place",
+   ", ",
+   "Name 4",
+   ", the flight director monitored their progress with a ",
+   "Adjective",
+   " focus.\n\nAs they approached the moon, the lunar module, affectionately named ",
+   "Noun 1",
+   ", separated from the command module. ",
+   "Name 1",
+   ", the mission commander, looked through the module's window, remarking on the moon's ",
+   "Adjective",
+   " terrain which reminded them of an ",
+   "Adjective",
+   " ",
+   "Noun",
+   ".\n\nThe world held its breath as ",
+   "Noun 1",
+   " gently landed on the lunar surface. ",
+   "Name 1",
+   " then transmitted the historic words, \"That's one ",
+   "Adjective",
+   " step for ",
+   "Noun",
+   ", one ",
+   "Adjective",
+   " leap for ",
+   "Noun",
+   ",\" as he stepped onto the moon dust.\n\nUpon their return to Earth, greeted by an ",
+   "Adjective",
+   " welcome, the astronauts were hailed as heroes. Their courage and the teamwork of countless individuals at NASA, which stands for ",
+   "Word beginning with N",
+   ", ",
+   "Word beginning with A",
+   ", ",
+   "Word beginning with S",
+   " Agency had made the seemingly impossible, possible.\n\nThis journey, marked by Apollo ",
+   "Number 1",
+   "'s successful mission, was not just a triumph of technology but a testament to human spirit, forever etching July 20, 1969, into the annals of human history."
+  ],
+  "plays": 0,
+  "title": "The Moon Landing"
+ },
+ {
+  "deleted": false,
+  "id": 50,
+  "pack": "historic",
+  "parsed_prompts": [
+   {
+    "Place 1": [
+     1
+    ]
+   },
+   {
+    "Adjective 1": [
+     3
+    ]
+   },
+   {
+    "Name 1": [
+     5,
+     7,
+     11,
+     19,
+     27,
+     37
+    ]
+   },
+   {
+    "Occupation 1": [
+     9
+    ]
+   },
+   {
+    "Name 2": [
+     13,
+     35
+    ]
+   },
+   {
+    "Adjective 2": [
+     15
+    ]
+   },
+   {
+    "Proper Noun 1": [
+     17
+    ]
+   },
+   {
+    "Adjective 3": [
+     21
+    ]
+   },
+   {
+    "Verb -ing 1": [
+     23
+    ]
+   },
+   {
+    "Place 2": [
+     25
+    ]
+   },
+   {
+    "Verb -ing 3": [
+     29
+    ]
+   },
+   {
+    "Adjective 4": [
+     31
+    ]
+   },
+   {
+    "Noun": [
+     33
+    ]
+   }
+  ],
+  "parsed_text": [
+   "In the bustling port of ",
+   "Place 1",
+   ", where the salty air mixed with the sounds of seagulls and merchants, there lived a ",
+   "Adjective 1",
+   " individual named ",
+   "Name 1",
+   ". ",
+   "Name 1",
+   " had always dreamt of adventure beyond their mundane ",
+   "Occupation 1",
+   " job.\n\nOne fateful day, ",
+   "Name 1",
+   " encountered a group of pirates, led by the infamous Captain ",
+   "Name 2",
+   ". They were in search of a ",
+   "Adjective 2",
+   " crew member for their next voyage to find the legendary treasure of ",
+   "Proper Noun 1",
+   ". Intrigued by the tales of high seas and hidden riches, ",
+   "Name 1",
+   " decided to join them, leaving their family behind.\n\nThe journey was filled with ",
+   "Adjective 3",
+   " challenges, from ",
+   "Verb -ing 1",
+   " during storms to navigating through treacherous waters near ",
+   "Place 2",
+   ". But ",
+   "Name 1",
+   " learned the ways of the sea, from raising the sails to ",
+   "Verb -ing 3",
+   ".\n\nAs they neared the location of the treasure, they realized that the real treasure wasn't just the ",
+   "Adjective 4",
+   " gold, but also the ",
+   "Noun",
+   " he stole from Captain ",
+   "Name 2",
+   "’s captain’s quarters. ",
+   "Name 1",
+   " had discovered a new life, one filled with adventure and stories that would be told for generations to come."
+  ],
+  "plays": 0,
+  "title": "The Golden Age of Pirates"
+ },
+ {
+  "deleted": false,
+  "id": 51,
+  "pack": "historic",
+  "parsed_prompts": [
+   {
+    "Town 1": [
+     1
+    ]
+   },
+   {
+    "Name 1": [
+     3,
+     19,
+     31
+    ]
+   },
+   {
+    "Name 2": [
+     5,
+     23,
+     39
+    ]
+   },
+   {
+    "Verb -ing 1": [
+     7,
+     11,
+     13
+    ]
+   },
+   {
+    "Adjective": [
+     9
+    ]
+   },
+   {
+    "Noun 1": [
+     15,
+     21,
+     29
+    ]
+   },
+   {
+    "Adjective": [
+     17
+    ]
+   },
+   {
+    "Emotion": [
+     25
+    ]
+   },
+   {
+    "Noun 2": [
+     27
+    ]
+   },
+   {
+    "Adjective": [
+     33
+    ]
+   },
+   {
+    "Number": [
+     35
+    ]
+   },
+   {
+    "Number": [
+     37
+    ]
+   },
+   {
+    "Adjective": [
+     41
+    ]
+   },
+   {
+    "Adjective": [
+     43
+    ]
+   },
+   {
+    "Occupation": [
+     45
+    ]
+   }
+  ],
+  "parsed_text": [
+   "In the early 1900s, in the small town of ",
+   "Town 1",
+   " in North Carolina, two brothers, ",
+   "Name 1",
+   " and ",
+   "Name 2",
+   " Wright, dreamt of ",
+   "Verb -ing 1",
+   " in the skies. They were determined to create a ",
+   "Adjective",
+   "  ",
+   "Verb -ing 1",
+   " machine.\n\nAfter years of trying to create a ",
+   "Verb -ing 1",
+   " machine, they realized they would never be able to, so instead they settled on trying to fly. The brothers developed the very first aircraft, the ",
+   "Noun 1",
+   ". On December 17, 1903, they traveled to Kill Devil Hills, known for its ",
+   "Adjective",
+   " winds.\n\nThe air was filled with anticipation as ",
+   "Name 1",
+   " took his position aboard the ",
+   "Noun 1",
+   ". ",
+   "Name 2",
+   " watched ",
+   "Emotion",
+   ", holding a ",
+   "Noun 2",
+   "-clock to time the flight.\n\nWith a sudden burst of power, the ",
+   "Noun 1",
+   " lifted off the ground, making ",
+   "Name 1",
+   " the first person to pilot a powered, heavier-than-air aircraft. The plane soared for a ",
+   "Adjective",
+   " ",
+   "Number",
+   " seconds, covering ",
+   "Number",
+   " feet.\n\nBack on the ground, ",
+   "Name 2",
+   " excitedly noted the flight's duration and distance. The brothers exchanged an ",
+   "Adjective",
+   " glance, knowing they had achieved something ",
+   "Adjective",
+   ".\n\nNews of their success spread, inspiring ",
+   "Occupation",
+   "s and dreamers worldwide. The Wright Brothers' flight at Kill Devil Hills marked a pivotal moment in human history, paving the way for the future of travel and exploration."
+  ],
+  "plays": 0,
+  "title": "The Wright Brothers’ First Flight"
+ },
+ {
+  "deleted": false,
+  "id": 52,
+  "pack": "historic",
+  "parsed_prompts": [
+   {
+    "Place 1": [
+     1
+    ]
+   },
+   {
+    "Occupation 1": [
+     3,
+     27
+    ]
+   },
+   {
+    "Name 1": [
+     5,
+     9,
+     13,
+     21,
+     25,
+     35
+    ]
+   },
+   {
+    "Adjective 1": [
+     7
+    ]
+   },
+   {
+    "Adjective 2": [
+     11
+    ]
+   },
+   {
+    "Tool": [
+     15
+    ]
+   },
+   {
+    "Adjective 3": [
+     17
+    ]
+   },
+   {
+    "Noun 2": [
+     19
+    ]
+   },
+   {
+    "Adjective 4": [
+     23
+    ]
+   },
+   {
+    "Noun 3": [
+     29
+    ]
+   },
+   {
+    "Adjective 5": [
+     31
+    ]
+   },
+   {
+    "Noun 4": [
+     33
+    ]
+   }
+  ],
+  "parsed_text": [
+   "In the heart of the ancient city of ",
+   "Place 1",
+   ", a young ",
+   "Occupation 1",
+   " named ",
+   "Name 1",
+   " stood at the entrance of King Tut's long-lost tomb. The air was heavy with the scent of ",
+   "Adjective 1",
+   " dust and forgotten secrets. ",
+   "Name 1",
+   " had spent years studying hieroglyphics, and now, their skills were about to be tested.\n\nThe first trap was a ",
+   "Adjective 2",
+   " puzzle, hidden within the walls. ",
+   "Name 1",
+   " read the symbols, deciphering them with a ",
+   "Tool",
+   " that had been passed down through generations. With a triumphant click, the path opened.\n\nNext, a corridor of ",
+   "Adjective 3",
+   " statues loomed ahead. Each statue waved around a ",
+   "Noun 2",
+   " which, if touched, would trigger a deadly trap. Carefully, ",
+   "Name 1",
+   " weaved through, their heart pounding in their chest.\n\nThe final challenge was a room filled with ",
+   "Adjective 4",
+   " mirrors. The reflections were disorienting, but ",
+   "Name 1",
+   " remembered an old ",
+   "Occupation 1",
+   " trick: using a ",
+   "Noun 3",
+   " to reveal the true path.\n\nFinally, in the heart of the tomb, the treasure of Tutankhamun awaited: a ",
+   "Adjective 5",
+   " ",
+   "Noun 4",
+   " that shimmered in the dim light. ",
+   "Name 1",
+   " had not only navigated the traps but had also uncovered a piece of history that would astonish the world."
+  ],
+  "plays": 0,
+  "title": "The Lost Treasure of Tutankhamun"
+ },
+ {
+  "deleted": false,
+  "id": 53,
+  "pack": "historic",
+  "parsed_prompts": [
+   {
+    "Occupation": [
+     1
+    ]
+   },
+   {
+    "Adjective": [
+     3
+    ]
+   },
+   {
+    "Adjective": [
+     5
+    ]
+   },
+   {
+    "Body part plural": [
+     7
+    ]
+   },
+   {
+    "Noun 1": [
+     9
+    ]
+   },
+   {
+    "Body part": [
+     11
+    ]
+   },
+   {
+    "Noun plural": [
+     13
+    ]
+   },
+   {
+    "Name 1": [
+     15
+    ]
+   },
+   {
+    "Noun 3": [
+     17
+    ]
+   },
+   {
+    "Noun": [
+     19
+    ]
+   },
+   {
+    "Noun plural": [
+     21
+    ]
+   }
+  ],
+  "parsed_text": [
+   "Based on the 1818 poem by Percy Bysshe Shelley.\n\nI met an ",
+   "Occupation",
+   " from an ",
+   "Adjective",
+   " land\n\nWho said: Two vast and ",
+   "Adjective",
+   " ",
+   "Body part plural",
+   " of stone\n\nStand in the desert... Near them, on the sand,\n\nHalf sunk, a shattered ",
+   "Noun 1",
+   " lies, whose frown,\n\nAnd wrinkled ",
+   "Body part",
+   ", and sneer of cold command,\n\nTell that its sculptor well those passions read\n\nWhich yet survive, stamped on these lifeless ",
+   "Noun plural",
+   ",\n\nThe hand that mocked them and the heart that fed;\n\nAnd on the pedestal these words appear:\n\n“My name is ",
+   "Name 1",
+   ", king of kings;\n\nLook on my ",
+   "Noun 3",
+   "s, ye Mighty, and despair!”\n\nNothing beside remains. Round the decay\n\nOf that colossal ",
+   "Noun",
+   ", boundless and bare\n\nThe lone and level ",
+   "Noun plural",
+   " stretch far away."
+  ],
+  "plays": 0,
+  "title": "Ozymandias"
+ },
+ {
+  "deleted": false,
+  "id": 54,
+  "pack": "historic",
+  "parsed_prompts": [
+   {
+    "Adjective 1": [
+     1
+    ]
+   },
+   {
+    "Town 1": [
+     3,
+     23,
+     43
+    ]
+   },
+   {
+    "Name 1": [
+     5,
+     7,
+     9,
+     15,
+     17,
+     29,
+     33,
+     37
+    ]
+   },
+   {
+    "Verb -ing 1": [
+     11
+    ]
+   },
+   {
+    "Noun 1": [
+     13,
+     19,
+     25,
+     39
+    ]
+   },
+   {
+    "Verb -ing 2": [
+     21,
+     27
+    ]
+   },
+   {
+    "Adjective 2": [
+     31
+    ]
+   },
+   {
+    "Adjective 3": [
+     35
+    ]
+   },
+   {
+    "Adjective 4": [
+     41
+    ]
+   }
+  ],
+  "parsed_text": [
+   "In the heart of the ",
+   "Adjective 1",
+   " town of ",
+   "Town 1",
+   ", lived an eccentric inventor named ",
+   "Name 1",
+   ". ",
+   "Name 1",
+   " had always been fascinated by the rapid advancements of the Industrial Revolution, eagerly trying to keep pace with the burgeoning technologies.\n\nOne day, ",
+   "Name 1",
+   ", known for ",
+   "Verb -ing 1",
+   " in odd ways, stumbled upon a groundbreaking invention—a steam-powered ",
+   "Noun 1",
+   ". Ecstatic, ",
+   "Name 1",
+   " quickly created this marvel, not fully understanding its purpose or power.\n\n",
+   "Name 1",
+   " decided to use the steam-powered ",
+   "Noun 1",
+   " for ",
+   "Verb -ing 2",
+   ", a task clearly not intended for such a machine. The townsfolk of ",
+   "Town 1",
+   " watched in both amusement and bewilderment as ",
+   "Noun 1",
+   "s churned and whistled, ineffectively ",
+   "Verb -ing 2",
+   ".\n\nDespite the confusion, ",
+   "Name 1",
+   "'s misadventures with the new technology became a ",
+   "Adjective 2",
+   " spectacle. Children would giggle, and adults would shake their heads as they passed by ",
+   "Name 1",
+   "'s workshop, where steam billowed and gears clanked in a ",
+   "Adjective 3",
+   " symphony of misapplied ingenuity.\n\nThough ",
+   "Name 1",
+   " never quite mastered the true use of the steam-powered ",
+   "Noun 1",
+   ", the inventor's spirit and ",
+   "Adjective 4",
+   " enthusiasm became legendary in ",
+   "Town 1",
+   ", a whimsical reminder of the unexpected paths innovation can take."
+  ],
+  "plays": 0,
+  "title": "The Industrial Revolution"
+ },
+ {
+  "deleted": false,
+  "id": 55,
+  "pack": "romance",
+  "parsed_prompts": [
+   {
+    "Adjective": [
+     1
+    ]
+   },
+   {
+    "Noun": [
+     3
+    ]
+   },
+   {
+    "Noun": [
+     5
+    ]
+   },
+   {
+    "Adjective": [
+     7
+    ]
+   },
+   {
+    "Last name 1": [
+     9,
+     11,
+     15,
+     19,
+     21
+    ]
+   },
+   {
+    "Town 1": [
+     13,
+     37
+    ]
+   },
+   {
+    "Occupation": [
+     17
+    ]
+   },
+   {
+    "Name 1": [
+     23,
+     39
+    ]
+   },
+   {
+    "Adjective": [
+     25
+    ]
+   },
+   {
+    "Verb -ing": [
+     27
+    ]
+   },
+   {
+    "Noun": [
+     29
+    ]
+   },
+   {
+    "Place": [
+     31
+    ]
+   },
+   {
+    "Adjective": [
+     33
+    ]
+   },
+   {
+    "Adjective": [
+     35
+    ]
+   }
+  ],
+  "parsed_text": [
+   "One day, while cleaning out her attic, Sarah discovered an ancient, dusty purse that once belonged to her ",
+   "Adjective",
+   " grandmother. Inside the purse was a ",
+   "Noun",
+   ", a ",
+   "Noun",
+   " and an ",
+   "Adjective",
+   " book. She flipped through it until she stumbled upon a yellowed letter addressed to a Mr. ",
+   "Last name 1",
+   ", but never delivered. Curiosity piqued, Sarah decided to pen a note to this stranger explaining her find.\n\n\"Dear Mr. ",
+   "Last name 1",
+   ",\nI recently found a letter intended for you in my grandmother's belongings. I felt compelled to reach out and let you know.\"\n\nA short week later, she received a reply from a town called ",
+   "Town 1",
+   ". Mr. ",
+   "Last name 1",
+   ", an ",
+   "Occupation",
+   ", expressed his gratitude, revealing that the missed letter was intended for his grandfather, whose name was also ",
+   "Last name 1",
+   ". Sara and Mr. ",
+   "Last name 1",
+   ", who’d revealed his name to be ",
+   "Name 1",
+   ", began exchanging ",
+   "Adjective",
+   " stories, sharing ",
+   "Verb -ing",
+   " experiences and their love for ",
+   "Noun",
+   "s.\n\nWith each letter, their bond deepened. Sarah would eagerly await his letters at her favorite ",
+   "Place",
+   ", sipping on her ",
+   "Adjective",
+   " tea.\n\nOne ",
+   "Adjective",
+   " day, a letter came with an invitation. \"Would you like to meet in ",
+   "Town 1",
+   "?\" ",
+   "Name 1",
+   " had written. Sarah's heart raced. Their unexpected pen pal connection was blossoming into a budding romance, all because a very old letter had failed to be sent."
+  ],
+  "plays": 0,
+  "title": "The Unexpected Pen Pal"
+ },
+ {
+  "deleted": false,
+  "id": 56,
+  "pack": "romance",
+  "parsed_prompts": [
+   {
+    "City": [
+     1
+    ]
+   },
+   {
+    "Proper Noun 2": [
+     3
+    ]
+   },
+   {
+    "Feminine name 1": [
+     5,
+     11,
+     17,
+     31,
+     43
+    ]
+   },
+   {
+    "Name 2": [
+     7,
+     15,
+     19,
+     21,
+     33,
+     45
+    ]
+   },
+   {
+    "Adjective": [
+     9
+    ]
+   },
+   {
+    "Verb -ing": [
+     13
+    ]
+   },
+   {
+    "Adjective": [
+     23
+    ]
+   },
+   {
+    "Adjective": [
+     25
+    ]
+   },
+   {
+    "Verb -ed": [
+     27
+    ]
+   },
+   {
+    "Pet animal": [
+     29
+    ]
+   },
+   {
+    "Verb -ing": [
+     35
+    ]
+   },
+   {
+    "Adjective": [
+     37
+    ]
+   },
+   {
+    "Animal": [
+     39
+    ]
+   },
+   {
+    "Animal": [
+     41
+    ]
+   },
+   {
+    "Animal": [
+     47
+    ]
+   }
+  ],
+  "parsed_text": [
+   "In a quiet suburb on the outskirts of ",
+   "City",
+   ", two households were known for their fierce rivalry: the Jacksons, proud cat enthusiasts, and the ",
+   "Proper Noun 2",
+   "s, devout dog lovers. Each family's pride and joy were their pets: a sleek cat named ",
+   "Feminine name 1",
+   " and a loyal dog named ",
+   "Name 2",
+   ".\n\nOne ",
+   "Adjective",
+   " afternoon, while ",
+   "Feminine name 1",
+   " was ",
+   "Verb -ing",
+   " in her favorite sunspot, she noticed ",
+   "Name 2",
+   " gazing at her from across the fence. \n\n“Why don’t you take a picture, it’ll last longer” ",
+   "Feminine name 1",
+   " meowed to ",
+   "Name 2",
+   ". \n“Oh, I’m sorry, I didn’t realize you could see me!” ",
+   "Name 2",
+   " barked in response, before crossing the street to get closer to the ",
+   "Adjective",
+   " cat. It did not take long before the ",
+   "Adjective",
+   " couple began sharing whispered secrets and ",
+   "Verb -ed",
+   " side by side in the garden, forming an unlikely bond.\n\nTheir meetings remained their secret until the nosy ",
+   "Pet animal",
+   " next door noticed and word quickly spread throughout the neighborhood. The other pets were in disbelief. \"A cat and a dog, friends? Impossible!\" they exclaimed.\n\nBut the bond between ",
+   "Feminine name 1",
+   " and ",
+   "Name 2",
+   " was unbreakable. Their adventures, from ",
+   "Verb -ing",
+   " in the park to sharing ",
+   "Adjective",
+   " moments under a tree, simply made them too happy.\n\nWitnessing their genuine affection, the neighboring pets began to understand. Mr. Johnson’s pet ",
+   "Animal",
+   " even started hanging out with them from time to time, and the ",
+   "Animal",
+   " living down the street was inspired by ",
+   "Feminine name 1",
+   " and ",
+   "Name 2",
+   "’s barvery, and finally found the courage to ask their crush, the ",
+   "Animal",
+   " out on a date."
+  ],
+  "plays": 0,
+  "title": "Star-Crossed Paws"
+ },
+ {
+  "deleted": false,
+  "id": 57,
+  "pack": "romance",
+  "parsed_prompts": [
+   {
+    "Name 1": [
+     1,
+     11
+    ]
+   },
+   {
+    "Name 2": [
+     3,
+     9,
+     23
+    ]
+   },
+   {
+    "Adjective": [
+     5
+    ]
+   },
+   {
+    "Noun": [
+     7
+    ]
+   },
+   {
+    "Occupation": [
+     13
+    ]
+   },
+   {
+    "Noun": [
+     15
+    ]
+   },
+   {
+    "Adjective": [
+     17
+    ]
+   },
+   {
+    "Adjective": [
+     19
+    ]
+   },
+   {
+    "Adjective": [
+     21
+    ]
+   },
+   {
+    "Adjective": [
+     25
+    ]
+   }
+  ],
+  "parsed_text": [
+   "Everyone knew of the eccentric wizard named ",
+   "Name 1",
+   ",  known for his amazing potions and spells. One day, his apprentice, the young ",
+   "Name 2",
+   ", was tasked with making a batch of love potions for the upcoming Valentine's Day.\n\nHowever, next to the love potion ingredients was a vial for a laughter potion. Distracted by an ",
+   "Adjective",
+   " ",
+   "Noun",
+   ", ",
+   "Name 2",
+   " mistakenly poured the wrong ingredient into the brew.\n\nThe following day, people from all around town flocked to ",
+   "Name 1",
+   "'s shop to buy the love potion. But as they consumed it, not only did they fall head over heels for the first person they saw, but they also couldn't stop laughing!\n\nThe town's ",
+   "Occupation",
+   " found himself infatuated with a ",
+   "Noun",
+   " while continuously giggling. The librarian declared her undying love for the ",
+   "Adjective",
+   " statue in the town square, all while chuckling uncontrollably. The local baker, known for her seriousness, was seen serenading a loaf of bread, and the mailman was spotted dancing with an ",
+   "Adjective",
+   " mailbox. Even the mayor wasn't immune, as he professed his admiration for an ",
+   "Adjective",
+   " tree in the park, all the while laughing hysterically.\n\nRealizing the mix-up, ",
+   "Name 2",
+   " rushed to create an antidote. During the process, an ",
+   "Adjective",
+   " cat got into the potion and started romantically pursuing a bewildered broomstick, and a group of crows developed an unusual attraction to shiny door knobs. But by the time the antidote was ready, the town had turned into a place of unexpected pairings and hilarious situations."
+  ],
+  "plays": 0,
+  "title": "The Love Potion Mix-Up"
+ },
+ {
+  "deleted": false,
+  "id": 58,
+  "pack": "romance",
+  "parsed_prompts": [
+   {
+    "Name 1": [
+     1,
+     5,
+     23,
+     33,
+     41,
+     51
+    ]
+   },
+   {
+    "Name 2": [
+     3,
+     11,
+     15,
+     27,
+     37,
+     45,
+     53
+    ]
+   },
+   {
+    "Occupation": [
+     7
+    ]
+   },
+   {
+    "Adjective": [
+     9
+    ]
+   },
+   {
+    "Adjective": [
+     13
+    ]
+   },
+   {
+    "Occupation": [
+     17
+    ]
+   },
+   {
+    "Noun 1": [
+     19
+    ]
+   },
+   {
+    "Adjective": [
+     21
+    ]
+   },
+   {
+    "Adjective": [
+     25
+    ]
+   },
+   {
+    "Emotion": [
+     29
+    ]
+   },
+   {
+    "Verb -ing": [
+     31
+    ]
+   },
+   {
+    "Verb": [
+     35
+    ]
+   },
+   {
+    "Verb -ing": [
+     39
+    ]
+   },
+   {
+    "Place": [
+     43
+    ]
+   },
+   {
+    "Adjective": [
+     47
+    ]
+   },
+   {
+    "Adjective 1": [
+     49,
+     57
+    ]
+   },
+   {
+    "Adjective": [
+     55
+    ]
+   }
+  ],
+  "parsed_text": [
+   "In an apartment building with balconies that almost touched, there lived two people named ",
+   "Name 1",
+   " and ",
+   "Name 2",
+   ". ",
+   "Name 1",
+   ", an ",
+   "Occupation",
+   ", always admired the ",
+   "Adjective",
+   " flowers on ",
+   "Name 2",
+   "'s balcony. One day, they left a note on their own balcony: \"Your flowers are as ",
+   "Adjective",
+   " as the sun.\"\n\n",
+   "Name 2",
+   ", an ",
+   "Occupation",
+   ", chuckled upon reading the note and replied with their own: \"Thank you! Your ",
+   "Noun 1",
+   " always seems to have the perfect ",
+   "Adjective",
+   " hue.\"\n\nTheir notes began to flow more frequently. ",
+   "Name 1",
+   " would often write about the ",
+   "Adjective",
+   " they saw from their balcony and which made ",
+   "Name 2",
+   " very ",
+   "Emotion",
+   ". The notes were always signed off with a playful \"",
+   "Verb -ing",
+   " for your next note!\"\n\nAs days turned to weeks, their messages grew more personal. ",
+   "Name 1",
+   " shared about their dream to ",
+   "Verb",
+   " around the world, and ",
+   "Name 2",
+   " expressed their love for ",
+   "Verb -ing",
+   ", something they did every weekend.\n\nFinally, one sunny morning, ",
+   "Name 1",
+   " left a special note: \"How about we meet in person? Coffee at the ",
+   "Place",
+   " downstairs?\"\n\n",
+   "Name 2",
+   "'s response was simple yet filled with anticipation: \"I'll be there, wearing an ",
+   "Adjective",
+   " scarf. Can't wait to finally meet the person behind these ",
+   "Adjective 1",
+   " notes.\"\n\nAnd so, beneath the very balconies that brought them together, ",
+   "Name 1",
+   " and ",
+   "Name 2",
+   " met, their conversation as ",
+   "Adjective",
+   " and ",
+   "Adjective 1",
+   " as the notes they had exchanged."
+  ],
+  "plays": 0,
+  "title": "The Balcony Note"
+ },
+ {
+  "deleted": false,
+  "id": 59,
+  "pack": "romance",
+  "parsed_prompts": [
+   {
+    "Name 1": [
+     1,
+     11,
+     13,
+     25,
+     47,
+     51,
+     57,
+     63
+    ]
+   },
+   {
+    "Dog breed": [
+     3
+    ]
+   },
+   {
+    "Dog breed": [
+     5
+    ]
+   },
+   {
+    "Name 2": [
+     7,
+     15,
+     19,
+     21,
+     27,
+     29,
+     35,
+     39,
+     43,
+     53,
+     59,
+     65,
+     69
+    ]
+   },
+   {
+    "Verb -ing": [
+     9
+    ]
+   },
+   {
+    "Adjective": [
+     17
+    ]
+   },
+   {
+    "Verb -ing": [
+     23
+    ]
+   },
+   {
+    "Adjective": [
+     31
+    ]
+   },
+   {
+    "Female name": [
+     33
+    ]
+   },
+   {
+    "Adjective": [
+     37
+    ]
+   },
+   {
+    "Emotion": [
+     41
+    ]
+   },
+   {
+    "Female name": [
+     45
+    ]
+   },
+   {
+    "Female name": [
+     49
+    ]
+   },
+   {
+    "Female name": [
+     55
+    ]
+   },
+   {
+    "Verb": [
+     61
+    ]
+   },
+   {
+    "Adjective": [
+     67
+    ]
+   }
+  ],
+  "parsed_text": [
+   "In Johnny’s animal care center lived ",
+   "Name 1",
+   ", a playful ",
+   "Dog breed",
+   ", and the curious ",
+   "Dog breed",
+   " named ",
+   "Name 2",
+   ". They met when they were both just a month old and quickly became inseparable friends, always ",
+   "Verb -ing",
+   " together and sharing their toys.\n\nOne day, a family came to the center and fell in love with ",
+   "Name 1",
+   ". They decided to adopt ",
+   "Name 1",
+   ", leaving ",
+   "Name 2",
+   " behind. The ",
+   "Adjective",
+   " ",
+   "Name 2",
+   " felt very lonely without their best friend. Days passed, and ",
+   "Name 2",
+   " would often sit by the window, ",
+   "Verb -ing",
+   " for ",
+   "Name 1",
+   ".\n\n",
+   "Name 2",
+   " waited and waited as the days became weeks, and weeks became months. ",
+   "Name 2",
+   " felt an ",
+   "Adjective",
+   " hole in their heart, and no matter how much the employees tried to cheer them up, nothing could fill the hole.\n\nOne day, an old woman named ",
+   "Female name",
+   " came to adopt a dog. She could see the sadness in ",
+   "Name 2",
+   "’s ",
+   "Adjective",
+   " eyes. She adopted ",
+   "Name 2",
+   ", who felt ",
+   "Emotion",
+   " to finally be adopted.\n\nWhen ",
+   "Name 2",
+   " was let out into ",
+   "Female name",
+   "’s garden to play, an immense joy filled their heart as they spotted a familiar face. There, playing in the garden next door, was ",
+   "Name 1",
+   "! The two dogs barked and wagged their tails, their excitement palpable. ",
+   "Female name",
+   ", noticing this, spoke to the neighbors and learned about the inseparable bond ",
+   "Name 1",
+   " and ",
+   "Name 2",
+   " shared.\n\nMoved by their story, ",
+   "Female name",
+   " and the neighbors arranged playdates for the two dogs. Every day, ",
+   "Name 1",
+   " and ",
+   "Name 2",
+   " would ",
+   "Verb",
+   " together, chasing each other around, have more fun than they’d ever had before.\n\nAs time passed, the two families agreed it was best to remove the fence separating their gardens, allowing ",
+   "Name 1",
+   " and ",
+   "Name 2",
+   " to be together whenever they wished. The once ",
+   "Adjective",
+   " ",
+   "Name 2",
+   " was now the happiest dog, with their best friend always by their side."
+  ],
+  "plays": 0,
+  "title": "Puppy Best Friends"
+ },
+ {
+  "deleted": false,
+  "id": 60,
+  "pack": "romance",
+  "parsed_prompts": [
+   {
+    "Proper Noun 1": [
+     1,
+     13,
+     29
+    ]
+   },
+   {
+    "Proper Noun 2": [
+     3,
+     7,
+     31
+    ]
+   },
+   {
+    "Name 1": [
+     5,
+     33
+    ]
+   },
+   {
+    "Name 2": [
+     9,
+     19
+    ]
+   },
+   {
+    "Adjective": [
+     11
+    ]
+   },
+   {
+    "Name 3": [
+     15,
+     21
+    ]
+   },
+   {
+    "Adjective": [
+     17
+    ]
+   },
+   {
+    "Noun": [
+     23
+    ]
+   },
+   {
+    "Emotion": [
+     25
+    ]
+   },
+   {
+    "Adjective": [
+     27
+    ]
+   }
+  ],
+  "parsed_text": [
+   "In the ancient city of Verona, the long-standing feud between the ",
+   "Proper Noun 1",
+   "s and the ",
+   "Proper Noun 2",
+   "s escalated. Prince ",
+   "Name 1",
+   " of Verona warned of severe consequences for further violence.\n\nAmidst this tension, the young Juliet of the ",
+   "Proper Noun 2",
+   " family was sought in marriage by Count ",
+   "Name 2",
+   ". However, at an ",
+   "Adjective",
+   " ball, her eyes met with Romeo, the son of the rival ",
+   "Proper Noun 1",
+   " family. Their immediate love, a beacon of hope in a sea of hatred, was sealed secretly by Friar ",
+   "Name 3",
+   ".\n\nTragically, the feud continued. Romeo, after an ",
+   "Adjective",
+   " clash with Tybalt, Juliet's cousin, was banished. Desperate to avoid an arranged marriage to Count ",
+   "Name 2",
+   ", Juliet turned to Friar ",
+   "Name 3",
+   ", who gave her a ",
+   "Noun",
+   " to feign death.\n\nThe plan went awry. Romeo, believing Juliet truly dead, returned to Verona and, feeling ",
+   "Emotion",
+   ", ended his life beside her. When Juliet found Romeo she realized she could not live without him, and joined him in death.\n\nTheir tragic end under the ",
+   "Adjective",
+   " sky brought reconciliation between the ",
+   "Proper Noun 1",
+   "s and ",
+   "Proper Noun 2",
+   "s. Prince ",
+   "Name 1",
+   " mourned the loss of the \"star-crossed lovers,\" their story a lamentable tale of love and fate in Verona."
+  ],
+  "plays": 0,
+  "title": "Romeo and Juliet"
+ },
+ {
+  "deleted": false,
+  "id": 61,
+  "pack": "romance",
+  "parsed_prompts": [
+   {
+    "Adjective": [
+     1
+    ]
+   },
+   {
+    "Adjective": [
+     3
+    ]
+   },
+   {
+    "Adjective": [
+     5
+    ]
+   },
+   {
+    "Noun": [
+     7
+    ]
+   },
+   {
+    "Color": [
+     9
+    ]
+   },
+   {
+    "Adjective": [
+     11
+    ]
+   },
+   {
+    "Verb -ing": [
+     13
+    ]
+   },
+   {
+    "Noun": [
+     15
+    ]
+   },
+   {
+    "Adjective": [
+     17
+    ]
+   },
+   {
+    "Occupation": [
+     19
+    ]
+   },
+   {
+    "Adjective": [
+     21
+    ]
+   },
+   {
+    "Place": [
+     23
+    ]
+   },
+   {
+    "Adjective": [
+     25
+    ]
+   },
+   {
+    "Occupation": [
+     27
+    ]
+   },
+   {
+    "Adjective": [
+     29
+    ]
+   }
+  ],
+  "parsed_text": [
+   "In the small, ",
+   "Adjective",
+   " town of Forks, Washington, Bella Swan moved in with her father. Her life took an unexpected turn when she met Edward Cullen, an ",
+   "Adjective",
+   " student at her new school.\n\nEdward was no ordinary boy; he was a vampire, part of an ",
+   "Adjective",
+   " family that fed only on ",
+   "Noun",
+   "s. Bella was inexplicably drawn to him, despite knowing the danger that lurked in his ",
+   "Color",
+   " eyes.\n\nTheir love story unfolded amidst the misty forests. They shared ",
+   "Adjective",
+   " moments, from Edward ",
+   "Verb -ing",
+   " Bella to the top of a towering ",
+   "Noun",
+   ", to their ",
+   "Adjective",
+   " encounters with other supernatural beings.\n\nHowever, their love was not without peril. A group of vampire ",
+   "Occupation",
+   "s, led by the ",
+   "Adjective",
+   " James, saw Bella as prey and threatened her life. Edward and his family rallied to protect her, leading to a showdown in ",
+   "Place",
+   ".\n\nIn the end, Bella's love for Edward only grew stronger, even as she grappled with the reality of his immortal existence. Their love story, set against the backdrop of the ",
+   "Adjective",
+   " town of Forks, became a legend among the ",
+   "Occupation",
+   "s and the locals.\n\nEdward's ",
+   "Adjective",
+   " devotion and Bella's bravery proved that love can thrive even in the most unusual of circumstances, making their tale a favorite among fans of supernatural romance."
+  ],
+  "plays": 0,
+  "title": "Twilight"
+ },
+ {
+  "deleted": false,
+  "id": 62,
+  "pack": "romance",
+  "parsed_prompts": [
+   {
+    "Adjective 1": [
+     1
+    ]
+   },
+   {
+    "Town 1": [
+     3
+    ]
+   },
+   {
+    "Name 1": [
+     5,
+     9,
+     23,
+     33
+    ]
+   },
+   {
+    "Name 2": [
+     7,
+     21,
+     25,
+     35
+    ]
+   },
+   {
+    "Occupation 1": [
+     11
+    ]
+   },
+   {
+    "Noun 1": [
+     13
+    ]
+   },
+   {
+    "Adjective 2": [
+     15
+    ]
+   },
+   {
+    "Place 1": [
+     17
+    ]
+   },
+   {
+    "Adjective 3": [
+     19
+    ]
+   },
+   {
+    "Noun 2": [
+     27
+    ]
+   },
+   {
+    "Adjective 4": [
+     29
+    ]
+   },
+   {
+    "Adjective 5": [
+     31
+    ]
+   }
+  ],
+  "parsed_text": [
+   "Once upon a time in the ",
+   "Adjective 1",
+   " village of ",
+   "Town 1",
+   ", ",
+   "Name 1",
+   ", the village baker, penned a heartfelt letter to ",
+   "Name 2",
+   ", the newly arrived librarian. As fate would have it, a playful breeze snatched the letter from ",
+   "Name 1",
+   "'s hands, carrying it on an unexpected adventure.\n\nFirst, the letter landed in the basket of a ",
+   "Occupation 1",
+   ", who, amused, added a ",
+   "Noun 1",
+   " recipe. Then, it flew into the hands of a group of ",
+   "Adjective 2",
+   " children, who scribbled joyful doodles across its margins.\n\nAs the sun dipped low, the letter found its way to the local ",
+   "Place 1",
+   ", where a ",
+   "Adjective 3",
+   " musician penned a verse of a love song on its back. Finally, it landed at the feet of ",
+   "Name 2",
+   " herself, who, intrigued by the amalgamation of messages, set out to find its author.\n\nIn a twist of fate, ",
+   "Name 1",
+   " and ",
+   "Name 2",
+   " met under the ",
+   "Noun 2",
+   " tree in the village square. Laughter and stories exchanged, they realized the letter had not just traveled through the village, but also through the hearts of its people, weaving a ",
+   "Adjective 4",
+   " tale of connection and serendipity.\n\nAnd so, under the ",
+   "Adjective 5",
+   " stars, a new chapter began for ",
+   "Name 1",
+   " and ",
+   "Name 2",
+   ", all thanks to a lost letter that found its way back home."
+  ],
+  "plays": 0,
+  "title": "The Lost Letter"
+ },
+ {
+  "deleted": false,
+  "id": 63,
+  "pack": "romance",
+  "parsed_prompts": [
+   {
+    "Name 1": [
+     1,
+     11,
+     13,
+     19,
+     29,
+     37,
+     55
+    ]
+   },
+   {
+    "Name 2": [
+     3,
+     7,
+     43,
+     45,
+     57
+    ]
+   },
+   {
+    "Number": [
+     5
+    ]
+   },
+   {
+    "Dish 1": [
+     9,
+     27
+    ]
+   },
+   {
+    "Ingredient 1": [
+     15,
+     33
+    ]
+   },
+   {
+    "Body part": [
+     17
+    ]
+   },
+   {
+    "Cooking Technique -ing ending": [
+     21
+    ]
+   },
+   {
+    "Ingredient 2": [
+     23,
+     35
+    ]
+   },
+   {
+    "Kitchen Appliance": [
+     25
+    ]
+   },
+   {
+    "Ingredient 3": [
+     31
+    ]
+   },
+   {
+    "Emotion": [
+     39
+    ]
+   },
+   {
+    "Food 1": [
+     41,
+     53
+    ]
+   },
+   {
+    "Adjective": [
+     47
+    ]
+   },
+   {
+    "Verb -ing": [
+     49
+    ]
+   },
+   {
+    "Adjective": [
+     51
+    ]
+   },
+   {
+    "Adjective": [
+     59
+    ]
+   }
+  ],
+  "parsed_text": [
+   "It was Valentine’s day and ",
+   "Name 1",
+   " was playing around in their kitchen, trying to prepare a special Valentine's dinner for ",
+   "Name 2",
+   ", their partner of ",
+   "Number",
+   " years. The menu was ",
+   "Name 2",
+   "'s favorite dish, ",
+   "Dish 1",
+   ", a recipe that ",
+   "Name 1",
+   " had been practicing for weeks.\n\nSuddenly, ",
+   "Name 1",
+   " dropped ",
+   "Ingredient 1",
+   " on the floor and slipped in it, landing hard on their ",
+   "Body part",
+   ". Defeated, ",
+   "Name 1",
+   " started ",
+   "Cooking Technique -ing ending",
+   " the ",
+   "Ingredient 2",
+   " when things again went terrible. First, the ",
+   "Kitchen Appliance",
+   " malfunctioned, turning the ",
+   "Dish 1",
+   " into an unrecognizable mess. Then, while attempting to salvage the situation, ",
+   "Name 1",
+   " accidentally burned ",
+   "Ingredient 3",
+   ", causing a minor but messy explosion.\n\nWith ",
+   "Ingredient 1",
+   " on the floor, ",
+   "Ingredient 2",
+   " smeared all over the walls and a small hole in the roof from the explosion, ",
+   "Name 1",
+   " felt ",
+   "Emotion",
+   ". Refusing to give up, they called the nearest ",
+   "Food 1",
+   " restaurant, ordering ",
+   "Name 2",
+   "'s second-favorite meal.\n\n",
+   "Name 2",
+   " arrived home to find an ",
+   "Adjective",
+   " picnic set up in the living room. Surprised and delighted, they spent the evening ",
+   "Verb -ing",
+   " on the floor, surrounded by takeout containers and ",
+   "Adjective",
+   " candles. The mishaps in the kitchen turned into stories that made them laugh until their sides ached.\n\nAs they shared ",
+   "Food 1",
+   " and reminisced about past Valentine's Days, they realized that it wasn't the perfect dinner that mattered, but the perfect company. ",
+   "Name 1",
+   " and ",
+   "Name 2",
+   " embraced, grateful for their ",
+   "Adjective",
+   " love and the memories they continued to create together."
+  ],
+  "plays": 0,
+  "title": "The Surprise Dinner"
+ },
+ {
+  "deleted": false,
+  "id": 64,
+  "pack": "romance",
+  "parsed_prompts": [
+   {
+    "City 1": [
+     1,
+     31
+    ]
+   },
+   {
+    "Name 1": [
+     3
+    ]
+   },
+   {
+    "Occupation": [
+     5
+    ]
+   },
+   {
+    "Name 2": [
+     7
+    ]
+   },
+   {
+    "Place 1": [
+     9
+    ]
+   },
+   {
+    "Adjective 1": [
+     11
+    ]
+   },
+   {
+    "Noun": [
+     13
+    ]
+   },
+   {
+    "Place 2": [
+     15,
+     17
+    ]
+   },
+   {
+    "Verb -ing": [
+     19
+    ]
+   },
+   {
+    "Adjective": [
+     21
+    ]
+   },
+   {
+    "Body part plural": [
+     23
+    ]
+   },
+   {
+    "Color": [
+     25
+    ]
+   },
+   {
+    "Adjective 3": [
+     27
+    ]
+   },
+   {
+    "Adjective 4": [
+     29
+    ]
+   }
+  ],
+  "parsed_text": [
+   "In the bustling city of ",
+   "City 1",
+   ", Valentine's Day dawned with a promise of adventure. ",
+   "Name 1",
+   ", an ",
+   "Occupation",
+   ", had meticulously planned a city-wide scavenger hunt for their partner, ",
+   "Name 2",
+   ". Each clue led to a location drenched in memories, a roadmap of their romance.\n\nTheir journey began at ",
+   "Place 1",
+   ", the cozy place where their first date unfolded. The place still held the ",
+   "Adjective 1",
+   " aroma of ",
+   "Noun",
+   ", reminding them of nervous laughter and shared glances over the table.\n\nThe next clue guided them to the heart of ",
+   "Place 2",
+   ", where they had shared their first kiss. ",
+   "Place 2",
+   ", bustling with people ",
+   "Verb -ing",
+   ", echoed with the whispers of that ",
+   "Adjective",
+   " moment. The memories of holding each other’s ",
+   "Body part plural",
+   " rushed back to them.\n\nAs the sun began to set, painting the sky in hues of ",
+   "Color",
+   ", the final clue led them to a rooftop overlooking the city. The view was breathtaking, a tapestry of lights and life, mirroring the sparkle in their eyes. Standing there, surrounded by the ",
+   "Adjective 3",
+   " skyline, they realized how far they had come together.\n\nThe scavenger hunt, more than a series of clues, was a journey through the chapters of their love. It reinforced the bond they shared, a testament to their ",
+   "Adjective 4",
+   " love story that started in ",
+   "City 1",
+   " and would continue wherever life took them."
+  ],
+  "plays": 0,
+  "title": "The Scavenger Hunt"
+ },
+ {
+  "deleted": false,
+  "id": 65,
+  "pack": "romance",
+  "parsed_prompts": [
+   {
+    "Place 1": [
+     1
+    ]
+   },
+   {
+    "Adjective": [
+     3
+    ]
+   },
+   {
+    "Adjective": [
+     5
+    ]
+   },
+   {
+    "Name 1": [
+     7,
+     11,
+     15
+    ]
+   },
+   {
+    "Noun 1": [
+     9
+    ]
+   },
+   {
+    "Topic": [
+     13
+    ]
+   },
+   {
+    "Noun 2": [
+     17
+    ]
+   },
+   {
+    "Verb -ed": [
+     19
+    ]
+   },
+   {
+    "Body part": [
+     21
+    ]
+   },
+   {
+    "Verb -ing": [
+     23
+    ]
+   },
+   {
+    "Adjective": [
+     25
+    ]
+   }
+  ],
+  "parsed_text": [
+   "Lauren and Mike decided to have dinner at ",
+   "Place 1",
+   ", a renowned restaurant known for its ",
+   "Adjective",
+   " ambiance and exquisite cuisine. As they settled into their ",
+   "Adjective",
+   " chairs, Mike's gaze suddenly fixed on a familiar face across the room - it was his ex, ",
+   "Name 1",
+   ".\n\nTrying to maintain a sense of normalcy, Lauren suggested they order the restaurant's famous ",
+   "Noun 1",
+   ". Mike, distracted and flustered, accidentally called the waiter by ",
+   "Name 1",
+   "'s name, causing a moment of awkward silence followed by a nervous chuckle.\n\nThroughout the evening, Lauren and Mike attempted to engage in conversation about ",
+   "Topic",
+   ", but the presence of ",
+   "Name 1",
+   " loomed over them like a ",
+   "Noun 2",
+   " in the room. Every time the waiter ",
+   "Verb -ed",
+   " to their table with a dish, Mike couldn't help but steal glances at his ex, wondering if she was watching them.\n\nAs they left the restaurant, Lauren, feeling a mix of amusement and sympathy, held Mike's ",
+   "Body part",
+   " and said, \"Next time, let's pick a place where your past isn't ",
+   "Verb -ing",
+   " at the next table!\" They both laughed, realizing that even the most ",
+   "Adjective",
+   " moments could bring them closer together."
+  ],
+  "plays": 0,
+  "title": "An Awkward Date"
+ }
+]
