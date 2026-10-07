@@ -235,7 +235,8 @@ Deno.serve(async (req: Request) => {
       // A declined idea still counts, so it can't be retried for free.
       claimId = null;
       const left = await leftOn(admin, user.id, plan);
-      return json({ error: output.message || "That idea can't be turned into a Fun Libs story. Try a different one.", left, plus: plan.plus }, 422);
+      const why = output.message || "That idea can't be turned into a Fun Libs story. Try a different one.";
+      return json({ error: `${why} This still used one of your AI stories.`, left, plus: plan.plus }, 422);
     }
     const problem = checkStory(output.story);
     if (problem) {
