@@ -316,8 +316,8 @@ export const nb: Strings = {
 		next: 'Neste',
 		wordOf: (word: number, total: number) => `Ord ${word} av ${total}`,
 		storyHidden: 'Historien er skjult',
-		typeA: (prompt: string) => `Skriv inn: ${prompt.toLowerCase()}`,
-		suggest: (prompt: string) => `Foreslå et tilfeldig ord: ${prompt.toLowerCase()}`,
+		typeA: (prompt: string) => `Skriv inn ${prompt.toLowerCase()}`,
+		suggest: (prompt: string) => `Foreslå et ord: ${prompt.toLowerCase()}`,
 	},
 	party: {
 		title: 'Festmodus',
