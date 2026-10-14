@@ -326,9 +326,11 @@ export function hasAvailableFill(prompt: string): boolean {
 	return getPromptFill(prompt).trim() !== '';
 }
 
-/** Throws a user-facing error if a story can't be published yet. */
-export function validateLib(title: string, lib: ParsedLib): void {
-	if (!title.trim()) throw new Error('Add a title.');
-	if (!lib.parsed_text.join('').trim()) throw new Error('Add a text.');
-	if (!lib.parsed_prompts.length) throw new Error('Add a blank, like (Adjective).');
+const VALIDATION_MESSAGES = { title: 'Add a title.', text: 'Add a text.', blank: 'Add a blank, like (Adjective).' };
+
+/** Throws a user-facing error if a story can't be published yet. The app passes the messages in its own language. */
+export function validateLib(title: string, lib: ParsedLib, messages = VALIDATION_MESSAGES): void {
+	if (!title.trim()) throw new Error(messages.title);
+	if (!lib.parsed_text.join('').trim()) throw new Error(messages.text);
+	if (!lib.parsed_prompts.length) throw new Error(messages.blank);
 }
