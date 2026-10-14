@@ -1,0 +1,88 @@
+// App language. The UI follows the device's language when the app has it, English otherwise, unless the
+// user picked one in the app. Strings live in ./en.ts and ./nb.ts; screens read them with useStrings().
+import AsyncStorage from '@react-native-async-storage/async-storage';
+import { getLocales, useLocales, type Locale } from 'expo-localization';
+import { create } from 'zustand';
+import { createJSONStorage, persist } from 'zustand/middleware';
+import { en, type Strings } from './en';
+import { nb } from './nb';
+
+/** Languages the app is translated into, and the only ones stories can be written in. Matches the database's `locale` values. */
+export type Language = 'en' | 'nb';
+
+export const LANGUAGES: { code: Language; name: string }[] = [
+	{ code: 'en', name: 'English' },
+	{ code: 'nb', name: 'Norsk' },
+];
+
+const STRINGS: Record<Language, Strings> = { en, nb };
+
+/** The device's preferred app language: the first of its languages the app has, else English. Nynorsk and plain "no" get Bokmål. */
+function fromLocales(locales: Locale[]): Language {
+	for (const l of locales) {
+		const code = l.languageCode?.toLowerCase();
+		if (code === 'en') return 'en';
+		if (code === 'nb' || code === 'nn' || code === 'no') return 'nb';
+	}
+	return 'en';
+}
+
+interface LanguageState {
+	/** Language picked in the app. Null follows the device. */
+	override: Language | null;
+	/** Story languages picked in the filters. Null shows stories in the app language. */
+	storyLanguages: Language[] | null;
+	setOverride: (l: Language | null) => void;
+	setStoryLanguages: (l: Language[] | null) => void;
+}
+
+export const useLanguageStore = create<LanguageState>()(
+	persist(
+		(set) => ({
+			override: null,
+			storyLanguages: null,
+			setOverride: (override) => set({ override }),
+			setStoryLanguages: (storyLanguages) => set({ storyLanguages }),
+		}),
+		{ name: 'fun-libs-language', storage: createJSONStorage(() => AsyncStorage), partialize: (s) => ({ override: s.override, storyLanguages: s.storyLanguages }) },
+	),
+);
+
+/** The language the app is shown in. Re-renders when the device language or the user's pick changes. */
+export function useLanguage(): Language {
+	const device = fromLocales(useLocales());
+	return useLanguageStore((s) => s.override) ?? device;
+}
+
+/** The language the device asks for, before any pick in the app. */
+export function deviceLanguage(): Language {
+	return fromLocales(getLocales());
+}
+
+/** The current language, for code outside components. */
+export function currentLanguage(): Language {
+	return useLanguageStore.getState().override ?? deviceLanguage();
+}
+
+/** Story languages shown in feeds: the user's pick from the filters, or just the app language. */
+export function useStoryLanguages(): Language[] {
+	const lang = useLanguage();
+	return useLanguageStore((s) => s.storyLanguages) ?? [lang];
+}
+
+/** The UI strings in the current language. */
+export function useStrings(): Strings {
+	return STRINGS[useLanguage()];
+}
+
+/** The strings in a given language, for text that follows a story's language rather than the app's. */
+export function stringsFor(language: Language): Strings {
+	return STRINGS[language];
+}
+
+/** The UI strings, for code outside components (errors, toasts, share text). */
+export function strings(): Strings {
+	return STRINGS[currentLanguage()];
+}
+
+export type { Strings };
