@@ -1,10 +1,15 @@
 // Core Fun Libs game logic, ported from v4 with the same behaviour.
 // Pure functions only: no React, no network.
+// The word-level rules (hints, wand words, a/an) are English here; Norwegian stories use ./nb instead.
 import nlp from 'compromise';
 import { articleFor } from './articles';
 import { PROMPT_EXPLANATIONS, PROMPT_FILLS } from './dictionaries';
 import { levenshtein } from './levenshtein';
+import * as nb from './nb';
 import { MORE_EXPLANATIONS, MORE_FILLS } from './promptWords';
+
+/** Languages a story can be written in. Each has its own word rules. Matches the app's languages. */
+export type GameLanguage = 'en' | 'nb';
 
 /** One prompt and the indices in `parsed_text` where its answer is inserted. */
 export type PromptEntry = Record<string, number[]>;
@@ -14,6 +19,8 @@ export interface ParsedLib {
 	parsed_text: string[];
 	/** One entry per word the player fills in, in play order. */
 	parsed_prompts: PromptEntry[];
+	/** The language the story is written in. Left out for English. */
+	language_code?: GameLanguage;
 }
 
 /** Turns "In an (Adjective) forest…" into the stored lib shape. */
@@ -98,6 +105,11 @@ export function storySegments(lib: ParsedLib, userInput?: string[]): StorySegmen
 		}
 		return { kind: 'word', text, promptIndex: -1 };
 	});
+	if (lib.language_code === 'nb') {
+		const prompts = lib.parsed_prompts.map((p) => Object.keys(p)[0]);
+		nb.agree(segments, prompts, prompts.map((_, i) => !!userInput?.[i]));
+		return segments;
+	}
 	// "a (Adjective)" becomes "an awful": the article before a blank follows the word that fills it.
 	for (let i = 1; i < segments.length; i++) {
 		const prev = segments[i - 1];
@@ -303,16 +315,18 @@ function promptKey(prompt: string, dict: Record<string, unknown>): { key: string
 	return key && key in dict ? { key, plural: false } : null;
 }
 
-/** Help text for a prompt, e.g. "A word that describes something." */
-export function getPromptDescription(prompt: string): string {
+/** Help text for a prompt, in the story's language, e.g. "A word that describes something." */
+export function getPromptDescription(prompt: string, language: GameLanguage = 'en'): string {
 	if (!prompt) return '';
+	if (language === 'nb') return nb.describe(prompt);
 	const match = promptKey(prompt, EXPLANATIONS);
 	return match ? EXPLANATIONS[match.key] : '';
 }
 
-/** A random suggestion for the wand button, or '' when there is none. */
-export function getPromptFill(prompt: string): string {
+/** A random suggestion for the wand button, in the story's language, or '' when there is none. */
+export function getPromptFill(prompt: string, language: GameLanguage = 'en'): string {
 	if (!prompt || prompt === 'NaN') return '';
+	if (language === 'nb') return nb.fill(prompt);
 	const match = promptKey(prompt, FILLS);
 	const list = match ? FILLS[match.key] : undefined;
 	if (!list?.length) return '';
@@ -322,8 +336,8 @@ export function getPromptFill(prompt: string): string {
 	return plural;
 }
 
-export function hasAvailableFill(prompt: string): boolean {
-	return getPromptFill(prompt).trim() !== '';
+export function hasAvailableFill(prompt: string, language: GameLanguage = 'en'): boolean {
+	return getPromptFill(prompt, language).trim() !== '';
 }
 
 const VALIDATION_MESSAGES = { title: 'Add a title.', text: 'Add a text.', blank: 'Add a blank, like (Adjective).' };
