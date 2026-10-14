@@ -1,8 +1,9 @@
 // Function: generate-lib
 // Writes a new Fun Libs story from a short idea with OpenAI. Used by the app and the website.
 // GET with the user's access token: { plus, limit, left } for the user's plan.
-// POST { idea: string, kidFriendly?: boolean, length?: "short" | "medium" | "long" }:
-//   { title, text, left, plus } where `text` uses the editor's "(Adjective)" blank syntax.
+// POST { idea: string, kidFriendly?: boolean, length?: "short" | "medium" | "long", language?: "en" | "nb" }:
+//   { title, text, left, plus } where `text` uses the editor's "(Adjective)" blank syntax, in `language` (English by default).
+// Error messages come back in `language` too.
 // Secrets: OPENAI_API_KEY, REVENUECAT_SECRET_KEY to recognise Fun Libs Plus subscribers, and optionally
 // AI_TESTER_EMAILS (comma-separated) for accounts that get the Plus limit without subscribing.
 
@@ -31,6 +32,54 @@ const LENGTHS = {
   long: "160 to 260 words, with 16 to 22 blanks",
 } as const;
 type Length = keyof typeof LENGTHS;
+
+// The app's languages (its i18n Language type). Older apps and the website send none, which means English.
+type Language = "en" | "nb";
+
+// Added to the instructions for stories that aren't in English. The blank types follow the app's Norwegian editor
+// (create.blankTypes in src/i18n/nb.ts); the placement rule keeps answers from clashing with gendered words around them.
+const LANGUAGE_NOTES: Record<Language, string> = {
+  en: "",
+  nb: `
+
+Language: write the title, the story, the blanks and any "message" in Norwegian (Bokmål).
+- Instead of the English word types above, use these, as written: (Adjektiv), (Substantiv), (Substantiv i flertall), (Verb), (Verb i fortid), (Adverb), (Navn), (Sted), (Dyr), (Mat), (Drikke), (Følelse), (Yrke), (Lyd), (Klesplagg), (Vær), (Tall), (Superhelt), (Historisk person), (Instrument), (Materiale).
+- Norwegian nouns and adjectives change with gender and definiteness, and players type an answer without seeing the sentence. Place blanks where a word works as typed: don't put en, ei or et right before a noun blank, and don't put an adjective blank between an article and a noun.`,
+};
+
+const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed" | "declined" | "wrong" | "usedPlus" | "usedFree" | "stillUsed" | "generic", string> & { tooLong: (max: number) => string }> = {
+  en: {
+    signIn: "Sign in to write stories with AI.",
+    describe: "Describe what the story should be about.",
+    busy: "Lots of people are writing stories right now. Try again in a minute.",
+    failed: "Couldn't write a story right now. Try again in a moment.",
+    declined: "That idea can't be turned into a Fun Libs story. Try a different one.",
+    wrong: "The story came out wrong. Try again.",
+    usedPlus: "You've used this month's AI stories. More next month!",
+    usedFree: "You've used this month's free AI stories. Get Fun Libs Plus for more.",
+    stillUsed: "This still used one of your AI stories.",
+    generic: "Something went wrong. Try again.",
+    tooLong: (max) => `Keep the idea under ${max} characters.`,
+  },
+  nb: {
+    signIn: "Logg inn for å skrive historier med KI.",
+    describe: "Beskriv hva historien skal handle om.",
+    busy: "Mange skriver historier akkurat nå. Prøv igjen om et minutt.",
+    failed: "Kunne ikke skrive en historie akkurat nå. Prøv igjen om litt.",
+    declined: "Den idéen kan ikke bli en Fun Libs-historie. Prøv en annen.",
+    wrong: "Historien ble ikke riktig. Prøv igjen.",
+    usedPlus: "Du har brukt opp månedens KI-historier. Flere neste måned!",
+    usedFree: "Du har brukt opp månedens gratis KI-historier. Få Fun Libs Plus for flere.",
+    stillUsed: "Dette brukte likevel en av KI-historiene dine.",
+    generic: "Noe gikk galt. Prøv igjen.",
+    tooLong: (max) => `Hold idéen under ${max} tegn.`,
+  },
+};
+
+/** The language a request asks for, from the POST body or ?language= on a GET. */
+function languageOf(value: unknown): Language {
+  return value === "nb" ? "nb" : "en";
+}
 
 const corsHeaders = {
   "Access-Control-Allow-Origin": "*",
@@ -152,7 +201,8 @@ function checkStory(story: string): string | null {
   return null;
 }
 
-async function writeStory(client: OpenAI, idea: string, kidFriendly: boolean, length: Length): Promise<StoryOutput> {
+async function writeStory(client: OpenAI, idea: string, kidFriendly: boolean, length: Length, language: Language): Promise<StoryOutput> {
+  const m = MESSAGES[language];
   let response;
   try {
     response = await client.responses.create({
@@ -160,7 +210,7 @@ async function writeStory(client: OpenAI, idea: string, kidFriendly: boolean, le
       // Don't keep users' ideas at OpenAI: we never fetch a response again (the default stores it for 30+ days).
       store: false,
       reasoning: { effort: "medium" },
-      instructions: `${SYSTEM_PROMPT}\n\nLength: ${LENGTHS[length]}.${kidFriendly ? KID_FRIENDLY_NOTE : ""}`,
+      instructions: `${SYSTEM_PROMPT}\n\nLength: ${LENGTHS[length]}.${kidFriendly ? KID_FRIENDLY_NOTE : ""}${LANGUAGE_NOTES[language]}`,
       input: `Story idea: ${idea}`,
       text: { format: { type: "json_schema", name: "story", schema: OUTPUT_SCHEMA, strict: true } },
     });
@@ -168,22 +218,22 @@ async function writeStory(client: OpenAI, idea: string, kidFriendly: boolean, le
     if (e instanceof OpenAI.RateLimitError) {
       // OpenAI also uses 429 for an account without credits (code "insufficient_quota").
       console.error("OpenAI rate limit", e.code, e.message);
-      throw new HttpError(503, "Lots of people are writing stories right now. Try again in a minute.");
+      throw new HttpError(503, m.busy);
     }
     if (e instanceof OpenAI.APIError) {
       console.error("OpenAI API error", e.status, e.message);
-      throw new HttpError(502, "Couldn't write a story right now. Try again in a moment.");
+      throw new HttpError(502, m.failed);
     }
     throw e;
   }
 
   const content = response.output.flatMap((item) => (item.type === "message" ? item.content : []));
   if (content.some((c) => c.type === "refusal")) {
-    return { declined: true, message: "That idea can't be turned into a Fun Libs story. Try a different one.", title: "", story: "" };
+    return { declined: true, message: m.declined, title: "", story: "" };
   }
   if (response.status !== "completed" || !response.output_text) {
     console.error("Unexpected response status", response.status, response.incomplete_details);
-    throw new HttpError(502, "The story came out wrong. Try again.");
+    throw new HttpError(502, m.wrong);
   }
   return JSON.parse(response.output_text) as StoryOutput;
 }
@@ -196,22 +246,24 @@ Deno.serve(async (req: Request) => {
     auth: { autoRefreshToken: false, persistSession: false },
   });
   let claimId: number | null = null;
+  const body = req.method === "POST" ? await req.json().catch(() => ({})) : {};
+  const language = languageOf(body.language ?? new URL(req.url).searchParams.get("language"));
+  const m = MESSAGES[language];
 
   try {
     const token = req.headers.get("Authorization")?.replace(/^Bearer /, "");
-    if (!token) throw new HttpError(401, "Sign in to write stories with AI.");
+    if (!token) throw new HttpError(401, m.signIn);
     const { data: { user } } = await admin.auth.getUser(token);
-    if (!user || user.is_anonymous) throw new HttpError(401, "Sign in to write stories with AI.");
+    if (!user || user.is_anonymous) throw new HttpError(401, m.signIn);
 
     const plan = await planFor(user.id, user.email);
     if (req.method === "GET") return json({ plus: plan.plus, limit: plan.limit, left: await leftOn(admin, user.id, plan) });
 
-    const body = await req.json().catch(() => ({}));
     const idea = typeof body.idea === "string" ? body.idea.trim() : "";
     const kidFriendly = body.kidFriendly === true;
     const length: Length = body.length in LENGTHS ? body.length : "medium";
-    if (idea.length < 3) throw new HttpError(400, "Describe what the story should be about.");
-    if (idea.length > MAX_IDEA_LENGTH) throw new HttpError(400, `Keep the idea under ${MAX_IDEA_LENGTH} characters.`);
+    if (idea.length < 3) throw new HttpError(400, m.describe);
+    if (idea.length > MAX_IDEA_LENGTH) throw new HttpError(400, m.tooLong(MAX_IDEA_LENGTH));
 
     const { data: claimed, error: claimError } = await admin.rpc("claim_ai_generation", {
       p_user: user.id,
@@ -221,27 +273,27 @@ Deno.serve(async (req: Request) => {
     });
     if (claimError) throw claimError;
     if (claimed == null) {
-      const error = plan.plus ? "You've used this month's AI stories. More next month!" : "You've used this month's free AI stories. Get Fun Libs Plus for more.";
+      const error = plan.plus ? m.usedPlus : m.usedFree;
       return json({ error, left: 0, plus: plan.plus }, 429);
     }
     claimId = claimed as number;
 
     const openai = new OpenAI({ apiKey: Deno.env.get("OPENAI_API_KEY") });
-    let output = await writeStory(openai, idea, kidFriendly, length);
+    let output = await writeStory(openai, idea, kidFriendly, length, language);
     // One retry if the story doesn't meet the game's rules; the claim covers both attempts.
-    if (!output.declined && checkStory(output.story)) output = await writeStory(openai, idea, kidFriendly, length);
+    if (!output.declined && checkStory(output.story)) output = await writeStory(openai, idea, kidFriendly, length, language);
 
     if (output.declined) {
       // A declined idea still counts, so it can't be retried for free.
       claimId = null;
       const left = await leftOn(admin, user.id, plan);
-      const why = output.message || "That idea can't be turned into a Fun Libs story. Try a different one.";
-      return json({ error: `${why} This still used one of your AI stories.`, left, plus: plan.plus }, 422);
+      const why = output.message || m.declined;
+      return json({ error: `${why} ${m.stillUsed}`, left, plus: plan.plus }, 422);
     }
     const problem = checkStory(output.story);
     if (problem) {
       console.error("Generated story rejected:", problem);
-      throw new HttpError(502, "The story came out wrong. Try again.");
+      throw new HttpError(502, m.wrong);
     }
 
     claimId = null;
@@ -249,7 +301,7 @@ Deno.serve(async (req: Request) => {
     return json({ title: output.title.replace(/[()]/g, "").trim().slice(0, 80), text: output.story.trim(), left, plus: plan.plus });
   } catch (e) {
     if (!(e instanceof HttpError)) console.error("generate-lib failed", e);
-    return json({ error: e instanceof HttpError ? e.message : "Something went wrong. Try again." }, e instanceof HttpError ? e.status : 500);
+    return json({ error: e instanceof HttpError ? e.message : m.generic }, e instanceof HttpError ? e.status : 500);
   } finally {
     // Failed generations don't count against the user.
     if (claimId != null) await admin.from("ai_generations").delete().eq("id", claimId);
