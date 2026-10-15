@@ -8,6 +8,20 @@ const corsHeaders = {
   "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
 };
 
+/** Deletes the RevenueCat customer for this user. A failure never blocks the account deletion. */
+async function deleteRevenueCatCustomer(userId: string) {
+  const key = Deno.env.get("REVENUECAT_SECRET_KEY");
+  if (!key) return;
+  try {
+    await fetch(`https://api.revenuecat.com/v1/subscribers/${encodeURIComponent(userId)}`, {
+      method: "DELETE",
+      headers: { Authorization: `Bearer ${key}` },
+    });
+  } catch {
+    console.error("RevenueCat customer deletion failed");
+  }
+}
+
 Deno.serve(async (req: Request) => {
   // Handle CORS preflight request
   if (req.method === "OPTIONS") {
@@ -18,12 +32,8 @@ Deno.serve(async (req: Request) => {
   }
 
   try {
-    console.log("Function called with method:", req.method);
-    
     // Get the authorization header from the request
     const authHeader = req.headers.get("Authorization");
-    
-    console.log("Auth header present:", !!authHeader);
     
     if (!authHeader) {
       return new Response(
@@ -43,9 +53,6 @@ Deno.serve(async (req: Request) => {
     if (authHeader.startsWith("Bearer ")) {
       token = authHeader.substring(7);
     }
-
-    console.log("Token length:", token.length);
-    console.log("Token prefix:", token.substring(0, 10) + "...");
 
     // Initialize Supabase admin client
     const supabaseAdmin = createClient(
@@ -78,7 +85,7 @@ Deno.serve(async (req: Request) => {
       );
     }
 
-    console.log("User verified:", user.id, user.email);
+    // No email, token or other personal data is logged here (COMPLIANCE.md, GDPR Art 32).
 
     // Delete the user
     const { error: deleteError } = await supabaseAdmin.auth.admin.deleteUser(
@@ -100,14 +107,13 @@ Deno.serve(async (req: Request) => {
       );
     }
 
-    console.log("User successfully deleted:", user.id);
+    // Best effort: also remove the purchase-history record RevenueCat keeps under this user id.
+    await deleteRevenueCatCustomer(user.id);
 
     return new Response(
       JSON.stringify({ 
         success: true, 
-        message: "User account successfully deleted",
-        user_id: user.id,
-        email: user.email
+        message: "User account successfully deleted"
       }),
       { 
         status: 200, 
