@@ -1,7 +1,7 @@
 // Function: generate-lib
 // Writes a new Fun Libs story from a short idea with OpenAI. Used by the app and the website.
 // GET with the user's access token: { plus, limit, left } for the user's plan.
-// POST { idea: string, kidFriendly?: boolean, length?: "short" | "medium" | "long", language?: "en" | "nb" | "es" }:
+// POST { idea: string, kidFriendly?: boolean, length?: "short" | "medium" | "long", language?: "en" | "nb" | "es" | "de" }:
 //   { title, text, left, plus } where `text` uses the editor's "(Adjective)" blank syntax, in `language` (English by default).
 // Error messages come back in `language` too.
 // Secrets: OPENAI_API_KEY, REVENUECAT_SECRET_KEY to recognise Fun Libs Plus subscribers, and optionally
@@ -34,10 +34,10 @@ const LENGTHS = {
 type Length = keyof typeof LENGTHS;
 
 // The app's languages (its i18n Language type). Older apps and the website send none, which means English.
-type Language = "en" | "nb" | "es";
+type Language = "en" | "nb" | "es" | "de";
 
 // Added to the instructions for stories that aren't in English. The blank types follow the app's editor in that language
-// (create.blankTypes in src/i18n/nb.ts and es.ts); the placement rules keep answers from clashing with gendered words around them.
+// (create.blankTypes in src/i18n/nb.ts, es.ts and de.ts); the placement rules keep answers from clashing with gendered words around them.
 const LANGUAGE_NOTES: Record<Language, string> = {
   en: "",
   nb: `
@@ -52,6 +52,13 @@ Language: write the title, the story, the blanks and any "message" in Spanish. U
 - Players type an answer without seeing the sentence, so verbs can't be conjugated for the subject. Use (Verbo) only for an infinitive ("quiere (Verbo)", "empezó a (Verbo)"), (Verbo en gerundio) for -ando/-iendo ("está (Verbo en gerundio)") and (Verbo en pasado) only right after a singular he/she subject ("(Nombre) (Verbo en pasado)"). Never use a blank for any other conjugated form.
 - (Lugar) comes with its own article ("la biblioteca", "el parque"), so write "fue a (Lugar)" and never put el, la, al or del right before it.
 - Spanish nouns and adjectives have gender and number. The game fixes un/una, el/la and adjective endings around the answers, so write them as usual next to a noun or adjective blank, but keep an adjective blank right before or after the noun it describes ("una (Adjetivo) (Animal)", "un (Animal) (Adjetivo)").`,
+  de: `
+
+Language: write the title, the story, the blanks and any "message" in German (standard German, informal "du").
+- Instead of the English word types above, use these, as written: (Adjektiv), (Substantiv), (Substantiv im Plural), (Verb), (Verb im Präteritum), (Verb mit -end), (Adverb), (Name), (Ort), (Tier), (Essen), (Getränk), (Gefühl), (Beruf), (Geräusch), (Kleidungsstück), (Wetter), (Zahl), (Superheld), (Historische Person), (Instrument), (Material).
+- German nouns have a gender and case, and players type an answer without seeing the sentence. The game picks der/die/das, ein/eine and the adjective endings for the answer, but it needs the article written in the MASCULINE form of the case the sentence needs: nominative "der/ein", accusative "den/einen", dative "dem/einem" (also "im", "zum", "vom", "beim", "am", "ins"), genitive "des/eines". Write "Sie spielt mit dem (Tier)", "Er sah einen (Tier)", "Der (Tier) schläft", never "mit der" or "eine" before a noun blank.
+- Put an attributive adjective blank right between the article and the noun blank ("einen (Adjektiv) (Tier)"). Predicative adjectives need nothing special ("Das Tier ist (Adjektiv)").
+- Use (Ort) as a noun after a preposition ("im (Ort)", "zum (Ort)"), not on its own. Use (Verb) only as an infinitive ("will (Verb)"), (Verb im Präteritum) only right after a singular he/she subject ("(Name) (Verb im Präteritum) laut"), and never put a verb blank where a different verb form or word order would be needed. Avoid separable verbs.`,
 };
 
 const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed" | "declined" | "wrong" | "usedPlus" | "usedFree" | "stillUsed" | "generic", string> & { tooLong: (max: number) => string }> = {
@@ -94,11 +101,24 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
     generic: "Algo salió mal. Inténtalo de nuevo.",
     tooLong: (max) => `Mantén la idea por debajo de ${max} caracteres.`,
   },
+  de: {
+    signIn: "Melde dich an, um Geschichten mit KI zu schreiben.",
+    describe: "Beschreibe, wovon die Geschichte handeln soll.",
+    busy: "Gerade schreiben viele Leute Geschichten. Versuche es in einer Minute noch einmal.",
+    failed: "Gerade konnte keine Geschichte geschrieben werden. Versuche es gleich noch einmal.",
+    declined: "Aus dieser Idee lässt sich keine Fun-Libs-Geschichte machen. Probiere eine andere.",
+    wrong: "Die Geschichte ist nicht gelungen. Versuche es noch einmal.",
+    usedPlus: "Du hast die KI-Geschichten dieses Monats aufgebraucht. Nächsten Monat gibt es mehr!",
+    usedFree: "Du hast die kostenlosen KI-Geschichten dieses Monats aufgebraucht. Hol dir Fun Libs Plus für mehr.",
+    stillUsed: "Das hat trotzdem eine deiner KI-Geschichten verbraucht.",
+    generic: "Etwas ist schiefgelaufen. Versuche es noch einmal.",
+    tooLong: (max) => `Halte die Idee unter ${max} Zeichen.`,
+  },
 };
 
 /** The language a request asks for, from the POST body or ?language= on a GET. */
 function languageOf(value: unknown): Language {
-  return value === "nb" || value === "es" ? value : "en";
+  return value === "nb" || value === "es" || value === "de" ? value : "en";
 }
 
 const corsHeaders = {
