@@ -4,19 +4,23 @@
 import nlp from 'compromise';
 import { articleFor } from './articles';
 import { PROMPT_EXPLANATIONS, PROMPT_FILLS } from './dictionaries';
+import * as da from './da';
 import * as de from './de';
 import * as es from './es';
 import * as fr from './fr';
+import * as it from './it';
 import { levenshtein } from './levenshtein';
 import * as nb from './nb';
+import * as nl from './nl';
 import * as pt from './pt';
+import * as sv from './sv';
 import { MORE_EXPLANATIONS, MORE_FILLS } from './promptWords';
 
 /** Languages a story can be written in. Each has its own word rules. Matches the app's languages. */
-export type GameLanguage = 'en' | 'nb' | 'es' | 'de' | 'pt' | 'fr';
+export type GameLanguage = 'en' | 'nb' | 'es' | 'de' | 'pt' | 'fr' | 'sv' | 'da' | 'it' | 'nl';
 
 /** The word rules of the languages other than English: hints, wand words, and agreement in the finished story. */
-const RULES = { nb, es, de, pt, fr } satisfies Record<Exclude<GameLanguage, 'en'>, {
+const RULES = { nb, es, de, pt, fr, sv, da, it, nl } satisfies Record<Exclude<GameLanguage, 'en'>, {
 	describe: (prompt: string) => string;
 	fill: (prompt: string) => string;
 	agree: (segments: StorySegment[], prompts: string[], answered: boolean[]) => void;
