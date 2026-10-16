@@ -1,7 +1,7 @@
 // Function: generate-lib
 // Writes a new Fun Libs story from a short idea with OpenAI. Used by the app and the website.
 // GET with the user's access token: { plus, limit, left } for the user's plan.
-// POST { idea: string, kidFriendly?: boolean, length?: "short" | "medium" | "long", language?: "en" | "nb" }:
+// POST { idea: string, kidFriendly?: boolean, length?: "short" | "medium" | "long", language?: "en" | "nb" | "es" }:
 //   { title, text, left, plus } where `text` uses the editor's "(Adjective)" blank syntax, in `language` (English by default).
 // Error messages come back in `language` too.
 // Secrets: OPENAI_API_KEY, REVENUECAT_SECRET_KEY to recognise Fun Libs Plus subscribers, and optionally
@@ -34,10 +34,10 @@ const LENGTHS = {
 type Length = keyof typeof LENGTHS;
 
 // The app's languages (its i18n Language type). Older apps and the website send none, which means English.
-type Language = "en" | "nb";
+type Language = "en" | "nb" | "es";
 
-// Added to the instructions for stories that aren't in English. The blank types follow the app's Norwegian editor
-// (create.blankTypes in src/i18n/nb.ts); the placement rule keeps answers from clashing with gendered words around them.
+// Added to the instructions for stories that aren't in English. The blank types follow the app's editor in that language
+// (create.blankTypes in src/i18n/nb.ts and es.ts); the placement rules keep answers from clashing with gendered words around them.
 const LANGUAGE_NOTES: Record<Language, string> = {
   en: "",
   nb: `
@@ -45,6 +45,13 @@ const LANGUAGE_NOTES: Record<Language, string> = {
 Language: write the title, the story, the blanks and any "message" in Norwegian (Bokmål).
 - Instead of the English word types above, use these, as written: (Adjektiv), (Substantiv), (Substantiv i flertall), (Verb), (Verb i fortid), (Adverb), (Navn), (Sted), (Dyr), (Mat), (Drikke), (Følelse), (Yrke), (Lyd), (Klesplagg), (Vær), (Tall), (Superhelt), (Historisk person), (Instrument), (Materiale).
 - Norwegian nouns and adjectives change with gender and definiteness, and players type an answer without seeing the sentence. Place blanks where a word works as typed: don't put en, ei or et right before a noun blank, and don't put an adjective blank between an article and a noun.`,
+  es: `
+
+Language: write the title, the story, the blanks and any "message" in Spanish. Use neutral Latin American Spanish: "tú" (never "vosotros"), and words that are understood across the Spanish-speaking world.
+- Instead of the English word types above, use these, as written: (Adjetivo), (Sustantivo), (Sustantivo en plural), (Verbo), (Verbo en pasado), (Verbo en gerundio), (Adverbio), (Nombre), (Lugar), (Animal), (Comida), (Bebida), (Emoción), (Profesión), (Sonido), (Prenda), (Clima), (Número), (Superhéroe), (Personaje histórico), (Instrumento), (Material).
+- Players type an answer without seeing the sentence, so verbs can't be conjugated for the subject. Use (Verbo) only for an infinitive ("quiere (Verbo)", "empezó a (Verbo)"), (Verbo en gerundio) for -ando/-iendo ("está (Verbo en gerundio)") and (Verbo en pasado) only right after a singular he/she subject ("(Nombre) (Verbo en pasado)"). Never use a blank for any other conjugated form.
+- (Lugar) comes with its own article ("la biblioteca", "el parque"), so write "fue a (Lugar)" and never put el, la, al or del right before it.
+- Spanish nouns and adjectives have gender and number. The game fixes un/una, el/la and adjective endings around the answers, so write them as usual next to a noun or adjective blank, but keep an adjective blank right before or after the noun it describes ("una (Adjetivo) (Animal)", "un (Animal) (Adjetivo)").`,
 };
 
 const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed" | "declined" | "wrong" | "usedPlus" | "usedFree" | "stillUsed" | "generic", string> & { tooLong: (max: number) => string }> = {
@@ -74,11 +81,24 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
     generic: "Noe gikk galt. Prøv igjen.",
     tooLong: (max) => `Hold idéen under ${max} tegn.`,
   },
+  es: {
+    signIn: "Inicia sesión para escribir historias con IA.",
+    describe: "Describe de qué debe tratar la historia.",
+    busy: "Mucha gente está escribiendo historias ahora mismo. Inténtalo de nuevo en un minuto.",
+    failed: "No se pudo escribir una historia ahora mismo. Inténtalo de nuevo en un momento.",
+    declined: "Esa idea no se puede convertir en una historia de Fun Libs. Prueba con otra.",
+    wrong: "La historia no salió bien. Inténtalo de nuevo.",
+    usedPlus: "Ya usaste las historias con IA de este mes. ¡Habrá más el mes que viene!",
+    usedFree: "Ya usaste las historias gratis con IA de este mes. Consigue Fun Libs Plus para tener más.",
+    stillUsed: "Esto igualmente gastó una de tus historias con IA.",
+    generic: "Algo salió mal. Inténtalo de nuevo.",
+    tooLong: (max) => `Mantén la idea por debajo de ${max} caracteres.`,
+  },
 };
 
 /** The language a request asks for, from the POST body or ?language= on a GET. */
 function languageOf(value: unknown): Language {
-  return value === "nb" ? "nb" : "en";
+  return value === "nb" || value === "es" ? value : "en";
 }
 
 const corsHeaders = {
