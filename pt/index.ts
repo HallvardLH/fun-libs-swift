@@ -247,6 +247,8 @@ const DETERMINER_ADVERB_END = new RegExp(`(^|[^\\p{L}])(${ADJECTIVE_DETERMINER_W
 /** "a casa era muito ", "os cães ": determiner, a noun, maybe a verb like "era", maybe an adverb. */
 const NOUN_AFTER_DETERMINER_END = new RegExp(`(^|[^\\p{L}])(${ADJECTIVE_DETERMINER_WORDS}|três|quatro|cinco)\\s+([\\p{L}-]+)\\s+(?:(?:${MATCH_VERB})\\s+)?(?:(?:${MATCH_ADVERB})\\s+)?$`, 'iu');
 const NOUN_BLANK_AFTER = new RegExp(`^\\s+(?:(?:${MATCH_VERB})\\s+)?(?:(?:${MATCH_ADVERB})\\s+)?$`, 'i');
+/** Verbs that go with the preposition "a" ("fui a", "chegou a", "assistiu a"), so a plain "a" after them isn't an article. */
+const A_VERBS = /^(ir|vou|vais|vai|vamos|vão|fui|foi|foram|ia|iam|irá|irão|chegar|chego|chega|chegou|chegaram|voltar|voltou|voltaram|regressar|regressou|assistir|assisti|assistiu|assistiram|ligar|ligou|telefonou|respondeu|respondi|pertence|obedece|obedeceu|sorriu|viajou|viajar)$/i;
 /** What the player typed starts with a determiner of their own, "a casa da avó". */
 const OWN_DETERMINER = /^(o|a|os|as|um|uma|uns|umas|meu|minha|meus|minhas|teu|tua|seu|sua|seus|suas|nosso|nossa|este|esta|estes|estas|esse|essa|esses|essas|aquele|aquela|aqueles|aquelas|outro|outra|outros|outras|algum|alguma|alguns|algumas)\s+\S/i;
 /** Between adjective blanks that describe the same noun: " ", ", " or " e ". */
@@ -274,6 +276,11 @@ export function agree(segments: StorySegment[], prompts: string[], answered: boo
 		return s?.kind === 'word' && answered[s.promptIndex] ? infos[s.promptIndex] : null;
 	};
 	const isNoun = (i: number) => wordInfo(i)?.category.kind === 'noun';
+	/** 'm' or 'f' when the blank asks for a man's or a woman's name. */
+	const nameGender = (i: number): 'm' | 'f' | null => {
+		const category = wordInfo(i)?.category;
+		return category === FOLDED['nome masculino'] ? 'm' : category === FOLDED['nome feminino'] ? 'f' : null;
+	};
 	const isAdjective = (i: number) => {
 		const info = wordInfo(i);
 		return info?.category.kind === 'adjective' && info.form === 'indef';
@@ -309,7 +316,11 @@ export function agree(segments: StorySegment[], prompts: string[], answered: boo
 		}
 		const m = lead.text.match(DETERMINER_END);
 		if (!m) continue;
-		const read = readDeterminer(m[3], m[2]);
+		let read = readDeterminer(m[3], m[2]);
+		// A plain "a" after a verb that takes it ("Fui a (Lugar)") is the preposition, as if it were written "ao".
+		if (read && !m[2] && m[3].toLowerCase() === 'a' && A_VERBS.test(lead.text.slice(0, (m.index ?? 0) + m[1].length).trimEnd().split(/\s+/).at(-1) ?? '')) {
+			read = { family: 'o', gender: 'm', plural: false, prep: 'a' };
+		}
 		if (!read) continue;
 		if (OWN_DETERMINER.test(segments[i].text)) {
 			// The player typed their own article: drop the story's, but keep the preposition ("ao" becomes "a").
@@ -335,6 +346,8 @@ export function agree(segments: StorySegment[], prompts: string[], answered: boo
 			return { ...head, gender: head.gender ?? fromDeterminer(lead)?.gender ?? null };
 		}
 		// "(Animal) (Adjetivo)" and "(Animal) era (Adjetivo)": the noun before them.
+		// A masculine or feminine name before the verb ("(Nome feminino) estava (Adjetivo)") tells the gender too.
+		if (first >= 2 && NOUN_BLANK_AFTER.test(lead) && nameGender(first - 2)) return { gender: nameGender(first - 2), plural: false };
 		if (first >= 2 && isNoun(first - 2) && NOUN_BLANK_AFTER.test(lead)) {
 			const head = nounHead(first - 2);
 			return { ...head, gender: head.gender ?? fromDeterminer(segments[first - 3]?.text ?? '')?.gender ?? null };

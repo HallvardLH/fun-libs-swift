@@ -221,6 +221,21 @@ describe('Portuguese finished stories', () => {
 		expect(story('Estou num (Lugar).', 'praia')).toBe('Estou numa praia.');
 	});
 
+	it('reads a plain "a" after a verb of motion as the preposition', () => {
+		expect(story('Fui a (Lugar).', 'praia')).toBe('Fui à praia.');
+		expect(story('Fui a (Lugar).', 'parque')).toBe('Fui ao parque.');
+		expect(story('Fui a (Lugar).', 'a praia')).toBe('Fui à praia.');
+		expect(story('Chegou a (Lugar).', 'aeroportos')).toBe('Chegou aos aeroportos.');
+		expect(story('Comi a (Substantivo).', 'maçã')).toBe('Comi a maçã.');
+		expect(story('Comi a (Substantivo).', 'queijo')).toBe('Comi o queijo.');
+	});
+
+	it('gives adjectives after a masculine or feminine name their gender', () => {
+		expect(story('(Nome feminino) estava (Adjetivo).', 'Ana', 'cansado')).toBe('Ana estava cansada.');
+		expect(story('(Nome masculino) estava muito (Adjetivo).', 'João', 'cansado')).toBe('João estava muito cansado.');
+		expect(story('(Nome) estava (Adjetivo).', 'Ana', 'cansado')).toBe('Ana estava cansado.');
+	});
+
 	it('makes adjective blanks follow the noun', () => {
 		expect(story('Vi uma (Adjetivo) (Animal).', 'pequeno', 'cão')).toBe('Vi um pequeno cão.');
 		expect(story('Vi um (Adjetivo) (Animal).', 'pequeno', 'vaca')).toBe('Vi uma pequena vaca.');

@@ -229,6 +229,12 @@ describe('Spanish finished stories', () => {
 		expect(story('Los (Animal en plural) estaban muy (Adjetivo).', 'vacas', 'cansado')).toBe('Las vacas estaban muy cansadas.');
 	});
 
+	it('gives adjectives after a boy or girl name their gender', () => {
+		expect(story('(Nombre de niña) estaba (Adjetivo).', 'Ana', 'cansado')).toBe('Ana estaba cansada.');
+		expect(story('(Nombre de niño) estaba muy (Adjetivo).', 'Luis', 'cansado')).toBe('Luis estaba muy cansado.');
+		expect(story('(Nombre) estaba (Adjetivo).', 'Ana', 'cansado')).toBe('Ana estaba cansado.');
+	});
+
 	it('makes adjective blanks follow the noun written in the story', () => {
 		expect(story('Una (Adjetivo) casa.', 'pequeño')).toBe('Una pequeña casa.');
 		expect(story('Un (Adjetivo) perro.', 'bueno')).toBe('Un buen perro.');

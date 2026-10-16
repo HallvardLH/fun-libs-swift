@@ -132,6 +132,14 @@ describe('Norwegian finished stories', () => {
 		expect(storyText(nbLib('en (Adjektiv) bil'), ['stor'])).toBe('en stor bil');
 	});
 
+	it('inflects predicative adjectives after their subject', () => {
+		expect(storyText(nbLib('(Substantiv) var (Adjektiv).'), ['hus', 'stor'])).toBe('hus var stort.');
+		expect(storyText(nbLib('(Substantiv) var veldig (Adjektiv).'), ['bil', 'stor'])).toBe('bil var veldig stor.');
+		expect(storyText(nbLib('(Substantiv i flertall) var (Adjektiv).'), ['hus', 'stor'])).toBe('hus var store.');
+		expect(storyText(nbLib('Et hus var (Adjektiv).'), ['stor'])).toBe('Et hus var stort.');
+		expect(storyText(nbLib('Han var (Adjektiv).'), ['stor'])).toBe('Han var stor.');
+	});
+
 	it("lets the player's own article win", () => {
 		expect(storyText(nbLib('Jeg så en (Substantiv) i dag.'), ['et eple'])).toBe('Jeg så et eple i dag.');
 	});

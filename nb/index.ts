@@ -2,7 +2,7 @@
 // finished story agree with the answers ("en eple" → "et eple", "et stor hus" → "et stort hus").
 import type { StorySegment } from '../lib';
 import { articleFor, definiteOf, genderOf, inflectLastWord, neuterOf, pluralOf, weakOf } from './inflect';
-import { bare, CATEGORIES, type Category } from './words';
+import { bare, CATEGORIES, NOUNS, type Category } from './words';
 
 type Form = 'indef' | 'def' | 'plural';
 interface PromptInfo {
@@ -216,6 +216,11 @@ const OWN_ARTICLE = /^(en|ei|et)\s+\S/i;
 const PLURAL_BEFORE = /(^|[^\p{L}])(de|disse|mine|dine|sine|våre|alle|mange|flere|noen|få|begge|to|tre|fire|fem|seks|sju|syv|åtte|ni|ti)\s+$/iu;
 const DEFINITE_BEFORE = /(^|[^\p{L}])(den|det|denne|dette|min|mitt|din|ditt|sin|sitt|vår|vårt|hans|hennes|dens|dets|deres)\s+$/iu;
 
+/** Between a subject and a predicative adjective: " var ", " er veldig ". */
+const PREDICATE_LEAD = /^\s+(?:var|er|ble|blir|virket|virker|føltes|føles)\s+(?:(?:veldig|så|ganske|litt|helt|ekstra)\s+)?$/i;
+/** "Huset var ", "et hus er veldig ": a neuter noun in the story, then the verb. */
+const NEUTER_SUBJECT = /(?:^|[^\p{L}])(?:et|det|dette|mitt|ditt|sitt|vårt)\s+([\p{L}]+)\s+(?:var|er|ble|blir|virket|virker|føltes|føles)\s+(?:(?:veldig|så|ganske|litt|helt|ekstra)\s+)?$/iu;
+
 const matchCase = (word: string, like: string) => (like[0] === like[0].toUpperCase() ? word[0].toUpperCase() + word.slice(1) : word);
 
 /**
@@ -276,6 +281,18 @@ export function agree(segments: StorySegment[], prompts: string[], answered: boo
 		const info = wordInfo(i);
 		if (!info || info.category.kind !== 'adjective' || info.form !== 'indef' || done.has(i)) continue;
 		const lead = segments[leadIn(i).text]?.text ?? '';
+		// A predicative adjective follows its subject: "(Substantiv) var (Adjektiv)", "et hus var (Adjektiv)".
+		const subject = i >= 3 && PREDICATE_LEAD.test(segments[i - 1].text) ? wordInfo(i - 2) : null;
+		if (subject?.category.kind === 'noun') {
+			if (subject.form === 'plural') segments[i].text = inflectLastWord(segments[i].text, (w) => weakOf(w, true));
+			else if (subject.form === 'indef' && genderOf(segments[i - 2].text) === 'n') segments[i].text = inflectLastWord(segments[i].text, neuterOf);
+			continue;
+		}
+		const writtenSubject = lead.match(NEUTER_SUBJECT)?.[1];
+		if (writtenSubject && NOUNS[writtenSubject.toLowerCase()] === 'n') {
+			segments[i].text = inflectLastWord(segments[i].text, neuterOf);
+			continue;
+		}
 		const article = lead.match(ARTICLE)?.[2].toLowerCase();
 		if (article === 'et') segments[i].text = inflectLastWord(segments[i].text, neuterOf);
 		else if (PLURAL_BEFORE.test(lead)) segments[i].text = inflectLastWord(segments[i].text, (w) => weakOf(w, true));

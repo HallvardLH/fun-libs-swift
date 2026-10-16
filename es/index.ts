@@ -283,6 +283,11 @@ export function agree(segments: StorySegment[], prompts: string[], answered: boo
 		return s?.kind === 'word' && answered[s.promptIndex] ? infos[s.promptIndex] : null;
 	};
 	const isNoun = (i: number) => wordInfo(i)?.category.kind === 'noun';
+	/** 'm' or 'f' when the blank asks for a boy's or a girl's name. */
+	const nameGender = (i: number): 'm' | 'f' | null => {
+		const category = wordInfo(i)?.category;
+		return category === FOLDED['nombre de nino'] ? 'm' : category === FOLDED['nombre de nina'] ? 'f' : null;
+	};
 	const isAdjective = (i: number) => {
 		const info = wordInfo(i);
 		return info?.category.kind === 'adjective' && info.form === 'indef';
@@ -341,6 +346,8 @@ export function agree(segments: StorySegment[], prompts: string[], answered: boo
 			return { ...head, gender: head.gender ?? det?.gender ?? null, beforeNoun: true };
 		}
 		// "(Sustantivo) (Adjetivo)" and "(Sustantivo) era (Adjetivo)": the noun before them.
+		// A masculine or feminine name before the verb ("(Nombre femenino) estaba (Adjetivo)") tells the gender too.
+		if (first >= 2 && NOUN_BLANK_AFTER.test(lead) && nameGender(first - 2)) return { gender: nameGender(first - 2), plural: false, beforeNoun: false };
 		if (first >= 2 && isNoun(first - 2) && NOUN_BLANK_AFTER.test(lead)) {
 			const head = nounHead(first - 2);
 			const det = fromDeterminer(segments[first - 3]?.text ?? '');
