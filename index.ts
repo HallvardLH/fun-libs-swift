@@ -1,18 +1,22 @@
 // App language. The UI follows the device's language when the app has it, English otherwise, unless the
-// user picked one in the app. Strings live in ./en.ts, ./nb.ts, ./es.ts, ./de.ts, ./pt.ts and ./fr.ts; screens read them with useStrings().
+// user picked one in the app. Strings live in ./en.ts, ./nb.ts, ./es.ts, ./de.ts, ./pt.ts, ./fr.ts, ./sv.ts, ./da.ts, ./it.ts and ./nl.ts; screens read them with useStrings().
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { getLocales, useLocales, type Locale } from 'expo-localization';
 import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
+import { da } from './da';
 import { de } from './de';
 import { en, type Strings } from './en';
 import { es } from './es';
 import { fr } from './fr';
+import { it } from './it';
 import { nb } from './nb';
+import { nl } from './nl';
 import { pt } from './pt';
+import { sv } from './sv';
 
 /** Languages the app is translated into, and the only ones stories can be written in. Matches the database's `locale` values. */
-export type Language = 'en' | 'nb' | 'es' | 'de' | 'pt' | 'fr';
+export type Language = 'en' | 'nb' | 'es' | 'de' | 'pt' | 'fr' | 'sv' | 'da' | 'it' | 'nl';
 
 export const LANGUAGES: { code: Language; name: string }[] = [
 	{ code: 'en', name: 'English' },
@@ -21,9 +25,13 @@ export const LANGUAGES: { code: Language; name: string }[] = [
 	{ code: 'de', name: 'Deutsch' },
 	{ code: 'pt', name: 'Português' },
 	{ code: 'fr', name: 'Français' },
+	{ code: 'sv', name: 'Svenska' },
+	{ code: 'da', name: 'Dansk' },
+	{ code: 'it', name: 'Italiano' },
+	{ code: 'nl', name: 'Nederlands' },
 ];
 
-const STRINGS: Record<Language, Strings> = { en, nb, es, de, pt, fr };
+const STRINGS: Record<Language, Strings> = { en, nb, es, de, pt, fr, sv, da, it, nl };
 
 /** The device's preferred app language: the first of its languages the app has, else English. Nynorsk and plain "no" get Bokmål. */
 function fromLocales(locales: Locale[]): Language {
@@ -35,6 +43,10 @@ function fromLocales(locales: Locale[]): Language {
 		if (code === 'de') return 'de';
 		if (code === 'pt') return 'pt';
 		if (code === 'fr') return 'fr';
+		if (code === 'sv') return 'sv';
+		if (code === 'da') return 'da';
+		if (code === 'it') return 'it';
+		if (code === 'nl') return 'nl';
 	}
 	return 'en';
 }
