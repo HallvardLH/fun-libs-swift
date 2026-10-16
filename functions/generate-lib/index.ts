@@ -1,7 +1,7 @@
 // Function: generate-lib
 // Writes a new Fun Libs story from a short idea with OpenAI. Used by the app and the website.
 // GET with the user's access token: { plus, limit, left } for the user's plan.
-// POST { idea: string, kidFriendly?: boolean, length?: "short" | "medium" | "long", language?: "en" | "nb" | "es" | "de" }:
+// POST { idea: string, kidFriendly?: boolean, length?: "short" | "medium" | "long", language?: "en" | "nb" | "es" | "de" | "pt" }:
 //   { title, text, left, plus } where `text` uses the editor's "(Adjective)" blank syntax, in `language` (English by default).
 // Error messages come back in `language` too.
 // Secrets: OPENAI_API_KEY, REVENUECAT_SECRET_KEY to recognise Fun Libs Plus subscribers, and optionally
@@ -34,10 +34,10 @@ const LENGTHS = {
 type Length = keyof typeof LENGTHS;
 
 // The app's languages (its i18n Language type). Older apps and the website send none, which means English.
-type Language = "en" | "nb" | "es" | "de";
+type Language = "en" | "nb" | "es" | "de" | "pt";
 
 // Added to the instructions for stories that aren't in English. The blank types follow the app's editor in that language
-// (create.blankTypes in src/i18n/nb.ts, es.ts and de.ts); the placement rules keep answers from clashing with gendered words around them.
+// (create.blankTypes in src/i18n/nb.ts, es.ts, de.ts and pt.ts); the placement rules keep answers from clashing with gendered words around them.
 const LANGUAGE_NOTES: Record<Language, string> = {
   en: "",
   nb: `
@@ -52,6 +52,13 @@ Language: write the title, the story, the blanks and any "message" in Spanish. U
 - Players type an answer without seeing the sentence, so verbs can't be conjugated for the subject. Use (Verbo) only for an infinitive ("quiere (Verbo)", "empezó a (Verbo)"), (Verbo en gerundio) for -ando/-iendo ("está (Verbo en gerundio)") and (Verbo en pasado) only right after a singular he/she subject ("(Nombre) (Verbo en pasado)"). Never use a blank for any other conjugated form.
 - (Lugar) comes with its own article ("la biblioteca", "el parque"), so write "fue a (Lugar)" and never put el, la, al or del right before it.
 - Spanish nouns and adjectives have gender and number. The game fixes un/una, el/la and adjective endings around the answers, so write them as usual next to a noun or adjective blank, but keep an adjective blank right before or after the noun it describes ("una (Adjetivo) (Animal)", "un (Animal) (Adjetivo)").`,
+  pt: `
+
+Language: write the title, the story, the blanks and any "message" in neutral Portuguese that reads naturally in both Brazil and Portugal: spelling of the 1990 agreement, words both countries use (avoid "ônibus/autocarro", "celular/telemóvel", "café da manhã/pequeno-almoço", "time/equipa", "trem/comboio" and similar), no gerunds ("cantando"/"a cantar"), and no "tu" or "você" (tell the story in the third person or "nós").
+- Instead of the English word types above, use these, as written: (Adjetivo), (Substantivo), (Substantivo no plural), (Verbo), (Verbo no passado), (Advérbio), (Nome), (Lugar), (Animal), (Comida), (Bebida), (Emoção), (Profissão), (Som), (Roupa), (Clima), (Número), (Super-herói), (Personagem histórica), (Instrumento), (Material).
+- Players type an answer without seeing the sentence, so verbs can't be conjugated for the subject. Use (Verbo) only as an infinitive ("quer (Verbo)", "começou a (Verbo)") and (Verbo no passado) only right after a singular he/she subject ("(Nome) (Verbo no passado)"). Never use a blank for any other conjugated form.
+- (Lugar) is a noun without an article. Write the article in the masculine form with the preposition: "foi ao (Lugar)", "mora no (Lugar)", "voltou do (Lugar)", "passou pelo (Lugar)", and "o (Animal)", "um (Animal)". The game turns it into a/à/na/da/pela/uma for the answer. Never write "à", "na", "da" or a feminine article before a blank.
+- Keep an adjective blank right before or after the noun it describes ("uma (Adjetivo) (Animal)", "um (Animal) (Adjetivo)"), or after a written noun and "era/estava" ("a casa era (Adjetivo)"). Never write an adjective by hand right after a noun blank.`,
   de: `
 
 Language: write the title, the story, the blanks and any "message" in German (standard German, informal "du").
@@ -114,11 +121,24 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
     generic: "Etwas ist schiefgelaufen. Versuche es noch einmal.",
     tooLong: (max) => `Halte die Idee unter ${max} Zeichen.`,
   },
+  pt: {
+    signIn: "Entre para escrever histórias com IA.",
+    describe: "Descreva o assunto da história.",
+    busy: "Muita gente está a escrever histórias agora. Tente de novo daqui a um minuto.",
+    failed: "Não foi possível escrever uma história agora. Tente de novo daqui a pouco.",
+    declined: "Essa ideia não pode virar uma história Fun Libs. Experimente outra.",
+    wrong: "A história não saiu bem. Tente de novo.",
+    usedPlus: "Já usou as histórias com IA deste mês. No mês que vem há mais!",
+    usedFree: "Já usou as histórias grátis com IA deste mês. Obtenha o Fun Libs Plus para ter mais.",
+    stillUsed: "Isto gastou mesmo assim uma das suas histórias com IA.",
+    generic: "Algo correu mal. Tente de novo.",
+    tooLong: (max) => `Mantenha a ideia abaixo de ${max} caracteres.`,
+  },
 };
 
 /** The language a request asks for, from the POST body or ?language= on a GET. */
 function languageOf(value: unknown): Language {
-  return value === "nb" || value === "es" || value === "de" ? value : "en";
+  return value === "nb" || value === "es" || value === "de" || value === "pt" ? value : "en";
 }
 
 const corsHeaders = {
