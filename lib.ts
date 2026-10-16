@@ -1,15 +1,24 @@
 // Core Fun Libs game logic, ported from v4 with the same behaviour.
 // Pure functions only: no React, no network.
-// The word-level rules (hints, wand words, a/an) are English here; Norwegian stories use ./nb instead.
+// The word-level rules (hints, wand words, a/an) are English here; Norwegian and Spanish stories use ./nb and ./es instead.
 import nlp from 'compromise';
 import { articleFor } from './articles';
 import { PROMPT_EXPLANATIONS, PROMPT_FILLS } from './dictionaries';
+import * as es from './es';
 import { levenshtein } from './levenshtein';
 import * as nb from './nb';
 import { MORE_EXPLANATIONS, MORE_FILLS } from './promptWords';
 
 /** Languages a story can be written in. Each has its own word rules. Matches the app's languages. */
-export type GameLanguage = 'en' | 'nb';
+export type GameLanguage = 'en' | 'nb' | 'es';
+
+/** The word rules of the languages other than English: hints, wand words, and agreement in the finished story. */
+const RULES = { nb, es } satisfies Record<Exclude<GameLanguage, 'en'>, {
+	describe: (prompt: string) => string;
+	fill: (prompt: string) => string;
+	agree: (segments: StorySegment[], prompts: string[], answered: boolean[]) => void;
+}>;
+const rulesFor = (language?: GameLanguage) => (language && language !== 'en' ? RULES[language] : null);
 
 /** One prompt and the indices in `parsed_text` where its answer is inserted. */
 export type PromptEntry = Record<string, number[]>;
@@ -105,9 +114,10 @@ export function storySegments(lib: ParsedLib, userInput?: string[]): StorySegmen
 		}
 		return { kind: 'word', text, promptIndex: -1 };
 	});
-	if (lib.language_code === 'nb') {
+	const rules = rulesFor(lib.language_code);
+	if (rules) {
 		const prompts = lib.parsed_prompts.map((p) => Object.keys(p)[0]);
-		nb.agree(segments, prompts, prompts.map((_, i) => !!userInput?.[i]));
+		rules.agree(segments, prompts, prompts.map((_, i) => !!userInput?.[i]));
 		return segments;
 	}
 	// "a (Adjective)" becomes "an awful": the article before a blank follows the word that fills it.
@@ -318,7 +328,8 @@ function promptKey(prompt: string, dict: Record<string, unknown>): { key: string
 /** Help text for a prompt, in the story's language, e.g. "A word that describes something." */
 export function getPromptDescription(prompt: string, language: GameLanguage = 'en'): string {
 	if (!prompt) return '';
-	if (language === 'nb') return nb.describe(prompt);
+	const rules = rulesFor(language);
+	if (rules) return rules.describe(prompt);
 	const match = promptKey(prompt, EXPLANATIONS);
 	return match ? EXPLANATIONS[match.key] : '';
 }
@@ -326,7 +337,8 @@ export function getPromptDescription(prompt: string, language: GameLanguage = 'e
 /** A random suggestion for the wand button, in the story's language, or '' when there is none. */
 export function getPromptFill(prompt: string, language: GameLanguage = 'en'): string {
 	if (!prompt || prompt === 'NaN') return '';
-	if (language === 'nb') return nb.fill(prompt);
+	const rules = rulesFor(language);
+	if (rules) return rules.fill(prompt);
 	const match = promptKey(prompt, FILLS);
 	const list = match ? FILLS[match.key] : undefined;
 	if (!list?.length) return '';
