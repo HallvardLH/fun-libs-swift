@@ -13,6 +13,7 @@ import {
 	genderOf,
 	inflectLastWord,
 	isPlural,
+	genitiveForm,
 	isWeak,
 	joinDeterminer,
 	PREPOSITIONS,
@@ -228,6 +229,8 @@ export function fill(prompt: string): string {
 const DETERMINER_END = new RegExp(`(^|[^\\p{L}])(?:(${PREPOSITIONS})\\s+)?(${DETERMINER_WORDS})(\\s+)$`, 'iu');
 /** The text before a blank ends with a preposition: "mit ". */
 const PREPOSITION_END = new RegExp(`(?:^|[^\\p{L}])(${PREPOSITIONS})\\s+$`, 'iu');
+/** The text before a blank ends with a word that makes what follows a plural: "viele ", "zwei ", "mit allen ". */
+const QUANTIFIER_END = new RegExp(`(?:^|[^\\p{L}])(?:(${PREPOSITIONS})\\s+)?(viele|vielen|einige|einigen|mehrere|mehreren|wenige|wenigen|alle|allen|beide|beiden|zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn|zwölf|zwanzig|hundert|\\d+)\\s+$`, 'iu');
 /** What the player typed starts with an article of their own: "die Schule", "meinem Opa". */
 const OWN_DETERMINER = /^(der|die|das|den|dem|des|ein|eine|einen|einem|einer|eines|kein|keine|keinen|keinem|mein|meine|meinen|meinem|dein|deine|deinen|deinem|sein|seine|seinen|seinem|ihr|ihre|ihren|ihrem|unser|unsere|unseren|unserem|dieser|diese|dieses|diesen|diesem|jeder|jede|jedes|jeden|jedem)\s+\S/i;
 /** Between adjective blanks that describe the same noun: " ", ", " or " und ". */
@@ -294,9 +297,11 @@ export function agree(segments: StorySegment[], prompts: string[], answered: boo
 			const joined = joinDeterminer(read, gender, plural);
 			lead.text = lead.text.replace(DETERMINER_END, (_, before: string, prep: string | undefined, det: string, space: string) => before + (joined ? matchCase(joined, prep ?? det) + space : ''));
 		}
-		const c: Case = read?.case ?? caseAfter(lead.text.match(PREPOSITION_END)?.[1]);
-		if (plural && c === 'dat') segments[i].text = segments[i].text.replace(/([^ns])$/i, '$1n');
-		else if (!plural && gender === 'm' && c !== 'nom' && isWeak(answer.trim().split(/\s+/).at(-1) ?? '')) segments[i].text = inflectLastWord(segments[i].text, weakForm);
+		const quantifier = lead.text.match(QUANTIFIER_END);
+		const c: Case = read?.case ?? (quantifier ? caseAfter(quantifier[1]) : caseAfter(lead.text.match(PREPOSITION_END)?.[1]));
+		if (plural && (c === 'dat' || (quantifier && /^(vielen|einigen|mehreren|wenigen|allen|beiden)$/i.test(quantifier[2])))) segments[i].text = segments[i].text.replace(/([^ns])$/i, '$1n');
+		else if (!plural && gender === 'm' && (c === 'acc' || c === 'dat') && isWeak(answer.trim().split(/\s+/).at(-1) ?? '')) segments[i].text = inflectLastWord(segments[i].text, weakForm);
+		else if (!plural && c === 'gen' && read) segments[i].text = inflectLastWord(segments[i].text, (w) => genitiveForm(w, gender));
 	}
 
 	// Adjectives, a run of blanks at a time: they take the ending the determiner and the noun ask for.
@@ -324,12 +329,15 @@ export function agree(segments: StorySegment[], prompts: string[], answered: boo
 			const gender = next ? genderOf(next) : null;
 			if (gender) {
 				const m = lead.match(DETERMINER_END);
-				noun = { gender, plural: false, read: m ? readDeterminer(m[3], m[2]) : null };
+				noun = { gender, plural: isPlural(next ?? ''), read: m ? readDeterminer(m[3], m[2]) : null };
 			}
 		}
 		if (!noun) continue;
-		const c: Case = noun.read?.case ?? caseAfter(lead.match(PREPOSITION_END)?.[1]);
-		const ending = adjectiveEnding(noun.read?.declension ?? 'strong', c, noun.gender, noun.plural);
+		// Without an article, a number or "viele" before the adjectives decides the plural and the case.
+		const quantifier = noun.read ? null : lead.match(QUANTIFIER_END);
+		const declension = quantifier && /^(alle|allen|beide|beiden)$/i.test(quantifier[2]) ? 'weak' : 'strong';
+		const c: Case = noun.read?.case ?? (quantifier ? caseAfter(quantifier[1]) : caseAfter(lead.match(PREPOSITION_END)?.[1]));
+		const ending = adjectiveEnding(noun.read?.declension ?? declension, c, noun.gender, noun.plural || !!quantifier);
 		for (let j = first; j <= last; j += 2) segments[j].text = inflectLastWord(segments[j].text, (w) => withEnding(w, ending));
 	}
 }

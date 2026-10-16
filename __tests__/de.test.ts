@@ -237,6 +237,25 @@ describe('German finished stories', () => {
 		expect(story('Wir sahen einen (Adjektiv) Apfelbaum.', 'alt')).toBe('Wir sahen einen alten Apfelbaum.');
 	});
 
+	it('adds the genitive ending to the noun', () => {
+		expect(story('Das ist die Mütze des (Tier).', 'Hund')).toBe('Das ist die Mütze des Hundes.');
+		expect(story('Das ist die Mütze des (Tier).', 'Pferd')).toBe('Das ist die Mütze des Pferdes.');
+		expect(story('Das ist die Mütze des (Beruf).', 'Lehrer')).toBe('Das ist die Mütze des Lehrers.');
+		expect(story('Das ist die Mütze des (Tier).', 'Affe')).toBe('Das ist die Mütze des Affen.');
+		expect(story('Das ist die Mütze eines (Tier).', 'Katze')).toBe('Das ist die Mütze einer Katze.');
+		expect(story('Das ist die Mütze eines (Adjektiv) (Tier).', 'klein', 'Hund')).toBe('Das ist die Mütze eines kleinen Hundes.');
+	});
+
+	it('gives adjectives after a number or "viele" their ending', () => {
+		expect(story('Er sah viele (Adjektiv) (Tier im Plural).', 'klein', 'Hunde')).toBe('Er sah viele kleine Hunde.');
+		expect(story('Er sah 3 (Adjektiv) (Tier im Plural).', 'klein', 'Hunde')).toBe('Er sah 3 kleine Hunde.');
+		expect(story('Er sah alle (Adjektiv) (Tier im Plural).', 'klein', 'Hunde')).toBe('Er sah alle kleinen Hunde.');
+		expect(story('Er spielt mit vielen (Adjektiv) (Tier im Plural).', 'klein', 'Hunde')).toBe('Er spielt mit vielen kleinen Hunden.');
+		expect(story('Er sah viele (Adjektiv) Hunde.', 'klein')).toBe('Er sah viele kleine Hunde.');
+		expect(story('Er sah viele (Tier im Plural).', 'Hunde')).toBe('Er sah viele Hunde.');
+		expect(story('Er spielt mit vielen (Tier im Plural).', 'Hunde')).toBe('Er spielt mit vielen Hunden.');
+	});
+
 	it('leaves predicative adjectives and unanswered blanks alone', () => {
 		expect(story('Der Hund ist (Adjektiv).', 'klein')).toBe('Der Hund ist klein.');
 		expect(story('Ein (Adjektiv) Hund.')).toBe('Ein Adjektiv Hund.');

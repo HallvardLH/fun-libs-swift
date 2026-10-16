@@ -21,6 +21,15 @@ export function weakForm(noun: string): string {
 }
 export const isWeak = (noun: string) => WEAK.has(noun.toLowerCase());
 
+/** The genitive singular: "Hund" → "Hundes", "Lehrer" → "Lehrers", "Affe" → "Affen". Feminine nouns and plurals don't change. */
+export function genitiveForm(noun: string, gender: Gender): string {
+	if (gender === 'f') return noun;
+	if (gender === 'm' && isWeak(noun)) return weakForm(noun);
+	const w = noun.toLowerCase();
+	if (/(s|ß|x|z|sch|tz|st)$/.test(w) || (w.match(/[aeiouäöüy]+/g)?.length ?? 0) === 1) return `${noun}es`;
+	return /s$/.test(w) ? noun : `${noun}s`;
+}
+
 /** The last word of an answer, which is the noun: "großer Hund" → "Hund". */
 const lastWord = (answer: string) => answer.trim().split(/\s+/).at(-1) ?? '';
 
