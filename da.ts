@@ -512,7 +512,6 @@ export const da: Strings = {
 		unlockedForYou: 'Låst op til dig',
 		freeFor: (left: string) => `Gratis i ${left}`,
 		peekInside: 'Kig ind',
-		swipe: 'Stryg for at se mere',
 		previewTitle: (title: string) => `Forhåndsvisning af ${title}`,
 		previewBlanks: (blanks: number) => `Forhåndsvisning · ${n(blanks, 'hul', 'huller')}`,
 		watchAd: 'Se en reklame for at spille',

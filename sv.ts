@@ -512,7 +512,6 @@ export const sv: Strings = {
 		unlockedForYou: 'Upplåst för dig',
 		freeFor: (left: string) => `Gratis i ${left}`,
 		peekInside: 'Kika in',
-		swipe: 'Svep för att se mer',
 		previewTitle: (title: string) => `Förhandsvisning av ${title}`,
 		previewBlanks: (blanks: number) => `Förhandsvisning · ${n(blanks, 'lucka', 'luckor')}`,
 		watchAd: 'Titta på en annons för att spela',

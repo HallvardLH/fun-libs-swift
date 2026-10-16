@@ -512,7 +512,6 @@ export const de: Strings = {
 		unlockedForYou: 'Für dich freigeschaltet',
 		freeFor: (left: string) => `Gratis für ${left}`,
 		peekInside: 'Reinschauen',
-		swipe: 'Wische für mehr',
 		previewTitle: (title: string) => `Vorschau: ${title}`,
 		previewBlanks: (blanks: number) => `Vorschau · ${n(blanks, 'Lücke', 'Lücken')}`,
 		watchAd: 'Werbung ansehen und spielen',

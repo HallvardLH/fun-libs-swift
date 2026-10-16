@@ -511,7 +511,6 @@ export const en = {
 		unlockedForYou: 'Unlocked for you',
 		freeFor: (left: string) => `Free for ${left}`,
 		peekInside: 'Peek inside',
-		swipe: 'Swipe for more',
 		previewTitle: (title: string) => `Preview ${title}`,
 		previewBlanks: (blanks: number) => `Preview · ${n(blanks, 'blank', 'blanks')}`,
 		watchAd: 'Watch an ad to play',

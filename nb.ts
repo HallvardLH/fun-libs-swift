@@ -510,7 +510,6 @@ export const nb: Strings = {
 		unlockedForYou: 'Låst opp for deg',
 		freeFor: (left: string) => `Gratis i ${left} til`,
 		peekInside: 'Kikk inn',
-		swipe: 'Sveip for flere',
 		previewTitle: (title: string) => `Forhåndsvis ${title}`,
 		previewBlanks: (blanks: number) => `Forhåndsvisning · ${n(blanks, 'luke', 'luker')}`,
 		watchAd: 'Se en reklame for å spille',

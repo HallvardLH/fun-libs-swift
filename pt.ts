@@ -513,7 +513,6 @@ export const pt: Strings = {
 		unlockedForYou: 'Desbloqueadas para si',
 		freeFor: (left: string) => `Grátis durante ${left}`,
 		peekInside: 'Espreitar',
-		swipe: 'Deslize para ver mais',
 		previewTitle: (title: string) => `Pré-visualização de ${title}`,
 		previewBlanks: (blanks: number) => `Pré-visualização · ${n(blanks, 'lacuna', 'lacunas')}`,
 		watchAd: 'Ver um anúncio para jogar',

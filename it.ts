@@ -512,7 +512,6 @@ export const it: Strings = {
 		unlockedForYou: 'Sbloccate per te',
 		freeFor: (left: string) => `Gratis per ${left}`,
 		peekInside: 'Dai un’occhiata',
-		swipe: 'Scorri per vederne altre',
 		previewTitle: (title: string) => `Anteprima di ${title}`,
 		previewBlanks: (blanks: number) => `Anteprima · ${n(blanks, 'spazio', 'spazi')}`,
 		watchAd: 'Guarda una pubblicità per giocare',

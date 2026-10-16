@@ -512,7 +512,6 @@ export const nl: Strings = {
 		unlockedForYou: 'Voor jou ontgrendeld',
 		freeFor: (left: string) => `Gratis voor ${left}`,
 		peekInside: 'Kijk even binnen',
-		swipe: 'Veeg om meer te zien',
 		previewTitle: (title: string) => `Voorbeeld van ${title}`,
 		previewBlanks: (blanks: number) => `Voorbeeld · ${n(blanks, 'invulplek', 'invulplekken')}`,
 		watchAd: 'Bekijk een advertentie om te spelen',
