@@ -34,10 +34,10 @@ const LENGTHS = {
 type Length = keyof typeof LENGTHS;
 
 // The app's languages (its i18n Language type). Older apps and the website send none, which means English.
-type Language = "en" | "nb" | "es" | "de" | "pt" | "fr";
+type Language = "en" | "nb" | "es" | "de" | "pt" | "fr" | "sv" | "da" | "it" | "nl";
 
 // Added to the instructions for stories that aren't in English. The blank types follow the app's editor in that language
-// (create.blankTypes in src/i18n/nb.ts, es.ts, de.ts, pt.ts and fr.ts); the placement rules keep answers from clashing with gendered words around them.
+// (create.blankTypes in src/i18n/nb.ts, es.ts, de.ts, pt.ts, fr.ts, sv.ts, da.ts, it.ts and nl.ts); the placement rules keep answers from clashing with gendered words around them.
 const LANGUAGE_NOTES: Record<Language, string> = {
   en: "",
   nb: `
@@ -73,6 +73,31 @@ Language: write the title, the story, the blanks and any "message" in German (st
 - German nouns have a gender and case, and players type an answer without seeing the sentence. The game picks der/die/das, ein/eine and the adjective endings for the answer, but it needs the article written in the MASCULINE form of the case the sentence needs: nominative "der/ein", accusative "den/einen", dative "dem/einem" (also "im", "zum", "vom", "beim", "am", "ins"), genitive "des/eines". Write "Sie spielt mit dem (Tier)", "Er sah einen (Tier)", "Der (Tier) schläft", never "mit der" or "eine" before a noun blank.
 - Put an attributive adjective blank right between the article and the noun blank ("einen (Adjektiv) (Tier)"). Predicative adjectives need nothing special ("Das Tier ist (Adjektiv)").
 - Use (Ort) as a noun after a preposition ("im (Ort)", "zum (Ort)"), not on its own. Use (Verb) only as an infinitive ("will (Verb)"), (Verb im Präteritum) only right after a singular he/she subject ("(Name) (Verb im Präteritum) laut"), and never put a verb blank where a different verb form or word order would be needed. Avoid separable verbs.`,
+  sv: `
+
+Language: write the title, the story, the blanks and any "message" in Swedish (standard Swedish, informal "du").
+- Instead of the English word types above, use these, as written: (Adjektiv), (Substantiv), (Substantiv i plural), (Verb), (Verb i preteritum), (Verb i supinum), (Adverb), (Namn), (Plats), (Djur), (Mat), (Dryck), (Känsla), (Yrke), (Ljud), (Klädesplagg), (Väder), (Tal), (Superhjälte), (Historisk person), (Instrument), (Material).
+- Players type an answer without seeing the sentence, so verbs can't be conjugated for the subject. Use (Verb) only as an infinitive ("vill (Verb)", "började (Verb)"), (Verb i supinum) only right after "har"/"hade" ("hon har (Verb i supinum)") and (Verb i preteritum) only right after a singular he/she subject ("(Namn) (Verb i preteritum) högt"). Never use a blank for any other conjugated form.
+- Swedish nouns are en-words or ett-words. The game fixes en/ett, den/det, min/mitt and the adjective endings around the answers when it knows the noun, so write the determiner in the en-form as usual ("en (Djur)", "den (Substantiv)", "min (Djur)") and keep an adjective blank right between the determiner and the noun blank, or right before a noun written in the story. Never write an adjective by hand right after a noun blank.`,
+  da: `
+
+Language: write the title, the story, the blanks and any "message" in Danish (standard Danish, informal "du").
+- Instead of the English word types above, use these, as written: (Tillægsord), (Navneord), (Navneord i flertal), (Udsagnsord), (Udsagnsord i datid), (Udsagnsord i tillægsform), (Biord), (Navn), (Sted), (Dyr), (Mad), (Drikkevare), (Følelse), (Job), (Lyd), (Tøj), (Vejr), (Tal), (Superhelt), (Historisk person), (Instrument), (Materiale).
+- Players type an answer without seeing the sentence, so verbs can't be conjugated for the subject. Use (Udsagnsord) only as an infinitive ("vil (Udsagnsord)", "begyndte at (Udsagnsord)"), (Udsagnsord i tillægsform) only right after "har"/"havde" and (Udsagnsord i datid) only right after a singular he/she subject ("(Navn) (Udsagnsord i datid) højt"). Never use a blank for any other conjugated form.
+- Danish nouns are en-words or et-words. The game fixes en/et, den/det, min/mit and the adjective endings around the answers when it knows the noun, so write the determiner in the en-form as usual ("en (Dyr)", "den (Navneord)", "min (Dyr)") and keep an adjective blank right between the determiner and the noun blank, or right before a noun written in the story. Never write an adjective by hand right after a noun blank.`,
+  it: `
+
+Language: write the title, the story, the blanks and any "message" in Italian (standard Italian, informal "tu" when the story addresses someone). Use typographic apostrophes (’) and « » for quotes.
+- Instead of the English word types above, use these, as written: (Aggettivo), (Sostantivo), (Sostantivo al plurale), (Verbo), (Verbo all’imperfetto), (Verbo al participio passato), (Verbo al gerundio), (Avverbio), (Nome), (Luogo), (Animale), (Cibo), (Bevanda), (Emozione), (Mestiere), (Suono), (Indumento), (Meteo), (Numero), (Supereroe), (Personaggio storico), (Strumento musicale), (Materiale).
+- Players type an answer without seeing the sentence, so verbs can't be conjugated for the subject. Use (Verbo) only as an infinitive ("vuole (Verbo)", "ha iniziato a (Verbo)"), (Verbo al participio passato) only right after "ha"/"hanno" ("lei ha (Verbo al participio passato)"), (Verbo al gerundio) only in "stava (Verbo al gerundio)" style and (Verbo all’imperfetto) only right after a singular he/she subject ("(Nome) (Verbo all’imperfetto) tutto il giorno"). Never use a blank for any other conjugated form.
+- Italian nouns have a gender and start with a vowel, a consonant or s+consonant. The game picks il/lo/l'/la, un/uno/una, quel/quello/quella, mio/mia, the contractions (al, allo, alla, all', del, della, nel, sul, dal…) and the adjective endings for the answer, but it needs the article written in the MASCULINE form, and with a preposition as the masculine contraction: "il (Animale)", "un (Animale)", "quel (Animale)", "il mio (Animale)", "va al (Luogo)", "torna dal (Luogo)", "vive nel (Luogo)", "sul (Mobile)", "il tetto del (Edificio)". Never write la, una, lo, l', alla, della, nella, dalla or sulla before a blank. Never write an article before (Nome).
+- Keep an adjective blank right before or after the noun it describes ("un (Aggettivo) (Animale)", "un (Animale) (Aggettivo)"), or after a written noun and "era" ("la casa era (Aggettivo)"). Never write an adjective by hand right after a noun blank.`,
+  nl: `
+
+Language: write the title, the story, the blanks and any "message" in Dutch (standard Dutch, informal "je" when the story addresses someone).
+- Instead of the English word types above, use these, as written: (Bijvoeglijk naamwoord), (Zelfstandig naamwoord), (Zelfstandig naamwoord in het meervoud), (Werkwoord), (Werkwoord in de verleden tijd), (Werkwoord in het voltooid deelwoord), (Bijwoord), (Naam), (Plek), (Dier), (Eten), (Drinken), (Gevoel), (Beroep), (Geluid), (Kleding), (Weer), (Getal), (Superheld), (Historisch figuur), (Muziekinstrument), (Materiaal).
+- Players type an answer without seeing the sentence, so verbs can't be conjugated for the subject. Use (Werkwoord) only as an infinitive ("wil (Werkwoord)", "begon te (Werkwoord)"), (Werkwoord in het voltooid deelwoord) only right after "heeft"/"had" ("ze heeft (Werkwoord in het voltooid deelwoord)") and (Werkwoord in de verleden tijd) only right after a singular he/she subject ("(Naam) (Werkwoord in de verleden tijd) hard"). Never use a blank for any other conjugated form, and avoid separable verbs.
+- Dutch nouns are de-words or het-words. The game fixes de/het, deze/dit, die/dat, elke/elk and the adjective endings around the answers when it knows the noun, so write the determiner in the de-form as usual ("de (Dier)", "deze (Zelfstandig naamwoord)", "elke (Dier)"; "een" never changes) and keep an adjective blank right between the determiner and the noun blank, or right before a noun written in the story ("een (Bijvoeglijk naamwoord) (Dier)"). Predicative adjectives need nothing special ("Het dier is (Bijvoeglijk naamwoord)"). Never write an adjective by hand right after a noun blank.`,
 };
 
 const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed" | "declined" | "wrong" | "usedPlus" | "usedFree" | "stillUsed" | "generic", string> & { tooLong: (max: number) => string }> = {
@@ -154,11 +179,63 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
     generic: "Quelque chose s’est mal passé. Réessaie.",
     tooLong: (max) => `Garde l’idée sous ${max} caractères.`,
   },
+  sv: {
+    signIn: "Logga in för att skriva berättelser med AI.",
+    describe: "Beskriv vad berättelsen ska handla om.",
+    busy: "Många skriver berättelser just nu. Försök igen om en minut.",
+    failed: "Det gick inte att skriva en berättelse just nu. Försök igen om en stund.",
+    declined: "Den idén kan inte bli en Fun Libs-berättelse. Prova en annan.",
+    wrong: "Berättelsen blev inte rätt. Försök igen.",
+    usedPlus: "Du har använt månadens AI-berättelser. Fler nästa månad!",
+    usedFree: "Du har använt månadens gratis AI-berättelser. Skaffa Fun Libs Plus för fler.",
+    stillUsed: "Det här använde ändå en av dina AI-berättelser.",
+    generic: "Något gick fel. Försök igen.",
+    tooLong: (max) => `Håll idén under ${max} tecken.`,
+  },
+  da: {
+    signIn: "Log ind for at skrive historier med AI.",
+    describe: "Beskriv, hvad historien skal handle om.",
+    busy: "Mange skriver historier lige nu. Prøv igen om et minut.",
+    failed: "Kunne ikke skrive en historie lige nu. Prøv igen om lidt.",
+    declined: "Den idé kan ikke blive til en Fun Libs-historie. Prøv en anden.",
+    wrong: "Historien blev ikke rigtig. Prøv igen.",
+    usedPlus: "Du har brugt månedens AI-historier. Der kommer flere næste måned!",
+    usedFree: "Du har brugt månedens gratis AI-historier. Få Fun Libs Plus for at få flere.",
+    stillUsed: "Det her brugte alligevel en af dine AI-historier.",
+    generic: "Noget gik galt. Prøv igen.",
+    tooLong: (max) => `Hold idéen under ${max} tegn.`,
+  },
+  it: {
+    signIn: "Accedi per scrivere storie con l’IA.",
+    describe: "Descrivi di cosa parla la storia.",
+    busy: "Molte persone stanno scrivendo storie in questo momento. Riprova tra un minuto.",
+    failed: "Impossibile scrivere una storia in questo momento. Riprova tra poco.",
+    declined: "Questa idea non può diventare una storia di Fun Libs. Provane un’altra.",
+    wrong: "La storia non è venuta bene. Riprova.",
+    usedPlus: "Hai usato le storie con l’IA di questo mese. Il mese prossimo ce ne saranno altre!",
+    usedFree: "Hai usato le storie gratuite con l’IA di questo mese. Prendi Fun Libs Plus per averne di più.",
+    stillUsed: "Questo ha comunque usato una delle tue storie con l’IA.",
+    generic: "Qualcosa è andato storto. Riprova.",
+    tooLong: (max) => `Tieni l’idea sotto i ${max} caratteri.`,
+  },
+  nl: {
+    signIn: "Log in om verhalen met AI te schrijven.",
+    describe: "Beschrijf waar het verhaal over gaat.",
+    busy: "Veel mensen schrijven nu verhalen. Probeer het over een minuut opnieuw.",
+    failed: "Er kon nu geen verhaal worden geschreven. Probeer het zo meteen opnieuw.",
+    declined: "Van dit idee kan geen Fun Libs-verhaal worden gemaakt. Probeer een ander idee.",
+    wrong: "Het verhaal is niet goed gelukt. Probeer het opnieuw.",
+    usedPlus: "Je hebt de AI-verhalen van deze maand gebruikt. Volgende maand zijn er weer nieuwe!",
+    usedFree: "Je hebt de gratis AI-verhalen van deze maand gebruikt. Neem Fun Libs Plus voor meer.",
+    stillUsed: "Dit heeft toch een van je AI-verhalen gekost.",
+    generic: "Er ging iets mis. Probeer het opnieuw.",
+    tooLong: (max) => `Houd het idee onder de ${max} tekens.`,
+  },
 };
 
 /** The language a request asks for, from the POST body or ?language= on a GET. */
 function languageOf(value: unknown): Language {
-  return value === "nb" || value === "es" || value === "de" || value === "pt" || value === "fr" ? value : "en";
+  return value === "nb" || value === "es" || value === "de" || value === "pt" || value === "fr" || value === "sv" || value === "da" || value === "it" || value === "nl" ? value : "en";
 }
 
 const corsHeaders = {
