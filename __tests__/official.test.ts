@@ -8,6 +8,7 @@ import { displayPrompt, getPromptDescription, hasAvailableFill, parseTextToLib, 
 const LANGUAGES: { code: Exclude<GameLanguage, 'en'>; name: string }[] = [
 	{ code: 'nb', name: 'Norwegian' },
 	{ code: 'es', name: 'Spanish' },
+	{ code: 'de', name: 'German' },
 ];
 
 for (const { code, name } of LANGUAGES) {

@@ -1,19 +1,20 @@
 // Core Fun Libs game logic, ported from v4 with the same behaviour.
 // Pure functions only: no React, no network.
-// The word-level rules (hints, wand words, a/an) are English here; Norwegian and Spanish stories use ./nb and ./es instead.
+// The word-level rules (hints, wand words, a/an) are English here; Norwegian, Spanish and German stories use ./nb, ./es and ./de instead.
 import nlp from 'compromise';
 import { articleFor } from './articles';
 import { PROMPT_EXPLANATIONS, PROMPT_FILLS } from './dictionaries';
+import * as de from './de';
 import * as es from './es';
 import { levenshtein } from './levenshtein';
 import * as nb from './nb';
 import { MORE_EXPLANATIONS, MORE_FILLS } from './promptWords';
 
 /** Languages a story can be written in. Each has its own word rules. Matches the app's languages. */
-export type GameLanguage = 'en' | 'nb' | 'es';
+export type GameLanguage = 'en' | 'nb' | 'es' | 'de';
 
 /** The word rules of the languages other than English: hints, wand words, and agreement in the finished story. */
-const RULES = { nb, es } satisfies Record<Exclude<GameLanguage, 'en'>, {
+const RULES = { nb, es, de } satisfies Record<Exclude<GameLanguage, 'en'>, {
 	describe: (prompt: string) => string;
 	fill: (prompt: string) => string;
 	agree: (segments: StorySegment[], prompts: string[], answered: boolean[]) => void;
