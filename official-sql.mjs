@@ -1,10 +1,10 @@
 // Turns official stories in supabase/official/<language>.md into SQL for libs, and checks them.
 // Each story is "## [id] Title" (updates that row) or "## Title" (a new row), then a "tags:" line with the
-// app's tag ids and optionally "barnevennlig" or "apta para niños" (kid-friendly), then its text in the editor's "(Adjektiv)" syntax.
+// app's tag ids and optionally "barnevennlig", "apta para niños" or "kinderfreundlich" (kid-friendly), then its text in the editor's "(Adjektiv)" syntax.
 // New rows are skipped if the Fun Libs account already has a story with that title in that language, so the
 // SQL can be run again after adding stories.
 //   node scripts/official-sql.mjs              checks every file and prints warnings
-//   node scripts/official-sql.mjs out.sql nb es   also writes the SQL for those languages
+//   node scripts/official-sql.mjs out.sql nb es de   also writes the SQL for those languages
 import { readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { AUTHOR, check, parse, q, readStories } from './stories.mjs';
@@ -25,7 +25,7 @@ for (const file of readdirSync(DIR).filter((f) => f.endsWith('.md') && (!only.le
 		const [tagList, flags = ''] = (meta?.[1] ?? '').split(';');
 		const tags = tagList.split(',').map((t) => t.trim()).filter(Boolean);
 		for (const t of tags) if (!TAGS.includes(t)) console.warn(`[${language}] ${title}: unknown tag "${t}"`);
-		const kidFriendly = /barnevennlig|kid-friendly|apta para niños/i.test(flags);
+		const kidFriendly = /barnevennlig|kid-friendly|apta para niños|kinderfreundlich/i.test(flags);
 		const text = (meta ? rest.join('\n') : body).trim();
 		const lib = parse(text);
 		check(language, title, text, lib);
