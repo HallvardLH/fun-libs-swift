@@ -44,7 +44,7 @@ const LANGUAGE_NOTES: Record<Language, string> = {
 
 Language: write the title, the story, the blanks and any "message" in Norwegian (Bokmål).
 - Instead of the English word types above, use these, as written: (Adjektiv), (Substantiv), (Substantiv i flertall), (Verb), (Verb i fortid), (Adverb), (Navn), (Sted), (Dyr), (Mat), (Drikke), (Følelse), (Yrke), (Lyd), (Klesplagg), (Vær), (Tall), (Superhelt), (Historisk person), (Instrument), (Materiale).
-- Norwegian nouns and adjectives change with gender and definiteness, and players type an answer without seeing the sentence. Place blanks where a word works as typed: don't put en, ei or et right before a noun blank, and don't put an adjective blank between an article and a noun.`,
+- Norwegian nouns and adjectives change with gender and definiteness, and players type an answer without seeing the sentence. The game fixes en/ei/et and the adjective endings around the answers when it knows the noun, so write them as usual ("en (Adjektiv) (Dyr)" is fine), but keep an adjective blank right between the article and the noun blank or right before a noun written in the story. After "var/er" an adjective blank takes the neuter form if the subject is a neuter noun, so it works with a noun blank or a written noun before it.`,
   es: `
 
 Language: write the title, the story, the blanks and any "message" in Spanish. Use neutral Latin American Spanish: "tú" (never "vosotros"), and words that are understood across the Spanish-speaking world.
