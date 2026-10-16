@@ -1,5 +1,5 @@
 // App language. The UI follows the device's language when the app has it, English otherwise, unless the
-// user picked one in the app. Strings live in ./en.ts, ./nb.ts, ./es.ts, ./de.ts and ./pt.ts; screens read them with useStrings().
+// user picked one in the app. Strings live in ./en.ts, ./nb.ts, ./es.ts, ./de.ts, ./pt.ts and ./fr.ts; screens read them with useStrings().
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { getLocales, useLocales, type Locale } from 'expo-localization';
 import { create } from 'zustand';
@@ -7,11 +7,12 @@ import { createJSONStorage, persist } from 'zustand/middleware';
 import { de } from './de';
 import { en, type Strings } from './en';
 import { es } from './es';
+import { fr } from './fr';
 import { nb } from './nb';
 import { pt } from './pt';
 
 /** Languages the app is translated into, and the only ones stories can be written in. Matches the database's `locale` values. */
-export type Language = 'en' | 'nb' | 'es' | 'de' | 'pt';
+export type Language = 'en' | 'nb' | 'es' | 'de' | 'pt' | 'fr';
 
 export const LANGUAGES: { code: Language; name: string }[] = [
 	{ code: 'en', name: 'English' },
@@ -19,9 +20,10 @@ export const LANGUAGES: { code: Language; name: string }[] = [
 	{ code: 'es', name: 'Español' },
 	{ code: 'de', name: 'Deutsch' },
 	{ code: 'pt', name: 'Português' },
+	{ code: 'fr', name: 'Français' },
 ];
 
-const STRINGS: Record<Language, Strings> = { en, nb, es, de, pt };
+const STRINGS: Record<Language, Strings> = { en, nb, es, de, pt, fr };
 
 /** The device's preferred app language: the first of its languages the app has, else English. Nynorsk and plain "no" get Bokmål. */
 function fromLocales(locales: Locale[]): Language {
@@ -32,6 +34,7 @@ function fromLocales(locales: Locale[]): Language {
 		if (code === 'es') return 'es';
 		if (code === 'de') return 'de';
 		if (code === 'pt') return 'pt';
+		if (code === 'fr') return 'fr';
 	}
 	return 'en';
 }
