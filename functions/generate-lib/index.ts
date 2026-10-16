@@ -1,7 +1,7 @@
 // Function: generate-lib
 // Writes a new Fun Libs story from a short idea with OpenAI. Used by the app and the website.
 // GET with the user's access token: { plus, limit, left } for the user's plan.
-// POST { idea: string, kidFriendly?: boolean, length?: "short" | "medium" | "long", language?: "en" | "nb" | "es" | "de" | "pt" }:
+// POST { idea: string, kidFriendly?: boolean, length?: "short" | "medium" | "long", language?: "en" | "nb" | "es" | "de" | "pt" | "fr" }:
 //   { title, text, left, plus } where `text` uses the editor's "(Adjective)" blank syntax, in `language` (English by default).
 // Error messages come back in `language` too.
 // Secrets: OPENAI_API_KEY, REVENUECAT_SECRET_KEY to recognise Fun Libs Plus subscribers, and optionally
@@ -34,10 +34,10 @@ const LENGTHS = {
 type Length = keyof typeof LENGTHS;
 
 // The app's languages (its i18n Language type). Older apps and the website send none, which means English.
-type Language = "en" | "nb" | "es" | "de" | "pt";
+type Language = "en" | "nb" | "es" | "de" | "pt" | "fr";
 
 // Added to the instructions for stories that aren't in English. The blank types follow the app's editor in that language
-// (create.blankTypes in src/i18n/nb.ts, es.ts, de.ts and pt.ts); the placement rules keep answers from clashing with gendered words around them.
+// (create.blankTypes in src/i18n/nb.ts, es.ts, de.ts, pt.ts and fr.ts); the placement rules keep answers from clashing with gendered words around them.
 const LANGUAGE_NOTES: Record<Language, string> = {
   en: "",
   nb: `
@@ -59,6 +59,13 @@ Language: write the title, the story, the blanks and any "message" in neutral Po
 - Players type an answer without seeing the sentence, so verbs can't be conjugated for the subject. Use (Verbo) only as an infinitive ("quer (Verbo)", "começou a (Verbo)") and (Verbo no passado) only right after a singular he/she subject ("(Nome) (Verbo no passado)"). Never use a blank for any other conjugated form.
 - (Lugar) is a noun without an article. Write the article in the masculine form with the preposition: "foi ao (Lugar)", "mora no (Lugar)", "voltou do (Lugar)", "passou pelo (Lugar)", and "o (Animal)", "um (Animal)". The game turns it into a/à/na/da/pela/uma for the answer. Never write "à", "na", "da" or a feminine article before a blank.
 - Keep an adjective blank right before or after the noun it describes ("uma (Adjetivo) (Animal)", "um (Animal) (Adjetivo)"), or after a written noun and "era/estava" ("a casa era (Adjetivo)"). Never write an adjective by hand right after a noun blank.`,
+  fr: `
+
+Language: write the title, the story, the blanks and any "message" in standard French that reads naturally in France, Belgium, Switzerland and Quebec, informal "tu" when the story addresses someone. Use typographic apostrophes (’) and « guillemets » for quotes.
+- Instead of the English word types above, use these, as written: (Adjectif), (Nom commun), (Nom commun au pluriel), (Verbe), (Verbe à l’imparfait), (Verbe en -ant), (Adverbe), (Prénom), (Lieu), (Animal), (Plat), (Boisson), (Émotion), (Métier), (Bruit), (Vêtement), (Météo), (Nombre), (Super-héros), (Personnage historique), (Instrument), (Matériau).
+- Players type an answer without seeing the sentence, so verbs can't be conjugated for the subject. Use (Verbe) only as an infinitive ("veut (Verbe)", "commence à (Verbe)"), (Verbe en -ant) only after "en" ("il est parti en (Verbe en -ant)") and (Verbe à l’imparfait) only right after a singular he/she subject ("(Prénom) (Verbe à l’imparfait) toute la journée"). Never use a blank for any other conjugated form.
+- French nouns have a gender and start with a vowel or a consonant. The game picks le/la/l', un/une, ce/cet/cette, mon/ma and the adjective endings for the answer, but it needs the article written in the MASCULINE form, and with a preposition as au/du: "le (Animal)", "un (Animal)", "ce (Animal)", "mon (Animal)", "il va au (Lieu)", "il revient du (Lieu)", "au (Pays)" ("en France", "au Canada"). Never write la, une, cette, ma, à la, de la, l' or d' before a blank. For "de" with no article write "de (Boisson)" (the game gives d'eau).
+- Keep an adjective blank right before or after the noun it describes ("un (Adjectif) (Animal)", "un (Animal) (Adjectif)"), or after a written noun and "était" ("la maison était (Adjectif)"). Never write an adjective by hand right after a noun blank.`,
   de: `
 
 Language: write the title, the story, the blanks and any "message" in German (standard German, informal "du").
@@ -134,11 +141,24 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
     generic: "Algo correu mal. Tente de novo.",
     tooLong: (max) => `Mantenha a ideia abaixo de ${max} caracteres.`,
   },
+  fr: {
+    signIn: "Connecte-toi pour écrire des histoires avec l’IA.",
+    describe: "Décris le sujet de l’histoire.",
+    busy: "Beaucoup de monde écrit des histoires en ce moment. Réessaie dans une minute.",
+    failed: "Impossible d’écrire une histoire pour le moment. Réessaie dans un instant.",
+    declined: "Cette idée ne peut pas devenir une histoire Fun Libs. Essaie-en une autre.",
+    wrong: "L’histoire n’a pas marché. Réessaie.",
+    usedPlus: "Tu as utilisé toutes les histoires avec l’IA de ce mois-ci. Il y en aura d’autres le mois prochain !",
+    usedFree: "Tu as utilisé les histoires gratuites avec l’IA de ce mois-ci. Passe à Fun Libs Plus pour en avoir plus.",
+    stillUsed: "Cela a tout de même utilisé l’une de tes histoires avec l’IA.",
+    generic: "Quelque chose s’est mal passé. Réessaie.",
+    tooLong: (max) => `Garde l’idée sous ${max} caractères.`,
+  },
 };
 
 /** The language a request asks for, from the POST body or ?language= on a GET. */
 function languageOf(value: unknown): Language {
-  return value === "nb" || value === "es" || value === "de" || value === "pt" ? value : "en";
+  return value === "nb" || value === "es" || value === "de" || value === "pt" || value === "fr" ? value : "en";
 }
 
 const corsHeaders = {
