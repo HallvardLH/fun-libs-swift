@@ -359,6 +359,8 @@ export const en = {
 		othersCanLike: 'Others can like it, or report it if it breaks the rules.',
 		deleteAnyTime: 'You can delete it any time from the ⋯ menu on your play.',
 		shareIt: 'Share it',
+		copyStory: 'Copy story',
+		storyCopied: 'Story copied',
 	},
 	share: {
 		message: (title: string) => `Play “${title}” on Fun Libs`,

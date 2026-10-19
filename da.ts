@@ -360,6 +360,8 @@ export const da: Strings = {
 		othersCanLike: 'Andre kan like den, eller anmelde den, hvis den bryder reglerne.',
 		deleteAnyTime: 'Du kan slette den når som helst fra ⋯-menuen på dit spil.',
 		shareIt: 'Del den',
+		copyStory: 'Kopiér historien',
+		storyCopied: 'Historien er kopieret',
 	},
 	share: {
 		message: (title: string) => `Spil »${title}« på Fun Libs`,

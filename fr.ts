@@ -360,6 +360,8 @@ export const fr: Strings = {
 		othersCanLike: 'Les autres peuvent l’aimer, ou le signaler s’il enfreint les règles.',
 		deleteAnyTime: 'Tu peux le supprimer à tout moment depuis le menu ⋯ de ta partie.',
 		shareIt: 'Le partager',
+		copyStory: 'Copier l’histoire',
+		storyCopied: 'Histoire copiée',
 	},
 	share: {
 		message: (title: string) => `Joue à « ${title} » sur Fun Libs`,

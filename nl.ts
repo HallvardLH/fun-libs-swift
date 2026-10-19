@@ -360,6 +360,8 @@ export const nl: Strings = {
 		othersCanLike: 'Anderen kunnen het liken, of rapporteren als het de regels overtreedt.',
 		deleteAnyTime: 'Je kunt het altijd verwijderen via het ⋯-menu van je ronde.',
 		shareIt: 'Delen',
+		copyStory: 'Verhaal kopiëren',
+		storyCopied: 'Verhaal gekopieerd',
 	},
 	share: {
 		message: (title: string) => `Speel “${title}” op Fun Libs`,

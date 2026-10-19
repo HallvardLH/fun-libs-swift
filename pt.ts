@@ -361,6 +361,8 @@ export const pt: Strings = {
 		othersCanLike: 'Os outros podem gostar dela ou denunciá-la se infringir as regras.',
 		deleteAnyTime: 'Pode apagá-la quando quiser no menu ⋯ da sua partida.',
 		shareIt: 'Partilhar',
+		copyStory: 'Copiar história',
+		storyCopied: 'História copiada',
 	},
 	share: {
 		message: (title: string) => `Jogue “${title}” no Fun Libs`,

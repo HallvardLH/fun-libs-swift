@@ -360,6 +360,8 @@ export const sv: Strings = {
 		othersCanLike: 'Andra kan gilla den, eller rapportera den om den bryter mot reglerna.',
 		deleteAnyTime: 'Du kan ta bort den när som helst från ⋯-menyn på din omgång.',
 		shareIt: 'Dela den',
+		copyStory: 'Kopiera berättelsen',
+		storyCopied: 'Berättelsen kopierad',
 	},
 	share: {
 		message: (title: string) => `Spela ”${title}” på Fun Libs`,

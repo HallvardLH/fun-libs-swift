@@ -358,6 +358,8 @@ export const nb: Strings = {
 		othersCanLike: 'Andre kan like den, eller rapportere den hvis den bryter reglene.',
 		deleteAnyTime: 'Du kan slette den når som helst fra ⋯-menyen på spillet ditt.',
 		shareIt: 'Del den',
+		copyStory: 'Kopier historien',
+		storyCopied: 'Historien er kopiert',
 	},
 	share: {
 		message: (title: string) => `Spill «${title}» på Fun Libs`,
