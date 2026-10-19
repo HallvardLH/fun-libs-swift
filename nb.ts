@@ -347,6 +347,7 @@ export const nb: Strings = {
 		playAgain: 'Spill igjen',
 		newIdea: 'Ny idé',
 		editAndPublish: 'Rediger og publiser i Fellesskap',
+		removeAdsNudge: 'Slipp reklamen for godt med et engangskjøp.',
 		shareWords: 'Del ordene dine med andre',
 		backToEditing: 'Tilbake til redigering',
 		newRound: 'Ny runde',

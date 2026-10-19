@@ -349,6 +349,7 @@ export const fr: Strings = {
 		playAgain: 'Rejouer',
 		newIdea: 'Nouvelle idée',
 		editAndPublish: 'Modifier et publier dans la Communauté',
+		removeAdsNudge: 'Fini les publicités, avec un achat unique.',
 		shareWords: 'Partager tes mots avec les autres',
 		backToEditing: 'Retour à la modification',
 		newRound: 'Nouvelle manche',

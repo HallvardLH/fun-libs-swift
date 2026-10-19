@@ -348,6 +348,7 @@ export const en = {
 		playAgain: 'Play again',
 		newIdea: 'New idea',
 		editAndPublish: 'Edit and publish to Community',
+		removeAdsNudge: 'Skip the ads for good with a one-time purchase.',
 		shareWords: 'Share your words with others',
 		backToEditing: 'Back to editing',
 		newRound: 'New round',

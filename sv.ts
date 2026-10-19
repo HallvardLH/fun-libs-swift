@@ -349,6 +349,7 @@ export const sv: Strings = {
 		playAgain: 'Spela igen',
 		newIdea: 'Ny idé',
 		editAndPublish: 'Redigera och publicera i Communityn',
+		removeAdsNudge: 'Slipp annonserna för gott med ett engångsköp.',
 		shareWords: 'Dela dina ord med andra',
 		backToEditing: 'Tillbaka till redigeringen',
 		newRound: 'Ny runda',

@@ -349,6 +349,7 @@ export const da: Strings = {
 		playAgain: 'Spil igen',
 		newIdea: 'Ny idé',
 		editAndPublish: 'Rediger og udgiv i Fællesskabet',
+		removeAdsNudge: 'Slip for reklamerne for altid med et engangskøb.',
 		shareWords: 'Del dine ord med andre',
 		backToEditing: 'Tilbage til redigering',
 		newRound: 'Ny runde',

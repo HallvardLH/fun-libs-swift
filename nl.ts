@@ -349,6 +349,7 @@ export const nl: Strings = {
 		playAgain: 'Opnieuw spelen',
 		newIdea: 'Nieuw idee',
 		editAndPublish: 'Bewerken en in de Community publiceren',
+		removeAdsNudge: 'Nooit meer advertenties met een eenmalige aankoop.',
 		shareWords: 'Deel je woorden met anderen',
 		backToEditing: 'Terug naar bewerken',
 		newRound: 'Nieuwe ronde',

@@ -349,6 +349,7 @@ export const de: Strings = {
 		playAgain: 'Nochmal spielen',
 		newIdea: 'Neue Idee',
 		editAndPublish: 'Bearbeiten und in der Community veröffentlichen',
+		removeAdsNudge: 'Nie wieder Werbung – mit einem Einmalkauf.',
 		shareWords: 'Teile deine Wörter mit anderen',
 		backToEditing: 'Zurück zum Bearbeiten',
 		newRound: 'Neue Runde',

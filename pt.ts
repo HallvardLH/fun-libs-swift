@@ -350,6 +350,7 @@ export const pt: Strings = {
 		playAgain: 'Jogar de novo',
 		newIdea: 'Ideia nova',
 		editAndPublish: 'Editar e publicar na Comunidade',
+		removeAdsNudge: 'Acabe com os anúncios com uma compra única.',
 		shareWords: 'Partilhar as suas palavras com os outros',
 		backToEditing: 'Voltar a editar',
 		newRound: 'Nova ronda',
