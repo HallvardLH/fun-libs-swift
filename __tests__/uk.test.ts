@@ -345,3 +345,11 @@ describe('Ukrainian stories', () => {
 		);
 	});
 });
+
+describe('Ukrainian games after у/в', () => {
+	it('keeps у for playing a game, на for being at one', () => {
+		expect(story('Ми граємо у {з}(Вид спорту).', 'футбол')).toBe('Ми граємо у футбол.');
+		expect(story('Ми були в (Місце).', 'футбол')).toBe('Ми були на футболі.');
+		expect(story('Ми йдемо в {з}(Місце).', 'концерт')).toBe('Ми йдемо на концерт.');
+	});
+});

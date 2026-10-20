@@ -262,6 +262,9 @@ function caseBefore(text: string): { case: Case; locative: boolean; text: string
 }
 
 /** Places that take "на" rather than "у/в": "на пляжі", "на стадіоні", "на дачі". */
+/** Games among NA_PLACES: "на футболі", but "грати у футбол". */
+const SPORTS = new Set(['футбол', 'хокей']);
+
 const NA_PLACES = new Set(
 	"пляж, стадіон, ковзанка, ринок, базар, пошта, вокзал, острів, дача, кухня, вулиця, площа, майдан, концерт, місяць, балкон, горище, завод, фабрика, північ, південь, захід, схід, урок, робота, весілля, іспит, виставка, станція, зупинка, ярмарок, сцена, дах, поверх, подвір'я, город, пасіка, берег, полонина, хутір, ставок, озеро, річка, море, кладовище, пікнік, футбол, хокей, лекція, дискотека, майданчик, дитячий майданчик, галявина, поле, луг, марс, корабель, батут, гойдалка, екскурсія, свято, закарпаття, поділля, волинь, буковина, гуцульщина"
 		.split(', '),
@@ -294,7 +297,7 @@ function fixPreposition(text: string, earlier: string, answer: string, c: Case):
 	const before = new RegExp(`[${LETTER}a-z]\\s*$`, 'iu').test(context) ? norm(context.trim().at(-1) ?? '') : '';
 	const prep = m[2].toLowerCase();
 	let out: string;
-	if (prep === 'у' || prep === 'в') out = (c === 'loc' || c === 'acc') && (NA_PLACES.has(a) || NA_PLACES.has(place) || /щина$/.test(a)) ? 'на' : uOrV(before, a);
+	if (prep === 'у' || prep === 'в') out = (c === 'loc' || (c === 'acc' && !SPORTS.has(a))) && (NA_PLACES.has(a) || NA_PLACES.has(place) || /щина$/.test(a)) ? 'на' : uOrV(before, a);
 	else out = zIzZi(before, a);
 	if (m[2][0] !== m[2][0].toLowerCase()) out = out[0].toUpperCase() + out.slice(1);
 	return head + out + m[3];
