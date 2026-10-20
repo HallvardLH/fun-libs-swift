@@ -4,7 +4,7 @@ import { CATEGORIES, bare, parseEntry } from '../mr/words';
 import { pluralOf, stemOf, pluralStemOf } from '../mr/inflect';
 it('dbg', () => {
 	const out: string[] = [];
-	for (const [k, c] of Object.entries(CATEGORIES)) {
+	for (const [k, c] of Object.entries(CATEGORIES).slice(19)) {
 		const ex = c.hint.split(':')[1]?.replace(/[.!]$/, '').split(', ').map((s) => s.trim()) ?? [];
 		const first = c.words.slice(0, 3).map(bare);
 		if (ex.join('|') !== first.join('|')) out.push(`HINT ${k}: ${ex.join(',')} vs ${first.join(',')}`);

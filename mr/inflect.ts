@@ -107,6 +107,7 @@ export function pluralOf(word: string, gender: Gender | null, entry: NounEntry |
 	}
 	if (g === 'n') {
 		if (/[ें]$/.test(word)) return `${word.slice(0, -1)}ी`;
+		if (word.endsWith('ी')) return word;
 		if (stem !== word && stem.endsWith('ा')) return `${stem.slice(0, -1)}े`;
 	}
 	return word;
