@@ -235,3 +235,9 @@ describe('Telugu stories', () => {
 		);
 	});
 });
+
+describe('Telugu పాటు after a time span', () => {
+	it('takes the oblique plural', () => {
+		expect(story('(సమయం) పాటు నిద్రపోయాడు.', 'మూడు గంటలు')).toBe(nfc('మూడు గంటల పాటు నిద్రపోయాడు.'));
+	});
+});

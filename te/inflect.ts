@@ -166,7 +166,7 @@ function caseWord(w: string, c: Exclude<Case, 'nom'>, plural: boolean): string {
 }
 
 /** Postpositions that follow the oblique stem, glued or after a space: "రాముడి కోసం", "ఇంటి దగ్గర", "పులిలా". */
-const POSTPOSITIONS = 'లోపల|నుండి|నుంచి|కోసం|దగ్గర|గురించి|మీద|వల్ల|కంటే|లాగా|లాంటి|వంటి|చుట్టూ|వైపు|ద్వారా|వెంట|లా|గా';
+const POSTPOSITIONS = 'లోపల|నుండి|నుంచి|కోసం|దగ్గర|గురించి|మీద|వల్ల|కంటే|లాగా|లాంటి|వంటి|చుట్టూ|వైపు|ద్వారా|వెంట|పాటు|తర్వాత|ముందు|లా|గా';
 const GLUED_PP = new RegExp(`^(?:${POSTPOSITIONS})`);
 const SPACED_PP = new RegExp(`^ (?:యొక్క|${POSTPOSITIONS.replace('|లా|గా', '')})(?![\\u0C00-\\u0C7F])`);
 
