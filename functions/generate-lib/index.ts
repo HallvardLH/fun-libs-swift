@@ -376,6 +376,19 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
     generic: "Bir şeyler ters gitti. Tekrar dene.",
     tooLong: (max) => `Fikir en fazla ${max} karakter olabilir.`,
   },
+  bn: {
+    signIn: "AI দিয়ে গল্প লেখাতে সাইন ইন করো।",
+    describe: "গল্পটা কী নিয়ে হবে, বলো।",
+    busy: "এখন অনেকে একসঙ্গে গল্প লিখছে। এক মিনিট পরে আবার চেষ্টা করো।",
+    failed: "এই মুহূর্তে গল্প লেখা গেল না। একটু পরে আবার চেষ্টা করো।",
+    declined: "এই আইডিয়া থেকে Fun Libs গল্প বানানো যাবে না। অন্য একটা আইডিয়া দাও।",
+    wrong: "গল্পটা ঠিকমতো তৈরি হয়নি। আবার চেষ্টা করো।",
+    usedPlus: "এ মাসের AI গল্পগুলো তুমি ব্যবহার করে ফেলেছ। পরের মাসে আবার পাবে!",
+    usedFree: "এ মাসের ফ্রি AI গল্পগুলো তুমি ব্যবহার করে ফেলেছ। আরও গল্পের জন্য Fun Libs Plus নাও।",
+    stillUsed: "তবুও এতে তোমার একটা AI গল্প খরচ হয়ে গেছে।",
+    generic: "কিছু একটা গোলমাল হয়েছে। আবার চেষ্টা করো।",
+    tooLong: (max) => `আইডিয়াটা ${max}টি অক্ষরের মধ্যে রাখো।`,
+  },
 };
 
 /** The language a request asks for, from the POST body or ?language= on a GET. */
