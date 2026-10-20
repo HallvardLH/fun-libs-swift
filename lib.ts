@@ -18,6 +18,7 @@ import { levenshtein } from './levenshtein';
 import * as nb from './nb';
 import * as nl from './nl';
 import * as pt from './pt';
+import * as ru from './ru';
 import * as sv from './sv';
 import * as tr from './tr';
 import * as vi from './vi';
@@ -25,10 +26,10 @@ import * as zh from './zh';
 import { MORE_EXPLANATIONS, MORE_FILLS } from './promptWords';
 
 /** Languages a story can be written in. Each has its own word rules. Matches the app's languages. */
-export type GameLanguage = 'en' | 'nb' | 'es' | 'de' | 'pt' | 'fr' | 'sv' | 'da' | 'it' | 'nl' | 'hi' | 'zh' | 'ja' | 'id' | 'ko' | 'vi' | 'tr' | 'bn';
+export type GameLanguage = 'en' | 'nb' | 'es' | 'de' | 'pt' | 'fr' | 'sv' | 'da' | 'it' | 'nl' | 'hi' | 'zh' | 'ja' | 'id' | 'ko' | 'vi' | 'tr' | 'bn' | 'ru';
 
 /** The word rules of the languages other than English: hints, wand words, and agreement in the finished story. */
-const RULES = { nb, es, de, pt, fr, sv, da, it, nl, hi, zh, ja, id, ko, vi, tr, bn } satisfies Record<Exclude<GameLanguage, 'en'>, {
+const RULES = { nb, es, de, pt, fr, sv, da, it, nl, hi, zh, ja, id, ko, vi, tr, bn, ru } satisfies Record<Exclude<GameLanguage, 'en'>, {
 	describe: (prompt: string) => string;
 	fill: (prompt: string) => string;
 	agree: (segments: StorySegment[], prompts: string[], answered: boolean[]) => void;
@@ -154,7 +155,9 @@ export function storyText(lib: ParsedLib, userInput?: string[]): string {
 
 /** The opening of a lib with blanks marked, for card previews: ["One ", null, " afternoon"…]. */
 export function previewSegments(lib: ParsedLib, maxSegments = 9): (string | null)[] {
-	return lib.parsed_text.slice(0, maxSegments).map((t, i) => (i % 2 === 1 ? null : t));
+	// Some languages keep hidden markers in the story text (Russian case markers); previews show it without them.
+	const clean = (rulesFor(lib.language_code) as { clean?: (text: string) => string } | null)?.clean ?? ((t: string) => t);
+	return lib.parsed_text.slice(0, maxSegments).map((t, i) => (i % 2 === 1 ? null : clean(t)));
 }
 
 function closestKey(baseForm: string, keys: string[]): string {
