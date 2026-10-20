@@ -274,3 +274,10 @@ describe('Polish stories', () => {
 		expect(story('Jest w (Miejsce).', 'IKEA')).toBe('Jest w IKEA.');
 	});
 });
+
+describe('Polish "że" before a blank', () => {
+	it('is not read as "ze"', () => {
+		expect(story('Okazało się, że (Imię męskie) uciekł.', 'Kuba')).toBe('Okazało się, że Kuba uciekł.');
+		expect(story('Idę ze (Zwierzę).', 'kot')).toBe('Idę z kotem.');
+	});
+});

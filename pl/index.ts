@@ -239,7 +239,8 @@ function caseBefore(text: string): { case: Case; preposition: string | null; mar
 	const marker = text.match(MARKER_END);
 	const clean = text.replace(MARKER, '');
 	const word = clean.match(/(?:^|[^\p{L}])(\p{L}+)\s+$/u)?.[1];
-	const preposition = word ? fold(word) : null;
+	// Folding drops diacritics, so "że" (that) would read as "ze" (with); it isn't a preposition.
+	const preposition = word && word.toLowerCase() !== 'że' ? fold(word) : null;
 	if (marker) return { case: MARKER_CASE[marker[1]], preposition, marked: true, text: clean };
 	const found = preposition ? PREPOSITION_CASE.find(([re]) => re.test(preposition))?.[1] : undefined;
 	return { case: found ?? 'nom', preposition: found ? preposition : null, marked: false, text: clean };
