@@ -34,7 +34,7 @@ const LENGTHS = {
 type Length = keyof typeof LENGTHS;
 
 // The app's languages (its i18n Language type). Older apps and the website send none, which means English.
-type Language = "en" | "nb" | "es" | "de" | "pt" | "fr" | "sv" | "da" | "it" | "nl" | "hi" | "zh" | "ja" | "id" | "ko" | "vi" | "tr" | "bn";
+type Language = "en" | "nb" | "es" | "de" | "pt" | "fr" | "sv" | "da" | "it" | "nl" | "hi" | "zh" | "ja" | "id" | "ko" | "vi" | "tr" | "bn" | "ru";
 
 // Added to the instructions for stories that aren't in English. The blank types follow the app's editor in that language
 // (create.blankTypes in src/i18n/nb.ts, es.ts, de.ts, pt.ts, fr.ts, sv.ts, da.ts, it.ts and nl.ts); the placement rules keep answers from clashing with gendered words around them.
@@ -152,6 +152,13 @@ Language: write the title, the story, the blanks and any "message" in standard c
 - Glue case endings straight onto a noun or name blank, in any of their forms: "(প্রাণী)র", "(জায়গা)তে", "(প্রাণী)রা", "(প্রাণী)দের", "(প্রাণী)কে", "(প্রাণী)টা", "(প্রাণী)গুলো"; the game picks -এর/-র/-য়ের, -এ/-য়/-তে and so on for the answer.
 - (ক্রিয়া) is the -তে form ("নাচতে"): use it only where that fits ("(ক্রিয়া) শুরু করল", "(ক্রিয়া) চাইল", "(ক্রিয়া) ভালোবাসে"). Never another verb form.
 - (চিৎকার) answers bring their own "!": write "(চিৎকার)" with nothing added.`,
+  ru: `
+
+Language: write the title, the story, the blanks and any "message" in natural Russian, informal "ты" when the story addresses someone, with « » quotes and the em dash for dialogue. Set the story in Russia unless the idea says otherwise.
+- Instead of the English word types above, use these, as written: (Прилагательное), (Существительное), (Существительное во мн. ч.), (Глагол), (Наречие), (Имя), (Мужское имя), (Женское имя), (Место), (Животное), (Еда), (Напиток), (Чувство), (Профессия), (Звук), (Одежда), (Погода), (Число), (Супергерой), (Историческая личность), (Музыкальный инструмент), (Материал).
+- Players type nouns and adjectives in the nominative and the game declines them. It reads the case from the preposition right before the blank (в, на, о, при: prepositional; с, под, над, перед, за: instrumental; к, по: dative; без, для, до, из, от, у, после: genitive; про, через: accusative). Where that isn't enough, write a case marker right before the blank, which players never see: {в} accusative ("съел {в}(Еда)", "поехал в {в}(Место)"), {р} genitive ("нет {р}(Существительное)"), {д} dative, {т} instrumental, {п} prepositional. A blank with no preposition or marker stays nominative.
+- Verbs agree with their subject in the past tense, and the player can't see it: a noun blank must not be the subject of a past-tense verb ("(Животное) прыгнул" is wrong). Tell those parts in the present tense ("Вдруг входит (Животное)") or make a written character or a (Мужское имя)/(Женское имя) the subject. Plural noun blanks only in the nominative, or after в/на/о, с or к/по.
+- Put an adjective blank right before the noun blank it describes ("о (Прилагательное) (Животное)") or after "(Существительное) — очень"; the game declines it too. (Глагол) is the infinitive: use it after "хочет", "начал", "любит", "пора". (Восклицание) answers bring their own "!".`,
 };
 
 const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed" | "declined" | "wrong" | "usedPlus" | "usedFree" | "stillUsed" | "generic", string> & { tooLong: (max: number) => string }> = {
@@ -393,7 +400,7 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
 
 /** The language a request asks for, from the POST body or ?language= on a GET. */
 function languageOf(value: unknown): Language {
-  return value === "nb" || value === "es" || value === "de" || value === "pt" || value === "fr" || value === "sv" || value === "da" || value === "it" || value === "nl" || value === "hi" || value === "zh" || value === "ja" || value === "id" || value === "ko" || value === "vi" || value === "tr" || value === "bn" ? value : "en";
+  return value === "nb" || value === "es" || value === "de" || value === "pt" || value === "fr" || value === "sv" || value === "da" || value === "it" || value === "nl" || value === "hi" || value === "zh" || value === "ja" || value === "id" || value === "ko" || value === "vi" || value === "tr" || value === "bn" || value === "ru" ? value : "en";
 }
 
 const corsHeaders = {
