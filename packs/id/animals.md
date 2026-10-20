@@ -74,7 +74,7 @@ Di Kutub Selatan hiduplah seekor penguin bernama (Nama 1). Berbeda dengan teman-
 
 Suatu hari ia menumpang sebuah (Kendaraan) dan tiba di pantai di Bali. Ia langsung merasa (Perasaan). Ia makan (Makanan), minum es (Buah), dan belajar (Kata kerja) di pasir.
 
-Para turis memotretnya. Seorang (Pekerjaan) bertanya, "Kamu dari mana?" Penguin menjawab, "(Seruan)" dan lanjut berjemur.
+Para turis memotretnya. Sebuah (Pekerjaan) bertanya, "Kamu dari mana?" Penguin menjawab, "(Seruan)" dan lanjut berjemur.
 
 Sayangnya, setelah (Lama waktu) kulitnya jadi (Warna). Ia pulang ke kutub dengan oleh-oleh (Kata benda jamak) dan cerita yang (Kata sifat). Sekarang ia membuka usaha kecil di atas es: kursus berjemur tanpa matahari.
 
@@ -83,7 +83,7 @@ Semut-semut di halaman rumah Bu (Nama perempuan 1) sudah merencanakan piknik sel
 
 Ketua semut, (Nama laki-laki), memimpin barisan dengan bangga. "Satu, dua, (Kata kerja)!" teriaknya. Semua semut berjalan rapi, kecuali satu yang terus tersesat ke dalam (Pakaian) yang dijemur.
 
-Tiba-tiba datang sebuah (Hewan) yang sangat (Kata sifat). Para semut panik dan berteriak, "(Seruan)" Tapi hewan itu hanya ingin ikut piknik. Ia menyumbang (Makanan 2) dan sebotol (Minuman).
+Tiba-tiba datang sebuah (Hewan) yang sangat (Kata sifat). Para semut panik dan berteriak, "(Seruan)" Tapi hewan itu hanya ingin ikut piknik. Ia menyumbang (Makanan 2) dan sebuah (Minuman).
 
 Piknik berakhir dengan bahagia. Semut-semut pulang ke sarang sambil menyanyikan lagu (Lagu), dan Bu (Nama perempuan 1) bingung kenapa toples gulanya kosong lagi.
 
@@ -92,7 +92,7 @@ Pembaca yang budiman, inilah rubrik curhat Pak Burung Hantu, hewan paling (Kata 
 
 Surat pertama dari seekor kelinci: "Pak, saya selalu merasa (Perasaan) setiap kali melihat (Sayuran). Apa yang harus saya lakukan?" Jawaban saya: makan saja, lalu (Kata kerja 1) selama (Lama waktu).
 
-Surat kedua dari seekor (Hewan): "Pak, tetangga saya setiap malam berbunyi '(Suara)' dan saya nggak bisa tidur." Jawaban saya: belikan dia sebuah (Kata benda) dan sarankan dia ikut kursus (Hobi).
+Surat kedua dari sebuah (Hewan): "Pak, tetangga saya setiap malam berbunyi '(Suara)' dan saya nggak bisa tidur." Jawaban saya: belikan dia sebuah (Kata benda) dan sarankan dia ikut kursus (Hobi).
 
 Surat terakhir dari (Nama): "Pak, kenapa Bapak selalu begadang?" Jawaban saya: karena saya burung hantu, anakku. Dan karena siang hari saya sibuk (Kata kerja 2) di depan TV menonton (Acara TV). Sampai jumpa minggu depan.
 
@@ -117,9 +117,9 @@ Setelah (Lama waktu), (Nama 1) akhirnya menyentuh garis finis. Ia mendapat piala
 ## Beruang yang Tidak Bisa Tidur
 Musim dingin tiba, dan semua beruang di hutan sudah tidur panjang. Kecuali satu: beruang bernama (Nama 1). Ia berguling ke kiri, ke kanan, dan tetap saja matanya terbuka lebar.
 
-Ia mencoba menghitung (Hewan jamak). Tidak berhasil. Ia mencoba minum segelas (Minuman) hangat. Malah makin segar. Ia mencoba mendengarkan lagu (Lagu) sambil memeluk sebuah (Mainan). Tetap tidak bisa tidur.
+Ia mencoba menghitung (Hewan jamak). Tidak berhasil. Ia mencoba minum sebuah (Minuman) hangat. Malah makin segar. Ia mencoba mendengarkan lagu (Lagu) sambil memeluk sebuah (Mainan). Tetap tidak bisa tidur.
 
-Akhirnya ia pergi ke dokter hutan, seekor (Burung) yang memakai kacamata. Dokter memeriksa (Bagian tubuh) beruang itu dan berkata, "Kamu terlalu banyak makan (Makanan manis) sebelum tidur."
+Akhirnya ia pergi ke dokter hutan, sebuah (Burung) yang memakai kacamata. Dokter memeriksa (Bagian tubuh) beruang itu dan berkata, "Kamu terlalu banyak makan (Makanan manis) sebelum tidur."
 
 (Nama 1) merasa (Perasaan). Ia berhenti makan makanan manis, lalu tertidur pulas selama (Lama waktu). Waktu bangun, musim semi sudah lewat dan semua temannya sedang (Kata kerja) di sungai.
 

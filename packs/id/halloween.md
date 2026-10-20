@@ -3,7 +3,7 @@
 ## Uji Nyali di Rumah Kosong
 Malam Jumat itu, (Nama laki-laki 1) dan geng kompleks memutuskan uji nyali di rumah kosong ujung gang. Kata orang, rumah itu sudah kosong selama (Lama waktu), dan tiap malam terdengar bunyi "(Suara 1)" dari dalam.
 
-Mereka masuk membawa senter, sebuah (Kata benda), dan sebungkus (Makanan 1) buat jaga-jaga. Lantainya berderit, udaranya (Kata sifat 1), dan di dinding ada foto keluarga yang matanya seperti ikut melirik.
+Mereka masuk membawa senter, sebuah (Kata benda), dan sebuah (Makanan 1) buat jaga-jaga. Lantainya berderit, udaranya (Kata sifat 1), dan di dinding ada foto keluarga yang matanya seperti ikut melirik.
 
 Di (Ruangan), tiba-tiba lampu senter mati. Terdengar lagi bunyi "(Suara 1)", kali ini lebih dekat. (Nama laki-laki 1) berteriak, "(Seruan)" lalu lari (Kata keterangan) sampai sandalnya tertinggal.
 
@@ -30,7 +30,7 @@ Dia memang juara terakhir, tapi juri memberinya piala khusus untuk kategori pali
 ## Tuyul dan Celengan Ayam
 Di rumah keluarga (Nama 1), uang di celengan ayam selalu berkurang sedikit demi sedikit. Ayah curiga ada tuyul. Ibu curiga Ayah. Adik curiga sebuah (Hewan peliharaan) yang suka tidur di atas lemari.
 
-Malam itu Ayah memasang jebakan: sebuah (Kata benda 1) di depan pintu, beberapa butir (Mainan) di lantai, dan sepiring (Makanan) di meja. Konon tuyul tidak bisa menolak benda-benda kecil yang (Kata sifat 1).
+Malam itu Ayah memasang jebakan: sebuah (Kata benda 1) di depan pintu, beberapa (Mainan jamak) di lantai, dan sebuah (Makanan) di meja. Konon tuyul tidak bisa menolak benda-benda kecil yang (Kata sifat 1).
 
 Jam (Angka) malam, terdengar langkah kecil. Seekor tuyul botak masuk, duduk, lalu malah sibuk (Kata kerja) sambil menghitung kelereng. Ayah meloncat keluar dan berteriak, "(Seruan)"
 
@@ -88,7 +88,7 @@ Penghuni baru, (Nama laki-laki 1), tidak percaya. Dia pindah membawa sebuah (Per
 
 Malam Jumat tiba. Ketukan itu terdengar. (Nama laki-laki 1) membuka pintu dengan (Bagian tubuh) gemetar dan berteriak, "(Seruan)"
 
-Di depan pintu berdiri penghuni kamar sebelah yang mau pinjam (Alat). Dia memang selalu berbisik karena sedang (Penyakit). Mereka akhirnya jadi sahabat, dan sendal di genteng tetap jadi misteri yang (Kata sifat).
+Di depan pintu berdiri penghuni kamar sebelah yang mau pinjam (Alat). Dia memang selalu berbisik karena sedang kena (Penyakit). Mereka akhirnya jadi sahabat, dan sendal di genteng tetap jadi misteri yang (Kata sifat).
 
 ## Hantu Penunggu Toilet Sekolah
 Setiap sekolah punya legenda hantu toilet. Di sekolah kami, namanya Mbak (Nama perempuan 1), dan katanya dia muncul kalau ada yang menyiram sambil menyanyikan (Lagu).

@@ -39,7 +39,7 @@ Sore hari kami menonton matahari terbenam yang berwarna (Warna). Kulit kami goso
 ## Penjual Es Kelapa Muda
 Di ujung jalan dekat pantai ada Pak (Nama laki-laki 1), penjual es kelapa muda paling terkenal se-kecamatan. Gerobaknya dicat (Warna) dan dihiasi foto (Orang terkenal).
 
-Rahasia es kelapanya adalah tambahan sirup (Buah) dan sedikit (Bahan). Kalau diminum, rasanya (Kata sifat 1) sampai orang bisa (Kata kerja) di tempat.
+Rahasia es kelapanya adalah tambahan sirup (Buah) dan sedikit (Bahan). Kalau diminum, rasanya (Kata sifat) sampai orang bisa (Kata kerja) di tempat.
 
 Suatu siang yang sangat panas, antreannya panjang sampai (Angka) meter. Ada turis dari (Negara), ada rombongan (Pekerjaan jamak), dan ada seekor sapi yang ikut berbaris.
 
@@ -125,3 +125,12 @@ Saya dan (Nama perempuan) naik bianglala yang berputar (Kata keterangan). Dari a
 Ayah ingin memenangkan sebuah (Mainan) untuk adik. Dia sudah menghabiskan (Angka) ribu rupiah dan tetap gagal. Akhirnya dia cuma menang (Hewan) di dalam kantong plastik.
 
 Sebelum pulang kami naik ombak banyu sampai pusing, lalu makan (Makanan manis) dan arum manis. Di jalan pulang adik memeluk hadiahnya dan merasa sangat (Perasaan).
+
+## Panas Banget di Jakarta
+Siang ini Jakarta panasnya luar biasa. Termometer di warung menunjukkan (Angka) derajat, dan aspal jalan terasa seperti (Perabot) yang baru disetrika.
+
+Semua orang mencari cara untuk tetap sejuk. Abang ojol menaruh (Sayuran) di dalam helmnya. Ibu-ibu di pasar mengipasi diri dengan (Kata benda), dan kucing tetangga tidur di dalam bak (Minuman).
+
+Saya mencoba berjalan ke minimarket yang jaraknya cuma seratus meter. Baru setengah jalan, (Bagian tubuh) saya meleleh seperti (Makanan manis). Saya berteriak "(Seruan)" dan berlari ke tempat teduh.
+
+Akhirnya saya sampai di minimarket dan berdiri di depan kulkas selama (Lama waktu). Petugasnya, (Nama), menatap saya dengan wajah (Kata sifat). Saya pulang membawa es krim, yang habis meleleh sebelum sampai rumah.

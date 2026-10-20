@@ -21,7 +21,7 @@ Jadi, mari kita angkat gelas berisi (Minuman) dan berteriak bersama, "(Seruan)" 
 ## Bencana Kue Ulang Tahun
 Tahun ini Ibu memutuskan untuk membuat sendiri kue ulang tahun (Nama). Resepnya ia dapat dari video di internet yang dibuat oleh (Orang terkenal).
 
-Bahannya terdengar biasa saja: tepung, telur, gula, dan sedikit (Bahan). Lalu Ibu menambahkan (Buah jamak), sebotol (Minuman), dan, entah kenapa, satu sendok (Sayuran).
+Bahannya terdengar biasa saja: tepung, telur, gula, dan sedikit (Bahan). Lalu Ibu menambahkan (Buah jamak), sebuah (Minuman), dan, entah kenapa, satu sendok (Sayuran).
 
 Kue itu dipanggang selama (Lama waktu). Ketika oven dibuka, warnanya (Warna) dan baunya seperti (Kata benda). Kucing kami langsung lari ke (Ruangan) dan tidak keluar lagi.
 
@@ -52,7 +52,7 @@ Untuk merayakan ulang tahun (Nama 1), kami menyewa satu ruang karaoke di mal (Ko
 
 Lalu Om (Nama laki-laki) mengambil mikrofon dan menyanyikan lagu (Lagu 2) sambil berdiri di atas (Perabot). Skor di layar menunjukkan angka (Angka). Ia berteriak, "(Seruan)" dan minta diulang.
 
-Sementara itu, para tamu menghabiskan (Angka 2) piring (Makanan) dan entah berapa gelas (Minuman). Di akhir malam, petugas karaoke masuk dan berkata waktunya habis. (Nama 1) memeluknya dan bilang ini ulang tahun paling (Kata sifat) dalam hidupnya.
+Sementara itu, para tamu menghabiskan (Angka 2) buah (Makanan) dan entah berapa gelas (Minuman). Di akhir malam, petugas karaoke masuk dan berkata waktunya habis. (Nama 1) memeluknya dan bilang ini ulang tahun paling (Kata sifat) dalam hidupnya.
 
 ## Umur Tiga Puluh
 Hari ini (Nama 1) berumur tiga puluh tahun. Ia bangun pagi, berkaca, dan langsung menemukan sehelai rambut (Warna). "(Seruan)" katanya.
@@ -84,7 +84,7 @@ Lalu ia meniup lilin. Tiba-tiba kucing di pojok ruangan berkata, "(Seruan)" Semu
 ## Kartu Ulang Tahun
 Untuk (Nama) tersayang,
 
-Selamat ulang tahun! Kamu sekarang sudah (Angka) tahun, dan menurutku kamu masih semuda seekor (Hewan) yang baru lahir, cuma sedikit lebih (Kata sifat 1).
+Selamat ulang tahun! Kamu sekarang sudah (Angka) tahun, dan menurutku kamu masih semuda sebuah (Hewan) yang baru lahir, cuma sedikit lebih (Kata sifat 1).
 
 Aku ingat waktu kita pertama bertemu di (Tempat). Kamu sedang (Kata kerja) sambil memakai (Pakaian), dan aku langsung tahu kita akan jadi sahabat.
 
@@ -118,14 +118,14 @@ Tahun ini (Nama 1) merayakan ulang tahun di Kebun Binatang Ragunan. Ia mengajak 
 
 Pertama mereka melihat gajah. Gajah itu menyemprotkan air ke arah (Anggota keluarga) dan semua anak tertawa. Lalu mereka ke kandang monyet, tempat seekor monyet mencuri (Kata benda) dari tas guru.
 
-Waktu makan siang tiba. Mereka duduk di bawah pohon dan membuka bekal: nasi, (Makanan), dan kue (Makanan manis). Seekor (Burung) yang sangat (Kata sifat) langsung datang dan ikut makan tanpa diundang.
+Waktu makan siang tiba. Mereka duduk di bawah pohon dan membuka bekal: nasi, (Makanan), dan kue (Makanan manis). Sebuah (Burung) yang sangat (Kata sifat) langsung datang dan ikut makan tanpa diundang.
 
 Sebelum pulang, penjaga kebun binatang membawa seekor ular untuk difoto bersama. (Nama 1) berteriak, "(Seruan)" dan langsung (Kata kerja). Fotonya buram, tapi semua orang setuju itu foto terbaik hari itu.
 
 ## Ulang Tahun Nenek yang Keseratus
 Hari ini nenek kami, Nenek (Nama perempuan 1), berulang tahun yang ke-100. Seluruh keluarga besar pulang kampung. Ada (Angka) cucu, cicit, dan satu tamu yang tidak dikenal siapa pun.
 
-Nenek duduk di kursi paling depan memakai kebaya (Warna). Ia minta disajikan (Makanan) kesukaannya dan segelas (Minuman), "tapi jangan terlalu manis, nanti nggak awet muda."
+Nenek duduk di kursi paling depan memakai kebaya (Warna). Ia minta disajikan (Makanan) kesukaannya dan sebuah (Minuman), "tapi jangan terlalu manis, nanti nggak awet muda."
 
 Setiap cucu memberi kado. Ada yang memberi sebuah (Kata benda), ada yang memberi (Pakaian), dan ada yang mengajak Nenek video call dengan (Orang terkenal). Nenek bilang semuanya (Kata sifat).
 

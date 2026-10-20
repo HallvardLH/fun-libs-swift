@@ -34,7 +34,7 @@ const LENGTHS = {
 type Length = keyof typeof LENGTHS;
 
 // The app's languages (its i18n Language type). Older apps and the website send none, which means English.
-type Language = "en" | "nb" | "es" | "de" | "pt" | "fr" | "sv" | "da" | "it" | "nl" | "hi" | "zh" | "ja" | "id";
+type Language = "en" | "nb" | "es" | "de" | "pt" | "fr" | "sv" | "da" | "it" | "nl" | "hi" | "zh" | "ja" | "id" | "ko";
 
 // Added to the instructions for stories that aren't in English. The blank types follow the app's editor in that language
 // (create.blankTypes in src/i18n/nb.ts, es.ts, de.ts, pt.ts, fr.ts, sv.ts, da.ts, it.ts and nl.ts); the placement rules keep answers from clashing with gendered words around them.
@@ -125,6 +125,13 @@ Language: write the title, the story, the blanks and any "message" in Indonesian
 - Instead of the English word types above, use these, as written: (Kata sifat), (Kata benda), (Kata benda jamak), (Kata kerja), (Kata keterangan), (Nama), (Nama laki-laki), (Nama perempuan), (Tempat), (Hewan), (Makanan), (Minuman), (Perasaan), (Pekerjaan), (Suara), (Pakaian), (Cuaca), (Angka), (Pahlawan super), (Tokoh sejarah), (Alat musik), (Bahan).
 - Before a noun blank that needs a classifier write "sebuah", or "buah" after a number ("sebuah (Hewan)", "dua buah (Makanan)"); the game turns it into seekor, seorang, sepiring… for the answer. Adjective blanks come after the noun as usual ("seekor kucing (Kata sifat)", "rumah yang (Kata sifat)").
 - (Kata kerja) is the verb as used in a sentence (menari, berlari, makan): put it where any verb fits ("mulai (Kata kerja)", "suka (Kata kerja)", "sambil (Kata kerja)").`,
+  ko: `
+
+Language: write the title, the story, the blanks and any "message" in natural Korean. Narrate in the plain written style (해라체: "~했다"); dialogue as people really talk. Set the story in Korea unless the idea says otherwise.
+- Instead of the English word types above, use these, as written: (형용사), (명사), (동사), (부사), (이름), (남자 이름), (여자 이름), (장소), (동물), (음식), (음료), (기분), (직업), (소리), (옷), (날씨), (숫자), (슈퍼히어로), (역사 인물), (악기), (재료).
+- Glue particles straight onto a blank in either form ("(동물)이", "(음식)를", "(이름)은", "(장소)으로", "(이름)아" when calling someone); the game picks 이/가, 을/를, 은/는, 으로/로, 아/야 for the answer.
+- (형용사) and (기분) are the form that goes before a noun ("큰", "신난"): use them only right before a noun ("(형용사) 고양이"). (동사) is the dictionary form; glue only these endings to it: 고, 기, 는, 지, 게 ("(동사)고 싶었다", "(동사)기 시작했다", "(동사)는 것을 좋아했다"). Never another conjugation.
+- (감탄사) answers bring their own "!": write "(감탄사)" with nothing added.`,
 };
 
 const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed" | "declined" | "wrong" | "usedPlus" | "usedFree" | "stillUsed" | "generic", string> & { tooLong: (max: number) => string }> = {
@@ -314,7 +321,7 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
 
 /** The language a request asks for, from the POST body or ?language= on a GET. */
 function languageOf(value: unknown): Language {
-  return value === "nb" || value === "es" || value === "de" || value === "pt" || value === "fr" || value === "sv" || value === "da" || value === "it" || value === "nl" || value === "hi" || value === "zh" || value === "ja" || value === "id" ? value : "en";
+  return value === "nb" || value === "es" || value === "de" || value === "pt" || value === "fr" || value === "sv" || value === "da" || value === "it" || value === "nl" || value === "hi" || value === "zh" || value === "ja" || value === "id" || value === "ko" ? value : "en";
 }
 
 const corsHeaders = {

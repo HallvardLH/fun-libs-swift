@@ -82,7 +82,7 @@ Setelah lima belas menit, semua mulai (Kata kerja 1). Bu RT sudah duduk di bangk
 Senam ditutup dengan gerakan rahasia bernama "Goyang (Kata lucu)". Rasanya (Kata sifat) sekali. Sesudahnya semua langsung belanja (Sayuran jamak) di tukang sayur, karena olahraga paling penting adalah ngobrol.
 
 ## Lari Pagi di Car Free Day
-Minggu pagi saya bertekad ikut lari di Car Free Day. Saya sudah membeli sepatu (Warna), celana (Kata sifat 1), dan jam tangan pintar seharga (Angka) ribu rupiah.
+Minggu pagi saya bertekad ikut lari di Car Free Day. Saya sudah membeli sepatu (Warna), celana (Kata sifat), dan jam tangan pintar seharga (Angka) ribu rupiah.
 
 Baru lari seratus meter, saya mencium bau (Makanan 1). Lalu ada penjual (Minuman), lalu badut yang menari (Tarian), lalu sebuah (Hewan) yang ikut jalan-jalan bersama pemiliknya.
 

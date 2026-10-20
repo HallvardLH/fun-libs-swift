@@ -21,7 +21,7 @@ Setelah (Lama waktu), Borobudur akhirnya berdiri. Pak (Nama laki-laki 1) naik ke
 ## Kapal Dagang Sriwijaya
 Pelabuhan Sriwijaya di dekat (Kota) adalah pelabuhan paling sibuk di Asia. Kapal dari India, Tiongkok, dan (Negara) datang membawa (Kata benda jamak).
 
-Nakhoda (Nama perempuan 1) memimpin kapal paling (Kata sifat 1) di armada. Muatannya hari itu: rempah-rempah, kain sutra, dan seekor (Hewan) yang entah kenapa ikut naik di pelabuhan terakhir.
+Nakhoda (Nama perempuan 1) memimpin kapal paling (Kata sifat 1) di armada. Muatannya hari itu: rempah-rempah, kain sutra, dan sebuah (Hewan) yang entah kenapa ikut naik di pelabuhan terakhir.
 
 Di tengah laut, kapal diserang (Cuaca). Awak kapal panik dan mulai (Kata kerja). Nakhoda (Nama perempuan 1) berteriak, "(Seruan)" lalu memerintahkan semua orang memegang (Kata benda 2).
 
@@ -118,7 +118,7 @@ Debat berlangsung selama (Lama waktu). Ada yang mengusulkan lomba balap (Kendara
 Akhirnya Kaisar datang dan memutuskan semuanya dalam satu kalimat: "Sudah, besok libur saja." Senat bertepuk tangan. Sejak itu (Nama laki-laki 1) dikenal sebagai senator paling (Kata sifat 2) dalam sejarah.
 
 ## Olimpiade Pertama
-Di Yunani kuno, Olimpiade pertama hanya punya satu lomba: lari. Pelari bernama (Nama laki-laki) datang dari kota kecil dengan bekal (Makanan) dan sepasang (Pakaian).
+Di Yunani kuno, Olimpiade pertama hanya punya satu lomba: lari. Pelari bernama (Nama laki-laki) datang dari kota kecil dengan bekal (Makanan) dan sebuah (Pakaian).
 
 Dia berlatih selama (Lama waktu) dengan cara mengejar (Hewan) di bukit. Penonton datang dari jauh, membawa (Buah) dan bendera (Warna).
 
