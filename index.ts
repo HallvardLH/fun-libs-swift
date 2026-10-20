@@ -1,5 +1,5 @@
 // App language. The UI follows the device's language when the app has it, English otherwise, unless the
-// user picked one in the app. Strings live in ./en.ts, ./nb.ts, ./es.ts, ./de.ts, ./pt.ts, ./fr.ts, ./sv.ts, ./da.ts, ./it.ts, ./nl.ts, ./hi.ts, ./zh.ts, ./ja.ts, ./id.ts, ./ko.ts, ./vi.ts, ./tr.ts, ./bn.ts and ./ru.ts; screens read them with useStrings().
+// user picked one in the app. Strings live in ./en.ts, ./nb.ts, ./es.ts, ./de.ts, ./pt.ts, ./fr.ts, ./sv.ts, ./da.ts, ./it.ts, ./nl.ts, ./hi.ts, ./zh.ts, ./ja.ts, ./id.ts, ./ko.ts, ./vi.ts, ./tr.ts, ./bn.ts, ./ru.ts, ./pl.ts, ./uk.ts and ./th.ts; screens read them with useStrings().
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { getLocales, useLocales, type Locale } from 'expo-localization';
 import { create } from 'zustand';
@@ -17,15 +17,18 @@ import { ja } from './ja';
 import { ko } from './ko';
 import { nb } from './nb';
 import { nl } from './nl';
+import { pl } from './pl';
 import { pt } from './pt';
 import { ru } from './ru';
 import { sv } from './sv';
+import { th } from './th';
 import { tr } from './tr';
+import { uk } from './uk';
 import { vi } from './vi';
 import { zh } from './zh';
 
 /** Languages the app is translated into, and the only ones stories can be written in. Matches the database's `locale` values. */
-export type Language = 'en' | 'nb' | 'es' | 'de' | 'pt' | 'fr' | 'sv' | 'da' | 'it' | 'nl' | 'hi' | 'zh' | 'ja' | 'id' | 'ko' | 'vi' | 'tr' | 'bn' | 'ru';
+export type Language = 'en' | 'nb' | 'es' | 'de' | 'pt' | 'fr' | 'sv' | 'da' | 'it' | 'nl' | 'hi' | 'zh' | 'ja' | 'id' | 'ko' | 'vi' | 'tr' | 'bn' | 'ru' | 'pl' | 'uk' | 'th';
 
 export const LANGUAGES: { code: Language; name: string }[] = [
 	{ code: 'en', name: 'English' },
@@ -47,9 +50,12 @@ export const LANGUAGES: { code: Language; name: string }[] = [
 	{ code: 'tr', name: 'Türkçe' },
 	{ code: 'bn', name: 'বাংলা' },
 	{ code: 'ru', name: 'Русский' },
+	{ code: 'pl', name: 'Polski' },
+	{ code: 'uk', name: 'Українська' },
+	{ code: 'th', name: 'ไทย' },
 ];
 
-const STRINGS: Record<Language, Strings> = { en, nb, es, de, pt, fr, sv, da, it, nl, hi, zh, ja, id, ko, vi, tr, bn, ru };
+const STRINGS: Record<Language, Strings> = { en, nb, es, de, pt, fr, sv, da, it, nl, hi, zh, ja, id, ko, vi, tr, bn, ru, pl, uk, th };
 
 /** The device's preferred app language: the first of its languages the app has, else English. Nynorsk and plain "no" get Bokmål. */
 function fromLocales(locales: Locale[]): Language {
@@ -74,6 +80,9 @@ function fromLocales(locales: Locale[]): Language {
 		if (code === 'tr') return 'tr';
 		if (code === 'bn') return 'bn';
 		if (code === 'ru') return 'ru';
+		if (code === 'pl') return 'pl';
+		if (code === 'uk') return 'uk';
+		if (code === 'th') return 'th';
 	}
 	return 'en';
 }
