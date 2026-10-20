@@ -34,7 +34,7 @@ const LENGTHS = {
 type Length = keyof typeof LENGTHS;
 
 // The app's languages (its i18n Language type). Older apps and the website send none, which means English.
-type Language = "en" | "nb" | "es" | "de" | "pt" | "fr" | "sv" | "da" | "it" | "nl";
+type Language = "en" | "nb" | "es" | "de" | "pt" | "fr" | "sv" | "da" | "it" | "nl" | "hi";
 
 // Added to the instructions for stories that aren't in English. The blank types follow the app's editor in that language
 // (create.blankTypes in src/i18n/nb.ts, es.ts, de.ts, pt.ts, fr.ts, sv.ts, da.ts, it.ts and nl.ts); the placement rules keep answers from clashing with gendered words around them.
@@ -98,6 +98,13 @@ Language: write the title, the story, the blanks and any "message" in Dutch (sta
 - Instead of the English word types above, use these, as written: (Bijvoeglijk naamwoord), (Zelfstandig naamwoord), (Zelfstandig naamwoord in het meervoud), (Werkwoord), (Werkwoord in de verleden tijd), (Werkwoord in het voltooid deelwoord), (Bijwoord), (Naam), (Plek), (Dier), (Eten), (Drinken), (Gevoel), (Beroep), (Geluid), (Kleding), (Weer), (Getal), (Superheld), (Historisch figuur), (Muziekinstrument), (Materiaal).
 - Players type an answer without seeing the sentence, so verbs can't be conjugated for the subject. Use (Werkwoord) only as an infinitive ("wil (Werkwoord)", "begon te (Werkwoord)"), (Werkwoord in het voltooid deelwoord) only right after "heeft"/"had" ("ze heeft (Werkwoord in het voltooid deelwoord)") and (Werkwoord in de verleden tijd) only right after a singular he/she subject ("(Naam) (Werkwoord in de verleden tijd) hard"). Never use a blank for any other conjugated form, and avoid separable verbs.
 - Dutch nouns are de-words or het-words. The game fixes de/het, deze/dit, die/dat, elke/elk and the adjective endings around the answers when it knows the noun, so write the determiner in the de-form as usual ("de (Dier)", "deze (Zelfstandig naamwoord)", "elke (Dier)"; "een" never changes) and keep an adjective blank right between the determiner and the noun blank, or right before a noun written in the story ("een (Bijvoeglijk naamwoord) (Dier)"). Predicative adjectives need nothing special ("Het dier is (Bijvoeglijk naamwoord)"). Never write an adjective by hand right after a noun blank.`,
+  hi: `
+
+Language: write the title, the story, the blanks and any "message" in Hindi, in Devanagari: natural everyday Hindi (Hindustani) as spoken across North India, with the English loanwords Indians commonly use, informal "tum" when the story addresses someone. End sentences with the danda "।". Set the story in India unless the idea says otherwise.
+- Instead of the English word types above, use these, as written: (विशेषण), (संज्ञा), (संज्ञा बहुवचन), (क्रिया), (क्रियाविशेषण), (नाम), (लड़के का नाम), (लड़की का नाम), (जगह), (जानवर), (खाना), (पेय), (भावना), (पेशा), (आवाज़), (कपड़ा), (मौसम), (संख्या), (सुपरहीरो), (ऐतिहासिक व्यक्ति), (वाद्य यंत्र), (सामग्री).
+- Players type an answer without seeing the sentence, and Hindi verbs agree with the gender of their subject (and, after "ने", of their object). So a noun blank or (नाम) must never be the subject of a verb or hand-written adjective that shows gender (था/थी, रहा/रही, गया/गई, -ता/-ती): put it after a postposition ("(जानवर) ने केला खाया", "(नाम) को भूख लगी", "(जगह) में"), or use it only with "है/हैं" ("मेज़ पर एक (संज्ञा) है"). If the object of a "ने" sentence is a blank, add "को": "दादी ने (जानवर) को पकड़ा". For characters who act, use (लड़के का नाम 1) or (लड़की का नाम 1) and write the verbs in that gender.
+- The game fixes the words around the answers: write का, मेरा, उसका, अपना and adjectives in -आ right before a noun blank in the masculine singular ("राजा का (संज्ञा)", "मेरा (जानवर)", "एक बड़ा (संज्ञा)") and a noun blank before a postposition as it is ("(जानवर) ने", "(जगह) में"); the game gives की/के, मेरी/मेरे and the oblique form ("घोड़े ने"). Keep an adjective blank right before the noun it describes, or before a written था/थी/है ("खाना (विशेषण) था"). Never write an adjective by hand right after a noun blank.
+- (क्रिया) is the infinitive in -ना ("उसे (क्रिया) पसंद है"). For other forms glue a suffix to the blank: "(क्रिया)ने लगा", "(क्रिया)ने के लिए", "(क्रिया)कर", "(क्रिया)ते हुए". Never use a blank for a past tense form.`,
 };
 
 const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed" | "declined" | "wrong" | "usedPlus" | "usedFree" | "stillUsed" | "generic", string> & { tooLong: (max: number) => string }> = {
@@ -231,11 +238,24 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
     generic: "Er ging iets mis. Probeer het opnieuw.",
     tooLong: (max) => `Houd het idee onder de ${max} tekens.`,
   },
+  hi: {
+    signIn: "AI से कहानियाँ लिखवाने के लिए साइन इन करें।",
+    describe: "बताइए कि कहानी किस बारे में हो।",
+    busy: "अभी बहुत लोग कहानियाँ लिख रहे हैं। एक मिनट बाद फिर से कोशिश करें।",
+    failed: "अभी कहानी नहीं लिखी जा सकी। थोड़ी देर बाद फिर से कोशिश करें।",
+    declined: "इस आइडिया से Fun Libs कहानी नहीं बन सकती। कोई दूसरा आइडिया आज़माएँ।",
+    wrong: "कहानी ठीक से नहीं बनी। फिर से कोशिश करें।",
+    usedPlus: "आपने इस महीने की AI कहानियाँ इस्तेमाल कर ली हैं। अगले महीने और मिलेंगी!",
+    usedFree: "आपने इस महीने की मुफ़्त AI कहानियाँ इस्तेमाल कर ली हैं। और कहानियों के लिए Fun Libs Plus लें।",
+    stillUsed: "फिर भी इसमें आपकी एक AI कहानी इस्तेमाल हो गई।",
+    generic: "कुछ गड़बड़ हो गई। फिर से कोशिश करें।",
+    tooLong: (max) => `आइडिया ${max} अक्षरों से छोटा रखें।`,
+  },
 };
 
 /** The language a request asks for, from the POST body or ?language= on a GET. */
 function languageOf(value: unknown): Language {
-  return value === "nb" || value === "es" || value === "de" || value === "pt" || value === "fr" || value === "sv" || value === "da" || value === "it" || value === "nl" ? value : "en";
+  return value === "nb" || value === "es" || value === "de" || value === "pt" || value === "fr" || value === "sv" || value === "da" || value === "it" || value === "nl" || value === "hi" ? value : "en";
 }
 
 const corsHeaders = {
