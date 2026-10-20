@@ -46,7 +46,7 @@ tags: Funny, Romance, Food
 
 Hujung minggu ini sepupu saya, Kak (Nama Perempuan), berkahwin dengan Abang (Nama Lelaki). Seluruh kampung datang untuk bergotong-royong. Mak Cik-mak cik memasak nasi minyak dan rendang (Haiwan) di dalam kawah yang sangat (Kata Sifat 1).
 
-Pengantin memakai baju berwarna (Warna) dan duduk di atas pelamin yang dihias dengan (Kata Nama Jamak). Kumpulan kompang bermain dengan (Kata Keterangan), dan seorang pak cik bermain (Alat Muzik) walaupun tiada siapa yang menjemputnya.
+Pengantin memakai baju berwarna (Warna) dan duduk di atas pelamin yang dihias dengan (Kata Nama Jamak). Kumpulan kompang bermain (Kata Keterangan), dan seorang pak cik bermain (Alat Muzik) walaupun tiada siapa yang menjemputnya.
 
 Tiba-tiba hujan (Cuaca) turun. Semua tetamu berlari ke bawah khemah sambil memegang pinggan berisi (Makanan). Seorang budak kecil terus (Kata Kerja) di tengah-tengah halaman.
 
@@ -57,7 +57,7 @@ tags: Holiday, Funny, Food
 
 Sehari sebelum Hari Raya, keluarga kami bertolak balik kampung pada pukul (Nombor 1) pagi. Kereta Proton Abah penuh dengan beg, ketupat, lemang dan sebuah (Perabot) yang Mak mahu bawa untuk Nenek.
 
-Jalan raya sesak selama (Tempoh Masa). Adik bosan lalu mula (Kata Kerja 1), dan Abah memasang lagu raya dengan sangat (Kata Keterangan). Di hentian rehat, kami makan (Makanan) dan minum (Minuman).
+Jalan raya sesak selama (Tempoh Masa). Adik bosan lalu mula (Kata Kerja 1), dan Abah memasang lagu raya (Kata Keterangan). Di hentian rehat, kami makan (Makanan) dan minum (Minuman).
 
 Sampai di kampung, Nenek menyambut kami di tangga sambil memegang sebuah (Haiwan). Rumahnya sudah dihias dengan pelita dan langsir (Warna) baharu.
 
@@ -72,7 +72,7 @@ Semasa lou sang, semua orang mengangkat penyepit tinggi-tinggi dan menjerit, “
 
 Esoknya, kami pergi rumah ke rumah. Setiap kali kami mengucapkan selamat, kami dapat ang pau (Warna). Di dalam satu ang pau ada RM(Nombor), dan di dalam satu lagi ada sebuah (Kata Nama) yang (Kata Sifat).
 
-Petang itu, tarian singa datang ke depan rumah. Singa itu menari dengan sangat (Kata Keterangan) dan tiba-tiba (Kata Kerja). Adik saya sangat (Perasaan) sehingga bersembunyi di belakang Encik (Nama Keluarga 1).
+Petang itu, tarian singa datang ke depan rumah. Singa itu menari (Kata Keterangan) dan tiba-tiba (Kata Kerja). Adik saya sangat (Perasaan) sehingga bersembunyi di belakang Encik (Nama Keluarga 1).
 
 ## Rumah terbuka Deepavali
 tags: Holiday, Food, Funny
@@ -114,7 +114,7 @@ Pada bulan (Bulan), musim tengkujuh tiba di pantai timur. Hujan turun selama (Te
 
 Air naik sampai ke tangga rumah. Abah mengangkat sofa, televisyen, dan sebuah (Perabot) ke tingkat atas. Adik pula hanya menyelamatkan (Mainan Jamak) dan sebuah (Makanan Manis).
 
-Di halaman, kami nampak (Haiwan) sedang berenang dengan sangat (Kata Keterangan). Jiran sebelah mendayung sebuah (Kenderaan) sambil menyanyi (Lagu).
+Di halaman, kami nampak (Haiwan) sedang berenang (Kata Keterangan). Jiran sebelah mendayung sebuah (Kenderaan) sambil menyanyi (Lagu).
 
 Malam itu, bekalan elektrik terputus. Kami duduk dengan lilin, makan (Makanan), dan Mak bercerita tentang (Makhluk Khayalan) yang (Kata Sifat). Bila guruh berbunyi, semua orang menjerit, “(Seruan)”
 
@@ -145,7 +145,7 @@ tags: History, Funny
 
 Pada tahun 1450, pelabuhan Melaka sangat sibuk. Kapal-kapal datang dari (Negara 1), (Negara 2) dan entah mana lagi. Di tengah-tengahnya ada seorang pedagang bernama Saudagar (Nama Lelaki 1), yang menjual rempah, kain sutera dan (Kata Nama Jamak 1).
 
-Pagi itu, sebuah kapal besar tiba membawa (Nombor) buah (Buah) dan sebuah (Haiwan) yang sangat (Kata Sifat 1). Saudagar (Nama Lelaki 1) terus menawar harga dengan (Kata Keterangan).
+Pagi itu, sebuah kapal besar tiba membawa (Nombor) buah (Buah) dan sebuah (Haiwan) yang sangat (Kata Sifat 1). Saudagar (Nama Lelaki 1) terus menawar harga (Kata Keterangan).
 
 “Saya tukar dengan dua guni lada hitam dan sebuah (Kata Nama),” katanya. Pedagang asing itu menggeleng-geleng dan mula (Kata Kerja). Akhirnya mereka bersetuju dengan (Kata Nama Jamak 2) sahaja.
 
@@ -156,7 +156,7 @@ tags: Romance, Funny, Food
 
 Setiap malam, (Nama Lelaki) minum teh tarik di kedai mamak yang sama. Bukan kerana roti canainya, tetapi kerana (Nama Perempuan 1), yang selalu duduk di meja sebelah sambil membaca buku tentang (Mata Pelajaran).
 
-Malam ini dia nekad. Dia memakai (Pakaian) yang paling (Kata Sifat 1), menyikat rambut dengan (Kata Keterangan), dan berlatih berkata “Hai” selama (Tempoh Masa).
+Malam ini dia nekad. Dia memakai (Pakaian) yang paling (Kata Sifat 1), menyikat rambut (Kata Keterangan), dan berlatih berkata “Hai” selama (Tempoh Masa).
 
 Bila sampai di mejanya, dia terlalu (Perasaan) sehingga terus (Kata Kerja). Teh tarik tertumpah di atas buku itu. (Nama Perempuan 1) memandangnya, lalu berkata, “(Seruan)”
 
@@ -165,7 +165,7 @@ Tetapi kemudian dia tersenyum dan memesan sebuah (Makanan) untuk mereka berdua. 
 ## Hari di zoo
 tags: Animals, Kids, Funny; mesra kanak-kanak
 
-Hari Sabtu, kami sekeluarga pergi ke zoo. Di pintu masuk, seekor orang utan melambai kepada kami sambil makan sebuah (Buah). Adik terus melambai balik dengan sangat (Kata Keterangan).
+Hari Sabtu, kami sekeluarga pergi ke zoo. Di pintu masuk, seekor orang utan melambai kepada kami sambil makan sebuah (Buah). Adik terus melambai balik (Kata Keterangan).
 
 Kami melawat harimau, gajah, dan sebuah (Haiwan 1) yang sangat (Kata Sifat 1). Penjaga zoo, Encik (Nama Keluarga), memberitahu bahawa haiwan itu suka (Kata Kerja 1) setiap pagi dan makan (Nombor) buah (Makanan) sehari.
 
@@ -178,7 +178,7 @@ tags: Food, Funny
 
 Setiap malam (Hari), pasar malam dibuka di tempat letak kereta dekat rumah kami. Bau satay, apam balik dan (Makanan 1) sampai ke tingkap bilik saya.
 
-Malam ini Mak memberi saya RM(Nombor) dan senarai: sayur (Sayur), sebungkus air (Minuman), dan sebuah (Kata Nama). Tetapi di gerai pertama, saya sudah nampak (Makanan Manis) yang (Warna) dan berkilat.
+Malam ini Mak memberi saya RM(Nombor) dan senarai: sayur (Sayur), (Minuman) sebungkus, dan sebuah (Kata Nama). Tetapi di gerai pertama, saya sudah nampak (Makanan Manis) yang (Warna) dan berkilat.
 
 Seorang pak cik menjual (Mainan Jamak) dan menjerit, “Murah, murah! Beli satu, percuma sebuah (Haiwan)!” Orang ramai berebut-rebut. Saya terpijak kaki seorang mak cik, dan dia terus (Kata Kerja).
 
@@ -200,7 +200,7 @@ tags: Funny, Adventure
 
 Sebuah syarikat filem sedang membuat penggambaran filem aksi baharu, (Filem), di depan Menara Berkembar Petronas. Bintangnya ialah (Orang Terkenal), dan saya terpilih menjadi pelakon tambahan.
 
-Watak saya cuma (Pekerjaan) yang lalu di belakang hero sambil memegang sebuah (Kata Nama 1). Pengarah menjerit, “Aksi!” dan saya terus (Kata Kerja 1) dengan sangat (Kata Keterangan).
+Watak saya cuma (Pekerjaan) yang lalu di belakang hero sambil memegang sebuah (Kata Nama 1). Pengarah menjerit, “Aksi!” dan saya terus (Kata Kerja 1) (Kata Keterangan).
 
 “Potong!” jerit pengarah. Kami ulang sebanyak (Nombor) kali. Pada kali terakhir, sebuah (Haiwan) masuk ke dalam set dan mencuri (Kata Nama 2) daripada hero. Semua kru ketawa selama (Tempoh Masa).
 
@@ -222,7 +222,7 @@ tags: Animals, Kids, Funny; mesra kanak-kanak
 
 Pada suatu hari, Sang Kancil mahu menyeberang sungai untuk makan (Buah) yang sedang masak di seberang. Tetapi sungai itu penuh dengan buaya yang (Kata Sifat 1) dan lapar.
 
-Sang Kancil berfikir dengan (Kata Keterangan). Lalu dia menjerit, “Wahai buaya-buaya! Raja hutan mahu mengira kamu semua, dan dia akan memberi setiap seekor sebuah (Makanan)!” Buaya-buaya itu sangat (Perasaan) dan terus berbaris dari tebing ke tebing.
+Sang Kancil berfikir (Kata Keterangan). Lalu dia menjerit, “Wahai buaya-buaya! Raja hutan mahu mengira kamu semua, dan dia akan memberi setiap seekor sebuah (Makanan)!” Buaya-buaya itu sangat (Perasaan) dan terus berbaris dari tebing ke tebing.
 
 Sang Kancil melompat dari belakang ke belakang sambil mengira, “Satu, dua, tiga… (Nombor)!” Dia juga menyanyi (Lagu) supaya buaya-buaya tidak (Kata Kerja).
 
@@ -235,6 +235,6 @@ Hari sukan sekolah tiba! Padang dihias dengan bendera dan (Kata Nama Jamak), dan
 
 Acara pertama ialah lari dalam guni. (Nama Lelaki) melompat terlalu tinggi lalu tersangkut di atas sebuah (Kata Nama). Acara kedua, lumba bawa telur dalam sudu, tetapi Cikgu (Nama Perempuan) tersilap memberi kami (Makanan) dan bukannya telur.
 
-Kemudian tiba acara tarik tali. Pasukan kami menarik dengan (Kata Keterangan) selama (Tempoh Masa), sehingga tali itu putus dan semua orang (Kata Kerja). Penonton menjerit, “(Seruan)”
+Kemudian tiba acara tarik tali. Pasukan kami menarik (Kata Keterangan) selama (Tempoh Masa), sehingga tali itu putus dan semua orang (Kata Kerja). Penonton menjerit, “(Seruan)”
 
 Pada akhir hari, Rumah (Warna 1) mendapat tempat ke-(Nombor). Tak apalah. Kami tetap dapat sebuah (Makanan Manis) seorang dan pulang dengan sangat (Perasaan).
