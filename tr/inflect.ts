@@ -2,7 +2,8 @@
 // "okulda", "(Hayvan)ı" with "kedi" → "kediyi", "(İsim)e" with "Ali" → "Ali'ye"), and endings glued to a verb blank go on the infinitive
 // ("(Fiil)e başladı" with "dans etmek" → "dans etmeye başladı").
 
-const lower = (s: string) => s.toLocaleLowerCase('tr');
+/** Lowercase with the Turkish dotted and dotless i (İ → i, I → ı), without relying on the engine's locale support. */
+const lower = (s: string) => s.replace(/İ/g, 'i').replace(/I/g, 'ı').toLowerCase();
 const VOWELS = 'aeıioöuü';
 const BACK = new Set(['a', 'ı', 'o', 'u']);
 const ROUND = new Set(['o', 'ö', 'u', 'ü']);

@@ -8,7 +8,8 @@ import type { StorySegment } from '../lib';
 import { attach, attachToVerb } from './inflect';
 import { CATEGORIES, type Category } from './words';
 
-const lower = (s: string) => s.toLocaleLowerCase('tr');
+/** Lowercase with the Turkish dotted and dotless i (İ → i, I → ı), without relying on the engine's locale support. */
+const lower = (s: string) => s.replace(/İ/g, 'i').replace(/I/g, 'ı').toLowerCase();
 
 /** Ways of writing a word type, mapped to a category: "eşya" → "isim", "iş" → "meslek". */
 const ALIASES: [RegExp, string][] = [
