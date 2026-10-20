@@ -152,7 +152,8 @@ export function pluralOf(noun: string): string {
 
 /** The answer with a case ending joined to it: "மரம்" + "இல்" → "மரத்தில்", "பூனை" + "ஐ" → "பூனையை", "வீடு" + "க்கு" → "வீட்டுக்கு". */
 export function inflect(answer: string, ending: string, cls: WordClass = {}): string {
-	return attach(answer, ending, cls)?.answer ?? answer;
+	const fitted = attach(answer, ending, cls);
+	return fitted ? fitted.answer + fitted.after : answer + ending;
 }
 
 const DATIVE = /^(?:(?:த்த|வ)?(?:உ|ு))?க்க(?=[ுே])|^(?:த்த)?(?:இ|ி)ற்க(?=[ுே])/;
