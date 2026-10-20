@@ -328,6 +328,10 @@ export function agree(segments: StorySegment[], prompts: string[], answered: boo
 			const subject = nounAt(i - 2);
 			const name = nameGender(i - 2);
 			form = subject ?? (name ? { gender: name, plural: false } : null);
+		} else if (PRESENT.test(after)) {
+			// A written subject: "चाय बहुत (विशेषण) है".
+			const written = textAt(i - 1).match(/([\p{L}\p{M}]+)\s+(?:(?:बहुत|काफ़ी|काफी|ज़्यादा|ज्यादा|थोड़ी|थोड़ा|सच में|एकदम|बिल्कुल|इतनी|इतना|सबसे)\s+)*$/u)?.[1];
+			form = written ? knownNoun(written) : null;
 		}
 		if (form) {
 			const { gender, plural } = form;
