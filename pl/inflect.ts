@@ -31,7 +31,7 @@ const keepCase = (word: string, like: string) =>
 /** Masculine nouns in -a (they decline like feminine ones but take masculine adjectives): "tata", "kierowca". Also every -ista/-ysta. */
 export const MASCULINE_A = set('tata, kierowca, sprzedawca, mężczyzna, poeta, kolega, logopeda, Kuba, Barnaba, Kosma, Bonawentura, wojewoda, znawca, obrońca, zdrajca, władca, morderca, astronauta, kosmonauta, kosmita, satelita, tatuś, dziadzia, wujcio, starosta, sędzia, hrabia, książę, despota, idiota, pirata, fajtłapa, łamaga, niezdara, ciapa, sierota, gaduła');
 /** Feminine nouns ending in a consonant (other than -ość, which always is): "noc", "mysz", "łódź". */
-const FEMININE_CONSONANT = set('noc, mysz, rzecz, twarz, podróż, wieś, sól, krew, brew, marchew, cerkiew, jesień, pieśń, dłoń, gałąź, łódź, Łódź, odpowiedź, kość, nić, płeć, pomoc, moc, stal, sieć, chęć, śmierć, pamięć, myśl, pościel, kolej, zieleń, przepaść, oś, gęś, maź, zamieć, jabłoń, pieczeń, przystań, broń, skroń, krtań, sień, pierś, Bydgoszcz, część, cześć, maść, pięść, wieść, opowieść, powieść, złość, sierść, biel, czerń, czerwień, głąb, budowla, brzoskwiń, mosiądz, Ruś, Białoruś, pierś, smycz, tęsknota, mysz, kiść, sól');
+const FEMININE_CONSONANT = set('noc, mysz, rzecz, twarz, podróż, wieś, sól, krew, brew, marchew, cerkiew, jesień, pieśń, dłoń, gałąź, łódź, Łódź, odpowiedź, kość, nić, płeć, pomoc, moc, stal, sieć, chęć, śmierć, pamięć, myśl, pościel, kolej, zieleń, gołoledź, Wenus, przepaść, oś, gęś, maź, zamieć, jabłoń, pieczeń, przystań, broń, skroń, krtań, sień, pierś, Bydgoszcz, część, cześć, maść, pięść, wieść, opowieść, powieść, złość, sierść, biel, czerń, czerwień, głąb, budowla, brzoskwiń, mosiądz, Ruś, Białoruś, pierś, smycz, tęsknota, mysz, kiść, sól');
 /** Masculine nouns in -ść: the others are feminine. */
 const MASCULINE_SC = set('gość, liść, teść, chrzest, Gość');
 /** Feminine nouns in -i: "pani", "bogini". */
@@ -39,7 +39,7 @@ const FEMININE_I = set('pani, bogini, gospodyni, monarchini, mistrzyni, sąsiadk
 /** Neuter nouns in -um, which don't decline in the singular: "muzeum", "akwarium". */
 const NEUTER_UM = set('muzeum, liceum, akwarium, centrum, gimnazjum, planetarium, terrarium, technikum, laboratorium, studium, forum, stadium, kryterium, oceanarium, delfinarium, prezydium, audytorium, sympozjum');
 /** Words that don't decline: "kakao", "zoo", "kiwi". Most words in -i, -u, -y from other languages don't either. */
-const INDECLINABLE = set('kakao, kiwi, menu, taxi, emu, zoo, sushi, tofu, jury, alibi, boa, hobby, karaoke, Tokio, Chicago, Toronto, Kongo, Peru, Chile, Monako, Ohio, Wenus, zombie, spaghetti, salami, bikini, confetti, graffiti, sudoku, breakdance, disco, polo, karate, judo, rugby, kung-fu, show, safari, quiz, Miami, Hawaje, Tbilisi, Delhi, mango, avocado, latte, cappuccino, espresso, bistro, flamenco, tango-argentino, emoji, puzzle, ufo, UFO, kimono, Kilimandżaro, Ontario, Sapporo, Mississippi, macho, guru, kanoe');
+const INDECLINABLE = set('jojo, jo-jo, kakao, kiwi, menu, taxi, emu, zoo, sushi, tofu, jury, alibi, boa, hobby, karaoke, Tokio, Chicago, Toronto, Kongo, Peru, Chile, Monako, Ohio, Wenus, zombie, spaghetti, salami, bikini, confetti, graffiti, sudoku, breakdance, disco, polo, karate, judo, rugby, kung-fu, show, safari, quiz, Miami, Hawaje, Tbilisi, Delhi, mango, avocado, latte, cappuccino, espresso, bistro, flamenco, tango-argentino, emoji, puzzle, ufo, UFO, kimono, Kilimandżaro, Ontario, Sapporo, Mississippi, macho, guru, kanoe');
 /** Masculine nouns whose stem changes: "pies" → "ps-", "dzień" → "dni-", "ząb" → "zęb-". Stems ending in -i are soft ("dni" → "dnia"). */
 const STEMS: Record<string, string> = { pies: 'ps', dzień: 'dni', sen: 'sn', łokieć: 'łokci', paznokieć: 'paznokci', kapeć: 'kapci', ogień: 'ogni', węgiel: 'węgl', orzeł: 'orł', osioł: 'osł', kozioł: 'kozł', kocioł: 'kotł', diabeł: 'diabł', paweł: 'pawł', pędzel: 'pędzl', wróbel: 'wróbl', sweter: 'swetr', cukier: 'cukr', szwagier: 'szwagr', bęben: 'bębn', ząb: 'zęb', dąb: 'dęb', gołąb: 'gołębi', mąż: 'męż', wąż: 'węż', lew: 'lw', mech: 'mch', pień: 'pni', bóbr: 'bobr', żółw: 'żółwi', paw: 'pawi', karp: 'karpi', gwóźdź: 'gwoździ', wrocław: 'wrocławi', radom: 'radomi', styczeń: 'styczni', kwiecień: 'kwietni', sierpień: 'sierpni', wrzesień: 'wrześni', grudzień: 'grudni', październik: 'październik', kaszel: 'kaszl', koniec: 'końc', taniec: 'tańc', budyń: 'budyni', marzec: 'marc', kciuk: 'kciuk', węzeł: 'węzł', kozieł: 'kozł', rożen: 'rożn', okoń: 'okoni', łabędź: 'łabędzi', jastrząb: 'jastrzębi', zając: 'zając', wiatr: 'wiatr', puchar: 'puchar', pociąg: 'pociąg', piec: 'piec', kiep: 'kp' };
 /** Words in -ek/-ec that keep their e: "człowiek" → "człowieka". */
@@ -47,13 +47,13 @@ const KEEP_E = set('człowiek, wiek, lek, czek, bek, piec, kiec, sedes, Czech, K
 /** Words whose ó stays: "król" → "króla". Others with ó before a last voiced consonant change it to o: "stół" → "stołu", "Kraków" → "Krakowa". */
 const KEEP_O = set('chór, ból, król, mózg, zbój, skrót, wtór, Zbój');
 /** Masculine inanimate nouns with -a in the genitive (the default is -u, and -a for -ek -ik -yk -ak -ec -acz and for cities). */
-const GEN_A = set('ser, chleb, nos, ząb, brzuch, banan, pomidor, kotlet, hamburger, krokiet, arbuz, melon, ananas, brokuł, kalafior, por, seler, parasol, klucz, but, krawat, kapelusz, płaszcz, kalosz, sweter, talerz, korytarz, szpital, kościół, fotel, traktor, helikopter, motocykl, komputer, telewizor, zegar, kaloryfer, śrubokręt, pędzel, gwóźdź, trójkąt, bęben, księżyc, kamień, grzyb, ogień, dzień, mars, jowisz, saturn, uran, neptun, pluton, merkury, styczeń, luty, kwiecień, maj, czerwiec, lipiec, sierpień, wrzesień, październik, listopad, grudzień, kapeć, łokieć, paznokieć, palec, miecz, nóż, papieros, dolar, walc, polonez, mazur, tenis, hokej, golf, badminton, węgiel, kocioł, rogal, gołąbek, ołówek, młot, bilet, list, pączek, cukierek, ogórek, ziemniak, burak, pieróg, obwarzanek, bigosik, kosz, koszyk, garnek, tort, kurnik, dzwon, róg, statek, kask, flet, jogurt, stół, pantofel, sernik, piernik, paszport, magnetofon, koc, pas, orzech, migdał, groch, ząbek, dywan, obraz, kubek, telefon, rower, klakson, zeszyt');
+const GEN_A = set('ser, chleb, nos, ząb, brzuch, banan, pomidor, kotlet, hamburger, krokiet, arbuz, melon, ananas, brokuł, kalafior, por, seler, parasol, klucz, but, krawat, kapelusz, płaszcz, kalosz, sweter, talerz, korytarz, szpital, kościół, fotel, traktor, helikopter, motocykl, komputer, telewizor, zegar, kaloryfer, śrubokręt, pędzel, gwóźdź, trójkąt, bęben, księżyc, kamień, grzyb, ogień, dzień, mars, jowisz, saturn, uran, neptun, pluton, styczeń, kwiecień, maj, czerwiec, lipiec, sierpień, wrzesień, październik, listopad, grudzień, kapeć, łokieć, paznokieć, miecz, nóż, papieros, dolar, walc, polonez, mazur, tenis, hokej, golf, badminton, węgiel, kocioł, rogal, młot, kosz, koc, pas, orzech, migdał, pantofel, pieróg, maluch, młyn, kożuch, bakłażan, berek, ząbek, rożen, kabanos, kebab, gofr, precel, wafel, kartofel, oscypek, hot dog, tulipan, ogon, guzik, piórnik, scyzoryk, kapelusz, szalik, bałwan');
 /** Exceptions with -u: "zamek" → "zamku", "Rzym" → "Rzymu". */
-const GEN_U = set('statek, zamek, rynek, budynek, domek, piasek, przystanek, ganek, początek, wypadek, żurek, twarożek, czosnek, groszek, przymrozek, poniedziałek, wtorek, czwartek, piątek, plastik, bałtyk, smalec, rzym, londyn, madryt, sopot, pekin, kair, jork, wawel, giewont, hel, egipt, cypr, irak, iran, budyń, kisiel, kaszel, smak, znak, przysmak, sok, mak, sen, cukier, bigos, rosół, barszcz, stół, dom, las, park, sklep, tort, flet, jogurt, dywan, obraz, telefon, rower, zeszyt, kubek, bilet, list, koc, pas, dzwon, róg, kask, orzech, groch, paszport, magnetofon, klakson, kosz, koszyk, garnek, kurnik, młot, migdał, mlecz, deszcz, kraj, tramwaj, pociąg, autobus, samochód, samolot, balon, ołów, lód, miód, ogród, staw, piec, pieniądz, papier, karton');
+const GEN_U = set('statek, zamek, rynek, budynek, domek, piasek, przystanek, ganek, początek, wypadek, żurek, twarożek, czosnek, groszek, przymrozek, poniedziałek, wtorek, czwartek, piątek, plastik, Bałtyk, Meksyk, smalec, Rzym, Londyn, Madryt, Sopot, Pekin, Kair, Jork, Giewont, Hel, Egipt, Cypr, Irak, Iran, Wierch, smak, znak, przysmak, kiosk, ślub, Wawel, chrzan');
 /** Masculine nouns with -u in the dative: "kot" → "kotu" (the others take -owi). */
 const DAT_U = set('kot, pies, ojciec, brat, chłopiec, pan, świat, kwiat, chłop, lew, diabeł, osioł');
 /** Inanimate masculine nouns whose accusative is the genitive: "zjadł banana", "tańczy walca", "gra w tenisa". */
-export const ACC_AS_GEN = set('banan, pomidor, ogórek, pączek, grzyb, ziemniak, cukierek, lizak, kotlet, hamburger, krokiet, obwarzanek, gołąbek, naleśnik, placek, oscypek, rogal, rogalik, piernik, batonik, wafelek, makowiec, pierniczek, arbuz, melon, ananas, burak, brokuł, kalafior, seler, schabowy, walc, polonez, krakowiak, mazur, oberek, kankan, twist, tenis, hokej, golf, badminton, brydż, papieros, dolar, miś, robot, sernik, kabanos, ser, kartofel, pieróg, wafel, lód, loda, kebab, hot dog, gofr, precel, orzech, cukierek, pierożek');
+export const ACC_AS_GEN = set('maluch, bakłażan, berek, banan, pomidor, ogórek, pączek, grzyb, ziemniak, cukierek, lizak, kotlet, hamburger, krokiet, obwarzanek, gołąbek, naleśnik, placek, oscypek, rogal, rogalik, piernik, batonik, wafelek, makowiec, pierniczek, arbuz, melon, ananas, burak, brokuł, kalafior, seler, schabowy, walc, polonez, krakowiak, mazur, oberek, kankan, twist, tenis, hokej, golf, badminton, brydż, papieros, dolar, miś, robot, sernik, kabanos, kartofel, pieróg, wafel, kebab, hot dog, gofr, precel, orzech, cukierek, pierożek');
 /** Masculine and neuter nouns with -u in the locative where -e is the rule: "w domu", "o synu". */
 const LOC_U = set('dom, syn, pan');
 /** Locatives (and feminine datives) with a vowel change: "las" → "lesie", "miasto" → "mieście", "gwiazda" → "gwieździe". */
@@ -78,7 +78,6 @@ const IRREGULAR: Record<string, Partial<Record<Case, string>>> = {
 	białystok: { gen: 'białegostoku', dat: 'białemustokowi', acc: 'białystok', ins: 'białymstokiem', loc: 'białymstoku', voc: 'białymstoku' },
 	cukinia: { gen: 'cukinii', dat: 'cukinii', loc: 'cukinii' },
 	ziemia: { gen: 'ziemi', dat: 'ziemi', loc: 'ziemi' },
-	kakao: {},
 };
 
 /** Nouns that are only plural: "drzwi", "spodnie", "skrzypce", "Mazury". */
@@ -109,18 +108,18 @@ const PLURAL_OBLIQUE: Record<string, Partial<Record<Case, string>>> = {
 };
 /** Genitive plurals of common plural words (the others aren't known, and stories avoid them). */
 const PLURAL_GEN: Record<string, string> = Object.fromEntries(
-	'drzwi:drzwi, spodnie:spodni, okulary:okularów, nożyczki:nożyczek, sanki:sanek, skrzypce:skrzypiec, urodziny:urodzin, imieniny:imienin, wakacje:wakacji, ferie:ferii, szachy:szachów, warcaby:warcabów, lody:lodów, frytki:frytek, majtki:majtek, rajstopy:rajstop, dżinsy:dżinsów, plecy:pleców, usta:ust, kluski:klusek, flaki:flaków, pierogi:pierogów, faworki:faworków, kręgle:kręgli, organy:organów, katowice:katowic, kielce:kielc, gliwice:gliwic, tychy:tychów, suwałki:suwałk, siedlce:siedlec, helsinki:helsinek, ateny:aten, chiny:chin, indie:indii, filipiny:filipin, bahamy:bahamów, malediwy:malediwów, mazury:mazur, tatry:tatr, bieszczady:bieszczad, alpy:alp, karkonosze:karkonoszy, pieniny:pienin, beskidy:beskidów, góry:gór, koty:kotów, psy:psów, kapcie:kapci, kalosze:kaloszy, kopytka:kopytek, cukierki:cukierków, jabłka:jabłek, gofry:gofrów, ptaki:ptaków, kwiaty:kwiatów, grzyby:grzybów, pączki:pączków, książki:książek, zabawki:zabawek, misie:misiów, klocki:klocków, babeczki:babeczek, kanapki:kanapek, owoce:owoców, warzywa:warzyw, krowy:krów, kury:kur, dinozaury:dinozaurów, smoki:smoków, duchy:duchów, wampiry:wampirów, kanapy:kanap'
+	'drzwi:drzwi, spodnie:spodni, okulary:okularów, nożyczki:nożyczek, sanki:sanek, skrzypce:skrzypiec, urodziny:urodzin, imieniny:imienin, wakacje:wakacji, ferie:ferii, szachy:szachów, warcaby:warcabów, lody:lodów, frytki:frytek, majtki:majtek, rajstopy:rajstop, dżinsy:dżinsów, plecy:pleców, usta:ust, kluski:klusek, flaki:flaków, pierogi:pierogów, faworki:faworków, kręgle:kręgli, organy:organów, katowice:katowic, kielce:kielc, gliwice:gliwic, tychy:tychów, suwałki:suwałk, siedlce:siedlec, helsinki:helsinek, ateny:aten, chiny:chin, indie:indii, filipiny:filipin, bahamy:bahamów, malediwy:malediwów, mazury:mazur, tatry:tatr, bieszczady:bieszczad, alpy:alp, karkonosze:karkonoszy, pieniny:pienin, beskidy:beskidów, góry:gór, koty:kotów, psy:psów, kapcie:kapci, kalosze:kaloszy, kopytka:kopytek, cukierki:cukierków, jabłka:jabłek, gofry:gofrów, dudy:dud, cymbałki:cymbałków, kombinerki:kombinerek, grabie:grabi, kaczuchy:kaczuch, łaskotki:łaskotek, sanki:sanek, puzzle:puzzli, ptaki:ptaków, kwiaty:kwiatów, grzyby:grzybów, pączki:pączków, książki:książek, zabawki:zabawek, misie:misiów, klocki:klocków, babeczki:babeczek, kanapki:kanapek, owoce:owoców, warzywa:warzyw, krowy:krów, kury:kur, dinozaury:dinozaurów, smoki:smoków, duchy:duchów, wampiry:wampirów, kanapy:kanap'
 		.split(', ')
 		.map((e) => e.split(':')),
 );
 /** Irregular nominative plurals. */
-export const PLURALS: Record<string, string> = { człowiek: 'ludzie', dziecko: 'dzieci', brat: 'bracia', ksiądz: 'księża', przyjaciel: 'przyjaciele', oko: 'oczy', ucho: 'uszy', ręka: 'ręce', dzień: 'dni', tydzień: 'tygodnie', mysz: 'myszy', rzecz: 'rzeczy', niemiec: 'Niemcy', polak: 'Polacy', pan: 'panowie', chłopiec: 'chłopcy', chłopak: 'chłopaki', syn: 'synowie', tata: 'tatusiowie', mąż: 'mężowie', kolega: 'koledzy', mężczyzna: 'mężczyźni', książę: 'książęta', gość: 'goście', teść: 'teściowie', uczeń: 'uczniowie', sąsiad: 'sąsiedzi', czech: 'Czesi', włoch: 'Włosi', francuz: 'Francuzi', rok: 'lata', kość: 'kości', gęś: 'gęsi', nić: 'nici', wieś: 'wsie', liść: 'liście', król: 'królowie', dziadek: 'dziadkowie', wujek: 'wujkowie', ojciec: 'ojcowie', szwagier: 'szwagrowie', pradziadek: 'pradziadkowie', wnuk: 'wnukowie', kuzyn: 'kuzyni', klaun: 'klauni', profesor: 'profesorowie', inżynier: 'inżynierowie', leśniczy: 'leśniczowie', motorniczy: 'motorniczowie', strażak: 'strażacy', sędzia: 'sędziowie', bóg: 'bogowie', kapitan: 'kapitanowie', generał: 'generałowie', burmistrz: 'burmistrzowie', góral: 'górale', rycerz: 'rycerze', pirat: 'piraci', anioł: 'anioły', diabeł: 'diabły', zwierzę: 'zwierzęta' };
+export const PLURALS: Record<string, string> = { człowiek: 'ludzie', dziecko: 'dzieci', brat: 'bracia', ksiądz: 'księża', przyjaciel: 'przyjaciele', oko: 'oczy', ucho: 'uszy', ręka: 'ręce', dzień: 'dni', tydzień: 'tygodnie', mysz: 'myszy', rzecz: 'rzeczy', niemiec: 'Niemcy', polak: 'Polacy', pan: 'panowie', chłopiec: 'chłopcy', chłopak: 'chłopaki', syn: 'synowie', tata: 'tatusiowie', mąż: 'mężowie', kolega: 'koledzy', mężczyzna: 'mężczyźni', książę: 'książęta', gość: 'goście', teść: 'teściowie', uczeń: 'uczniowie', sąsiad: 'sąsiedzi', czech: 'Czesi', włoch: 'Włosi', francuz: 'Francuzi', rok: 'lata', kość: 'kości', gęś: 'gęsi', nić: 'nici', wieś: 'wsie', liść: 'liście', król: 'królowie', dziadek: 'dziadkowie', wujek: 'wujkowie', ojciec: 'ojcowie', szwagier: 'szwagrowie', pradziadek: 'pradziadkowie', wnuk: 'wnukowie', kuzyn: 'kuzyni', klaun: 'klauni', profesor: 'profesorowie', inżynier: 'inżynierowie', leśniczy: 'leśniczowie', motorniczy: 'motorniczowie', strażak: 'strażacy', sędzia: 'sędziowie', bóg: 'bogowie', kapitan: 'kapitanowie', generał: 'generałowie', burmistrz: 'burmistrzowie', góral: 'górale', rycerz: 'rycerze', pirat: 'piraci', anioł: 'anioły', diabeł: 'diabły', zwierzę: 'zwierzęta', kosmita: 'kosmici', pizza: 'pizze' };
 /** Masculine persons whose plural is in -owie (with the stem as declined). */
 const OWIE = set('syn, pan, król, mąż, ojciec, dziadek, wujek, teść, szwagier, profesor, inżynier, kapitan, generał, burmistrz, sędzia, pradziadek, wnuk, tata, dziadzia, wujcio, biolog, geolog, archeolog, psycholog, astronom, chirurg, ekonomista');
 
 /** Nouns that are adjectives in form and decline like them: "teściowa" → "teściowej", "Zakopane" → "w Zakopanem", "luty" → "w lutym". */
-const SUBSTANTIVES = set('teściowa, bratowa, królowa, synowa, Zakopane, leśniczy, motorniczy, myśliwy, chory, znajomy, służący, uczony, luty, Merkury, schabowy, krewny, krewna, podróżny, dyżurny, woźny, gajowy, Jerzy, Antoni, Ksawery, Bogumiły, Kasprowy, Morskie Oko, narzeczony, narzeczona, ukochany, ukochana, mleczny, Zielona, złoty, złotówka, Nowy');
-export const isSubstantive = (word: string) => SUBSTANTIVES.has(word.toLowerCase()) && !/^(złotówka|zielona|nowy|złoty|kasprowy|morskie oko|mleczny)$/i.test(word);
+const SUBSTANTIVES = set('teściowa, bratowa, królowa, synowa, Zakopane, leśniczy, motorniczy, myśliwy, chory, znajomy, służący, luty, Merkury, schabowy, krewny, krewna, dyżurny, woźny, gajowy, Jerzy, Antoni, Ksawery, Ignacy, narzeczony, narzeczona, ukochany, ukochana');
+export const isSubstantive = (word: string) => SUBSTANTIVES.has(word.toLowerCase());
 const substantiveGender = (word: string): Gender => (/a$/.test(word) ? 'f' : /e$/.test(word) ? 'n' : 'm');
 
 /** The gender of a noun in the nominative singular, from its ending. */
@@ -132,7 +131,7 @@ export function genderOf(noun: string): Gender {
 	if (FEMININE_I.has(w) || /yni$/.test(w)) return 'f';
 	if (NEUTER_UM.has(w)) return 'n';
 	if (/[oeęiuy]$/.test(w)) return 'n';
-	if (FEMININE_CONSONANT.has(w) || /ość$/.test(w) || (/ść$/.test(w) && !MASCULINE_SC.has(w))) return 'f';
+	if (!MASCULINE_SC.has(w) && (FEMININE_CONSONANT.has(w) || /ść$/.test(w))) return 'f';
 	return 'm';
 }
 
@@ -164,6 +163,8 @@ const kindOf = (stem: string): StemKind => {
 	return 'hard';
 };
 
+/** Feminine nouns whose ó changes: "sól" → "soli", "łódź" → "łodzi". */
+const OPEN_O_F = /^(sól|łódź|łódka)$/;
 /** ó → o before a last voiced consonant: "stół" → "stoł", "Kraków" → "Krakow", "łódź" → "łodź". */
 const openO = (w: string) => (KEEP_O.has(w) ? w : w.replace(/ó(dź|rz|[bdgjłrwzżl])$/, 'o$1'));
 
@@ -211,8 +212,8 @@ function masculine(w: string, c: Case, form: NounForm, typed: string): string {
 	const stem = mascStem(w);
 	const kind = kindOf(stem);
 	const capital = /^[A-ZĄĆĘŁŃÓŚŹŻ]/.test(typed);
-	const suffixA = /(ek|ik|yk|ak|ec|acz|ów|ał)$/.test(w);
-	const genA = GEN_A.has(w) || (!GEN_U.has(w) && (form.genA ?? (suffixA || capital)));
+	const suffixA = /(ek|ik|yk|ak|ec|acz)$/.test(w);
+	const genA = GEN_A.has(w) || ACC_AS_GEN.has(w) || (!GEN_U.has(w) && (form.genA ?? (suffixA || capital)));
 	const gen = stem + (form.animate || genA ? 'a' : 'u');
 	const loc = LOC[w] ?? (LOC_U.has(w) || kind !== 'hard' ? `${stem}u` : `${beforeE(stem)}e`);
 	switch (c) {
@@ -223,11 +224,11 @@ function masculine(w: string, c: Case, form: NounForm, typed: string): string {
 		case 'acc':
 			return form.animate || ACC_AS_GEN.has(w) ? gen : w;
 		case 'ins':
-			return stem + (kind === 'velar' ? 'iem' : 'em');
+			return stem + (/[kg]$/.test(stem) ? 'iem' : 'em');
 		case 'loc':
 			return loc;
 		case 'voc':
-			return form.animate && /c$/.test(stem) && /ec$/.test(w) ? `${stem.slice(0, -1)}cze` : loc;
+			return form.person && /c$/.test(stem) && /ec$/.test(w) ? `${stem.slice(0, -1)}cze` : loc;
 		default:
 			return w;
 	}
@@ -263,7 +264,7 @@ function inA(w: string, c: Case, typed: string): string {
 /** Feminine nouns ending in a consonant: "noc", "kość", "mysz", "sól", "łódź". */
 function femConsonant(w: string, c: Case): string {
 	if (c === 'acc' || c === 'nom') return w;
-	const stem = soften(openO(w));
+	const stem = soften(OPEN_O_F.test(w) ? openO(w) : w);
 	let gdl: string;
 	let ins: string;
 	if (/i$/.test(stem)) [gdl, ins] = [stem, `${stem}ą`];
@@ -277,10 +278,10 @@ function femConsonant(w: string, c: Case): string {
 function neuter(w: string, c: Case): string {
 	if (c === 'nom' || c === 'acc' || c === 'voc') return w;
 	let stem = w.slice(0, -1);
-	if (/ę$/.test(w)) stem = /mię$/.test(w) ? `${w.slice(0, -1)}ieni` : `${w.slice(0, -1)}ęci`;
+	if (/ę$/.test(w)) stem = /mię$/.test(w) ? `${w.slice(0, -1)}eni` : `${w.slice(0, -1)}ęci`;
 	const kind = /ę$/.test(w) ? 'soft' : kindOf(stem);
 	const loc = LOC[w] ?? (kind !== 'hard' ? `${stem}u` : `${beforeE(stem)}e`);
-	return { gen: `${stem}a`, dat: `${stem}u`, ins: stem + (kind === 'velar' ? 'iem' : 'em'), loc }[c];
+	return { gen: `${stem}a`, dat: `${stem}u`, ins: stem + (/[kg]$/.test(stem) ? 'iem' : 'em'), loc }[c];
 }
 
 /** One noun (a single word) in a case, singular. */
@@ -292,7 +293,7 @@ function declineSingular(noun: string, c: Case, form: NounForm): string {
 	if (irregular) return keepCase(irregular, noun);
 	let out: string;
 	if (/a$/.test(w)) out = inA(w, c, noun);
-	else if (form.gender === 'm' && /o$/.test(w)) out = masculine(w.slice(0, -1), c, form, noun).replace(new RegExp(`^${w.slice(0, -1)}$`), w); // Mieszko → Mieszka
+	else if (form.gender === 'm' && /o$/.test(w)) out = masculine(w.slice(0, -1), c, form, noun); // Mieszko → Mieszka
 	else if (form.gender === 'm' && /[^aąeęioóuy]$/.test(w)) out = masculine(w, c, form, noun);
 	else if (form.gender === 'f' && /[^aąeęioóuy]$/.test(w)) out = FEMININE_CONSONANT.has(w) || /ść$/.test(w) || genderOf(w) === 'f' ? femConsonant(w, c) : w;
 	else if (FEMININE_I.has(w) || /yni$/.test(w)) out = { gen: w, dat: w, acc: `${w}ę`, ins: `${w}ą`, loc: w, voc: w }[c];
@@ -355,12 +356,16 @@ function declinePlural(noun: string, c: Case, form: NounForm): string {
 /** Words that end the part of a phrase that declines: "pasta do zębów", "plac zabaw" stays after "do". */
 const STOP = set('do, z, ze, w, we, na, od, dla, o, po, przy, bez, i, oraz, pod, nad, za, u');
 /** Adjectives that can follow their noun: "świnka morska", "kotlet schabowy", "łódź podwodna", "wóz strażacki". */
-const POSTPOSED = /(sk|ck|dzk|ow|n|ąc|ęc)(i|y|a|e|ie)$/;
+const POSTPOSED = /((sk|ck|dzk|n|ąc|ęc)(i|y|a|e|ie)|\p{L}{3}ow[yae])$/u;
 
 /** The index (in the words of a phrase) of the noun that the phrase declines around: "biały niedźwiedź" → 1, "świnka morska" → 0. */
 function headIndex(words: string[]): { head: number; end: number } {
-	let end = words.findIndex((word, i) => i > 0 && STOP.has(word.toLowerCase()));
+	// A preposition, a capitalized word after a lowercase one ("kostka Rubika") or a genitive ("słoik ogórków") ends the declining part.
+	const lowerFirst = !/^[A-ZĄĆĘŁŃÓŚŹŻ]/.test(words[0] ?? '');
+	let end = words.findIndex((word, i) => i > 0 && (STOP.has(word.toLowerCase()) || (lowerFirst && /^[A-ZĄĆĘŁŃÓŚŹŻ]/.test(word)) || /(ów|u)$/.test(word)));
 	if (end < 0) end = words.length;
+	// A first word that can't be an adjective is the noun, and what follows it is postposed adjectives or a genitive ("plac zabaw").
+	if (!isAdjective(words[0] ?? '', true)) return { head: 0, end: words.slice(1, end).every((w) => POSTPOSED.test(w.toLowerCase())) ? end : 1 };
 	let head = end - 1;
 	while (head > 0 && POSTPOSED.test(words[head].toLowerCase()) && !POSTPOSED.test(words[head - 1].toLowerCase())) head--;
 	return { head, end };
@@ -374,8 +379,8 @@ export function headWord(phrase: string): string {
 
 /** A noun, possibly several words ("biały niedźwiedź", "świnka morska"), in a case. The adjectives in it agree with the noun. */
 export function declineNoun(phrase: string, c: Case, form: NounForm): string {
-	const whole = PLURAL_OBLIQUE[phrase.trim().toLowerCase()];
-	if (whole && c !== 'nom' && c !== 'voc') return whole[c] ? keepCase(whole[c], phrase.trim()) : c === 'acc' ? phrase : phrase;
+	const whole = PLURAL_OBLIQUE[phrase.trim().toLowerCase()]?.[c];
+	if (whole) return keepCase(whole, phrase.trim());
 	const tokens = phrase.split(/(\s+)/);
 	const words = tokens.filter((t) => t && !/^\s+$/.test(t));
 	const { head, end } = headIndex(words);
@@ -386,7 +391,12 @@ export function declineNoun(phrase: string, c: Case, form: NounForm): string {
 			n++;
 			if (n >= end) return token;
 			if (n === head) {
-				if (isSubstantive(token)) return declineAdjective(token, c, { ...form, gender: substantiveGender(token.toLowerCase()) });
+				if (isSubstantive(token)) {
+					const gender = substantiveGender(token.toLowerCase());
+					const out = declineAdjective(token, c, { ...form, gender });
+					// Neuter place names keep the old -em: "w Zakopanem", "przed Zakopanem".
+					return gender === 'n' && /^[A-ZĄĆĘŁŃÓŚŹŻ]/.test(token) ? out.replace(/[yi]m$/, 'em') : out;
+				}
 				return form.plural ? declinePlural(token, c, form) : declineSingular(token, c, form);
 			}
 			if (n < head ? isAdjective(token, true) : POSTPOSED.test(token.toLowerCase())) return declineAdjective(token, c, form);
@@ -494,11 +504,12 @@ function virilePlural(w: string): string {
 function pluralWord(noun: string, person: boolean): string {
 	const w = noun.toLowerCase();
 	if (PLURALS[w]) return PLURALS[w];
-	if (INDECLINABLE.has(w) || PLURAL_ONLY.has(w) || looksPlural(w)) return w;
+	if (INDECLINABLE.has(w) || PLURAL_ONLY.has(w) || looksPlural(w) || /^[A-ZĄĆĘŁŃÓŚŹŻ]/.test(noun)) return w;
 	const gender = genderOf(w);
+	if (isSubstantive(w)) return declineAdjective(w, 'nom', { gender: person && gender === 'm' ? 'm' : 'f', plural: true, animate: false, person });
 	if (person && gender === 'm') return virilePlural(w);
 	if (NEUTER_UM.has(w)) return `${w.slice(0, -2)}a`;
-	if (/ę$/.test(w)) return /mię$/.test(w) ? `${w.slice(0, -2)}miona` : `${w.slice(0, -1)}ęta`;
+	if (/ę$/.test(w)) return /mię$/.test(w) ? `${w.slice(0, -3)}miona` : `${w.slice(0, -1)}ęta`;
 	if (/[oe]$/.test(w)) return `${w.slice(0, -1)}a`;
 	if (/a$/.test(w)) {
 		const stem = w.slice(0, -1);
@@ -506,7 +517,7 @@ function pluralWord(noun: string, person: boolean): string {
 		return stem + (/[kg]$/.test(stem) ? 'i' : 'y');
 	}
 	if (gender === 'f') {
-		const stem = soften(openO(w));
+		const stem = soften(OPEN_O_F.test(w) ? openO(w) : w);
 		return /[cs]i$/.test(stem) ? stem : `${stem}e`;
 	}
 	const stem = mascStem(w);
@@ -520,6 +531,7 @@ export function pluralOf(phrase: string, person = false): string {
 	const words = phrase.split(' ');
 	const { head, end } = headIndex(words);
 	const noun = words[head];
+	if (/^[A-ZĄĆĘŁŃÓŚŹŻ]/.test(noun)) return phrase; // names of places: "Zakopane", "Nowy Jork"
 	const plural = keepCase(pluralWord(noun, person), noun);
 	const form: NounForm = { gender: person && genderOf(noun) === 'm' ? 'm' : 'f', plural: true, animate: false, person };
 	return words
