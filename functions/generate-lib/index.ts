@@ -34,7 +34,7 @@ const LENGTHS = {
 type Length = keyof typeof LENGTHS;
 
 // The app's languages (its i18n Language type). Older apps and the website send none, which means English.
-type Language = "en" | "nb" | "es" | "de" | "pt" | "fr" | "sv" | "da" | "it" | "nl" | "hi";
+type Language = "en" | "nb" | "es" | "de" | "pt" | "fr" | "sv" | "da" | "it" | "nl" | "hi" | "zh";
 
 // Added to the instructions for stories that aren't in English. The blank types follow the app's editor in that language
 // (create.blankTypes in src/i18n/nb.ts, es.ts, de.ts, pt.ts, fr.ts, sv.ts, da.ts, it.ts and nl.ts); the placement rules keep answers from clashing with gendered words around them.
@@ -105,6 +105,13 @@ Language: write the title, the story, the blanks and any "message" in Hindi, in 
 - Players type an answer without seeing the sentence, and Hindi verbs agree with the gender of their subject (and, after "ने", of their object). So a noun blank or (नाम) must never be the subject of a verb or hand-written adjective that shows gender (था/थी, रहा/रही, गया/गई, -ता/-ती): put it after a postposition ("(जानवर) ने केला खाया", "(नाम) को भूख लगी", "(जगह) में"), or use it only with "है/हैं" ("मेज़ पर एक (संज्ञा) है"). If the object of a "ने" sentence is a blank, add "को": "दादी ने (जानवर) को पकड़ा". For characters who act, use (लड़के का नाम 1) or (लड़की का नाम 1) and write the verbs in that gender.
 - The game fixes the words around the answers: write का, मेरा, उसका, अपना and adjectives in -आ right before a noun blank in the masculine singular ("राजा का (संज्ञा)", "मेरा (जानवर)", "एक बड़ा (संज्ञा)") and a noun blank before a postposition as it is ("(जानवर) ने", "(जगह) में"); the game gives की/के, मेरी/मेरे and the oblique form ("घोड़े ने"). Keep an adjective blank right before the noun it describes, or before a written था/थी/है ("खाना (विशेषण) था"). Never write an adjective by hand right after a noun blank.
 - (क्रिया) is the infinitive in -ना ("उसे (क्रिया) पसंद है"). For other forms glue a suffix to the blank: "(क्रिया)ने लगा", "(क्रिया)ने के लिए", "(क्रिया)कर", "(क्रिया)ते हुए". Never use a blank for a past tense form.`,
+  zh: `
+
+Language: write the title, the story, the blanks and any "message" in Simplified Chinese (standard Mandarin, as used in mainland China and Singapore), with Chinese punctuation (，。！？“”). Set the story in a Chinese-speaking setting unless the idea says otherwise.
+- Instead of the English word types above, use these, as written: (形容词), (名词), (动词), (副词), (名字), (男孩名字), (女孩名字), (地方), (动物), (食物), (饮料), (心情), (职业), (声音), (衣服), (天气), (数字), (超级英雄), (历史人物), (乐器), (材料).
+- Chinese has no plurals, so there is no plural word type. Write 的 and 地 yourself: "(形容词)的(动物)", "(副词)跑了". Before a noun blank write 个 as the measure word ("一个(动物)", "两个(名词)", "这个(食物)"); the game swaps in the right one (一只猫, 两本书).
+- (动词) is a plain verb: use it where any verb works on its own ("开始(动词)", "想(动词)", "一边(动词)一边…"), never with an object the verb may not take.
+- (感叹词) answers bring their own "！": write “(感叹词)” without adding punctuation.`,
 };
 
 const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed" | "declined" | "wrong" | "usedPlus" | "usedFree" | "stillUsed" | "generic", string> & { tooLong: (max: number) => string }> = {
@@ -255,7 +262,7 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
 
 /** The language a request asks for, from the POST body or ?language= on a GET. */
 function languageOf(value: unknown): Language {
-  return value === "nb" || value === "es" || value === "de" || value === "pt" || value === "fr" || value === "sv" || value === "da" || value === "it" || value === "nl" || value === "hi" ? value : "en";
+  return value === "nb" || value === "es" || value === "de" || value === "pt" || value === "fr" || value === "sv" || value === "da" || value === "it" || value === "nl" || value === "hi" || value === "zh" ? value : "en";
 }
 
 const corsHeaders = {
