@@ -214,6 +214,9 @@ Language: write the title, the story, the blanks and any "message" in natural, f
 - Between a modifier blank and its noun write the long linker "na" with spaces: "(Pang-uri) na (Hayop)", "(Hayop) na (Pang-uri)", "(Numero) na piso"; the game turns it into -ng or -g when the answer needs it ("malaking aso", "asong malaki"). Never glue -ng or any affix onto a blank, and never put the adverb "na" (already) right after an adjective, noun or number blank. When you write the word before a blank, add its linker yourself ("malaking (Hayop)", "gustong (Pandiwa)").
 - Write ang/ng/sa before noun and place blanks and si/ni/kay before name, superhero and historical-figure blanks ("si (Pangalan)", "sa (Lugar)"); write "mga" before a blank for more than one ("ang mga (Hayop)"), never after a number.
 - (Pandiwa) is the actor-focus infinitive (tumalon, kumanta, maglaro): use it only after "gustong", "ayaw", "nagsimulang", "kailangang", "marunong", "para" or "bago", never as a tensed main verb. (Pang-abay) goes after "nang". (Padamdam) answers bring their own "!".`,
+  sw: `
+
+Language: write the title, the story, the blanks and any "message" in natural standard Swahili (Kiswahili sanifu), set in East Africa unless the idea says otherwise. Use the English word types above, as written; the Swahili rules for the game aren't finished yet.`,
 };
 
 const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed" | "declined" | "wrong" | "usedPlus" | "usedFree" | "stillUsed" | "generic", string> & { tooLong: (max: number) => string }> = {

@@ -5,7 +5,7 @@ Pagkatapos ng huling araw ng klase, ipinadala ako ng mga magulang ko sa probinsy
 
 Sa probinsya, walang WiFi. Ang libangan ko ay ang manood sa (Hayop 2) ng kapitbahay at magbilang ng mga (Insekto) sa kisame. Tuwing umaga, ginigising ako ng tilaok ng manok nang (Pang-abay), alas-kuwatro pa lang.
 
-Pero masaya pala. Tinuruan ako ni Lolo na umakyat sa puno ng (Prutas), maglaro ng (Libangan), at magluto ng (Pagkain) sa kalan na de-uling. Sabi ni Lola, ako raw ang pinaka-paborito at (Pang-uri 1) na apo niya. Sinabi rin daw niya iyon sa (Numero) na iba pang apo.
+Pero masaya pala. Tinuruan ako ni Lolo na umakyat sa puno ng (Prutas), maglaro ng (Libangan), at magluto ng (Pagkain) sa kalan na de-uling. Sabi ni Lola, ako raw ang pinakapaborito niyang apo, isang (Pang-uri 1) na bata. Sinabi rin daw niya iyon sa (Numero) na iba pang apo.
 
 Nang sunduin ako ni Nanay pagkatapos ng (Tagal ng oras), umiyak ako. Dala ko pauwi ang isang sakong (Gulay), isang (Pang-uri 2) na sumbrero, at ang lahat ng kuwento ni Lola na hindi ko makakalimutan.
 
