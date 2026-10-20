@@ -7,7 +7,7 @@ import { CATEGORIES } from '../te/words';
 const teLib = (text: string): ParsedLib => ({ ...parseTextToLib(text), language_code: 'te' });
 const story = (text: string, ...answers: string[]) => storyText(teLib(text), answers).normalize('NFC');
 const nfc = (s: string) => s.normalize('NFC');
-const ZWNJ = '‌';
+const ZWNJ = '\u200C';
 
 describe('Telugu blanks', () => {
 	it('gives every word type a hint and wand words', () => {
@@ -37,7 +37,7 @@ describe('Telugu blanks', () => {
 	it('understands plural labels', () => {
 		expect(getPromptDescription('జంతువులు', 'te')).toBe('ఒక జంతువు, బహువచనంలో: ఏనుగులు, జిరాఫీలు, పాండాలు.');
 		expect(getPromptDescription('పక్షులు', 'te')).toMatch(/^ఒక పక్షి, బహువచనంలో: చిలుకలు,/);
-		expect(getPromptDescription('ప్రదేశాలు', 'te')).toMatch(/బహువచనంలో: బడులు, గ్రంథాలయాలు, మార్కెట్‌లు\.$/);
+		expect(getPromptDescription('ప్రదేశాలు', 'te')).toMatch(/బహువచనంలో: బడులు, గ్రంథాలయాలు, మార్కెట్\u200Cలు\.$/);
 		expect(getPromptDescription('జంతువు బహువచనం', 'te')).toBe(getPromptDescription('జంతువులు', 'te'));
 		expect(getPromptDescription('Animals', 'te')).toBe(getPromptDescription('జంతువులు', 'te'));
 		expect(looksPlural(getPromptFill('పండ్లు', 'te'))).toBe(true);

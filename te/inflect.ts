@@ -2,14 +2,14 @@
 // -ం nouns: పుస్తకం → పుస్తకాన్ని, పుస్తకానికి, పుస్తకంలో, పుస్తకాలు. Masculine -డు: రాముడు → రాముడిని, రాముడికి, రాముడితో.
 // Vowel-final nouns keep the word: పిల్లి → పిల్లిని, పిల్లికి; ఆవు → ఆవును, ఆవుకు (ని/కి after an i-stem, ను/కు after the others).
 // A short list holds the irregular obliques (ఇల్లు → ఇంటికి, ఇంట్లో; ఊరు → ఊరికి, ఊళ్ళో) and plurals (కాలు → కాళ్ళు, చెట్టు → చెట్లు).
-// Words ending in a consonant (హైదరాబాద్) take the ending after a zero-width non-joiner (హైదరాబాద్‌లో); Latin words, digits and titles in
+// Words ending in a consonant (హైదరాబాద్) take the ending after a zero-width non-joiner (హైదరాబాద్\u200Cలో); Latin words, digits and titles in
 // quotes take the plain ending (Pizzaని, 7కి, “ఈగ”లో).
 
-const TELUGU = /[ఀ-౿]/;
-const VIRAMA = '్';
-const ZWNJ = '‌';
-const isConsonant = (c: string | undefined) => !!c && c >= 'క' && c <= 'హ';
-const isVowelSign = (c: string | undefined) => !!c && ((c >= 'ా' && c <= 'ౌ') || c === 'ౕ' || c === 'ౖ');
+const TELUGU = /[\u0C00-\u0C7F]/;
+const VIRAMA = '\u0C4D';
+const ZWNJ = '\u200C';
+const isConsonant = (c: string | undefined) => !!c && c >= '\u0C15' && c <= '\u0C39';
+const isVowelSign = (c: string | undefined) => !!c && ((c >= '\u0C3E' && c <= '\u0C4C') || c === '\u0C55' || c === '\u0C56');
 
 /** Irregular nouns: the oblique stem and the forms that don't follow from it. */
 interface Irregular {
@@ -54,14 +54,14 @@ function aksharas(word: string): number {
 	let n = 0;
 	for (let i = 0; i < word.length; i++) {
 		const c = word[i];
-		if ((c >= 'అ' && c <= 'ఔ') || (isConsonant(c) && word[i - 1] !== VIRAMA)) n++;
+		if ((c >= '\u0C05' && c <= '\u0C14') || (isConsonant(c) && word[i - 1] !== VIRAMA)) n++;
 	}
 	return n;
 }
 
 /** Splits off the last word, which is the one that takes the ending: "అమ్మమ్మ ఇల్లు" → ["అమ్మమ్మ ", "ఇల్లు"]. */
 function lastWord(answer: string): [string, string] {
-	const t = answer.trim().normalize('NFC').replace(/‌+$/, '');
+	const t = answer.trim().normalize('NFC').replace(/\u200C+$/, '');
 	const i = t.lastIndexOf(' ');
 	return [t.slice(0, i + 1), t.slice(i + 1)];
 }
@@ -75,7 +75,7 @@ const amStem = (w: string): string | null => {
 /** Masculine -డు: రాముడు, కుర్రాడు. */
 const isMasculine = (w: string) => /(ుడు|ాడు)$/.test(w);
 /** Not Telugu at the end (Latin, digits, quotes, "!"): endings go on as they are. */
-const isForeign = (w: string) => !TELUGU.test(w.at(-1) ?? '') || /[౦-౯]$/.test(w);
+const isForeign = (w: string) => !TELUGU.test(w.at(-1) ?? '') || /[\u0C66-\u0C6F]$/.test(w);
 
 /** Whether a Telugu answer already is a plural: "పిల్లులు", "పుస్తకాలు", "కాళ్ళు", "చెట్లు" (but not "తాబేలు", "కాలు", "ఇల్లు"). */
 export function looksPlural(answer: string): boolean {
@@ -84,8 +84,8 @@ export function looksPlural(answer: string): boolean {
 	if (IRREGULAR[w]) return false;
 	if (/ళ్ళు$/.test(w)) return true;
 	if (/(రాలు|ల్లు)$/.test(w)) return false;
-	if (/(్|‌|[^ఀ-౿])లు$/.test(w)) return true;
-	return aksharas(w) >= 3 && /([ాీెొోైు]|[క-హ])లు$/.test(w);
+	if (/(\u0C4D|\u200C|[^\u0C00-\u0C7F])లు$/.test(w)) return true;
+	return aksharas(w) >= 3 && /([ాీెొోైు]|[\u0C15-\u0C39])లు$/.test(w);
 }
 
 /** The plural of one word: "పుస్తకం" → "పుస్తకాలు", "పిల్లి" → "పిల్లులు", "కుక్క" → "కుక్కలు", "కాలు" → "కాళ్ళు", "రాముడు" → "రాములు". */
@@ -100,17 +100,17 @@ function pluralWord(w: string): string {
 	if (w.endsWith(VIRAMA)) return `${w}${ZWNJ}లు`;
 	const rules: [RegExp, string][] = [
 		[/ల్లు$/, 'ళ్ళు'],
-		[/([ా-ౌ])లు$/, '$1ళ్ళు'],
-		[/([ా-ౌ])రు$/, '$1ర్లు'],
-		[/([ా-ౌ])ను$/, '$1న్లు'],
+		[/([\u0C3E-\u0C4C])లు$/, '$1ళ్ళు'],
+		[/([\u0C3E-\u0C4C])రు$/, '$1ర్లు'],
+		[/([\u0C3E-\u0C4C])ను$/, '$1న్లు'],
 		[/ట్టు$/, 'ట్లు'],
 		[/డ్డు$/, 'డ్లు'],
 		[/ండు$/, 'ండ్లు'],
 		[/యి$/, 'యిలు'],
 		[/ంటి$/, 'ంట్లు'],
 		[/ండి$/, 'ండ్లు'],
-		[/([క-హ])టి$/, '$1ట్లు'],
-		[/([క-హ])లి$/, '$1ళ్ళు'],
+		[/([\u0C15-\u0C39])టి$/, '$1ట్లు'],
+		[/([\u0C15-\u0C39])లి$/, '$1ళ్ళు'],
 		[/ి$/, 'ులు'],
 	];
 	for (const [re, to] of rules) if (re.test(w)) return w.replace(re, to);
@@ -126,7 +126,7 @@ export function pluralOf(answer: string): string {
 
 export type Case = 'nom' | 'acc' | 'dat' | 'loc' | 'with' | 'gen' | 'poss' | 'pp';
 
-/** Glues an ending on, with a zero-width non-joiner after a final consonant so it doesn't join it: హైదరాబాద్ + లో → హైదరాబాద్‌లో. */
+/** Glues an ending on, with a zero-width non-joiner after a final consonant so it doesn't join it: హైదరాబాద్ + లో → హైదరాబాద్\u200Cలో. */
 const join = (stem: string, ending: string) => (stem.endsWith(VIRAMA) && TELUGU.test(ending[0] ?? '') ? stem + ZWNJ + ending : stem + ending);
 const front = (stem: string) => /[ిీైఇఈఐ]$/.test(stem);
 
@@ -182,10 +182,10 @@ const PLURAL: [RegExp, Case][] = [
 	[/^తో/, 'with'],
 	[/^ది/, 'poss'],
 	[GLUED_PP, 'pp'],
-	[/^(?=$|[^ఀ-౿])/, 'gen'],
+	[/^(?=$|[^\u0C00-\u0C7F])/, 'gen'],
 ];
 /** What may follow a locative inside the same word: ఇంట్లోకి, ఊళ్ళోని, బడిలోనే, ఇంట్లోంచి. */
-const AFTER_LOC = /^(?:కి|ని|నే|ంచి|నూ|నుండి|నుంచి)(?![ఀ-౿])/;
+const AFTER_LOC = /^(?:కి|ని|నే|ంచి|నూ|నుండి|నుంచి)(?![\u0C00-\u0C7F])/;
 
 const ends = (rest: string, c: Case) => !rest || !TELUGU.test(rest[0]) || (c === 'loc' && AFTER_LOC.test(rest));
 
