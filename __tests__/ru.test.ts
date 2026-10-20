@@ -39,6 +39,12 @@ describe('Russian words', () => {
 		['кошки', 'dat', form('f', true, true), 'кошкам'],
 		['кони', 'ins', form('m', true, true), 'конями'],
 		['дети', 'ins', form('m', true, true), 'детьми'],
+		['пожарный', 'ins', form('m', true), 'пожарным'],
+		['полицейский', 'gen', form('m', true), 'полицейского'],
+		['домовой', 'acc', form('m', true), 'домового'],
+		['столовая', 'pre', form('f'), 'столовой'],
+		['мороженое', 'gen', form('n'), 'мороженого'],
+		['бубен', 'ins', form('m'), 'бубном'],
 	] as [string, Case, NounForm, string][])('%s in %s is %s', (w, c, f, out) => expect(declineNoun(w, c, f)).toBe(out));
 
 	it.each([
@@ -55,6 +61,10 @@ describe('Russian words', () => {
 		['маленький', 'pre', form('n'), 'маленьком'],
 		['маленький', 'ins', form('m', false, true), 'маленькими'],
 	] as [string, Case, NounForm, string][])('%s in %s → %s', (a, c, f, out) => expect(declineAdjective(a, c, f)).toBe(out));
+
+	it('keeps titles with a comma whole', () => {
+		expect(CATEGORIES.фильм.words).toContain('«Ну, погоди!»');
+	});
 
 	it('knows genders and plurals', () => {
 		expect(genderOf('кошка')).toBe('f');

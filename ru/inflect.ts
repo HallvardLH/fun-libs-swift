@@ -30,7 +30,7 @@ const INDECLINABLE = new Set('кофе, кино, метро, пианино, д
 	.split(', ')
 	.map((w) => w.toLowerCase()));
 /** Nouns whose stem changes: "день" → "дн-", "лев" → "льв-", "ребёнок" (plural "дети"). */
-const STEMS: Record<string, string> = { день: 'дн', лев: 'льв', рот: 'рт', сон: 'сн', лоб: 'лб', ветер: 'ветр', угол: 'угл', орёл: 'орл', осёл: 'осл', козёл: 'козл', котёл: 'котл', ковёр: 'ковр', муравей: 'муравь', воробей: 'воробь', соловей: 'соловь', ручей: 'ручь', палец: 'пальц', заяц: 'зайц', боец: 'бойц', кашель: 'кашл', ноготь: 'ногт', локоть: 'локт', уголь: 'угл', ремень: 'ремн', камень: 'камн', оборотень: 'оборотн', корень: 'корн', парень: 'парн', кремень: 'кремн', пень: 'пн', ливень: 'ливн', угорь: 'угр', шмель: 'шмел', червь: 'черв', огонь: 'огн', ребёнок: 'ребёнк', котёнок: 'котёнк' };
+const STEMS: Record<string, string> = { день: 'дн', лев: 'льв', рот: 'рт', сон: 'сн', лоб: 'лб', ветер: 'ветр', угол: 'угл', орёл: 'орл', осёл: 'осл', козёл: 'козл', котёл: 'котл', ковёр: 'ковр', муравей: 'муравь', воробей: 'воробь', соловей: 'соловь', ручей: 'ручь', палец: 'пальц', заяц: 'зайц', боец: 'бойц', кашель: 'кашл', ноготь: 'ногт', локоть: 'локт', уголь: 'угл', ремень: 'ремн', камень: 'камн', оборотень: 'оборотн', бубен: 'бубн', корень: 'корн', парень: 'парн', кремень: 'кремн', пень: 'пн', ливень: 'ливн', угорь: 'угр', шмель: 'шмел', червь: 'черв', огонь: 'огн', ребёнок: 'ребёнк', котёнок: 'котёнк' };
 /** Words in -ок/-ек/-ец that keep their vowel: "урок" → "урока". */
 const KEEP_VOWEL = new Set('урок, восток, игрок, поток, порок, пророк, сок, бок, рок, срок, ток, клок, человек, век, чек, брелок, грек'
 	.split(', '));
@@ -59,6 +59,7 @@ export const PLURAL_ONLY = new Set('пельмени, ножницы, очки, 
 /** The gender of a noun in the nominative singular, from its ending. */
 export function genderOf(noun: string): Gender {
 	const w = noun.toLowerCase();
+	if (SUBSTANTIVES.has(w)) return substantiveGender(w);
 	if (MASCULINE_A.has(w)) return 'm';
 	if (/мя$/.test(w)) return 'n';
 	if (w === 'кофе' || w === 'кенгуру' || w === 'пони' || w === 'шимпанзе' || w === 'фламинго') return 'm';
@@ -152,6 +153,13 @@ function declinePlural(noun: string, c: Case): string {
 	return keepCase(stem + ending, noun);
 }
 
+/** Nouns that are adjectives in form and decline like them: "пожарный" → "пожарным", "столовая" → "столовой". */
+const SUBSTANTIVES = new Set('пожарный, полицейский, учёный, ученый, рабочий, дежурный, вожатый, портной, рулевой, часовой, лесничий, домовой, водяной, леший, мороженое, животное, насекомое, заливное, жаркое, сладкое, первое, второе, ванная, гостиная, прихожая, столовая, кондитерская, парикмахерская, горничная, запятая, борзая, мостовая'.split(', '));
+export const isSubstantive = (word: string) => SUBSTANTIVES.has(word.toLowerCase());
+
+/** The gender of a noun that is an adjective in form, from its ending. */
+const substantiveGender = (word: string): Gender => (/(ая|яя)$/.test(word) ? 'f' : /(ое|ее)$/.test(word) ? 'n' : 'm');
+
 /** A noun, possibly several words ("белый медведь"), in a case. Adjectives in it agree with the last word. */
 export function declineNoun(phrase: string, c: Case, form: NounForm): string {
 	const words = phrase.split(/(\s+)/);
@@ -159,6 +167,7 @@ export function declineNoun(phrase: string, c: Case, form: NounForm): string {
 	return words
 		.map((word, i) => {
 			if (/^\s+$/.test(word) || !word) return word;
+			if (i === nounIndex && isSubstantive(word)) return declineAdjective(word, c, { ...form, gender: substantiveGender(word.toLowerCase()) });
 			if (i === nounIndex) return form.plural ? declinePlural(word, c) : declineSingular(word, c, form.animate);
 			return isAdjective(word) ? declineAdjective(word, c, form) : word;
 		})

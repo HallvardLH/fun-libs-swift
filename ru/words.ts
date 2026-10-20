@@ -14,7 +14,8 @@ export interface Category {
 
 const make =
 	(kind: Kind, animate = false) =>
-	(hint: string, words: string): Category => ({ hint, kind, animate, words: words.split(/,\s*/) });
+	(hint: string, words: string): Category => ({ hint, kind, animate, words: words.split(/,\s*(?![^«]*»)/) });
+// (Commas inside «» belong to a title: «Ну, погоди!».)
 const noun = make('noun');
 const being = make('noun', true);
 const adjective = make('adjective');
