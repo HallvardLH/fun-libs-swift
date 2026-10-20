@@ -30,6 +30,9 @@ const LANGUAGES: { code: Exclude<GameLanguage, 'en'>; name: string }[] = [
 	{ code: 'mr', name: 'Marathi' },
 	{ code: 'ta', name: 'Tamil' },
 	{ code: 'te', name: 'Telugu' },
+	{ code: 'fil', name: 'Filipino' },
+	{ code: 'sw', name: 'Swahili' },
+	{ code: 'ms', name: 'Malay' },
 ];
 
 for (const { code, name } of LANGUAGES) {
