@@ -44,7 +44,7 @@ const ALIASES: [RegExp, string][] = [
 	[/^(perkakas|peralatan)$/, 'alat'],
 	[/^(ruang|ruangan|kamar)$/, 'bilik'],
 	[/^(gedung)$/, 'bangunan'],
-	[/^(olahraga|olahraga|acara sukan)$/, 'sukan'],
+	[/^(olahraga|acara sukan)$/, 'sukan'],
 	[/^(sakit)$/, 'penyakit'],
 	[/^(keluarga|saudara|saudara-mara|anggota keluarga)$/, 'ahli keluarga'],
 	[/^(masa|tempoh|jangka masa|lama waktu|lama masa)$/, 'tempoh masa'],
@@ -252,6 +252,8 @@ const NUMBERS = '\\d+|dua|tiga|empat|lima|enam|tujuh|lapan|sembilan|sepuluh|sebe
 const SE = new RegExp(`(^|[^\\p{L}])([Ss])e(${SWAPPABLE})(\\s+)$`, 'u');
 /** "dua buah " before the blank. */
 const N = new RegExp(`(^|[^\\p{L}-])(${NUMBERS})(\\s+)(${SWAPPABLE})(\\s+)$`, 'iu');
+/** " buah " between a number blank and the noun blank. */
+const AFTER_NUMBER = new RegExp(`^(\\s+)(${SWAPPABLE})(\\s+)$`, 'u');
 /** An answer that starts with its own classifier: "seekor kucing", "satu". */
 const OWN = new RegExp(`^(se(${ALL})|satu)\\s`, 'iu');
 
@@ -285,7 +287,12 @@ export function agree(segments: StorySegment[], prompts: string[], answered: boo
 			}
 			continue;
 		}
-		const classifier = classifierOf(answer) ?? info.category.classifier ?? 'buah';
+		// A noun the game doesn't know, of a type without a usual classifier: "sebuah" stays, and so does one the author chose.
+		const classifier = classifierOf(answer) ?? info.category.classifier;
+		if (!classifier) continue;
+		// "(Nombor) buah (Haiwan)": the number is a blank of its own.
+		const before = segments[i - 2];
+		if (before?.kind === 'word' && infos[before.promptIndex]?.category === CATEGORIES.nombor) lead.text = lead.text.replace(AFTER_NUMBER, (_, a: string, _c: string, b: string) => `${a}${classifier}${b}`);
 		lead.text = lead.text
 			.replace(SE, (_, before: string, s0: string, _c: string, space: string) => `${before}${s0}e${classifier}${space}`)
 			.replace(N, (_, before: string, n: string, a: string, _c: string, b: string) => `${before}${n}${a}${classifier}${b}`);
