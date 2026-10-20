@@ -34,7 +34,7 @@ const LENGTHS = {
 type Length = keyof typeof LENGTHS;
 
 // The app's languages (its i18n Language type). Older apps and the website send none, which means English.
-type Language = "en" | "nb" | "es" | "de" | "pt" | "fr" | "sv" | "da" | "it" | "nl" | "hi" | "zh" | "ja" | "id" | "ko" | "vi" | "tr";
+type Language = "en" | "nb" | "es" | "de" | "pt" | "fr" | "sv" | "da" | "it" | "nl" | "hi" | "zh" | "ja" | "id" | "ko" | "vi" | "tr" | "bn";
 
 // Added to the instructions for stories that aren't in English. The blank types follow the app's editor in that language
 // (create.blankTypes in src/i18n/nb.ts, es.ts, de.ts, pt.ts, fr.ts, sv.ts, da.ts, it.ts and nl.ts); the placement rules keep answers from clashing with gendered words around them.
@@ -145,6 +145,13 @@ Language: write the title, the story, the blanks and any "message" in natural, f
 - Glue case and plural endings straight onto a blank in either harmony form, without an apostrophe: "(Yer)de", "(Yer)den", "(Yer)e", "(Hayvan)ı", "(Hayvan)ın", "(Hayvan)la", "(Hayvan)lar"; the game fits them to the answer (okulda, kediye, Ali'ye). Never glue any other suffix (no possessives like "(Hayvan)ım", no verb endings).
 - (Fiil) is the infinitive (dans etmek): use it alone ("(Fiil) istedi", "(Fiil) için") or with "e", "ı" or "ten" glued on ("(Fiil)e başladı", "(Fiil)ı sever", "(Fiil)ten korktu"). Never another verb form. Adjectives come before the noun ("(Sıfat) bir kedi").
 - (Ünlem) answers bring their own "!": write "(Ünlem)" with nothing added.`,
+  bn: `
+
+Language: write the title, the story, the blanks and any "message" in standard colloquial Bengali (চলিত ভাষা) in Bengali script, using words that read the same in West Bengal and Bangladesh (avoid pairs like জল/পানি, নমস্কার/সালাম). Use "তুমি" when the story addresses someone and the danda "।" to end sentences. Set the story in Bengal unless the idea says otherwise.
+- Instead of the English word types above, use these, as written: (বিশেষণ), (বিশেষ্য), (ক্রিয়া), (ক্রিয়া-বিশেষণ), (নাম), (ছেলের নাম), (মেয়ের নাম), (জায়গা), (প্রাণী), (খাবার), (পানীয়), (অনুভূতি), (পেশা), (আওয়াজ), (পোশাক), (আবহাওয়া), (সংখ্যা), (সুপারহিরো), (ঐতিহাসিক ব্যক্তি), (বাদ্যযন্ত্র), (উপকরণ).
+- Glue case endings straight onto a noun or name blank, in any of their forms: "(প্রাণী)র", "(জায়গা)তে", "(প্রাণী)রা", "(প্রাণী)দের", "(প্রাণী)কে", "(প্রাণী)টা", "(প্রাণী)গুলো"; the game picks -এর/-র/-য়ের, -এ/-য়/-তে and so on for the answer.
+- (ক্রিয়া) is the -তে form ("নাচতে"): use it only where that fits ("(ক্রিয়া) শুরু করল", "(ক্রিয়া) চাইল", "(ক্রিয়া) ভালোবাসে"). Never another verb form.
+- (চিৎকার) answers bring their own "!": write "(চিৎকার)" with nothing added.`,
 };
 
 const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed" | "declined" | "wrong" | "usedPlus" | "usedFree" | "stillUsed" | "generic", string> & { tooLong: (max: number) => string }> = {
@@ -373,7 +380,7 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
 
 /** The language a request asks for, from the POST body or ?language= on a GET. */
 function languageOf(value: unknown): Language {
-  return value === "nb" || value === "es" || value === "de" || value === "pt" || value === "fr" || value === "sv" || value === "da" || value === "it" || value === "nl" || value === "hi" || value === "zh" || value === "ja" || value === "id" || value === "ko" || value === "vi" || value === "tr" ? value : "en";
+  return value === "nb" || value === "es" || value === "de" || value === "pt" || value === "fr" || value === "sv" || value === "da" || value === "it" || value === "nl" || value === "hi" || value === "zh" || value === "ja" || value === "id" || value === "ko" || value === "vi" || value === "tr" || value === "bn" ? value : "en";
 }
 
 const corsHeaders = {
