@@ -24,6 +24,9 @@ const LANGUAGES: { code: Exclude<GameLanguage, 'en'>; name: string }[] = [
 	{ code: 'tr', name: 'Turkish' },
 	{ code: 'bn', name: 'Bengali' },
 	{ code: 'ru', name: 'Russian' },
+	{ code: 'pl', name: 'Polish' },
+	{ code: 'uk', name: 'Ukrainian' },
+	{ code: 'th', name: 'Thai' },
 ];
 
 for (const { code, name } of LANGUAGES) {
