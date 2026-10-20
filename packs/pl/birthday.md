@@ -33,11 +33,11 @@ Wszyscy wstają, podnoszą szklanki {d}(Napój) i śpiewają na melodię „Sto 
 Sto lat, sto lat, niech żyje, żyje nam!
 Niech je {b}(Jedzenie) i tańczy {b}(Taniec) tam!
 Sto lat, sto lat, niech ma (Przymiotnik) (Zwierzę domowe),
-niech w (Miasto) mieszka i nosi (Ubranie) nowe!
+niech w (Miasto) mieszka, a w ogrodzie niech mu rosną (Owoc w l.mn.)!
 
 Kto ma dziś urodziny? (Imię 1)! A kto dostanie najwięcej prezentów? (Imię 1)! Zdrowie {d}(Imię 1), w czterech kątach wesoło i do tortu {d}(Deser) dużo!
 
-Na koniec wszyscy krzyczą: „(Okrzyk)” Wujek gra na (Instrument muzyczny), babcia klaszcze (Część ciała 1)? Nie, babcia klaszcze dłońmi, ale za to bardzo (Przysłówek).
+Na koniec wszyscy krzyczą: „(Okrzyk)” Wujek gra na (Instrument muzyczny), a babcia klaszcze (Przysłówek) i woła o jeszcze jeden kawałek tortu.
 
 ## Prezent
 Ciocia (Imię żeńskie) co roku przynosi mi na urodziny coś dziwnego. Rok temu przyniosła {b}(Rzeczownik) z napisem „(Śmieszne słowo)”. Dwa lata temu przyniosła {b}(Zwierzę) w słoiku.
@@ -132,9 +132,9 @@ Potem zatańczyła {b}(Taniec) z prawnukiem i tańczyła przez (Okres czasu). Za
 Na koniec postukała łyżeczką w kieliszek i ogłosiła: „Za rok to samo, ale w (Miasto 2)!”.
 
 ## Urodzinowe poszukiwanie skarbu
-Masz dziś urodziny, a na poduszce leży kartka: „Szukaj prezentu! Pierwsza wskazówka jest w (Pomieszczenie)”.
+Masz dziś urodziny, a na poduszce leży kartka: „Szukaj prezentu! Pierwsza wskazówka jest w (Pomieszczenie 1)”.
 
-W (Pomieszczenie) znajdujesz pod (Mebel) drugą kartkę: „Idź tam, gdzie mieszka (Zwierzę domowe)”. Przy klatce leży (Rzeczownik) i trzecia kartka. Każe ci zatańczyć {b}(Taniec) i powiedzieć trzy razy „(Śmieszne słowo)”.
+W (Pomieszczenie 1) znajdujesz pod (Mebel) drugą kartkę: „Idź tam, gdzie mieszka (Zwierzę domowe)”. Przy klatce leży (Rzeczownik) i trzecia kartka. Każe ci zatańczyć {b}(Taniec) i powiedzieć trzy razy „(Śmieszne słowo)”.
 
 Robisz to. Z szafy wyskakuje (Członek rodziny) i krzyczy: „(Okrzyk)”
 

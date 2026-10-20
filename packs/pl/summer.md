@@ -41,7 +41,7 @@ Pod koniec sierpnia wracam do domu z (Liczba) słoikami ogórków i opalenizną 
 ## Grill u sąsiadów
 W sobotę pan (Imię męskie 1) z drugiego piętra zaprasza cały blok na grilla. Ma na sobie fartuch z napisem „(Słowo)” i obraca kiełbaski {n}(Narzędzie). Na ruszcie skwierczą karkówka, kaszanka i (Jedzenie 1).
 
-Pani (Imię żeńskie 1) przynosi sałatkę z (Warzywo), a dzieci {b}(Napój) w wiaderku z lodem. Nagle z krzaków wychodzi (Zwierzę) i porywa z rusztu {b}(Jedzenie 2). Pan (Imię męskie 1) goni go dookoła trzepaka.
+Pani (Imię żeńskie 1) przynosi sałatkę z (Warzywo), a dzieci {b}(Napój) w wiaderku z lodem. Nagle z krzaków wychodzi (Zwierzę) i porywa z rusztu {b}(Jedzenie 2). Pan (Imię męskie 1) goni złodzieja dookoła trzepaka.
 
 Potem nad osiedlem pojawia się (Pogoda). Wszyscy chowamy się pod parasolem, sąsiad z czwartego gra na (Instrument muzyczny), a my śpiewamy (Piosenka).
 
@@ -54,14 +54,14 @@ Nagle nad lasem pojawia się wielki (Kolor) obłok w kształcie {d}(Zwierzę). G
 
 Leje jak z cebra. Ulicą płynie (Rzeczownik 2), a sąsiad wraca ze sklepu na (Pojazd). Prąd wyłącza się na (Okres czasu). Przy świeczkach gramy w {b}(Sport) i jemy {b}(Deser).
 
-Kiedy burza mija, nad działkami pojawia się tęcza, a w kałuży przed blokiem pływa (Ryba). Skąd się tam wzięła? Tego nie wie nikt.
+Kiedy burza mija, nad działkami pojawia się tęcza, a w kałuży przed blokiem pływa (Ryba). Skąd? Tego nie wie nikt.
 
 ## Kolejka po lody
 Najlepsza budka z lodami w (Miasto) jest otwarta tylko latem, a kolejka ciągnie się aż do (Budynek). Stoimy w niej (Okres czasu). Przed nami pan z (Zwierzę) na smyczy, za nami wycieczka z {d}(Kraj).
 
 Pani w budce ma czapkę z daszkiem i (Kolor) fartuch. Smaki: śmietankowy, czekoladowy, truskawkowy i nowość, o smaku {d}(Jedzenie). Brat zamawia trzy gałki z (Owoc w l.mn.), a ja biorę rożek o smaku {d}(Deser).
 
-Zanim zdążę polizać, lód spada mi na {b}(Część ciała). Tata mówi «(Okrzyk)» i kupuje drugi. Ten spada na {b}(Zwierzę domowe) sąsiadki, które jest zachwycone.
+Zanim zdążę polizać, lód spada mi na {b}(Część ciała). Tata mówi «(Okrzyk)» i kupuje drugi. Ten ląduje na {b}(Zwierzę domowe) sąsiadki, a sąsiadka śmieje się, że jej pupil i tak uwielbia lody.
 
 Wracamy do domu z lepkimi rękami i postanowieniem, że jutro przyjdziemy wcześniej.
 
@@ -101,7 +101,7 @@ Potem wchodzimy do wody. Jest zimna jak (Deser). (Imię żeńskie 1) pływa z (Z
 
 Pan (Imię męskie 1) pokazuje, jak skakać na główkę, i ląduje na (Część ciała). (Dźwięk)! Fala zalewa pół plaży i koc pewnej pani, która mówi «(Okrzyk)».
 
-Na koniec każdy dostaje dyplom i {b}(Jedzenie). Najlepiej z nas wszystkich pływa jednak (Zwierzę domowe) pana ratownika. Ono nie potrzebuje lekcji.
+Na koniec każdy dostaje dyplom i {b}(Jedzenie). Najlepiej z nas wszystkich pływa jednak (Zwierzę domowe) pana ratownika. Tu żadna lekcja nie jest potrzebna.
 
 ## Festiwal pod chmurką
 W sierpniu jedziemy z paczką przyjaciół na festiwal muzyczny pod (Miasto). Rozbijamy namiot obok (Pojazd) i od razu idziemy pod scenę.
