@@ -2,8 +2,8 @@
 // -ం nouns: పుస్తకం → పుస్తకాన్ని, పుస్తకానికి, పుస్తకంలో, పుస్తకాలు. Masculine -డు: రాముడు → రాముడిని, రాముడికి, రాముడితో.
 // Vowel-final nouns keep the word: పిల్లి → పిల్లిని, పిల్లికి; ఆవు → ఆవును, ఆవుకు (ని/కి after an i-stem, ను/కు after the others).
 // A short list holds the irregular obliques (ఇల్లు → ఇంటికి, ఇంట్లో; ఊరు → ఊరికి, ఊళ్ళో) and plurals (కాలు → కాళ్ళు, చెట్టు → చెట్లు).
-// Words ending in a consonant (హైదరాబాద్) take the ending after a zero-width non-joiner (హైదరాబాద్\u200Cలో); Latin words, digits and titles in
-// quotes take the plain ending (Pizzaని, 7కి, “ఈగ”లో).
+// Words ending in a consonant (హైదరాబాద్) take the ending after a zero-width non-joiner (హైదరాబాద్ + లో); Latin words, digits and
+// titles in quotes take the plain ending (Pizzaని, 7కి, “ఈగ”లో).
 
 const TELUGU = /[\u0C00-\u0C7F]/;
 const VIRAMA = '\u0C4D';
@@ -40,6 +40,9 @@ const IRREGULAR: Record<string, Irregular> = {
 	నెయ్యి: { obl: 'నేతి' },
 	చెట్టు: { acc: 'చెట్టుని', dat: 'చెట్టుకి', plural: 'చెట్లు' },
 	కోడి: { plural: 'కోళ్ళు' },
+	తాడు: { plural: 'తాళ్ళు' },
+	మనిషి: { plural: 'మనుషులు' },
+	వంటమనిషి: { plural: 'వంటమనుషులు' },
 	పువ్వు: { plural: 'పూలు' },
 	మనవడు: { obl: 'మనవడి', plural: 'మనవళ్ళు' },
 	తమ్ముడు: { plural: 'తమ్ముళ్ళు' },
@@ -72,8 +75,8 @@ const amStem = (w: string): string | null => {
 	if (w.endsWith('ము') && isConsonant(w.at(-3)) && aksharas(w) >= 3) return w.slice(0, -2);
 	return null;
 };
-/** Masculine -డు: రాముడు, కుర్రాడు. */
-const isMasculine = (w: string) => /(ుడు|ాడు)$/.test(w);
+/** Masculine -డు: రాముడు, కుర్రాడు (but not తాడు, "rope"). */
+const isMasculine = (w: string) => /(ుడు|ాడు)$/.test(w) && aksharas(w) >= 3;
 /** Not Telugu at the end (Latin, digits, quotes, "!"): endings go on as they are. */
 const isForeign = (w: string) => !TELUGU.test(w.at(-1) ?? '') || /[\u0C66-\u0C6F]$/.test(w);
 
@@ -95,13 +98,11 @@ function pluralWord(w: string): string {
 	if (isForeign(w)) return `${w}లు`;
 	const am = amStem(w);
 	if (am) return `${am}ాలు`;
-	if (/ుడు$/.test(w)) return `${w.slice(0, -3)}ులు`;
-	if (/ాడు$/.test(w)) return `${w.slice(0, -2)}ళ్ళు`;
+	if (isMasculine(w)) return /ుడు$/.test(w) ? `${w.slice(0, -3)}ులు` : `${w.slice(0, -2)}ళ్ళు`;
 	if (w.endsWith(VIRAMA)) return `${w}${ZWNJ}లు`;
 	const rules: [RegExp, string][] = [
-		[/ల్లు$/, 'ళ్ళు'],
 		[/([\u0C3E-\u0C4C])లు$/, '$1ళ్ళు'],
-		[/([\u0C3E-\u0C4C])రు$/, '$1ర్లు'],
+		[/([\u0C15-\u0C39\u0C3E-\u0C4C])రు$/, '$1ర్లు'],
 		[/([\u0C3E-\u0C4C])ను$/, '$1న్లు'],
 		[/ట్టు$/, 'ట్లు'],
 		[/డ్డు$/, 'డ్లు'],
@@ -126,7 +127,7 @@ export function pluralOf(answer: string): string {
 
 export type Case = 'nom' | 'acc' | 'dat' | 'loc' | 'with' | 'gen' | 'poss' | 'pp';
 
-/** Glues an ending on, with a zero-width non-joiner after a final consonant so it doesn't join it: హైదరాబాద్ + లో → హైదరాబాద్\u200Cలో. */
+/** Glues an ending on, with a zero-width non-joiner after a final consonant so it doesn't join it ("హైదరాబాద్" + "లో"). */
 const join = (stem: string, ending: string) => (stem.endsWith(VIRAMA) && TELUGU.test(ending[0] ?? '') ? stem + ZWNJ + ending : stem + ending);
 const front = (stem: string) => /[ిీైఇఈఐ]$/.test(stem);
 
@@ -220,13 +221,13 @@ export function attach(answer: string, after: string, plural = false): { answer:
 	const [head, w] = lastWord(answer);
 	if (!w) return null;
 	const text = after.normalize('NFC');
-	if (SPACED_PP.test(text)) return { answer: head + caseWord(w, 'pp', plural), after: text };
+	if (SPACED_PP.test(text)) return { answer: head + caseWord(w, 'pp', plural || looksPlural(w)), after: text };
 	const ending = readEnding(text);
 	if (!ending) return null;
 	const rest = text.slice(ending.length);
-	const isPlural = plural || ending.plural;
+	const isPlural = plural || looksPlural(w) || ending.plural;
 	// A plural ending on an answer that already is plural keeps the answer: "పిల్లులు" + "లు" → "పిల్లులు".
-	const word = ending.plural && !plural ? pluralWord(w) : w;
+	const word = ending.plural && !plural && !looksPlural(w) ? pluralWord(w) : w;
 	if (ending.case === 'nom') return { answer: head + word, after: rest };
 	const inflected = caseWord(word, ending.case, isPlural);
 	if (ending.case === 'gen') return { answer: head + inflected, after: (/యొక్క/.test(text.slice(0, ending.length)) ? ' యొక్క' : '') + rest };
