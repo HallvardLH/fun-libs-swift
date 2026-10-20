@@ -77,7 +77,7 @@ Năm giờ sáng, công viên gần nhà tôi đã đông như chợ. Các cô c
 
 Bác (Tên con trai) có một bài tập đặc biệt: vừa đi lùi vừa vỗ tay vào (Bộ phận cơ thể) và hô "(Từ ngộ nghĩnh)". Bác bảo bài này chữa được cả (Bệnh).
 
-Cô (Tên con gái) thì mang theo một cái (Thú cưng), mặc cho nó bộ (Quần áo) màu (Màu sắc) và bắt nó tập cùng. Nó trông rất (Cảm xúc).
+Cô (Tên con gái) thì mang theo một cái (Thú cưng), mặc cho nó cái (Quần áo) màu (Màu sắc) và bắt nó tập cùng. Nó trông rất (Cảm xúc).
 
 Tập xong, mọi người ngồi uống (Đồ uống) và bàn chuyện giá (Rau củ) ngoài chợ. Ai cũng đồng ý rằng phần ngon nhất của buổi tập là lúc nghỉ.
 
@@ -93,11 +93,11 @@ Bố về đích sau (Khoảng thời gian), lúc ban tổ chức đã dọn g�
 ## Đi câu cá với ông
 Sáng Chủ nhật, ông nội rủ tôi ra hồ câu cá. Ông mang theo cần câu, một cái (Đồ nội thất) gấp và mồi câu làm từ (Món ăn).
 
-Ông bảo câu cá cần nhất là kiên nhẫn. Chúng tôi ngồi im suốt (Khoảng thời gian). Một con (Côn trùng) đậu lên (Bộ phận cơ thể) của ông, nhưng ông vẫn không nhúc nhích.
+Ông bảo câu cá cần nhất là kiên nhẫn. Chúng tôi ngồi im suốt (Khoảng thời gian). Một cái (Côn trùng) đậu lên (Bộ phận cơ thể) của ông, nhưng ông vẫn không nhúc nhích.
 
 Bỗng cần câu cong vút. Ông kéo, tôi kéo, cả hai cùng hét: "(Câu cảm thán)" Thứ chúng tôi kéo lên không phải con cá mà là một cái (Danh từ) rất (Tính từ).
 
-Về nhà, ông kể với bà rằng hôm nay câu được một con (Cá) to bằng cái (Phương tiện). Bà gật đầu và dọn cho hai ông cháu một đĩa (Rau củ) xào.
+Về nhà, ông kể với bà rằng hôm nay câu được một cái (Cá) to bằng cái (Phương tiện). Bà gật đầu và dọn cho hai ông cháu một đĩa (Rau củ) xào.
 
 ## Đá bóng phủi chiều thứ Bảy
 Cứ chiều thứ Bảy, nhóm bạn tôi lại thuê sân cỏ nhân tạo đá bóng. Tiền sân chia đều, mỗi người (Số 1) nghìn đồng, đứa nào thua phải mua (Đồ uống).

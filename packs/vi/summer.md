@@ -10,11 +10,11 @@ Buổi trưa trời nắng (Tính từ 1), tôi nằm dưới quạt và nghĩ v
 Buổi tối cả nhà ngồi ăn dưa hấu ngoài hiên. Bố bảo mùa hè của bố hồi xưa còn (Tính từ 2) hơn nhiều, vì bố phải đi chăn (Con vật). Tôi nghe xong thấy rất (Cảm xúc).
 
 ## Về quê ngoại
-Mùa hè năm nào tôi cũng về quê ngoại ở (Thành phố). Xe khách chạy suốt (Khoảng thời gian), chở theo cả một cái (Danh từ 1) và hai bao (Trái cây) bà dặn mang về.
+Mùa hè năm nào tôi cũng về quê ngoại ở (Thành phố). Xe khách chạy suốt (Khoảng thời gian), chở theo cả một cái (Danh từ 1) và hai bao (Trái cây 1) bà dặn mang về.
 
 Vừa đến cổng, bà ngoại đã chạy ra ôm tôi và nói: "Trời ơi, cháu gầy như cái (Danh từ 2)!" Sau đó bà cho tôi ăn (Món ăn) liền ba bữa.
 
-Ở quê, tôi theo các anh họ đi bắt (Côn trùng), tắm sông và trèo lên cây (Trái cây 2). Thằng (Tên con trai) dạy tôi cách huýt sáo giống hệt một con (Chim).
+Ở quê, tôi theo các anh họ đi bắt (Côn trùng), tắm sông và trèo cây hái (Trái cây 2). Thằng (Tên con trai) dạy tôi cách huýt sáo giống hệt một cái (Chim).
 
 Ngày về, bà nhét đầy ba lô của tôi: gạo, trứng, (Rau củ) và một cái (Con vật) còn sống. Tôi vẫy tay mãi, lòng rất (Cảm xúc).
 
@@ -23,7 +23,7 @@ Cả gia đình (Họ) quyết định đi Vũng Tàu cuối tuần. Bố chở 
 
 Biển đông kín người. Bố thuê một cái (Đồ nội thất) nằm dưới ô, mẹ bôi kem chống nắng dày như (Chất liệu), còn tôi xây lâu đài cát cao bằng (Tòa nhà).
 
-Đang tắm thì một con (Cá) bơi qua và cắn nhẹ vào (Bộ phận cơ thể) của bố. Bố hét lên: "(Câu cảm thán)" rồi chạy lên bờ rất (Trạng từ).
+Đang tắm thì một cái (Cá) bơi qua và cắn nhẹ vào (Bộ phận cơ thể) của bố. Bố hét lên: "(Câu cảm thán)" rồi chạy lên bờ rất (Trạng từ).
 
 Buổi tối cả nhà ăn hải sản, gọi (Số) đĩa ốc và một nồi (Món ăn). Lúc về, ai cũng đỏ ửng như (Trái cây), nhưng ai cũng (Cảm xúc).
 
@@ -37,7 +37,7 @@ Cuối cùng gió nổi lên, diều của tôi vút lên trời và kêu "(Âm 
 Rồi dây đứt. Diều bay mất về phía (Địa điểm). Tôi đứng nhìn, rất (Cảm xúc), nhưng (Tên con trai 1) vỗ vai tôi: "Mai mình làm cái to hơn."
 
 ## Xe kem que
-Mỗi trưa hè, đầu ngõ lại vang lên tiếng loa: "Kem đây! Kem (Từ ngộ nghĩnh) đây!" Đó là chú bán kem que đạp chiếc (Phương tiện) cũ.
+Mỗi trưa hè, đầu ngõ lại vang lên tiếng loa: "Kem đây! Kem (Từ ngộ nghĩnh) đây!" Đó là chú bán kem que đạp cái (Phương tiện) cũ.
 
 Chú có đủ loại kem: kem đậu xanh, kem (Trái cây), kem (Rau củ) và một loại kem bí mật màu (Màu sắc) mà chưa ai dám thử.
 
@@ -61,7 +61,7 @@ Buổi đầu, thầy bảo chúng tôi bám thành bể và đạp chân. Tôi 
 
 Buổi thứ hai, tôi được tập nổi. Tôi nằm ngửa trên mặt nước, cứng đơ như một cái (Danh từ), và chìm rất (Trạng từ).
 
-Đến buổi thứ (Số), tôi đã bơi được kiểu chó. Thầy vỗ tay: "Em bơi như một con (Con vật) (Tính từ)!" Tôi coi đó là lời khen.
+Đến buổi thứ (Số), tôi đã bơi được kiểu chó. Thầy vỗ tay: "Em bơi như một cái (Con vật) (Tính từ)!" Tôi coi đó là lời khen.
 
 ## Thư từ trại hè
 Mẹ ơi,
@@ -99,9 +99,9 @@ Cuối tháng, tôi được điểm (Tính từ 2) nhất lớp. Mẹ thưởng
 ## Đánh giá khách sạn ven biển
 Một sao. Chúng tôi đặt phòng ở khách sạn "(Từ ngộ nghĩnh)" vì ảnh trên mạng có hồ bơi màu (Màu sắc 1) và ban công nhìn ra biển.
 
-Thực tế, hồ bơi có màu (Màu sắc 2) và có một con (Cá) sống trong đó. Ban công nhìn ra biển, nhưng phải đứng trên (Đồ nội thất) và nghiêng đầu.
+Thực tế, hồ bơi có màu (Màu sắc 2) và có một cái (Cá) sống trong đó. Ban công nhìn ra biển, nhưng phải đứng trên (Đồ nội thất) và nghiêng đầu.
 
-Bữa sáng "tự chọn" gồm (Món ăn) và (Trái cây), chỉ thế thôi. Máy lạnh kêu "(Âm thanh)" suốt đêm, và sáng nào cũng có một con (Côn trùng) đến chào chúng tôi.
+Bữa sáng "tự chọn" gồm (Món ăn) và (Trái cây), chỉ thế thôi. Máy lạnh kêu "(Âm thanh)" suốt đêm, và sáng nào cũng có một cái (Côn trùng) đến chào chúng tôi.
 
 Nhưng ông chủ khách sạn rất (Tính từ). Ông hát (Bài hát) cho chúng tôi nghe mỗi tối. Vì vậy, chúng tôi sẽ quay lại vào năm sau.
 
