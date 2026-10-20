@@ -1,5 +1,5 @@
 // App language. The UI follows the device's language when the app has it, English otherwise, unless the
-// user picked one in the app. Strings live in ./en.ts, ./nb.ts, ./es.ts, ./de.ts, ./pt.ts, ./fr.ts, ./sv.ts, ./da.ts, ./it.ts, ./nl.ts, ./hi.ts, ./zh.ts, ./ja.ts, ./id.ts, ./ko.ts, ./vi.ts, ./tr.ts, ./bn.ts, ./ru.ts, ./pl.ts, ./uk.ts, ./th.ts, ./mr.ts, ./ta.ts and ./te.ts; screens read them with useStrings().
+// user picked one in the app. Strings live in ./en.ts, ./nb.ts, ./es.ts, ./de.ts, ./pt.ts, ./fr.ts, ./sv.ts, ./da.ts, ./it.ts, ./nl.ts, ./hi.ts, ./zh.ts, ./ja.ts, ./id.ts, ./ko.ts, ./vi.ts, ./tr.ts, ./bn.ts, ./ru.ts, ./pl.ts, ./uk.ts, ./th.ts, ./mr.ts, ./ta.ts, ./te.ts, ./fil.ts, ./sw.ts and ./ms.ts; screens read them with useStrings().
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { getLocales, useLocales, type Locale } from 'expo-localization';
 import { create } from 'zustand';
@@ -9,6 +9,7 @@ import { da } from './da';
 import { de } from './de';
 import { en, type Strings } from './en';
 import { es } from './es';
+import { fil } from './fil';
 import { fr } from './fr';
 import { hi } from './hi';
 import { id } from './id';
@@ -16,12 +17,14 @@ import { it } from './it';
 import { ja } from './ja';
 import { ko } from './ko';
 import { mr } from './mr';
+import { ms } from './ms';
 import { nb } from './nb';
 import { nl } from './nl';
 import { pl } from './pl';
 import { pt } from './pt';
 import { ru } from './ru';
 import { sv } from './sv';
+import { sw } from './sw';
 import { ta } from './ta';
 import { te } from './te';
 import { th } from './th';
@@ -31,7 +34,7 @@ import { vi } from './vi';
 import { zh } from './zh';
 
 /** Languages the app is translated into, and the only ones stories can be written in. Matches the database's `locale` values. */
-export type Language = 'en' | 'nb' | 'es' | 'de' | 'pt' | 'fr' | 'sv' | 'da' | 'it' | 'nl' | 'hi' | 'zh' | 'ja' | 'id' | 'ko' | 'vi' | 'tr' | 'bn' | 'ru' | 'pl' | 'uk' | 'th' | 'mr' | 'ta' | 'te';
+export type Language = 'en' | 'nb' | 'es' | 'de' | 'pt' | 'fr' | 'sv' | 'da' | 'it' | 'nl' | 'hi' | 'zh' | 'ja' | 'id' | 'ko' | 'vi' | 'tr' | 'bn' | 'ru' | 'pl' | 'uk' | 'th' | 'mr' | 'ta' | 'te' | 'fil' | 'sw' | 'ms';
 
 export const LANGUAGES: { code: Language; name: string }[] = [
 	{ code: 'en', name: 'English' },
@@ -59,9 +62,12 @@ export const LANGUAGES: { code: Language; name: string }[] = [
 	{ code: 'mr', name: 'मराठी' },
 	{ code: 'ta', name: 'தமிழ்' },
 	{ code: 'te', name: 'తెలుగు' },
+	{ code: 'fil', name: 'Filipino' },
+	{ code: 'sw', name: 'Kiswahili' },
+	{ code: 'ms', name: 'Bahasa Melayu' },
 ];
 
-const STRINGS: Record<Language, Strings> = { en, nb, es, de, pt, fr, sv, da, it, nl, hi, zh, ja, id, ko, vi, tr, bn, ru, pl, uk, th, mr, ta, te };
+const STRINGS: Record<Language, Strings> = { en, nb, es, de, pt, fr, sv, da, it, nl, hi, zh, ja, id, ko, vi, tr, bn, ru, pl, uk, th, mr, ta, te, fil, sw, ms };
 
 /** The device's preferred app language: the first of its languages the app has, else English. Nynorsk and plain "no" get Bokmål. */
 function fromLocales(locales: Locale[]): Language {
@@ -92,6 +98,7 @@ function fromLocales(locales: Locale[]): Language {
 		if (code === 'mr') return 'mr';
 		if (code === 'ta') return 'ta';
 		if (code === 'te') return 'te';
+		if (code === 'fil' || code === 'tl') return 'fil';
 	}
 	return 'en';
 }
