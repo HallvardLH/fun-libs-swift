@@ -41,6 +41,9 @@ const IRREGULAR: Record<string, Irregular> = {
 	చెట్టు: { acc: 'చెట్టుని', dat: 'చెట్టుకి', plural: 'చెట్లు' },
 	కోడి: { plural: 'కోళ్ళు' },
 	తాడు: { plural: 'తాళ్ళు' },
+	మనవరాలు: { obl: 'మనవరాలి', plural: 'మనవరాళ్ళు' },
+	చెల్లెలు: { obl: 'చెల్లెలి', plural: 'చెల్లెళ్ళు' },
+	కోడలు: { obl: 'కోడలి', plural: 'కోడళ్ళు' },
 	మనిషి: { plural: 'మనుషులు' },
 	వంటమనిషి: { plural: 'వంటమనుషులు' },
 	పువ్వు: { plural: 'పూలు' },
@@ -51,6 +54,8 @@ const IRREGULAR: Record<string, Irregular> = {
 };
 /** Nouns that are plural in form: పాలు → పాలను, పాలకు. */
 const PLURAL_ONLY = new Set(['పాలు', 'పూలు', 'నీళ్ళు', 'వార్తలు', 'లెక్కలు']);
+/** Singular nouns that look like plurals. */
+const FALSE_PLURALS = new Set(['కర్నూలు', 'స్టూలు', 'నూలు']);
 
 /** Aksharas (syllable blocks) in a word: "కుక్కలు" → 3. */
 function aksharas(word: string): number {
@@ -84,11 +89,12 @@ const isForeign = (w: string) => !TELUGU.test(w.at(-1) ?? '') || /[\u0C66-\u0C6F
 export function looksPlural(answer: string): boolean {
 	const w = lastWord(answer)[1];
 	if (PLURAL_ONLY.has(w)) return true;
-	if (IRREGULAR[w]) return false;
+	if (IRREGULAR[w] || FALSE_PLURALS.has(w)) return false;
 	if (/ళ్ళు$/.test(w)) return true;
-	if (/(రాలు|ల్లు)$/.test(w)) return false;
+	if (/(ురాలు|ల్లు)$/.test(w)) return false;
+	if (/(ం|యి)లు$/.test(w)) return true;
 	if (/(\u0C4D|\u200C|[^\u0C00-\u0C7F])లు$/.test(w)) return true;
-	return aksharas(w) >= 3 && /([ాీెొోైు]|[\u0C15-\u0C39])లు$/.test(w);
+	return aksharas(w) >= 3 && /([ాీెొోైుూ]|[\u0C15-\u0C39])లు$/.test(w);
 }
 
 /** The plural of one word: "పుస్తకం" → "పుస్తకాలు", "పిల్లి" → "పిల్లులు", "కుక్క" → "కుక్కలు", "కాలు" → "కాళ్ళు", "రాముడు" → "రాములు". */
@@ -145,7 +151,8 @@ function caseWord(w: string, c: Exclude<Case, 'nom'>, plural: boolean): string {
 		return { acc: `${am}ాన్ని`, dat: `${am}ానికి`, loc: `${base}లో`, with: `${base}తో`, gen: base, poss: `${am}ానిది`, pp: base }[c];
 	}
 	const irr = IRREGULAR[w] ?? {};
-	const obl = irr.obl ?? (isMasculine(w) ? `${w.slice(0, -1)}ి` : w);
+	// -డు men and -రాలు women: రాముడు → రాముడి-, ఉపాధ్యాయురాలు → ఉపాధ్యాయురాలి-.
+	const obl = irr.obl ?? (isMasculine(w) || /ురాలు$/.test(w) ? `${w.slice(0, -1)}ి` : w);
 	const forms: Record<Exclude<Case, 'nom'>, string> = {
 		acc: irr.acc ?? join(obl, front(obl) ? 'ని' : 'ను'),
 		dat: irr.dat ?? join(obl, front(obl) ? 'కి' : 'కు'),

@@ -309,7 +309,7 @@ function fitEnding(answer: string, after: string, info: PromptInfo, plural: bool
 		if (locative) return { word: locative, after: rest, postposition: ending };
 		word = obliqueAnswer(trimmed, plural);
 	} else word = info.category.kind === 'proper' ? (PROPER_OBLIQUES[fold(trimmed)] ?? trimmed) : trimmed;
-	if (!consonantal) consonantal = /[क-हक़-य़ळऱ]़?$|[ोॉौ]$/.test(word);
+	if (!consonantal) consonantal = /[\u0915-\u0939\u0958-\u095F]़?$|[ोॉौ]$/.test(word);
 	if (plural) ending = ending === 'ला' ? 'ना' : /^(ने|नं)$/.test(ending) ? 'नी' : ending;
 	else ending = ending === 'ना' ? 'ला' : ending === 'नी' ? 'ने' : ending;
 	if (consonantal && LOCATIVE_SWAP[ending]) ending = LOCATIVE_SWAP[ending];
@@ -400,13 +400,15 @@ export function agree(segments: StorySegment[], prompts: string[], answered: boo
 		if (kind === 'verb') {
 			const ending = VERB_ENDINGS.find(([re]) => re.test(next.text));
 			const post = next.text.match(POSTPOSITION);
-			if (ending) {
-				const glued = next.text.match(ending[0])![0];
-				segments[i].text = verbForm(segments[i].text, ending[1], ending[1] === 'stem' ? glued : '');
-				next.text = next.text.slice(ending[1] === 'stem' ? glued.length : glued.length);
+			if (ending?.[1] === 'stem') {
+				// "(क्रियापद)णार", "(क्रियापद)ण्यासाठी": the stem, with the rest as written.
+				segments[i].text = verbForm(segments[i].text, 'stem', '');
+			} else if (ending) {
+				segments[i].text = verbForm(segments[i].text, ending[1], '');
+				next.text = next.text.replace(ending[0], '');
 			} else if (post) {
-				segments[i].text = verbForm(segments[i].text, 'noun', post[1]);
-				next.text = next.text.slice(post[0].length);
+				segments[i].text = verbForm(segments[i].text, 'noun', '');
+				next.text = post[1] + next.text.slice(post[0].length);
 			}
 			continue;
 		}

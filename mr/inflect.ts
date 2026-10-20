@@ -24,10 +24,10 @@ export interface Resolved {
 }
 
 const DEVANAGARI = /[ऀ-ॿ]/;
-const CONSONANT = /[क-हक़-य़ळऱ]़?$/;
+const CONSONANT = /[\u0915-\u0939\u0958-\u095F]़?$/;
 const lastWord = (s: string) => s.trim().split(/\s+/).at(-1) ?? '';
 /** Number of letters that start a syllable: "पि" 1, "लिहि" 2. */
-const syllables = (s: string) => (s.match(/[अ-औक-हक़-य़ळऱ](?!्)/g) ?? []).length;
+const syllables = (s: string) => (s.match(/[\u0905-\u0914\u0915-\u0939\u0958-\u095F](?!्)/g) ?? []).length;
 
 /** The -्या form of a word in -आ/-ई/-ए: "घोडा" → "घोड्या", "पाणी" → "पाण्या", "शेतकरी" → "शेतकऱ्या", "पांढरा" → "पांढऱ्या". */
 export function yaForm(word: string): string {
@@ -40,10 +40,10 @@ export function yaForm(word: string): string {
 /** Long ई/ऊ right before the final consonant gets short when an ending is added: "नागपूर" → "नागपुरा-", "बहीण" → "बहिणी-", "दूध" → "दुधा-". */
 const shorten = (word: string) =>
 	word
-		.replace(/ी((?:[क-हक़-य़ळऱ]़?्)*[क-हक़-य़ळऱ]़?)$/, 'ि$1')
-		.replace(/ू((?:[क-हक़-य़ळऱ]़?्)*[क-हक़-य़ळऱ]़?)$/, 'ु$1')
-		.replace(/^ई((?:[क-हक़-य़ळऱ]़?्)*[क-हक़-य़ळऱ]़?)$/, 'इ$1')
-		.replace(/^ऊ((?:[क-हक़-य़ळऱ]़?्)*[क-हक़-य़ळऱ]़?)$/, 'उ$1');
+		.replace(/ी((?:[\u0915-\u0939\u0958-\u095F]़?्)*[\u0915-\u0939\u0958-\u095F]़?)$/, 'ि$1')
+		.replace(/ू((?:[\u0915-\u0939\u0958-\u095F]़?्)*[\u0915-\u0939\u0958-\u095F]़?)$/, 'ु$1')
+		.replace(/^ई((?:[\u0915-\u0939\u0958-\u095F]़?्)*[\u0915-\u0939\u0958-\u095F]़?)$/, 'इ$1')
+		.replace(/^ऊ((?:[\u0915-\u0939\u0958-\u095F]़?्)*[\u0915-\u0939\u0958-\u095F]़?)$/, 'उ$1');
 
 /**
  * The सामान्यरूप of a singular noun, the stem every ending glues onto: "घोडा" → "घोड्या", "ससा" → "सशा", "वाघ" → "वाघा", "शाळा" → "शाळे",
