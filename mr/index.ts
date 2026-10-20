@@ -83,7 +83,6 @@ const PLURAL_ALIASES: Record<string, string> = {
 	वाहने: 'वाहन',
 	इमारती: 'इमारत',
 	खोल्या: 'खोली',
-	वस्तू: 'नाम',
 };
 
 /** English word types, for Marathi stories written with English blanks like (Animal). */
@@ -272,7 +271,6 @@ const POSTPOSITION = new RegExp(`^(?:्या|ा|े)?(${POSTPOSITIONS.join('|
 const SEPARATE = /^\s(ला|ने|चा|ची|चे|च्या|मध्ये|मधून|साठी|बरोबर|सोबत|कडे|कडून|पासून|पर्यंत|पेक्षा)(?![\p{L}\p{M}])/u;
 /** The locative त after a stem in a consonant becomes मध्ये: "बसमध्ये", "iPhone-मध्ये"; "तून" becomes "मधून". */
 const LOCATIVE_SWAP: Record<string, string> = { त: 'मध्ये', तून: 'मधून', तला: 'मधला', तली: 'मधली', तले: 'मधले', तल्या: 'मधल्या' };
-const POSSESSIVE = /^(चा|ची|चे|च्या|चं)$/;
 
 /** Verb endings glued to a (क्रियापद) blank. */
 const VERB_ENDINGS: [RegExp, VerbForm][] = [
