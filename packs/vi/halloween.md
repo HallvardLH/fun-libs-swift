@@ -55,7 +55,7 @@ Cô giáo chủ nhiệm thông báo: ai hóa trang đẹp nhất sẽ được m
 Cô giáo suy nghĩ rất lâu rồi trao giải cho bác bảo vệ, người vừa đi ngang qua với gương mặt (Tính từ) vì mất ngủ. Bác được thưởng một cái (Danh từ) và được cả lớp vỗ tay suốt (Số) phút.
 
 ## Đêm ngủ lại nhà bà ngoại
-Hè này, mấy anh em về quê ngoại ngủ lại. Bà ngoại kể chuyện ma suốt đến (Số 1) giờ đêm, chuyện nào cũng có một con (Sinh vật tưởng tượng) sống sau bụi tre.
+Hè này, mấy anh em về quê ngoại ngủ lại. Bà ngoại kể chuyện ma suốt đến (Số 1) giờ đêm, chuyện nào cũng có một cái (Sinh vật tưởng tượng) sống sau bụi tre.
 
 Nửa đêm, (Tên con gái) nghe thấy tiếng "(Âm thanh 1)" ngoài hiên. Cả bọn trùm chăn, chỉ thò ra mỗi cái (Bộ phận cơ thể), run như (Con vật).
 

@@ -336,6 +336,19 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
     generic: "Ada yang salah. Coba lagi.",
     tooLong: (max) => `Idenya maksimal ${max} karakter, ya.`,
   },
+  vi: {
+    signIn: "Hãy đăng nhập để viết truyện cùng AI.",
+    describe: "Hãy cho biết truyện nói về điều gì.",
+    busy: "Hiện có rất nhiều người đang viết truyện. Hãy thử lại sau khoảng một phút nhé.",
+    failed: "Lúc này chưa viết được truyện. Hãy thử lại sau ít phút.",
+    declined: "Ý tưởng này không thể thành truyện Fun Libs. Hãy thử ý tưởng khác nhé.",
+    wrong: "Truyện chưa được tạo đúng. Hãy thử lại.",
+    usedPlus: "Bạn đã dùng hết truyện AI của tháng này. Tháng sau sẽ có thêm!",
+    usedFree: "Bạn đã dùng hết truyện AI miễn phí của tháng này. Nhận Fun Libs Plus để viết thêm.",
+    stillUsed: "Lần thử này vẫn tính là một truyện AI của bạn.",
+    generic: "Đã có lỗi xảy ra. Hãy thử lại.",
+    tooLong: (max) => `Ý tưởng tối đa ${max} ký tự thôi nhé.`,
+  },
 };
 
 /** The language a request asks for, from the POST body or ?language= on a GET. */
