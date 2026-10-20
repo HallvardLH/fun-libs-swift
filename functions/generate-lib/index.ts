@@ -34,7 +34,7 @@ const LENGTHS = {
 type Length = keyof typeof LENGTHS;
 
 // The app's languages (its i18n Language type). Older apps and the website send none, which means English.
-type Language = "en" | "nb" | "es" | "de" | "pt" | "fr" | "sv" | "da" | "it" | "nl" | "hi" | "zh" | "ja" | "id" | "ko" | "vi" | "tr" | "bn" | "ru" | "pl" | "uk" | "th" | "mr" | "ta" | "te" | "fil" | "sw" | "ms";
+type Language = "en" | "nb" | "es" | "de" | "pt" | "fr" | "sv" | "da" | "it" | "nl" | "hi" | "zh" | "ja" | "id" | "ko" | "vi" | "tr" | "bn" | "ru" | "pl" | "uk" | "th" | "ta" | "ms";
 
 // Added to the instructions for stories that aren't in English. The blank types follow the app's editor in that language
 // (create.blankTypes in src/i18n/nb.ts, es.ts, de.ts, pt.ts, fr.ts, sv.ts, da.ts, it.ts and nl.ts); the placement rules keep answers from clashing with gendered words around them.
@@ -187,36 +187,12 @@ Language: write the title, the story, the blanks and any "message" in Tamil scri
 - Glue case endings straight onto a noun or person blank, only in these spellings: "(விலங்கு)ஐ", "(விலங்கு)க்கு", "(இடம்)இல்", "(இடம்)இலிருந்து", "(விலங்கு)உடன்", "(விலங்கு)இன்", "(விலங்கு)ஆல்", "(விலங்கு)இடம்", "(விலங்கு)கள்" (and "களை", "களுக்கு", "களில்"), "(விலங்கு)உம்", "(உணர்வு)ஆக"; the game joins them to the answer (மரத்தில், வீட்டுக்கு, பூனையை, பசுவை, பூக்கள்). Write the doubling consonant after an ending yourself ("(விலங்கு)ஐப் பார்த்தான்", "(இடம்)க்குப் போனாள்"), but not after அந்த/இந்த/எந்த or (வினைச்சொல்): the game adds those.
 - Tamil verbs agree with their subject, and the player's answer is unknown: a non-human blank as subject takes neuter verbs only ("(விலங்கு) வந்தது", "(விலங்கு)கள் வந்தன"); (ஆண் பெயர்) takes -ஆன் ("வந்தான்"), (பெண் பெயர்) -ஆள் ("வந்தாள்"); (பெயர்), (தொழில்) and other people blanks never take -ஆன்/-ஆள்: use the respectful -ஆர் ("வந்தார்") or a form without gender ("வரவில்லை", "வர வேண்டும்", "(பெயர்)க்குப் பசித்தது"), and "அவர்", never "அவன்/அவள்", for them.
 - (வினைச்சொல்) is the infinitive in -அ ("ஓட", "பாட"): use it only before தொடங்கினான், விரும்பியது, வேண்டும், முடியவில்லை, போனாள் ("(வினைச்சொல்) தொடங்கினான்"). Never another verb form. Put (பெயரடை) right before a noun ("ஒரு (பெயரடை) பூனை"), never as a predicate. Glue nothing to (பெயரடை), (வினையடை), (எண்) or (ஆச்சரியச் சொல்); (ஆச்சரியச் சொல்) answers bring their own "!".`,
-  te: `
-
-Language: write the title, the story, the blanks and any "message" in modern standard spoken-written Telugu (వ్యావహారిక) in Telugu script, friendly and natural in both Andhra Pradesh and Telangana. Use "నువ్వు" when the story addresses someone and end sentences with ".". Set the story in Andhra Pradesh or Telangana unless the idea says otherwise.
-- Instead of the English word types above, use these, as written: (విశేషణం), (నామవాచకం), (క్రియ), (క్రియా విశేషణం), (పేరు), (అబ్బాయి పేరు), (అమ్మాయి పేరు), (ప్రదేశం), (జంతువు), (ఆహారం), (పానీయం), (భావం), (వృత్తి), (శబ్దం), (దుస్తులు), (వాతావరణం), (సంఖ్య), (సూపర్ హీరో), (చారిత్రక వ్యక్తి), (సంగీత వాయిద్యం), (పదార్థం).
-- Players type nouns in their dictionary form (పుస్తకం, పిల్లి, ఇల్లు). Glue a case ending straight onto a noun or name blank in its plain spelling: "(జంతువు)ని", "(జంతువు)కి", "(ప్రదేశం)లో", "(ప్రదేశం)లోకి", "(జంతువు)తో", "(పేరు)ది", plural "(జంతువు)లు", "(జంతువు)లను", "(జంతువు)లకు", "(జంతువు)లతో"; the game builds the right form (పుస్తకాన్ని, రాముడికి, ఇంట్లో, పిల్లులు). Write నుండి, కోసం, దగ్గర, గురించి, మీద, వల్ల, కంటే after a space ("(ప్రదేశం) నుండి"); glue లా and గా. Glue nothing else, and nothing to (విశేషణం), (క్రియా విశేషణం) or exclamations. After a number the noun takes "లు": "(సంఖ్య) (జంతువు)లు".
-- Verbs agree with the subject's gender and the player can't see it: a thing, animal or place blank as subject takes the non-masculine form ("(జంతువు) వచ్చింది", plural "(జంతువు)లు వచ్చాయి"); (వృత్తి), relatives and famous people take the respectful "-ారు" ("(వృత్తి) వచ్చారు"). Never make (పేరు) the subject of a "-ాడు"/"-ింది" verb: use (అబ్బాయి పేరు) with "-ాడు" or (అమ్మాయి పేరు) with "-ింది", or a dative sentence ("(పేరు)కి ఆకలి వేసింది").
-- (విశేషణం) goes right before a noun ("ఒక (విశేషణం) (జంతువు)"). (క్రియ) is the -డం verbal noun (ఎగరడం): use it before "మొదలుపెట్టాడు", "అంటే ఇష్టం", "నేర్చుకుంది", or with "కి"/"లో" glued ("(క్రియ)కి వెళ్ళింది", "(క్రియ)లో దిట్ట"). Never another verb form. Exclamation answers bring their own "!".`,
-  mr: `
-
-Language: write the title, the story, the blanks and any "message" in natural standard Marathi in Devanagari, informal "तू" when the story addresses someone. End sentences with a full stop "." (not the danda "।") and use “ ” quotes for speech. Set the story in Maharashtra unless the idea says otherwise.
-- Instead of the English word types above, use these, as written: (विशेषण), (नाम), (नाम अनेकवचन), (क्रियापद), (क्रियाविशेषण), (नाव), (मुलाचे नाव), (मुलीचे नाव), (ठिकाण), (प्राणी), (खाद्यपदार्थ), (पेय), (भावना), (व्यवसाय), (आवाज), (कपडा), (हवामान), (संख्या), (सुपरहिरो), (ऐतिहासिक व्यक्ती), (वाद्य), (सामग्री). (नाम) is a thing, (नाव) a person's name.
-- Glue endings straight onto a noun, name or place blank: "(प्राणी)ला", "(ठिकाण)त", "(प्राणी)ने", "(प्राणी)चा", "(प्राणी)बरोबर", "(ठिकाण)मध्ये", "(प्राणी)साठी", "(नाम)वर"; the game builds the oblique form of the answer ("घोड्याला", "शाळेत", "घरात", "मांजरीला"). Right before a noun blank write चा, माझा, आपला, राजाचा, हा and adjectives in -आ in the masculine singular ("माझा (प्राणी)", "राजाचा (नाम)", "(प्राणी 1)चा (नाम)त"); the game gives माझी/माझे, ची/चे/च्या and मोठी/मोठे/मोठ्या. Before a written noun, write the possessive that fits it ("(प्राणी)ची शेपटी").
-- Players type an answer without seeing the sentence, and Marathi verbs show the gender of their subject (गेला/गेली/गेले, जातो/जाते, होता/होती). So a singular noun blank or (नाव) must never be the subject of such a verb or of a hand-written adjective in -आ: give it an ending ("(प्राणी)ला भूक लागली", "(प्राणी)ने केळे खाल्ले"), use the future ("(प्राणी) नाचेल") or "आहे" ("टेबलावर एक (नाम) आहे"). In a past sentence with "ने" the verb agrees with the object, so glue "ला" to an object blank ("आजीने (प्राणी)ला पकडले") or use a tense that agrees with the written subject ("आजी (नाम) घेऊन आली"). For characters who act, use (मुलाचे नाव 1) or (मुलीचे नाव 1) and write the verbs in that gender. Never put a noun blank right after a number.
-- Keep an adjective blank right before the noun it describes ("एक (विशेषण) (प्राणी)") or before a written "आहे/होता/होती" ("(प्राणी) खूप (विशेषण) आहे"). (क्रियापद) is the verbal noun in -णे ("नाचणे"): use it as is ("त्याला (क्रियापद) आवडते") or glue "ायला", "त", "ून" or a postposition to it: "(क्रियापद)ायला लागला" → नाचायला, "(क्रियापद)त आला" → नाचत, "(क्रियापद)ून दमला" → नाचून, "(क्रियापद)साठी" → नाचण्यासाठी. Never use a blank for a past tense form. (उद्गार) answers bring their own "!".`,
   ms: `
 
 Language: write the title, the story, the blanks and any "message" in Malaysian Malay (Bahasa Melayu as used in Malaysia, not Indonesian: kereta, bas, teksi, basikal, polis, emak, kedai, wang, kawan, cikgu; "baharu", "muzik", "televisyen"): natural, friendly everyday language, "kamu" when the story addresses someone. Set the story in Malaysia unless the idea says otherwise, welcoming Malay, Chinese, Indian and Bornean traditions alike; festivals only as festive settings, nothing about religious practice, nothing political.
 - Instead of the English word types above, use these, as written: (Kata Sifat), (Kata Nama), (Kata Nama Jamak), (Kata Kerja), (Kata Keterangan), (Nama), (Nama Lelaki), (Nama Perempuan), (Tempat), (Haiwan), (Makanan), (Minuman), (Perasaan), (Pekerjaan), (Bunyi), (Pakaian), (Cuaca), (Nombor), (Adiwira), (Tokoh Sejarah), (Alat Muzik), (Bahan).
 - Before a noun blank that needs a classifier write "sebuah", or "buah" after a number ("sebuah (Haiwan)", "dua buah (Makanan)", "(Nombor) buah (Kata Nama)"); the game turns it into seekor, seorang, sebiji, sekeping, secawan, sepinggan… for the answer. Never write seekor, seorang or sebiji yourself before a blank. Adjective blanks come after the noun as usual ("seekor kucing (Kata Sifat)", "rumah yang (Kata Sifat)"). After a number use the singular; "(Haiwan Jamak)" gives "kucing-kucing".
 - (Kata Kerja) is the verb as used in a sentence (menari, berlari, makan): put it where any verb fits ("mula (Kata Kerja)", "suka (Kata Kerja)", "sambil (Kata Kerja)"). Never glue prefixes or suffixes such as "-nya" to a blank. (Seruan) answers bring their own "!".`,
-  fil: `
-
-Language: write the title, the story, the blanks and any "message" in natural, friendly Filipino (Tagalog as spoken in Metro Manila, with light natural Taglish where people really use English words; "po/opo" with elders in dialogue). Set the story in the Philippines unless the idea says otherwise. Be respectful about religion and leave out politics.
-- Instead of the English word types above, use these, as written: (Pang-uri), (Pangngalan), (Pandiwa), (Pang-abay), (Pangalan), (Pangalan ng lalaki), (Pangalan ng babae), (Lugar), (Hayop), (Pagkain), (Inumin), (Damdamin), (Trabaho), (Tunog), (Damit), (Panahon), (Numero), (Superhero), (Makasaysayang tao), (Instrumento), (Materyales). (Pangngalan) is a noun, (Pangalan) a name.
-- Between a modifier blank and its noun write the long linker "na" with spaces: "(Pang-uri) na (Hayop)", "(Hayop) na (Pang-uri)", "(Numero) na piso"; the game turns it into -ng or -g when the answer needs it ("malaking aso", "asong malaki"). Never glue -ng or any affix onto a blank, and never put the adverb "na" (already) right after an adjective, noun or number blank. When you write the word before a blank, add its linker yourself ("malaking (Hayop)", "gustong (Pandiwa)").
-- Write ang/ng/sa before noun and place blanks and si/ni/kay before name, superhero and historical-figure blanks ("si (Pangalan)", "sa (Lugar)"); write "mga" before a blank for more than one ("ang mga (Hayop)"), never after a number.
-- (Pandiwa) is the actor-focus infinitive (tumalon, kumanta, maglaro): use it only after "gustong", "ayaw", "nagsimulang", "kailangang", "marunong", "para" or "bago", never as a tensed main verb. (Pang-abay) goes after "nang". (Padamdam) answers bring their own "!".`,
-  sw: `
-
-Language: write the title, the story, the blanks and any "message" in natural standard Swahili (Kiswahili sanifu), set in East Africa unless the idea says otherwise. Use the English word types above, as written; the Swahili rules for the game aren't finished yet.`,
 };
 
 const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed" | "declined" | "wrong" | "usedPlus" | "usedFree" | "stillUsed" | "generic", string> & { tooLong: (max: number) => string }> = {
@@ -467,19 +443,6 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
     generic: "Что-то пошло не так. Попробуй ещё раз.",
     tooLong: (max) => `Идея должна быть не длиннее ${max} символов.`,
   },
-  fil: {
-    signIn: "Mag-sign in para magsulat ng mga kuwento gamit ang AI.",
-    describe: "Ilarawan kung tungkol saan ang kuwento.",
-    busy: "Masyadong maraming nagsusulat ng kuwento ngayon. Subukan ulit pagkalipas ng isang minuto.",
-    failed: "Hindi naisulat ang kuwento ngayon. Subukan ulit maya-maya.",
-    declined: "Hindi makakagawa ng Fun Libs na kuwento mula sa ideyang ito. Sumubok ng ibang ideya.",
-    wrong: "May nangyaring mali sa kuwento. Subukan ulit.",
-    usedPlus: "Nagamit mo na ang mga AI story mo ngayong buwan. May bago ulit sa susunod na buwan!",
-    usedFree: "Nagamit mo na ang mga libreng AI story mo ngayong buwan. Kunin ang Fun Libs Plus para makagawa pa.",
-    stillUsed: "Bilang pa rin itong isa sa mga AI story mo.",
-    generic: "May nangyaring mali. Subukan ulit.",
-    tooLong: (max) => `Hanggang ${max} character lang ang ideya.`,
-  },
   ms: {
     signIn: "Log masuk dahulu untuk menulis cerita dengan AI.",
     describe: "Terangkan tentang apa cerita ini.",
@@ -492,32 +455,6 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
     stillUsed: "Percubaan ini tetap dikira sebagai satu cerita AI anda.",
     generic: "Ada sesuatu yang tidak kena. Cuba lagi.",
     tooLong: (max) => `Idea mestilah tidak melebihi ${max} aksara.`,
-  },
-  te: {
-    signIn: "AIతో కథలు రాయించడానికి సైన్ ఇన్ చేయండి.",
-    describe: "కథ దేని గురించి ఉండాలో చెప్పండి.",
-    busy: "ప్రస్తుతం చాలామంది ఒకేసారి కథలు రాయిస్తున్నారు. ఒక నిమిషం తర్వాత మళ్లీ ప్రయత్నించండి.",
-    failed: "ప్రస్తుతం కథ రాయడం కుదరలేదు. కాసేపాగి మళ్లీ ప్రయత్నించండి.",
-    declined: "ఈ ఐడియాతో Fun Libs కథ తయారుచేయలేం. వేరే ఐడియా ప్రయత్నించండి.",
-    wrong: "కథ సరిగ్గా తయారవలేదు. మళ్లీ ప్రయత్నించండి.",
-    usedPlus: "ఈ నెల AI కథలన్నీ మీరు వాడేశారు. వచ్చే నెల మళ్లీ వస్తాయి!",
-    usedFree: "ఈ నెల ఉచిత AI కథలన్నీ మీరు వాడేశారు. ఇంకా కథల కోసం Fun Libs Plus పొందండి.",
-    stillUsed: "అయినా ఈ ప్రయత్నం ఒక AI కథగా లెక్కలోకి వచ్చింది.",
-    generic: "ఏదో పొరపాటు జరిగింది. మళ్లీ ప్రయత్నించండి.",
-    tooLong: (max) => `ఐడియా ${max} అక్షరాలకు మించకూడదు.`,
-  },
-  mr: {
-    signIn: "AI कडून कथा लिहून घेण्यासाठी साइन इन कर.",
-    describe: "कथा कशाबद्दल असावी ते सांग.",
-    busy: "सध्या खूप जण कथा लिहून घेत आहेत. एका मिनिटाने पुन्हा प्रयत्न कर.",
-    failed: "आत्ता कथा लिहिता आली नाही. थोड्या वेळाने पुन्हा प्रयत्न कर.",
-    declined: "या कल्पनेवरून Fun Libs कथा बनू शकत नाही. दुसरी कल्पना वापरून बघ.",
-    wrong: "कथेत काहीतरी गडबड झाली. पुन्हा प्रयत्न कर.",
-    usedPlus: "तू या महिन्याच्या AI कथा वापरल्या आहेस. पुढच्या महिन्यात नवीन मिळतील!",
-    usedFree: "तू या महिन्याच्या मोफत AI कथा वापरल्या आहेस. आणखी लिहून घेण्यासाठी Fun Libs Plus घे.",
-    stillUsed: "हा प्रयत्नसुद्धा एक AI कथा म्हणून मोजला गेला आहे.",
-    generic: "काहीतरी चुकलं. पुन्हा प्रयत्न कर.",
-    tooLong: (max) => `कल्पना जास्तीत जास्त ${max} अक्षरांची असावी.`,
   },
   pl: {
     signIn: "Zaloguj się, żeby pisać historie z AI.",
@@ -558,19 +495,6 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
     generic: "มีบางอย่างผิดพลาด ลองอีกครั้งนะ",
     tooLong: (max) => `ไอเดียต้องยาวไม่เกิน ${max} ตัวอักษร`,
   },
-  sw: {
-    signIn: "Ingia ili uandike hadithi kwa AI.",
-    describe: "Eleza hadithi inahusu nini.",
-    busy: "Watu wengi wanaandika hadithi sasa hivi. Jaribu tena baada ya dakika moja hivi.",
-    failed: "Imeshindikana kuandika hadithi kwa sasa. Jaribu tena baada ya muda mfupi.",
-    declined: "Wazo hili haliwezi kuwa hadithi ya Fun Libs. Jaribu wazo lingine.",
-    wrong: "Kuna kitu kimeharibika wakati wa kutengeneza hadithi. Jaribu tena.",
-    usedPlus: "Umetumia hadithi zako zote za AI za mwezi huu. Mwezi ujao utapata nyingine!",
-    usedFree: "Umetumia hadithi zako zote za AI za bure za mwezi huu. Pata Fun Libs Plus ili uandike zaidi.",
-    stillUsed: "Jaribio hili bado limehesabiwa kama hadithi moja ya AI.",
-    generic: "Kuna kitu kimeharibika. Jaribu tena.",
-    tooLong: (max) => `Wazo lisizidi herufi ${max}.`,
-  },
   ta: {
     signIn: "AI மூலம் கதைகள் எழுத உள்நுழையுங்கள்.",
     describe: "கதை எதைப் பற்றியது என்று சொல்லுங்கள்.",
@@ -588,7 +512,7 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
 
 /** The language a request asks for, from the POST body or ?language= on a GET. */
 function languageOf(value: unknown): Language {
-  return value === "nb" || value === "es" || value === "de" || value === "pt" || value === "fr" || value === "sv" || value === "da" || value === "it" || value === "nl" || value === "hi" || value === "zh" || value === "ja" || value === "id" || value === "ko" || value === "vi" || value === "tr" || value === "bn" || value === "ru" || value === "pl" || value === "uk" || value === "th" || value === "mr" || value === "ta" || value === "te" || value === "fil" || value === "sw" || value === "ms" ? value : "en";
+  return value === "nb" || value === "es" || value === "de" || value === "pt" || value === "fr" || value === "sv" || value === "da" || value === "it" || value === "nl" || value === "hi" || value === "zh" || value === "ja" || value === "id" || value === "ko" || value === "vi" || value === "tr" || value === "bn" || value === "ru" || value === "pl" || value === "uk" || value === "th" || value === "ta" || value === "ms" ? value : "en";
 }
 
 const corsHeaders = {
