@@ -273,7 +273,7 @@ function uOrV(before: string, word: string): string {
 	if (!word) return 'у';
 	if (VOWELS.includes(word[0])) return 'в';
 	if (/^[вфу]|^(льв|св|тв|хв|зв|дв|сх)/.test(word)) return 'у';
-	return VOWELS.includes(before) ? 'в' : 'у';
+	return before && VOWELS.includes(before) ? 'в' : 'у';
 }
 /** з, із or зі from the sounds around it: "з Києва", "зі школи", "із села", "кіт із собакою". */
 function zIzZi(before: string, word: string): string {
