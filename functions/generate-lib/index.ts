@@ -278,6 +278,19 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
     generic: "出了点问题，请再试一次。",
     tooLong: (max) => `点子请控制在 ${max} 个字以内。`,
   },
+  ja: {
+    signIn: "AI でストーリーを書くにはログインしてください。",
+    describe: "どんなストーリーにしたいか教えてください。",
+    busy: "ただいまストーリーを書いている人が多いです。1 分ほどしてからもう一度お試しください。",
+    failed: "今はストーリーを書けませんでした。少ししてからもう一度お試しください。",
+    declined: "このアイデアでは Fun Libs のストーリーを作れません。別のアイデアを試してください。",
+    wrong: "ストーリーがうまくできませんでした。もう一度お試しください。",
+    usedPlus: "今月の AI ストーリーを使い切りました。来月また使えます！",
+    usedFree: "今月の無料 AI ストーリーを使い切りました。もっと書くなら Fun Libs Plus をどうぞ。",
+    stillUsed: "今回も AI ストーリーを 1 件消費しました。",
+    generic: "問題が発生しました。もう一度お試しください。",
+    tooLong: (max) => `アイデアは ${max} 文字以内にしてください。`,
+  },
 };
 
 /** The language a request asks for, from the POST body or ?language= on a GET. */
