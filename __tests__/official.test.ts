@@ -16,6 +16,7 @@ const LANGUAGES: { code: Exclude<GameLanguage, 'en'>; name: string }[] = [
 	{ code: 'it', name: 'Italian' },
 	{ code: 'nl', name: 'Dutch' },
 	{ code: 'hi', name: 'Hindi' },
+	{ code: 'zh', name: 'Chinese' },
 ];
 
 for (const { code, name } of LANGUAGES) {
