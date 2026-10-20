@@ -129,3 +129,12 @@ Wieczorem palimy ognisko. Pieczemy kiełbaski i {b}(Jedzenie 1) na patykach, cio
 W nocy coś szura przy namiocie: (Dźwięk)! Wujek bierze latarkę i odważnie wychodzi na zewnątrz. Przy namiocie stoi (Zwierzę) i je {b}(Jedzenie 2) prosto z naszego plecaka. Wujek krzyczy «(Okrzyk)» i wskakuje z powrotem do śpiwora.
 
 Rano okazuje się, że namiot stoi na mrowisku. Wszędzie są (Owad w l.mn.): w butach, w (Ubranie) i w kanapkach. Wujek mówi, że to najlepszy biwak w jego życiu.
+
+## Stoisko z lemoniadą
+(Imię żeńskie 1) i (Imię męskie 1) postanawiają zarobić na wakacje. Przed blokiem rozkładają (Mebel) i wieszają kartkę: „Lemoniada — dwa złote”. Przepis jest tajny: woda, cytryny, cukier i odrobina {d}(Napój). Dla odważnych jest też lemoniada o smaku {d}(Warzywo).
+
+Pierwszy klient to pan (Nazwisko) z psem. Pije, krzywi się i mówi «(Okrzyk)». Potem przychodzi (Zawód) w (Ubranie) i kupuje kubek dla siebie i drugi dla {d}(Zwierzę domowe).
+
+O południu robi się tak gorąco, że kolejka ciągnie się aż do (Budynek). (Imię męskie 1) dorzuca do oferty {b}(Deser) od babci, a (Imię żeńskie 1) śpiewa klientom (Piosenka).
+
+Wieczorem liczą pieniądze. Starczy na lody, a nawet na {b}(Przymiotnik) (Zabawka). Postanawiają, że jutro otwierają drugie stoisko przy (Miejsce).
