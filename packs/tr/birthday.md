@@ -132,8 +132,8 @@ Sonunda mikrofonu aldı ve uzun ömrün sırrını açıkladı: “Her sabah bir
 ## Doğum günü hazine avı
 (Ad 1)ın doğum günü için babası bir hazine avı hazırladı. İlk ipucu (Mobilya)ın altındaydı.
 
-İpucunda şöyle yazıyordu: “(Renk) olan şeyin içine bak.” (Ad 1) bütün evi aradı ve sonunda ipucunu (Sebze)ın içinde buldu. İkinci ipucu onu (Oda)a gönderdi.
+İpucunda şöyle yazıyordu: “(Renk) olan şeyin içine bak.” (Ad 1) bütün evi aradı ve sonunda ipucunu (Sebze)ın içinde buldu. İkinci ipucu onu (Oda 1)a gönderdi.
 
-(Oda)da bir (Hayvan) ve bir not vardı: “(Sayı) kere (Fiil) ve sonra (Ünlü)ı ara.” (Ad 1) bunu yaptı. Kimse telefonu açmadı.
+(Oda 1)da bir (Hayvan) ve bir not vardı: “(Sayı) kere (Fiil) ve sonra (Ünlü)ı ara.” (Ad 1) bunu yaptı. Kimse telefonu açmadı.
 
 Son ipucu “(Komik kelime)” diyordu. (Ad 1) uzun süre düşündü, sonra bahçeyi kazmaya başladı. Hazine sandığının içinde bir (Oyuncak), bir kutu (Tatlı) ve bütün ailesi vardı. Hepsi “(Ünlem)” diye bağırdı.

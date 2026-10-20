@@ -12,20 +12,20 @@ Noel Baba çok (Duygu) oldu. Akşam bir lokantada (Yemek) yedi, (İçecek) içti
 ## Ofiste yılbaşı partisi
 Bu yıl ofisin yılbaşı partisi (Yer)de yapıldı ve organizasyonu muhasebeden (Erkek adı 1) Bey üstlendi.
 
-Süsleme için (Sayı) metre (Renk) ışık aldı, ama hepsini yanlışlıkla müdürün (Mobilya)ına sardı. İkram masasında (Yemek), (Tatlı) ve sadece (Kız adı 1) Hanım'ın içtiği (İçecek) vardı.
+Süsleme için (Sayı) metre (Renk) ışık aldı, ama hepsini yanlışlıkla müdürün odasındaki (Mobilya)a sardı. İkram masasında (Yemek), (Tatlı) ve sadece (Kız adı 1) Hanım'ın içtiği (İçecek) vardı.
 
 Gece yarısına doğru biri hoparlörden (Şarkı) açtı. İnsan kaynaklarından (Kız adı 1) Hanım masaya çıkıp (Dans) yaptı. Stajyer (Erkek adı 2) ise fotokopi makinesine (Vücut parçası)ı sokup çıkaramadı.
 
 Ertesi sabah herkes işe çok (Duygu) geldi. Müdür bir e-posta gönderdi. Konu satırında tek kelime yazıyordu: “(Ünlem)” Seneye partiyi yine (Erkek adı 1) Bey yapacak.
 
 ## Gizli Noel Baba
-Ofiste bu yıl gizli Noel Baba oynadık. Herkes bir kâğıt çekti ve ben muhasebeden (Soyadı) Bey'i çektim.
+Ofiste bu yıl gizli Noel Baba oynadık. Herkes bir kâğıt çekti ve ben muhasebeden (Soyadı 1) Bey'i çektim.
 
-(Soyadı) Bey hakkında bildiğim tek şey her gün öğlen (Yemek) yediğiydi. Ona ne alacağımı bilemedim. (Süre) boyunca düşündüm, sonra (Marka) mağazasına gidip bir (İsim) aldım ve (Renk) kâğıda sardım.
+(Soyadı 1) Bey hakkında bildiğim tek şey her gün öğlen (Yemek) yediğiydi. Ona ne alacağımı bilemedim. (Süre) boyunca düşündüm, sonra (Marka) mağazasına gidip bir (İsim) aldım ve (Renk) kâğıda sardım.
 
 Hediye günü herkes paketini açtı. (Kız adı) Hanım bir (Hayvan) heykeli aldı, (Erkek adı) Bey içinde (Sayı) tane (Sebze) olan bir kutu buldu.
 
-(Soyadı) Bey paketimi açtı ve uzun süre sustu. Sonra ağlamaya başladı. Çocukluğundan beri tam böyle bir hediye istiyormuş. O günden beri bana her sabah (İçecek) getiriyor ve ben hâlâ ne aldığımı tam olarak bilmiyorum.
+(Soyadı 1) Bey paketimi açtı ve uzun süre sustu. Sonra ağlamaya başladı. Çocukluğundan beri tam böyle bir hediye istiyormuş. O günden beri bana her sabah (İçecek) getiriyor ve ben hâlâ ne aldığımı tam olarak bilmiyorum.
 
 ## Yılbaşı ağacı
 Bu yıl salona bir yılbaşı ağacı koymaya karar verdik ve işler biraz (Sıfat 1) gitti.
@@ -39,7 +39,7 @@ Sabah ağacı yeniden diktik. Artık biraz eğri ve biraz (Sıfat 2), ama bizim 
 ## Noel Baba'ya mektup
 Sevgili Noel Baba,
 
-Bu yıl çok (Sıfat 1) bir çocuktum. Sadece bir kere kardeşimi (Oda)a kilitledim ve sadece iki kere annemin (Tatlı)ını yedim. Bence bu iyi bir sonuç.
+Bu yıl çok (Sıfat 1) bir çocuktum. Sadece bir kere kardeşimi (Oda)a kilitledim ve sadece iki kere annemin sakladığı (Tatlı)ı yedim. Bence bu iyi bir sonuç.
 
 Bu yılbaşı için şunları istiyorum: bir (Oyuncak), bir (Evcil hayvan), (Şehir)e bir bilet ve (Ünlü) ile tanışmak. Eğer bunlar zorsa, bir kutu (Yemek) de olur.
 
@@ -87,16 +87,16 @@ Sonunda herkes hediyeleri değiştirdi ama kimse memnun olmadı. Annem “(Ünle
 ## Ren geyiği iş görüşmesi
 Noel Baba'nın ekibinde bir ren geyiği emekli oldu ve iş görüşmeleri başladı.
 
-İlk aday bir (Hayvan 1)dı. Hayır, öyle demek olmaz: ilk aday bir (Hayvan 1) olarak kapıdan girdi. Uçamıyordu ama (Fiil)ı çok iyi biliyordu. Noel Baba çok (Duygu) oldu.
+İlk aday kapıdan giren bir (Hayvan 1) oldu. Uçamıyordu ama (Fiil)ı çok iyi biliyordu. Noel Baba çok (Duygu) oldu.
 
 İkinci aday bir (Kuş)tan gelen tavsiye mektubuyla geldi. Kendisinin (Sayı) yıl (Meslek) olarak çalıştığını, en sevdiği yemeğin (Yemek) olduğunu söyledi.
 
-Son aday küçük bir (Hayvan 2)dan başka bir şey değildi, ama burnu (Renk) renkte parlıyordu ve (Şarkı) söylüyordu. Noel Baba hemen “(Ünlem)” dedi ve onu işe aldı. Maaşı ayda bir çuval (Sebze).
+Son aday küçük bir (Hayvan 2) oldu, ama burnu (Renk) renkte parlıyordu ve (Şarkı) söylüyordu. Noel Baba hemen “(Ünlem)” dedi ve onu işe aldı. Maaşı ayda bir çuval (Sebze).
 
 ## Kardan adam
 Bu yıl Erzurum'da öyle bir kar yağdı ki biz de bahçede kardan adam yaptık.
 
-Önce kocaman bir kartopu yuvarladık, sonra üstüne daha küçük bir tane koyduk. Burnuna havuç yerine (Sebze) taktık, gözlerine iki (İsim), boynuna da babamın (Renk) (Giysi)ını sardık.
+Önce kocaman bir kartopu yuvarladık, sonra üstüne daha küçük bir tane koyduk. Burnuna havuç yerine (Sebze) taktık, gözlerine iki (İsim), boynuna da babamın (Renk) bir (Giysi)ı sardık.
 
 Ona (Ad 1) adını verdik. Gece pencereden baktım ve (Ad 1)ın (Zarf) el salladığını gördüm. Sonra bir (Hayvan)la birlikte (Dans) yaptı.
 
@@ -121,13 +121,13 @@ Stajyerin kazağı ise bir (Yemek) şeklindeydi ve kokusu da aynıydı. Jüri ç
 Sonunda birinciliği müdür kazandı. Kazağında kendi fotoğrafı ve “(Komik kelime)” yazısı vardı. Ödülü bir kutu (Tatlı) ve tam (Süre) izin oldu. Herkes onun bu kazağı her gün giydiğini biliyordu.
 
 ## Noel gecesi kilisede
-Beyoğlu'ndaki eski kilisede Noel gecesi ayini vardı ve komşumuz (Kız adı) Hanım bizi de davet etti.
+Beyoğlu'ndaki eski kilisede Noel gecesi ayini vardı ve komşumuz (Kız adı 1) Hanım bizi de davet etti.
 
 Kilise mumlarla aydınlanmıştı ve içerisi çok (Sıfat) görünüyordu. Koro (Şarkı) söyledi, bir çocuk da (Çalgı) çaldı. Ben kendimi çok (Duygu) hissettim.
 
 Ayinden sonra bahçede sıcak (İçecek) ve (Tatlı) ikram edildi. Rahip Efendi bize kilisenin (Sayı) yıllık olduğunu ve bir zamanlar çatısında bir (Kuş) yaşadığını anlattı.
 
-Eve dönerken İstiklal Caddesi ışıl ışıldı. Tramvay (Zarf) geçti, bir sokak müzisyeni (Şarkı 2) çaldı. (Kız adı) Hanım bize küçük bir (İsim) hediye etti ve “Mutlu Noeller” dedi.
+Eve dönerken İstiklal Caddesi ışıl ışıldı. Tramvay (Zarf) geçti, bir sokak müzisyeni (Şarkı 2) çaldı. (Kız adı 1) Hanım bize küçük bir (İsim) hediye etti ve “Mutlu Noeller” dedi.
 
 ## Elfin yaramazlığı
 Noel Baba'nın atölyesinde (Ad 1) adında çok (Sıfat) bir elf çalışıyordu.

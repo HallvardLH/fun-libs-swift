@@ -55,7 +55,7 @@ Bayramın ikinci günü annemle bütün akrabaları ziyaret ettik. Toplamda (Say
 Akşam eve döndüğümüzde ceplerim şeker doluydu ve midem (Hastalık) olmuştu. Ama bayramlıklarımı çıkarırken çok (Duygu) hissediyordum.
 
 ## Çocuk Masası
-Büyük aile yemeklerinde biz çocuklar her zaman (Oda)daki küçük masada otururuz. Masa o kadar alçaktır ki dizlerimiz neredeyse (Vücut parçası)a değer.
+Büyük aile yemeklerinde biz çocuklar her zaman (Oda)da, küçük bir masada otururuz. Masa o kadar alçaktır ki dizlerimiz neredeyse (Vücut parçası)a değer.
 
 Büyüklerin masasında (Yemek 1) ve (İçecek) var. Bizim masamızda ise sadece (Yemek 2) ve bir tabak (Sebze) var. Kuzenim (Ad 1) bunu protesto etmek için masanın altına girdi.
 
@@ -122,10 +122,19 @@ Hoş geldiniz sevgili izleyiciler! Bugün "(TV programı)" bayram özel bölüm�
 Tatlımız hazır! Rengi biraz (Renk) oldu ve üstünde bir (Böcek) var gibi görünüyor, ama şefimiz bunun süs olduğunu söylüyor. Bir sonraki bölümde (Yemek) yapacağız. Afiyet olsun!
 
 ## Komşuya Giden Tabak
-Annem dün komşumuz (Kız adı) Hanım'a bir tabak (Yemek 1) gönderdi. Bilirsiniz, komşudan gelen tabak boş geri verilmez.
+Annem dün komşumuz (Kız adı 1) Hanım'a bir tabak (Yemek 1) gönderdi. Bilirsiniz, komşudan gelen tabak boş geri verilmez.
 
-Ertesi gün (Kız adı) Hanım tabağı geri getirdi; içinde (Sıfat 1) bir (Tatlı 1) vardı. Annem buna çok (Duygu 1) oldu ve hemen tabağa (Yemek 2) koyup geri gönderdi.
+Ertesi gün (Kız adı 1) Hanım tabağı geri getirdi; içinde (Sıfat 1) bir (Tatlı 1) vardı. Annem buna çok (Duygu 1) oldu ve hemen tabağa (Yemek 2) koyup geri gönderdi.
 
 Bu iş (Süre) boyunca devam etti. Tabak bir gün (Sebze) dolması, bir gün (Tatlı 2), bir gün de bir (İsim) ile gidip geldi. Sonunda bütün apartman bu tabak yarışına katıldı.
 
 Bugün tabak hâlâ yolda. Kimse onun ilk kimin olduğunu hatırlamıyor. Ama bütün apartman çok (Duygu 2) ve herkes (Sayı) kilo aldı. (Ünlem)
+
+## Kaçan Hindi
+Dedem bu yıl büyük aile yemeği için köyden bir hindi getirdi. Hindinin adını (Komik kelime) koyduk ve ona (Sıfat 1) bir (Giysi) giydirdik.
+
+Yemekten bir gün önce hindi kayboldu. Bütün aile onu aramaya çıktı. (Akraba 1) bahçeye baktı, (Akraba 2) (Oda)a baktı, ben de (Mobilya)ın altına baktım.
+
+Sonunda hindiyi mahallenin en uzak köşesinde, bir (Yer)de bulduk. Bir (Hayvan)la arkadaş olmuş, birlikte (Fiil)ı öğreniyorlardı. Bizi görünce "(Ses)" diye bağırdı ve (Zarf) kaçtı.
+
+Dedem hindiye uzun uzun baktı ve "Bu kadar (Sıfat 2) bir kuş yenmez" dedi. Hindi şimdi bahçede yaşıyor. Biz de o yıl sofrada (Yemek) ve (Sayı) tepsi börek yedik. Herkes çok (Duygu) oldu.
