@@ -211,13 +211,13 @@ const PREPOSITION_CASE: [RegExp, Case][] = [
 ];
 
 /** The case for a blank, from a marker or the preposition right before it; the text with the marker taken out. */
-function caseBefore(text: string): { case: Case; text: string } {
+function caseBefore(text: string): { case: Case; locative: boolean; text: string } {
 	const marker = text.match(/\{([ирдвтп])\}\s*$/);
-	const clean = text.replace(MARKER, '').replace(/ +$/, (s) => (marker ? '' : s));
-	if (marker) return { case: MARKER_CASE[marker[1]], text: clean.replace(/(\S)$/, '$1 ').replace(/\s+$/, ' ').replace(/^ $/, '') };
+	if (marker) return { case: MARKER_CASE[marker[1]], locative: false, text: text.replace(/\{[ирдвтп]\}\s*$/, '').replace(MARKER, '') };
+	const clean = text.replace(MARKER, '');
 	const word = clean.match(/([а-яё-]+)\s+$/i)?.[1]?.toLowerCase();
 	const found = word ? PREPOSITION_CASE.find(([re]) => re.test(word))?.[1] : undefined;
-	return { case: found ?? 'nom', text: clean };
+	return { case: found ?? 'nom', locative: !!word && /^(в|во|на)$/.test(word), text: clean };
 }
 
 /** Places that take "на" rather than "в": "на пляже", "на стадионе", "на даче". */
@@ -259,6 +259,8 @@ export function agree(segments: StorySegment[], prompts: string[], answered: boo
 		return { gender, plural: info.plural || looksPlural(last), animate: !!info.category.animate };
 	};
 	const cases: (Case | null)[] = segments.map(() => null);
+	// After в/на the prepositional is a place, where some nouns end in -у ("на шкафу", "в лесу").
+	const locatives: boolean[] = segments.map(() => false);
 
 	// Cases from markers and prepositions, before anything changes the text.
 	for (let i = 1; i < segments.length; i += 2) {
@@ -268,9 +270,10 @@ export function agree(segments: StorySegment[], prompts: string[], answered: boo
 		// An adjective right before a noun blank takes the noun's case: leave the marker before it for the noun.
 		const beforeNoun = infoAt(i)?.category.kind === 'adjective' && /^\s+$/.test(segments[i + 1]?.text ?? 'x') && (infoAt(i + 2)?.category.kind === 'noun' || infoAt(i + 2)?.category.kind === 'adjective');
 		if (!infoAt(i) || beforeNoun || segments[j]?.kind !== 'text') continue;
-		const { case: c, text } = caseBefore(segments[j].text);
+		const { case: c, locative, text } = caseBefore(segments[j].text);
 		segments[j].text = text;
 		cases[i] = c;
+		locatives[i] = locative;
 	}
 	for (const s of segments) if (s.kind === 'text') s.text = s.text.replace(MARKER, '');
 
@@ -279,7 +282,7 @@ export function agree(segments: StorySegment[], prompts: string[], answered: boo
 		if (!form) continue;
 		const c = cases[i] ?? 'nom';
 		const answer = segments[i].text;
-		segments[i].text = declineNoun(answer, c, form);
+		segments[i].text = declineNoun(answer, c, form, locatives[i]);
 		let j = i - 1;
 		while (j >= 2 && /^\s+$/.test(segments[j].text) && infoAt(j - 1)?.category.kind === 'adjective') {
 			segments[j - 1].text = segments[j - 1].text.replace(/[а-яё]+$/i, (w) => (isAdjective(w) ? declineAdjective(w, c, form) : w));

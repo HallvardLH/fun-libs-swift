@@ -16,7 +16,9 @@ const VOWELS = 'аеёиоуыэюя';
 const VELAR = 'гкх';
 const SIBILANT = 'жшчщ';
 const syllables = (w: string) => [...w].filter((c) => VOWELS.includes(c)).length;
-const keepCase = (word: string, like: string) => (like[0] && like[0] !== like[0].toLowerCase() ? word[0].toUpperCase() + word.slice(1) : word);
+/** The case of the letters the word was typed in, where the declined form still has the same letters: "санкт-петербурге" like "Санкт-Петербург". */
+const keepCase = (word: string, like: string) =>
+	[...word].map((ch, i) => (like[i] && like[i].toLowerCase() === ch && like[i] !== ch ? like[i] : ch)).join('');
 
 /** Masculine nouns in -а/-я (they decline like feminine ones but take masculine adjectives). */
 export const MASCULINE_A = new Set('папа, дедушка, дядя, мужчина, юноша, дяденька, папочка, мишка, Мишка, дедуля, судья, слуга, староста, воевода, вельможа, богатырь'.split(', '));
@@ -26,11 +28,11 @@ const MASCULINE_SOFT = new Set(
 		.split(', '),
 );
 /** Words that don't decline: "кофе", "метро", "кенгуру". Most words in -и, -у, -ю and -о from other languages don't either. */
-const INDECLINABLE = new Set('кофе, кино, метро, пианино, домино, лото, казино, пальто, кафе, такси, кенгуру, пони, шоу, меню, какао, радио, фото, видео, кимоно, суши, эскимо, желе, пюре, рагу, шимпанзе, фламинго, торнадо, банджо, сомбреро, хобби, депо, бюро, авокадо, манго, киви, капучино, латте, эмодзи, Сочи, Токио, Тбилиси, Перу, Чили, Того, Монако, Онтарио'
+const INDECLINABLE = new Set('кофе, кино, метро, зомби, леди, хиппи, колибри, денди, пианино, домино, лото, казино, пальто, кафе, такси, кенгуру, пони, шоу, меню, какао, радио, фото, видео, кимоно, суши, эскимо, желе, пюре, рагу, шимпанзе, фламинго, торнадо, банджо, сомбреро, хобби, депо, бюро, авокадо, манго, киви, капучино, латте, эмодзи, Сочи, Токио, Тбилиси, Перу, Чили, Того, Монако, Онтарио'
 	.split(', ')
 	.map((w) => w.toLowerCase()));
 /** Nouns whose stem changes: "день" → "дн-", "лев" → "льв-", "ребёнок" (plural "дети"). */
-const STEMS: Record<string, string> = { день: 'дн', лев: 'льв', рот: 'рт', сон: 'сн', лоб: 'лб', ветер: 'ветр', угол: 'угл', орёл: 'орл', осёл: 'осл', козёл: 'козл', котёл: 'котл', ковёр: 'ковр', муравей: 'муравь', воробей: 'воробь', соловей: 'соловь', ручей: 'ручь', палец: 'пальц', заяц: 'зайц', боец: 'бойц', кашель: 'кашл', ноготь: 'ногт', локоть: 'локт', уголь: 'угл', ремень: 'ремн', камень: 'камн', оборотень: 'оборотн', бубен: 'бубн', корень: 'корн', парень: 'парн', кремень: 'кремн', пень: 'пн', ливень: 'ливн', угорь: 'угр', шмель: 'шмел', червь: 'черв', огонь: 'огн', ребёнок: 'ребёнк', котёнок: 'котёнк' };
+const STEMS: Record<string, string> = { день: 'дн', лев: 'льв', рот: 'рт', сон: 'сн', лоб: 'лб', ветер: 'ветр', угол: 'угл', орёл: 'орл', осёл: 'осл', козёл: 'козл', котёл: 'котл', ковёр: 'ковр', муравей: 'муравь', воробей: 'воробь', соловей: 'соловь', ручей: 'ручь', палец: 'пальц', заяц: 'зайц', боец: 'бойц', кашель: 'кашл', ноготь: 'ногт', локоть: 'локт', уголь: 'угл', ремень: 'ремн', камень: 'камн', оборотень: 'оборотн', египет: 'египт', бубен: 'бубн', корень: 'корн', парень: 'парн', кремень: 'кремн', пень: 'пн', ливень: 'ливн', угорь: 'угр', шмель: 'шмел', червь: 'черв', огонь: 'огн', ребёнок: 'ребёнк', котёнок: 'котёнк' };
 /** Words in -ок/-ек/-ец that keep their vowel: "урок" → "урока". */
 const KEEP_VOWEL = new Set('урок, восток, игрок, поток, порок, пророк, сок, бок, рок, срок, ток, клок, человек, век, чек, брелок, грек'
 	.split(', '));
@@ -76,6 +78,16 @@ export function looksPlural(noun: string): boolean {
 	if (PLURAL_ONLY.has(w) || Object.values(PLURALS).includes(w)) return true;
 	return /[ыи]$/.test(w) && !INDECLINABLE.has(w) && !/(ий|ый)$/.test(w);
 }
+
+/** Masculine nouns that end in stressed -у after в/на: "на шкафу", "в лесу", "в саду". */
+const LOCATIVE_U: Record<string, string> = Object.fromEntries(
+	'шкаф, лес, сад, мост, нос, пол, берег, снег, лёд:льду, глаз, рот:рту, год, бок, край:краю, ряд, порт, пруд, круг, бал, мох:мху, угол:углу, лоб:лбу, дым, жар, луг, плен, рай:раю, тыл, пруд, Дон, Крым'
+		.split(', ')
+		.map((e) => {
+			const [w, form] = e.split(':');
+			return [w.toLowerCase(), form ?? `${w.toLowerCase()}у`];
+		}),
+);
 
 /** The stem a masculine noun declines from: "щенок" → "щенк", "огурец" → "огурц", "стол" → "стол". */
 function mascStem(w: string): string {
@@ -161,13 +173,15 @@ export const isSubstantive = (word: string) => SUBSTANTIVES.has(word.toLowerCase
 const substantiveGender = (word: string): Gender => (/(ая|яя)$/.test(word) ? 'f' : /(ое|ее)$/.test(word) ? 'n' : 'm');
 
 /** A noun, possibly several words ("белый медведь"), in a case. Adjectives in it agree with the last word. */
-export function declineNoun(phrase: string, c: Case, form: NounForm): string {
+export function declineNoun(phrase: string, c: Case, form: NounForm, locative = false): string {
 	const words = phrase.split(/(\s+)/);
 	const nounIndex = words.length - 1;
 	return words
 		.map((word, i) => {
 			if (/^\s+$/.test(word) || !word) return word;
 			if (i === nounIndex && isSubstantive(word)) return declineAdjective(word, c, { ...form, gender: substantiveGender(word.toLowerCase()) });
+			const u = locative && c === 'pre' && !form.plural ? LOCATIVE_U[word.toLowerCase()] : undefined;
+			if (i === nounIndex && u) return keepCase(u, word);
 			if (i === nounIndex) return form.plural ? declinePlural(word, c) : declineSingular(word, c, form.animate);
 			return isAdjective(word) ? declineAdjective(word, c, form) : word;
 		})
