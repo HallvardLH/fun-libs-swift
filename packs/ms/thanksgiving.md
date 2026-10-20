@@ -5,7 +5,7 @@ Kawan Amerika saya, (Nama Perempuan), mahu menyambut Thanksgiving di Kuala Lumpu
 
 Ayam belanda itu diberi nama Encik (Kata Lucu 1). Pada pagi Thanksgiving, dia melompat keluar dari kereta, berlari melintasi jalan dan menaiki sebuah (Kenderaan) yang kebetulan lalu. Kami mengejarnya sambil menjerit, “(Seruan)”
 
-Encik (Kata Lucu 1) dilihat di pasar raya sedang makan (Makanan 1), kemudian di taman sedang (Kata Kerja) bersama sekumpulan (Burung Jamak). Akhirnya dia ditemui di atas bumbung (Bangunan), kelihatan sangat (Kata Sifat).
+Encik (Kata Lucu 1) dilihat di pasar raya sedang makan (Makanan 1), kemudian di taman sedang (Kata Kerja) bersama sekumpulan (Burung). Akhirnya dia ditemui di atas bumbung (Bangunan), kelihatan sangat (Kata Sifat).
 
 Kami tidak sampai hati. Encik (Kata Lucu 1) kini tinggal di sebuah ladang mini dan makan malam Thanksgiving kami ialah ayam percik dan (Makanan 2). Semua orang setuju rasanya lebih sedap.
 
@@ -14,7 +14,7 @@ Setiap tahun seluruh keluarga berkumpul di rumah nenek untuk kenduri kesyukuran.
 
 Nenek memasak sejak pukul (Nombor 2) pagi. Ada rendang, nasi minyak, gulai (Sayur) dan sebuah (Makanan) yang besarnya macam (Perabot 1). Semua orang duduk bersila di atas tikar dan perut sudah berbunyi (Bunyi).
 
-Mak Long membawa (Makanan Manis) yang rasanya macam (Bahan), tetapi semua orang memujinya dengan sangat (Kata Keterangan). Pak Cik (Nama Lelaki) pula tertidur di atas (Perabot 2) sebelum makanan dihidangkan.
+Mak Long membawa (Makanan Manis) yang rasanya macam (Bahan), tetapi semua orang memujinya (Kata Keterangan). Pak Cik (Nama Lelaki) pula tertidur di atas (Perabot 2) sebelum makanan dihidangkan.
 
 Selepas makan, tiada siapa boleh bergerak. Kami semua baring di ruang tamu, berasa (Perasaan) dan bersyukur. Nenek sudah bertanya siapa mahu tambah.
 
@@ -34,7 +34,7 @@ Ayam belanda itu dimasukkan ke dalam ketuhar pada pukul empat. Pada pukul lima, 
 
 Kawan-kawan lain menyelamatkan majlis. (Nama Perempuan) membawa nasi lemak, (Nama Lelaki) membawa (Makanan), dan saya membawa pai labu yang saya beli di kedai (Jenama). Sos kranberinya pula diganti dengan sambal.
 
-Sebelum makan, Mike meminta setiap orang menyebut satu perkara yang mereka syukuri. Saya berkata, “(Kata Nama).” Semua orang memandang saya dengan muka yang (Kata Sifat), kemudian ketawa dan mula makan.
+Sebelum makan, Mike meminta setiap orang menyebut satu perkara yang mereka syukuri. Saya berkata, “Saya bersyukur atas (Kata Nama).” Semua orang memandang saya dengan muka yang (Kata Sifat), kemudian ketawa dan mula makan.
 
 ## Hadiah untuk Hari Guru
 Hari Guru jatuh pada 16 Mei, dan kelas kami mahu memberi kejutan kepada Cikgu (Nama Perempuan 1), guru (Mata Pelajaran) yang paling digeruni tetapi paling disayangi di sekolah.
@@ -57,7 +57,7 @@ Bila emak datang memeriksa, semua orang duduk diam dengan muka yang sangat (Kata
 ## Rebutan Kuih Terakhir
 Kenduri sudah hampir tamat. Di atas meja tinggal sepotong kek lapis Sarawak yang terakhir. Semua orang nampak. Tiada siapa bercakap. Udara terasa (Kata Sifat).
 
-Pak Su menghulurkan tangan dengan (Kata Keterangan). Mak Su mengalih perhatian dengan berkata, “Eh, tengok tu, ada (Haiwan) di luar!” Sepupu saya, (Nama Perempuan), merangkak di bawah meja seperti (Adiwira).
+Pak Su menghulurkan tangan (Kata Keterangan). Mak Su mengalih perhatian dengan berkata, “Eh, tengok tu, ada (Haiwan) di luar!” Sepupu saya, (Nama Perempuan), merangkak di bawah meja seperti (Adiwira).
 
 Nenek, yang sejak tadi diam, tiba-tiba bangun dan berkata, “(Seruan)” Semua orang berhenti. Dia mengambil sebuah (Alat), memotong kek itu kepada (Nombor) bahagian kecil, dan memberi setiap orang satu.
 
@@ -75,7 +75,7 @@ Hari ketujuh, kami makan di kedai mamak. Emak berkata, “Tahun depan kita masak
 ## Gotong-Royong Memasak Rendang
 Malam sebelum kenduri, semua mak cik berkumpul di belakang rumah untuk memasak rendang dalam kawah yang sebesar sebuah (Kenderaan). Ketuanya ialah Mak Cik (Nama Perempuan 1), yang memegang senduk kayu seperti (Tokoh Sejarah).
 
-Pak cik-pak cik ditugaskan memarut kelapa. Pak Cik (Nama Lelaki) memarut dengan sangat (Kata Keterangan) sehingga hampir terparut (Bahagian Badan) sendiri. Budak-budak pula disuruh mengupas bawang, dan semua orang menangis macam menonton (Filem).
+Pak cik-pak cik ditugaskan memarut kelapa. Pak Cik (Nama Lelaki) memarut (Kata Keterangan) sehingga hampir terparut (Bahagian Badan) sendiri. Budak-budak pula disuruh mengupas bawang, dan semua orang menangis macam menonton (Filem).
 
 Pukul (Nombor) pagi, rendang itu masih belum siap. Seseorang terjatuhkan (Kata Nama) ke dalam kawah. Mak Cik (Nama Perempuan 1) hanya berkata, “(Seruan)” dan terus mengacau.
 
@@ -97,7 +97,7 @@ Taman kami ada tradisi: setiap kali ada perayaan, semua jiran buka rumah. Hari R
 
 Rumah pertama, Aunty (Nama Perempuan) menghidangkan muruku dan (Makanan 1). Rumah kedua, Uncle (Nama Lelaki) memaksa saya makan (Nombor 2) buah (Makanan 2). Rumah ketiga, ada kek yang bentuknya macam sebuah (Haiwan).
 
-Menjelang petang, perut saya sudah sebesar sebuah (Kata Nama). Saya berjalan dengan (Kata Keterangan) dan setiap jiran yang saya jumpa berkata, “Eh, masuklah dulu!” Saya tidak sampai hati menolak.
+Menjelang petang, perut saya sudah sebesar sebuah (Kata Nama). Saya berjalan (Kata Keterangan) dan setiap jiran yang saya jumpa berkata, “Eh, masuklah dulu!” Saya tidak sampai hati menolak.
 
 Malam itu saya berbaring di ruang tamu dan berasa sangat (Perasaan). Kami tidak sama perayaan, tetapi kami sama lapar. Itulah yang saya paling syukuri tentang taman ini.
 
@@ -113,7 +113,7 @@ Gambar itu sangat (Kata Sifat). Muka semua orang kabur, kecuali kucing. Nenek me
 ## Rancangan Masakan Edisi Istimewa
 Selamat datang ke rancangan “Dapur (Kata Lucu)”! Saya chef anda, Chef (Nama), dan hari ini kita akan memasak hidangan kesyukuran untuk (Nombor) orang tetamu dalam masa (Tempoh Masa) sahaja.
 
-Pertama, ambil sebuah (Makanan) yang besar dan rendamkan dalam (Minuman) semalaman. Kemudian, masukkan segenggam (Sayur), secubit (Bahan) dan sebiji telur yang sudah dipukul dengan (Kata Keterangan).
+Pertama, ambil sebuah (Makanan) yang besar dan rendamkan dalam (Minuman) semalaman. Kemudian, masukkan segenggam (Sayur), secubit (Bahan) dan sebiji telur yang sudah dipukul (Kata Keterangan).
 
 Sekarang, bahagian paling penting: kacau sambil (Kata Kerja). Jangan berhenti! Kalau dapur berbunyi (Bunyi), itu tandanya sudah hampir siap. Kalau dapur meletup, itu tandanya tetamu boleh makan di luar.
 
@@ -126,13 +126,13 @@ Atuk terus tertidur di atas (Perabot) sambil memegang (Makanan). Pak Long berden
 
 Sepupu saya, (Nama Perempuan), cuba (Kata Kerja) supaya tidak tertidur, tetapi gagal dalam masa (Tempoh Masa). Kucing kami pula tidur di atas (Bahagian Badan) abah, dan abah tidak sedar.
 
-Pukul lima petang, nenek mengejutkan semua orang dengan menjerit, “(Seruan)” Rupa-rupanya minum petang sudah siap. Semua orang bangun dengan (Kata Keterangan) dan kembali ke meja makan.
+Pukul lima petang, nenek mengejutkan semua orang dengan menjerit, “(Seruan)” Rupa-rupanya minum petang sudah siap. Semua orang bangun (Kata Keterangan) dan kembali ke meja makan.
 
 ## Pertandingan Kuih Kampung
 Sempena majlis kesyukuran kampung, Persatuan Wanita menganjurkan pertandingan kuih. Hadiah utamanya ialah sebuah (Perabot) dan gelaran “Ratu Kuih (Kata Lucu)”.
 
 Mak Cik (Nama Perempuan 1) membawa kuih seri muka berwarna (Warna). Mak Cik (Nama Perempuan 2) membawa onde-onde berisi (Makanan) sebagai “rahsia”. Pak Cik (Nama Lelaki), satu-satunya peserta lelaki, membawa sebuah (Makanan Manis) yang masih panas.
 
-Juri pertama ialah Tok Ketua, yang merasa setiap kuih dengan (Kata Keterangan). Selepas onde-onde, dia terdiam dan berkata, “(Seruan)” Selepas kuih Pak Cik, dia terus (Kata Kerja).
+Juri pertama ialah Tok Ketua, yang merasa setiap kuih (Kata Keterangan). Selepas onde-onde, dia terdiam dan berkata, “(Seruan)” Selepas kuih Pak Cik, dia terus (Kata Kerja).
 
 Akhirnya, pemenangnya ialah seorang budak berumur (Nombor) tahun yang membawa kuih bahulu buatan neneknya. Semua mak cik berasa (Perasaan), tetapi semua juga minta resipi.

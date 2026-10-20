@@ -21,7 +21,7 @@ Akhirnya kami sampai pada waktu senja. Nenek menunggu di tangga sambil menjerit,
 ## Musim Durian
 Bila musim durian tiba, Pak Ngah saya berubah menjadi orang lain. Dia tidur di pondok di dusun durian selama (Tempoh Masa), menunggu buah gugur sambil mendengar radio dan makan (Makanan).
 
-Setiap kali ada bunyi “(Bunyi)” di dalam gelap, Pak Ngah melompat dengan (Kata Keterangan) dan berlari memakai (Pakaian) di kepala sebagai topi keledar. Pernah sekali yang jatuh itu bukan durian, tetapi sebuah (Kata Nama).
+Setiap kali ada bunyi “(Bunyi)” di dalam gelap, Pak Ngah melompat (Kata Keterangan) dan berlari memakai (Pakaian) di kepala sebagai topi keledar. Pernah sekali yang jatuh itu bukan durian, tetapi sebuah (Kata Nama).
 
 Pada hujung minggu, seluruh keluarga datang. Kami makan durian sampai (Nombor) biji seorang. Sepupu saya, (Nama Perempuan), cuba durian buat kali pertama dan terus (Kata Kerja).
 
@@ -77,7 +77,7 @@ Abah mahu kami “kembali kepada alam semula jadi”, jadi kami berkhemah di hut
 
 Malam pertama, kami membakar (Makanan) di atas unggun api. Abah bercerita tentang (Makhluk Khayalan) yang tinggal di dalam hutan. Adik saya terus memeluk (Mainan) dan tidak mahu tidur.
 
-Pukul (Nombor) pagi, kami terdengar bunyi “(Bunyi)” di luar khemah. Abah keluar dengan lampu suluh dan sebuah (Alat). Rupa-rupanya seekor (Haiwan) sedang makan semua bekal kami dengan sangat (Kata Keterangan).
+Pukul (Nombor) pagi, kami terdengar bunyi “(Bunyi)” di luar khemah. Abah keluar dengan lampu suluh dan sebuah (Alat). Rupa-rupanya seekor (Haiwan) sedang makan semua bekal kami (Kata Keterangan).
 
 Pagi esoknya kami sarapan biskut kering dan memandang hujan (Cuaca) yang turun tanpa henti. Abah berkata, “Inilah pengalaman.” Emak berkata, “Lain kali kita sewa homestay.”
 
@@ -122,7 +122,7 @@ Perang tamat bila Mak Cik (Nama Perempuan) keluar dengan hos getah dan menyembur
 ## Beg yang Hilang di Lapangan Terbang
 Selepas penerbangan dari (Negara 1), kami menunggu beg di tali sawat selama (Tempoh Masa). Beg semua orang keluar, termasuk sebuah (Kata Nama) dan seekor (Haiwan) di dalam sangkar. Beg kami tidak keluar.
 
-Di kaunter, pegawai bernama (Nama Perempuan) bertanya, “Beg puan warna apa?” Emak menjawab, “(Warna), ada reben dan bau (Makanan).” Pegawai itu menaip dengan (Kata Keterangan).
+Di kaunter, pegawai bernama (Nama Perempuan) bertanya, “Beg puan warna apa?” Emak menjawab, “Warnanya (Warna), ada reben dan bau (Makanan).” Pegawai itu menaip (Kata Keterangan).
 
 Tiga hari kemudian, beg itu sampai di rumah kami. Ia sudah melawat (Bandar), (Negara 2) dan sebuah (Tempat). Di dalamnya ada pelekat baharu dan sehelai (Pakaian) yang bukan milik kami.
 

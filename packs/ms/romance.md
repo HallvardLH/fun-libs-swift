@@ -41,7 +41,7 @@ Janji temu pertama saya dengan (Nama 1) diadakan di sebuah restoran (Kata Sifat 
 
 Saya datang lambat (Tempoh Masa) sebab terperangkap dalam kesesakan lalu lintas di belakang sebuah (Kenderaan). Bila sampai, saya tersadung dan menumpahkan (Minuman) ke atas (Pakaian) (Nama 1).
 
-Untuk menceriakan suasana, saya bercerita tentang (Hobi) saya selama sejam. Kemudian saya bersin dan sebutir nasi keluar dari (Bahagian Badan) saya.
+Untuk menceriakan suasana, saya bercerita tentang hobi saya, (Hobi), selama sejam. Kemudian saya bersin dan sebutir nasi keluar dari (Bahagian Badan) saya.
 
 Di akhir malam, (Nama 1) berkata, “Ini janji temu paling (Kata Sifat 2) dalam hidup saya.” Saya tidak pasti itu pujian atau tidak. Tapi minggu depan, kami keluar lagi.
 
@@ -124,7 +124,7 @@ Seorang jiran baharu pindah ke rumah sebelah (Nama Perempuan 1). Dia hanya kelua
 
 Mereka mula berbual setiap malam tentang (Hobi), (Kata Nama Jamak) dan bintang di langit. Jiran itu ternyata sangat (Kata Sifat 1) dan pandai bermain (Alat Muzik).
 
-Akhirnya (Nama Perempuan 1) bertanya, “Kenapa awak hanya keluar waktu malam?” Jiran itu menjawab, “Saya jururawat syif malam.” Mereka masih (Kata Sifat 2) bersama sampai sekarang.
+Akhirnya (Nama Perempuan 1) bertanya, “Kenapa awak hanya keluar waktu malam?” Jiran itu menjawab, “Saya jururawat syif malam.” Sampai sekarang, mereka pasangan paling (Kata Sifat 2) di taman itu.
 
 ## Surat yang Hilang
 Pada tahun 1985, (Nama Lelaki 1) menulis surat cinta kepada (Nama Perempuan 1) dan memasukkannya ke dalam peti surat di (Bandar).

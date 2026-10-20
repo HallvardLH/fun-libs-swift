@@ -19,7 +19,7 @@ Doktor itu menjenguk ke dalam dan terjatuhkan (Alat). “Alamak! Bila kali terak
 Doktor itu menasihatinya supaya kurang makan (Makanan Manis) dan berhenti (Kata Kerja) di atas pokok pisang selepas tengah malam. Sebagai hadiah, Pontianak Melur dapat berus gigi berbentuk (Haiwan) dan pelekat bertulis “Saya (Kata Sifat 2) di Klinik Gigi!”
 
 ## Toyol yang Terlalu Jujur
-Kampung (Nama Keluarga) ada sebuah masalah kecil: seekor toyol bernama (Kata Lucu 1).
+Kampung (Nama Keluarga) ada satu masalah kecil: seekor toyol bernama (Kata Lucu 1).
 
 Toyol biasanya mencuri duit, tetapi (Kata Lucu 1) terlalu jujur. Setiap malam dia masuk ke rumah orang, membuka dompet, kemudian berasa (Perasaan) lalu memasukkan RM(Nombor 1) ke dalamnya.
 

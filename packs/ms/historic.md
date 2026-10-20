@@ -32,7 +32,7 @@ Tahun 1912, (Nama 1) berjaya membeli tiket kapal Titanic dengan harga (Nombor) p
 
 Di atas kapal, semuanya sangat (Kata Sifat 1). Ada kolam renang, orkestra yang memainkan (Alat Muzik), dan hidangan malam berupa (Makanan). (Nama 1) menari dengan sebuah (Pekerjaan) sehingga lewat malam.
 
-Tiba-tiba, kapal itu berlanggar dengan sebuah bongkah ais. Semua orang menjerit “(Seruan)” (Nama 1) cepat-cepat mengambil (Pakaian) dan (Kata Nama 2) lalu berlari ke sekoci.
+Tiba-tiba, kapal itu berlanggar dengan bongkah ais. Semua orang menjerit “(Seruan)” (Nama 1) cepat-cepat mengambil (Pakaian) dan (Kata Nama 2) lalu berlari ke sekoci.
 
 Nasib baik (Nama 1) selamat. Sampai sekarang, setiap kali makan ais kepal, (Nama 1) berasa sedikit (Perasaan).
 
@@ -46,7 +46,7 @@ Kemudian dia menanam sebatang bendera, mengumpul (Nombor) ketul batu dan cuba (K
 Sebelum pulang, dia makan (Makanan) dari tiub. Rasanya sangat (Kata Sifat 2). Di Bumi, ibunya hanya bertanya, “Dah makan belum?”
 
 ## Zaman Lanun di Selat Melaka
-Kapten (Kata Lucu) ialah lanun paling (Kata Sifat 1) di Selat Melaka. Kapalnya, “Si (Warna)”, ditakuti semua orang, terutama penjual (Makanan).
+Kapten (Kata Lucu) ialah lanun paling (Kata Sifat 1) di Selat Melaka. Kapalnya yang berwarna (Warna) ditakuti semua orang, terutama penjual (Makanan).
 
 Anak kapalnya terdiri daripada (Nombor) orang lanun, sebuah (Burung) yang pandai bercakap dan sebuah (Pekerjaan) yang selalu mabuk laut.
 
@@ -77,7 +77,7 @@ Pada tahun 1800-an, mesin-mesin baharu mula mengubah dunia. Di sebuah kilang di 
 
 Mesin itu dikuasakan oleh wap, (Bahan) dan sebuah (Haiwan) yang berlari di dalam roda. Bunyinya “(Bunyi)” sepanjang hari.
 
-Pekerja kilang bekerja selama (Tempoh Masa) sehari. Mereka makan (Makanan) dan bermimpi tentang hujung minggu yang (Kata Sifat).
+Pekerja kilang bekerja dari pagi hingga malam, kadang-kadang selama (Tempoh Masa) tanpa henti. Mereka makan (Makanan) dan bermimpi tentang hujung minggu yang (Kata Sifat).
 
 Akhirnya, (Nama 1) mencipta mesin kedua yang boleh (Kata Kerja). Semua orang berasa (Perasaan) dan cuti umum diisytiharkan. Itulah, menurut buku sejarah (Nama 1), asal usul hari Sabtu.
 

@@ -32,7 +32,7 @@ Arnab Easter ada satu kelemahan: lobak merah. Tahun ini, seseorang telah mencuri
 
 Detektif (Nama 1) dipanggil. Dia memeriksa kebun dengan sebuah (Alat) dan menjumpai jejak kaki sebuah (Haiwan) serta kesan (Makanan) di atas tanah.
 
-Suspek pertama ialah kura-kura yang bergerak sangat (Kata Keterangan). Suspek kedua ialah seekor kambing yang memakai (Pakaian) dan bersiul lagu (Lagu). Suspek ketiga ialah seorang (Pekerjaan) yang kebetulan lalu.
+Suspek pertama ialah kura-kura yang bergerak sangat (Kata Keterangan). Suspek kedua ialah seekor kambing yang memakai (Pakaian) dan bersiul lagu (Lagu). Suspek ketiga ialah sebuah (Pekerjaan) yang kebetulan lalu.
 
 Akhirnya, kebenaran terbongkar. Arnab Easter sendiri yang memakan semua lobak merah semasa tidur sambil berjalan! Dia sangat (Perasaan) dan menjerit, “(Seruan)” Sebagai denda, dia perlu menyorokkan (Nombor) biji telur tambahan tahun ini.
 

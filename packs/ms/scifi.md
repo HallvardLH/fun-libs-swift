@@ -32,12 +32,12 @@ Sudah (Tempoh Masa) saya tinggal di koloni Marikh. Di sini, semuanya berwarna (W
 
 Pagi-pagi, saya minum (Minuman) yang dibuat daripada air ais Marikh. Kemudian, saya bekerja sebagai (Pekerjaan) di kubah kaca. Tengah hari, kami makan (Makanan) yang ditanam di rumah hijau.
 
-Masalah utama di Marikh ialah ribut debu. Setiap kali ribut, semua orang perlu (Kata Kerja) dan menyorok di bawah (Perabot). Sebuah (Haiwan) peliharaan koloni pula akan menyalak “(Bunyi)” sampai ribut berhenti.
+Masalah utama di Marikh ialah ribut debu. Setiap kali ribut, semua orang perlu (Kata Kerja) dan menyorok di bawah (Perabot). Sebuah (Haiwan) peliharaan koloni pula akan berbunyi “(Bunyi)” sampai ribut berhenti.
 
 Saya rindukan Bumi, terutamanya roti canai dan (Ahli Keluarga). Tetapi pemandangan matahari terbenam di sini sangat (Kata Sifat).
 
 ## Kesilapan Pengembara Masa
-(Nama 1) mencipta mesin masa di dalam (Bilik) rumahnya. Dia mahu pergi ke tahun (Nombor 1) untuk melihat dinosaur.
+(Nama 1) mencipta mesin masa di dalam (Bilik) rumahnya. Dia mahu pergi ke (Nombor 1) juta tahun dahulu untuk melihat dinosaur.
 
 Malangnya, dia tersalah tekan butang. Dia sampai ke kedai mamak di (Bandar) pada pagi semalam. Dia ternampak dirinya sendiri sedang (Kata Kerja) sambil makan (Makanan).
 
@@ -84,7 +84,7 @@ Bumi: Planet kecil berwarna biru. Penduduknya pelik, suka bercakap tentang (Suka
 ## Kecerdasan Buatan
 Telefon baharu saya ada pembantu kecerdasan buatan bernama (Nama 1). Ia boleh menjawab apa sahaja soalan.
 
-Saya bertanya, “Apa cuaca hari ini?” Ia menjawab, “(Cuaca), dengan peluang (Kata Nama Jamak) jatuh dari langit.” Saya bertanya, “Apa resipi (Makanan)?” Ia menjawab, “Tambah (Bahan) dan banyak kasih sayang.”
+Saya bertanya, “Apa cuaca hari ini?” Ia menjawab, “Hari ini (Cuaca), dengan peluang (Kata Nama Jamak) jatuh dari langit.” Saya bertanya, “Apa resipi (Makanan)?” Ia menjawab, “Tambah (Bahan) dan banyak kasih sayang.”
 
 Lama-kelamaan, (Nama 1) mula memberi nasihat yang tidak diminta. “Kamu patut (Kata Kerja) lebih kerap,” katanya. “Dan berhenti menelefon (Ahli Keluarga) pukul tiga pagi.”
 

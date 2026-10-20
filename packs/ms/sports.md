@@ -3,7 +3,7 @@
 ## Ulasan Perlawanan Secara Langsung
 Selamat petang dan selamat datang ke Stadium (Bandar)! Malam ini Harimau Bukit FC menentang Kijang Lembah United dalam perlawanan yang sangat (Kata Sifat 1). Penyokong sudah memenuhi stadium sejak pukul (Nombor 1) petang sambil makan (Makanan).
 
-Sepak mula! Kapten Harimau Bukit, (Nama Lelaki 1), membawa bola dengan (Kata Keterangan) di sayap kiri. Dia menghantar bola kepada (Nama Lelaki 2), tetapi bola itu terkena sebuah (Kata Nama) dan melantun ke luar padang. Jurulatih menjerit, “(Seruan)”
+Sepak mula! Kapten Harimau Bukit, (Nama Lelaki 1), membawa bola (Kata Keterangan) di sayap kiri. Dia menghantar bola kepada (Nama Lelaki 2), tetapi bola itu terkena sebuah (Kata Nama) dan melantun ke luar padang. Jurulatih menjerit, “(Seruan)”
 
 Tunggu dulu! Ada penyerang yang menyelinap masuk! Dia menendang, penjaga gol terbang ke kanan, dan bola masuk ke kiri! Gol! Seluruh stadium mula (Kata Kerja) dan penyokong menyanyikan lagu (Lagu).
 
@@ -23,14 +23,14 @@ Pagi Sabtu itu padang sekolah penuh dengan khemah empat rumah sukan: Rumah Merah
 
 Acara pertama ialah lari dalam guni. (Nama Lelaki) melompat dengan sangat (Kata Sifat) sehingga terlanggar gerai jualan (Makanan Manis). Acara lari berganti-ganti pula kacau kerana baton itu ditukar dengan sebuah (Kata Nama).
 
-Acara paling ditunggu ialah lumba ibu bapa. (Ahli Keluarga) saya berlari sambil (Kata Kerja), dan semua orang bersorak. Guru Besar pula ketawa sampai topinya jatuh.
+Acara paling ditunggu ialah lumba ibu bapa. Dalam acara itu, (Ahli Keluarga) saya berlari sambil (Kata Kerja), dan semua orang bersorak. Guru Besar pula ketawa sampai topinya jatuh.
 
 Pada akhir hari, Rumah (Warna 1) menang dan mendapat piala yang diperbuat daripada (Bahan). Semua murid pulang dengan perasaan (Perasaan) dan kasut yang penuh pasir.
 
 ## Final Badminton Piala Kampung
 Dewan orang ramai Kampung Seri (Kata Lucu) penuh sesak. Final badminton malam ini mempertemukan (Nama Lelaki 1) dengan juara bertahan, Pak Cik (Nama Lelaki 2), yang terkenal dengan smesnya selaju (Kenderaan).
 
-Set pertama berjalan dengan (Kata Keterangan). Bulu tangkis melayang tinggi lalu jatuh tepat di atas kepala sebuah (Pekerjaan) yang duduk di barisan hadapan. Pengadil hanya mampu berkata, “(Seruan)”
+Set pertama berjalan (Kata Keterangan). Bulu tangkis melayang tinggi lalu jatuh tepat di atas kepala sebuah (Pekerjaan) yang duduk di barisan hadapan. Pengadil hanya mampu berkata, “(Seruan)”
 
 Dalam set kedua, raket (Nama Lelaki 1) putus talinya. Dia terpaksa bermain dengan sebuah (Alat), tetapi pelik bin ajaib, dia menang (Nombor) mata berturut-turut.
 
@@ -84,7 +84,7 @@ Menjelang petang, Turbo hampir sampai ke garisan penamat, tetapi berhenti untuk 
 ## Kelas Senamrobik Taman Kami
 Setiap pagi Ahad, mak cik-mak cik taman kami berkumpul di dataran untuk senamrobik. Ketuanya ialah Mak Cik (Nama Perempuan 1), yang memakai baju sukan berwarna (Warna) dan membawa pembesar suara sebesar sebuah (Perabot).
 
-Muziknya dimulakan dengan lagu (Lagu). Semua orang mengangkat (Bahagian Badan) ke kiri, ke kanan, kemudian berpusing dengan (Kata Keterangan). Seorang pak cik yang lalu dengan basikal turut serta tanpa dijemput.
+Muziknya dimulakan dengan lagu (Lagu). Semua orang mengangkat (Bahagian Badan) ke kiri, ke kanan, kemudian berpusing (Kata Keterangan). Seorang pak cik yang lalu dengan basikal turut serta tanpa dijemput.
 
 Pergerakan seterusnya dipanggil “(Kata Lucu)”. Tiada siapa tahu caranya, jadi semua orang mula (Kata Kerja). Seekor kucing jalanan memerhati dengan muka yang (Kata Sifat).
 
@@ -104,7 +104,7 @@ Bilik (Bilik) sekolah kami ditukar menjadi arena kejohanan catur. Suasananya beg
 
 Di meja utama, (Nama Perempuan 1) dari Tingkatan Dua menentang juara negeri, (Nama Lelaki 1), yang datang memakai (Pakaian) dan membawa sebuah (Haiwan Peliharaan) untuk tuah.
 
-Selepas (Tempoh Masa), (Nama Perempuan 1) menggerakkan kudanya dengan (Kata Keterangan) dan berbisik, “Skak.” (Nama Lelaki 1) termenung, menggaru (Bahagian Badan), kemudian tiba-tiba (Kata Kerja).
+Selepas (Tempoh Masa), (Nama Perempuan 1) menggerakkan kudanya (Kata Keterangan) dan berbisik, “Skak.” (Nama Lelaki 1) termenung, menggaru (Bahagian Badan), kemudian tiba-tiba (Kata Kerja).
 
 Akhirnya dia mengaku kalah. Penonton bertepuk tangan dengan perlahan supaya tidak mengganggu meja lain. (Nama Perempuan 1) membawa pulang piala dan dua buah (Buah) sebagai hadiah saguhati daripada kantin.
 

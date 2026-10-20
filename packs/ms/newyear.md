@@ -7,7 +7,7 @@ Pertama, saya akan bangun pukul (Nombor) pagi setiap hari dan (Kata Kerja 1) seb
 
 Ketiga, saya akan belajar bermain (Alat Muzik) dan menyertai pertandingan di (Tempat). Keempat, saya akan berhenti bergaduh dengan (Ahli Keluarga) tentang alat kawalan jauh televisyen.
 
-Akhir sekali, saya akan menabung RM(Nombor 2) untuk membeli sebuah (Kenderaan). Sekarang sudah pukul 12.05 pagi, 1 Januari. Saya sedang (Kata Kerja 2) sambil makan kek (Makanan Manis). Tak apa, azam bermula esok.
+Akhir sekali, saya akan menabung RM(Nombor 2) untuk membeli sebuah (Kenderaan). Sekarang sudah pukul 12.05 pagi, 1 Januari. Saya sedang (Kata Kerja 2) sambil makan (Makanan Manis). Tak apa, azam bermula esok.
 
 ## Kira Detik di Dataran
 Malam 31 Disember, saya dan (Nama 1) pergi ke dataran di tengah bandar untuk kira detik. Orang sangat ramai, dari (Bandar) sampai ke (Negara).
@@ -57,7 +57,7 @@ Akhirnya singa itu kembali, sambil memegang sebuah (Sayur) di mulutnya. Pengurus
 ## Sepanjang Tahun dalam Ingatan
 Tahun lepas ialah tahun yang sangat (Kata Sifat 1). Mari kita imbas kembali.
 
-Bulan Januari, saya mula belajar (Hobi). Bulan Mac, saya terjatuh ke dalam (Tempat) dan terpaksa diselamatkan oleh sebuah (Haiwan). Bulan Jun, sebuah (Makhluk Khayalan) pindah ke rumah sebelah.
+Bulan Januari, saya mula belajar (Hobi). Bulan Mac, saya terjatuh ke dalam longkang di (Tempat) dan terpaksa diselamatkan oleh sebuah (Haiwan). Bulan Jun, sebuah (Makhluk Khayalan) pindah ke rumah sebelah.
 
 Bulan Ogos, saya menang pertandingan makan (Makanan) dengan rekod (Nombor) pinggan. Bulan Oktober, saya bertemu (Orang Terkenal) di kedai mamak dan dia mencuri teh tarik saya.
 
@@ -68,7 +68,7 @@ Pagi 1 Januari, saya terjaga pukul (Nombor) tengah hari di atas (Perabot). Saya 
 
 Kepala saya berbunyi “(Bunyi)”. Pada muka saya ada lukisan sebuah (Kata Nama) berwarna (Warna). Di dalam poket saya ada sebuah (Makanan) dan resit dari (Tempat).
 
-Saya keluar ke ruang tamu. (Ahli Keluarga) sedang (Kata Kerja) dan menonton (Rancangan TV). “Selamat Tahun Baru,” katanya. “Kamu menari sampai pukul tiga pagi.”
+Saya keluar ke ruang tamu. Di situ, (Ahli Keluarga) sedang (Kata Kerja) dan menonton (Rancangan TV). “Selamat Tahun Baru,” katanya. “Kamu menari sampai pukul tiga pagi.”
 
 Saya rasa sangat (Perasaan). Azam pertama tahun ini: jangan menari dengan (Haiwan) lagi.
 

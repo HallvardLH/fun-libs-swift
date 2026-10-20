@@ -3,7 +3,7 @@
 ## Rombongan Merisik
 Pada suatu petang Sabtu, rombongan dari keluarga (Nama Lelaki) tiba di rumah keluarga (Nama Perempuan 1) untuk merisik. Mereka datang dengan (Nombor 1) buah kereta, sebakul (Buah) dan sebuah (Kata Nama) yang dibalut dengan reben (Warna).
 
-Ketua rombongan, Pak Long, membuka bicara dengan pantun. Malangnya dia terlupa baris kedua, jadi dia menyambung dengan “(Kata Lucu 1), (Kata Lucu 1), kalau ada (Haiwan), ada juga rezeki.” Semua orang mengangguk dengan (Kata Keterangan), walaupun tiada siapa faham.
+Ketua rombongan, Pak Long, membuka bicara dengan pantun. Malangnya dia terlupa baris kedua, jadi dia menyambung dengan “(Kata Lucu 1), (Kata Lucu 1), kalau ada (Haiwan), ada juga rezeki.” Semua orang mengangguk (Kata Keterangan), walaupun tiada siapa faham.
 
 Keluarga perempuan menghidangkan teh dan (Makanan Manis). Ayah (Nama Perempuan 1) bertanya apa pekerjaan anak teruna itu. Pak Long menjawab dengan bangga, “Dia (Pekerjaan), dan dia pandai (Kata Kerja).”
 
@@ -43,7 +43,7 @@ Malangnya, Waze membawa kami melalui jalan kampung yang sempit. Kami melalui seb
 
 Bila kami sampai, pintu pagar dihalang oleh sepupu-sepupu pengantin perempuan. Mereka meminta tol: RM(Nombor 2), sebuah (Kata Nama) dan pengantin lelaki perlu (Kata Kerja) di depan semua orang.
 
-Pengantin lelaki melakukannya dengan sangat (Kata Keterangan). Kumpulan kompang memukul dengan lebih kuat, semua orang bersorak, dan pintu dibuka. Kami akhirnya masuk, lewat sejam tetapi penuh gaya.
+Pengantin lelaki melakukannya (Kata Keterangan). Kumpulan kompang memukul dengan lebih kuat, semua orang bersorak, dan pintu dibuka. Kami akhirnya masuk, lewat sejam tetapi penuh gaya.
 
 ## Jurugambar Perkahwinan
 Jurugambar majlis ini ialah (Nama Lelaki 1), sepupu pengantin yang baru membeli kamera bulan lepas. Dia berjanji gambar-gambarnya akan kelihatan seperti dalam filem (Filem).
@@ -88,7 +88,7 @@ Tarikh: (Hari), (Nombor) haribulan (Bulan). Masa: dari pukul 11 pagi sehingga (M
 
 Tema warna majlis ialah (Warna). Tetamu dinasihatkan memakai (Pakaian) dan membawa selera besar. Sila jangan bawa (Haiwan), kerana pengantin lelaki alah.
 
-Kehadiran Tuan/Puan amatlah dihargai. Sebarang pertanyaan, sila hubungi Mak Cik (Nama Perempuan 2), yang akan menjawab dengan (Kata Keterangan) dan sedikit gosip percuma.
+Kehadiran Tuan/Puan amatlah dihargai. Sebarang pertanyaan, sila hubungi Mak Cik (Nama Perempuan 2), yang akan menjawab (Kata Keterangan), siap dengan sedikit gosip percuma.
 
 ## Bencana Hari Perkahwinan
 Semuanya dirancang dengan teliti selama (Tempoh Masa). Tetapi pada pagi kenduri, hujan (Cuaca) turun dan kanopi di halaman rumah mula bergoyang seperti sebuah (Kata Nama) yang sedang menari.
@@ -111,7 +111,7 @@ Cikgu (Nama Lelaki 1) berdiri, mengesat air mata dan berkata, “(Seruan)” Kem
 ## Majlis Konvokesyen
 Hari ini (Nama Perempuan 1) akhirnya menerima ijazah dalam bidang (Mata Pelajaran) selepas belajar selama (Tempoh Masa). Seluruh keluarga datang dari kampung dengan (Nombor 1) buah kereta dan sebakul (Makanan).
 
-Dewan konvokesyen sangat panas. Topi graduannya terlalu besar dan asyik jatuh ke atas (Bahagian Badan). Bila namanya dipanggil, dia berjalan ke pentas dengan sangat (Kata Keterangan) dan hampir terlanggar sebuah (Kata Nama).
+Dewan konvokesyen sangat panas. Topi graduannya terlalu besar dan asyik jatuh ke atas (Bahagian Badan). Bila namanya dipanggil, dia berjalan ke pentas (Kata Keterangan) dan hampir terlanggar sebuah (Kata Nama).
 
 Di luar dewan, (Ahli Keluarga) membeli sejambak bunga, sebuah anak patung beruang dan sebuah (Haiwan) yang tidak dirancang. Sesi bergambar mengambil masa (Nombor 2) jam kerana atuk mahu bergambar dengan semua orang, termasuk pengawal keselamatan.
 
@@ -127,7 +127,7 @@ Majlis tetap diteruskan. Ada lemang, ayam pansuh dan (Makanan). Pak Cik (Nama Le
 Bila diminta memberi ucapan, atuk berkata rahsia perkahwinan yang panjang ialah (Kata Nama 2) dan sabar. Nenek pula berkata, “(Seruan)” Semua orang ketawa, dan atuk tersipu-sipu seperti budak berumur (Nombor 3) tahun.
 
 ## Makan Malam Tahunan Syarikat
-Makan malam tahunan syarikat kami bertemakan “Malam (Kata Lucu)”. Semua staf diminta berpakaian seperti (Orang Terkenal). Bos kami, Encik (Nama Keluarga 1), datang berpakaian seperti sebuah (Makhluk Khayalan).
+Makan malam tahunan syarikat kami bertemakan “Malam (Kata Lucu)”. Semua staf diminta berpakaian seperti (Orang Terkenal). Bos kami, Encik (Nama Keluarga 1), datang berpakaian seperti (Makhluk Khayalan).
 
 Persembahan pertama ialah tarian (Tarian) oleh bahagian akaun. Bahagian IT pula menyanyikan lagu (Lagu) dengan suara yang sangat (Kata Sifat). Penonton tidak tahu sama ada mahu bertepuk atau (Kata Kerja).
 
