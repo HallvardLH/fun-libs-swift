@@ -8,7 +8,7 @@ import { displayPrompt, getPromptDescription, hasAvailableFill, parseTextToLib, 
 const ROOT = join(__dirname, '../../../supabase/packs');
 const LANGUAGES: { code: GameLanguage; dir: string }[] = [
 	{ code: 'en', dir: ROOT },
-	...(['nb', 'es', 'de', 'pt', 'fr', 'sv', 'da', 'it', 'nl', 'hi', 'zh', 'ja', 'id', 'ko', 'vi', 'tr', 'bn', 'ru', 'pl', 'uk', 'th', 'mr', 'ta', 'te', 'fil', 'sw', 'ms'] as const).map((code) => ({ code, dir: join(ROOT, code) })),
+	...(['nb', 'es', 'de', 'pt', 'fr', 'sv', 'da', 'it', 'nl', 'hi', 'zh', 'ja', 'id', 'ko', 'vi', 'tr', 'bn', 'ru', 'pl', 'uk', 'th', 'ta', 'ms'] as const).map((code) => ({ code, dir: join(ROOT, code) })),
 ];
 
 for (const { code, dir } of LANGUAGES) {

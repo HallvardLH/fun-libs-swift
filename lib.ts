@@ -8,7 +8,6 @@ import * as da from './da';
 import * as de from './de';
 import { PROMPT_EXPLANATIONS, PROMPT_FILLS } from './dictionaries';
 import * as es from './es';
-import * as fil from './fil';
 import * as fr from './fr';
 import * as hi from './hi';
 import * as id from './id';
@@ -16,7 +15,6 @@ import * as it from './it';
 import * as ja from './ja';
 import * as ko from './ko';
 import { levenshtein } from './levenshtein';
-import * as mr from './mr';
 import * as ms from './ms';
 import * as nb from './nb';
 import * as nl from './nl';
@@ -25,9 +23,7 @@ import { MORE_EXPLANATIONS, MORE_FILLS } from './promptWords';
 import * as pt from './pt';
 import * as ru from './ru';
 import * as sv from './sv';
-import * as sw from './sw';
 import * as ta from './ta';
-import * as te from './te';
 import * as th from './th';
 import * as tr from './tr';
 import * as uk from './uk';
@@ -35,10 +31,10 @@ import * as vi from './vi';
 import * as zh from './zh';
 
 /** Languages a story can be written in. Each has its own word rules. Matches the app's languages. */
-export type GameLanguage = 'en' | 'nb' | 'es' | 'de' | 'pt' | 'fr' | 'sv' | 'da' | 'it' | 'nl' | 'hi' | 'zh' | 'ja' | 'id' | 'ko' | 'vi' | 'tr' | 'bn' | 'ru' | 'pl' | 'uk' | 'th' | 'mr' | 'ta' | 'te' | 'fil' | 'sw' | 'ms';
+export type GameLanguage = 'en' | 'nb' | 'es' | 'de' | 'pt' | 'fr' | 'sv' | 'da' | 'it' | 'nl' | 'hi' | 'zh' | 'ja' | 'id' | 'ko' | 'vi' | 'tr' | 'bn' | 'ru' | 'pl' | 'uk' | 'th' | 'ta' | 'ms';
 
 /** The word rules of the languages other than English: hints, wand words, and agreement in the finished story. */
-const RULES = { nb, es, de, pt, fr, sv, da, it, nl, hi, zh, ja, id, ko, vi, tr, bn, ru, pl, uk, th, mr, ta, te, fil, sw, ms } satisfies Record<Exclude<GameLanguage, 'en'>, {
+const RULES = { nb, es, de, pt, fr, sv, da, it, nl, hi, zh, ja, id, ko, vi, tr, bn, ru, pl, uk, th, ta, ms } satisfies Record<Exclude<GameLanguage, 'en'>, {
 	describe: (prompt: string) => string;
 	fill: (prompt: string) => string;
 	agree: (segments: StorySegment[], prompts: string[], answered: boolean[]) => void;

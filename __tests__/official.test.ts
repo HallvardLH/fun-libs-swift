@@ -27,11 +27,7 @@ const LANGUAGES: { code: Exclude<GameLanguage, 'en'>; name: string }[] = [
 	{ code: 'pl', name: 'Polish' },
 	{ code: 'uk', name: 'Ukrainian' },
 	{ code: 'th', name: 'Thai' },
-	{ code: 'mr', name: 'Marathi' },
 	{ code: 'ta', name: 'Tamil' },
-	{ code: 'te', name: 'Telugu' },
-	{ code: 'fil', name: 'Filipino' },
-	// Swahili isn't finished: supabase/official/sw.md has no stories yet (see TODO.md).
 	{ code: 'ms', name: 'Malay' },
 ];
 
