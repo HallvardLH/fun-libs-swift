@@ -18,15 +18,16 @@ import * as nb from './nb';
 import * as nl from './nl';
 import * as pt from './pt';
 import * as sv from './sv';
+import * as tr from './tr';
 import * as vi from './vi';
 import * as zh from './zh';
 import { MORE_EXPLANATIONS, MORE_FILLS } from './promptWords';
 
 /** Languages a story can be written in. Each has its own word rules. Matches the app's languages. */
-export type GameLanguage = 'en' | 'nb' | 'es' | 'de' | 'pt' | 'fr' | 'sv' | 'da' | 'it' | 'nl' | 'hi' | 'zh' | 'ja' | 'id' | 'ko' | 'vi';
+export type GameLanguage = 'en' | 'nb' | 'es' | 'de' | 'pt' | 'fr' | 'sv' | 'da' | 'it' | 'nl' | 'hi' | 'zh' | 'ja' | 'id' | 'ko' | 'vi' | 'tr';
 
 /** The word rules of the languages other than English: hints, wand words, and agreement in the finished story. */
-const RULES = { nb, es, de, pt, fr, sv, da, it, nl, hi, zh, ja, id, ko, vi } satisfies Record<Exclude<GameLanguage, 'en'>, {
+const RULES = { nb, es, de, pt, fr, sv, da, it, nl, hi, zh, ja, id, ko, vi, tr } satisfies Record<Exclude<GameLanguage, 'en'>, {
 	describe: (prompt: string) => string;
 	fill: (prompt: string) => string;
 	agree: (segments: StorySegment[], prompts: string[], answered: boolean[]) => void;
