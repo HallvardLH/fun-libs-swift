@@ -131,6 +131,6 @@ Karşı daireye yeni biri taşındı. Kamyondan önce bir (Mobilya), sonra (Say�
 
 Kapıyı (Erkek adı) açtı. Üstünde (Renk) bir pijama, elinde de bir (Alet) vardı. "Rafı asmaya çalışıyorum" dedi. Ben de yardım edeyim dedim. Raf (Süre) sonra yere düştü.
 
-Ertesi gün o bize geldi. Elinde bir tencere (Yemek) vardı. "Annenin tabağını geri getirdim, boş gelmek olmaz" dedi. Annem (Zarf) gülümsedi ve onu akşam yemeğine davet etti.
+Ertesi gün o bize geldi. Elinde bir tencere (Yemek 1) vardı. "Annenin tabağını geri getirdim, boş gelmek olmaz" dedi. Annem (Zarf) gülümsedi ve onu akşam yemeğine davet etti.
 
 Şimdi iki kapı arasında tabaklar gidip geliyor. Bir gün (Yemek 2), bir gün (İçecek), bir gün de (Sıfat) bir pasta. Mahalle teyzeleri çoktan düğün tarihini konuşuyor. Bizim ise hâlâ tek bir buluşmamız bile olmadı.
