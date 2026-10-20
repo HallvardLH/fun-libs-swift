@@ -25,7 +25,7 @@ Penumpang pertama terdiri daripada seorang (Pekerjaan), (Nombor) buah (Kata Nama
 
 Apabila wisel berbunyi “(Bunyi)”, kereta api mula bergerak dengan kelajuan seekor kura-kura yang (Kata Sifat 1). Orang kampung berlari di sebelahnya sambil (Kata Kerja), dan ramai yang sampai lebih awal.
 
-Perjalanan itu mengambil masa (Tempoh Masa). Bila sampai, penumpang bertepuk tangan dan berkata keretapi itu sangat (Kata Sifat 2). Hari ini, ETS boleh pergi lebih laju, tetapi tiada siapa lagi yang dapat berlari mengejarnya.
+Perjalanan itu mengambil masa (Tempoh Masa). Bila sampai, penumpang bertepuk tangan dan berkata kereta api itu sangat (Kata Sifat 2). Hari ini, ETS boleh pergi lebih laju, tetapi tiada siapa lagi yang dapat berlari mengejarnya.
 
 ## Tiket Kapal Titanic
 Tahun 1912, (Nama 1) berjaya membeli tiket kapal Titanic dengan harga (Nombor) paun dan sebuah (Kata Nama 1).
