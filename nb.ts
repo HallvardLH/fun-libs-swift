@@ -6,6 +6,7 @@ const n = (count: number, one: string, many: string) => `${count} ${count === 1 
 
 export const nb: Strings = {
 	common: {
+		fullStop: '.',
 		back: 'Tilbake',
 		cancel: 'Avbryt',
 		close: 'Lukk',

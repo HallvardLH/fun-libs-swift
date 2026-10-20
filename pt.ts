@@ -8,6 +8,7 @@ const n = (count: number, one: string, many: string) => `${count} ${count === 1 
 
 export const pt: Strings = {
 	common: {
+		fullStop: '.',
 		back: 'Voltar',
 		cancel: 'Cancelar',
 		close: 'Fechar',

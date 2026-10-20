@@ -6,6 +6,8 @@ const n = (count: number, one: string, many: string) => `${count} ${count === 1 
 
 export const en = {
 	common: {
+		/** Ends a sentence the screen builds from pieces (the legal notice, "pass the phone to…"). */
+		fullStop: '.',
 		back: 'Back',
 		cancel: 'Cancel',
 		close: 'Close',
