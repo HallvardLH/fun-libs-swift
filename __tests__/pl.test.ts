@@ -237,6 +237,10 @@ describe('Polish stories', () => {
 		expect(story('Cześć, {w}(Członek rodziny)!', 'dziadek')).toBe('Cześć, dziadku!');
 		expect(story('Tańczymy {b}(Taniec).', 'polonez')).toBe('Tańczymy poloneza.');
 		expect(story('Gramy w {b}(Sport).', 'piłka nożna')).toBe('Gramy w piłkę nożną.');
+		expect(story('Jedzie do pracy {n}(Pojazd).', 'tramwaj')).toBe('Jedzie do pracy tramwajem.');
+		expect(story('Wrócił z {d}(Miejsce).', 'plaża')).toBe('Wrócił z plaży.');
+		expect(story('Jedziemy w {b}(Miejsce).', 'plaża')).toBe('Jedziemy na plażę.');
+		expect(story('Leży na (Rzeczownik w l.mn.).', 'poduszki')).toBe('Leży na poduszkach.');
 		expect(story('Zjadł {b}(Jedzenie).')).toBe('Zjadł Jedzenie.');
 		expect(previewSegments(plLib('Zjadł {b}(Jedzenie) rano w {ms}(Miejsce).'))).toEqual(['Zjadł ', null, ' rano w ', null, '.']);
 	});
