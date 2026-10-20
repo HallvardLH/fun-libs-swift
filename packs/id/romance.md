@@ -19,7 +19,7 @@ Pada saat yang tepat, (Nama laki-laki 1) berlutut. Sayangnya dia berlutut di ata
 (Nama perempuan 1) mendekat, membantunya berdiri, lalu tersenyum (Kata sifat 1). "Iya, aku mau," katanya. "Tapi lain kali, bawa tisu." Ibu kantin ikut bertepuk tangan dan memberi mereka gorengan gratis.
 
 ## Kencan Pertama yang Kacau
-Untuk kencan pertama, (Nama perempuan 1) dan (Nama laki-laki 1) janjian di sebuah kafe di (Kota). (Nama laki-laki 1) datang memakai (Pakaian) yang baru dibeli, label harganya masih menempel.
+Untuk kencan pertama, (Nama perempuan 1) dan (Nama laki-laki 1) janjian di sebuah kafe di Jogja. (Nama laki-laki 1) datang memakai (Pakaian) yang baru dibeli, label harganya masih menempel.
 
 Dia memesan (Makanan) yang ternyata sangat (Kata sifat 1). Wajahnya langsung merah, matanya berair, dan dia minum (Angka) gelas (Minuman) berturut-turut.
 
