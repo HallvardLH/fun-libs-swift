@@ -117,7 +117,7 @@ Wygrywa (Imię męskie 1), bo po cichu wsiadł na {b}(Zabawka). Dostaje medal z 
 ## Niedźwiedź, który nie mógł zasnąć
 Był listopad i wszystkie niedźwiedzie w Bieszczadach szły spać na zimę. Wszystkie oprócz Bronka.
 
-Bronek próbował wszystkiego. Liczył {b}(Zwierzę w l.mn.) skaczące przez płot. Wypił kubek {d}(Napój). Obejrzał (Program telewizyjny). Założył {b}(Ubranie) i ciepłe kapcie. Nic. Leżał w gawrze z otwartymi oczami i myślał o (Jedzenie).
+Bronek próbował wszystkiego. Liczył {b}(Zwierzę w l.mn.) skaczące przez płot. Wypił kubek {d}(Napój). Obejrzał w telewizji program (Program telewizyjny). Założył {b}(Ubranie) i ciepłe kapcie. Nic. Leżał w gawrze z otwartymi oczami i myślał o (Jedzenie).
 
 W końcu poszedł do lekarza, pana {d}(Imię męskie). Doktor zbadał mu {b}(Część ciała) i powiedział: „Masz {b}(Choroba). Musisz codziennie (Czasownik) i śpiewać sobie (Piosenka)”.
 

@@ -28,7 +28,7 @@ Najbardziej obrywa listonosz, który przynosi paczkę z {d}(Kraj). Krzyczy „(O
 Wieczorem wszystko suszy się na balkonach: skarpetki, kurtki, a nawet (Zabawka) brata. „Tradycja to tradycja” — mówi dziadek i wylewa na siebie ostatnią szklankę {d}(Napój).
 
 ## Spóźniony zajączek
-W Wielkanoc zajączek przynosi dzieciom drobne prezenty. Ale w tym roku zajączek się spóźnia. Zaspał, bo w nocy oglądał (Program telewizyjny).
+W Wielkanoc zajączek przynosi dzieciom drobne prezenty. Ale w tym roku zajączek się spóźnia. Zaspał, bo w nocy oglądał w telewizji program (Program telewizyjny).
 
 Biegnie przez (Miejsce) z koszykiem na plecach. Po drodze gubi {b}(Rzeczownik 1), wpada w kałużę i spotyka {b}(Przymiotnik) (Zwierzę). Przez (Okres czasu) rozmawiają o pogodzie.
 
@@ -57,7 +57,7 @@ Za karę babcia każe wujkowi zjeść łyżkę chrzanu i talerz {d}(Jedzenie 2).
 ## Baranek z cukru
 Na wielkanocnym stole zawsze stoi baranek z cukru z czerwoną chorągiewką. Nasz baranek nazywa się (Imię męskie 1). Babcia trzyma go w kredensie od czasów, kiedy była młoda.
 
-Pewnej nocy (Imię męskie 1) zszedł ze stołu, zjadł {b}(Jedzenie) i zatańczył {b}(Taniec) z pisanką. Potem poszedł do (Pomieszczenie), włączył (Program telewizyjny) i przez (Okres czasu) skakał po (Mebel). Kot patrzył na to i był bardzo (Uczucie).
+Pewnej nocy (Imię męskie 1) zszedł ze stołu, zjadł {b}(Jedzenie) i zatańczył {b}(Taniec) z pisanką. Potem poszedł do (Pomieszczenie), włączył program (Program telewizyjny) i przez (Okres czasu) skakał po (Mebel). Kot patrzył na to i był bardzo (Uczucie).
 
 Rano baranek stoi na swoim miejscu, ale ma na sobie {b}(Ubranie) taty i pachnie {n}(Deser). Na obrusie leży kartka: „(Śmieszne słowo)”.
 
@@ -102,7 +102,7 @@ Zajączek zaczął się roztapiać. Najpierw stracił uszy, potem {b}(Część c
 Pani (Imię żeńskie 1) krzyknęła „(Okrzyk)”, a potem wzięła łyżeczkę. Zajączek wcale nie był smutny. Był (Uczucie), bo jeszcze nikt nie jadł go z taką radością.
 
 ## Piknik w drugi dzień świąt
-W drugi dzień świąt jedziemy na piknik nad (Miejsce). Pakujemy koc i resztki ze świąt: jajka, kiełbasę, babkę i {b}(Jedzenie). Jedziemy {n}(Pojazd), a ciocia z wujkiem na rowerach.
+W drugi dzień świąt jedziemy na piknik do (Miejsce). Pakujemy koc i resztki ze świąt: jajka, kiełbasę, babkę i {b}(Jedzenie). Jedziemy {n}(Pojazd), a ciocia z wujkiem na rowerach.
 
 Na miejscu okazuje się, że zapomnieliśmy {d}(Rzeczownik 1). Brat rozkłada koc na mrowisku. Mrówki od razu zabierają nam {b}(Deser), a do koszyka z jedzeniem zagląda (Zwierzę).
 
@@ -113,7 +113,7 @@ Wracamy do domu mokrzy, ale szczęśliwi. Brat woła „(Okrzyk)” i mówi, że
 ## Pisanka z kosmosu
 W Wielką Sobotę w ogrodzie dziadka ląduje coś dziwnego: wielkie, świecące jajko. Z jajka wychodzi kosmita z {d}(Planeta). Ma oczy jak (Owoc w l.mn.) i mówi tylko „(Dźwięk)”.
 
-Dziadek, nie tracąc głowy, częstuje go {n}(Jedzenie). Kosmita jest zachwycony. Babcia zabiera go ze sobą ze święconką. W kolejce nikt się nie dziwi, bo pani (Imię żeńskie) przyszła z (Zwierzę) w koszyku.
+Dziadek, nie tracąc głowy, częstuje go {n}(Jedzenie). Kosmita jest zachwycony. Babcia zabiera go ze sobą na święconkę. W kolejce nikt się nie dziwi, bo pani (Imię żeńskie) przyszła z (Zwierzę) w koszyku.
 
 Kosmita uczy się malować pisanki i śpiewać (Piosenka). W Lany Poniedziałek oblewa całe osiedle {n}(Napój) i woła: „(Okrzyk)”
 

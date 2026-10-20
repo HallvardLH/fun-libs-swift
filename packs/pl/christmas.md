@@ -5,9 +5,9 @@ Jak co roku dziadek przyniósł z targu żywego karpia i wpuścił go do wanny. 
 
 Przez trzy dni nikt nie mógł się kąpać. Tata mył zęby w kuchni, a mama chodziła się kąpać do {d}(Członek rodziny). Dzieci karmiły karpia {n}(Jedzenie 1) i śpiewały mu (Piosenka). (Imię męskie 1) nauczył się (Czasownik) i robić „(Dźwięk)” na zawołanie.
 
-W Wigilię rano wszyscy stanęli nad wanną. Nikt nie miał serca. Babcia powiedziała: „(Okrzyk)” Dziadek był tak (Uczucie), że wziął wiadro z karpiem i pojechał {n}(Pojazd) nad (Miejsce).
+W Wigilię rano wszyscy stanęli nad wanną. Nikt nie miał serca. Babcia powiedziała: „(Okrzyk)” Dziadek był tak (Uczucie), że wziął wiadro z karpiem i pojechał {n}(Pojazd) do (Miejsce).
 
-(Imię męskie 1) machnął płetwą na pożegnanie. W tym roku na wigilijnym stole jest {m}(Jedzenie 2) zamiast karpia, a każdy ma w portfelu łuskę na szczęście, prezent od samego (Imię męskie 1).
+(Imię męskie 1) machnął płetwą na pożegnanie. W tym roku na wigilijnym stole jest {m}(Jedzenie 2) zamiast karpia, a każdy ma w portfelu łuskę na szczęście, pamiątkę od {d}(Imię męskie 1).
 
 ## Dwanaście potraw
 Na wigilijnym stole musi być dwanaście potraw. W tym roku gotuje ciocia (Imię żeńskie) i oto jej menu.
@@ -32,7 +32,7 @@ W drugi dzień świąt do naszych drzwi pukają kolędnicy. Na przedzie idzie ch
 
 Śpiewają (Piosenka) tak głośno, że sąsiad z dołu stuka w kaloryfer {n}(Narzędzie). Turoń kłapie paszczą i podgryza babcię w {b}(Część ciała).
 
-Dostają od nas pierniki, mandarynki i kawałek {d}(Deser). Ale turoń chce jeszcze {b}(Jedzenie) i nie wyjdzie, dopóki go nie dostanie.
+Dostają od nas pierniki, mandarynki i kawałek {d}(Deser). Ale turoń chce jeszcze {b}(Jedzenie) i bez dokładki nie wyjdzie.
 
 Na koniec kolędnicy tańczą w przedpokoju {b}(Taniec), a dziadek gra im na (Instrument muzyczny). Wychodząc, krzyczą „(Okrzyk)” i idą dalej, do mieszkania numer (Liczba).
 
@@ -77,7 +77,7 @@ Co roku ubieramy choinkę z dziadkiem. W tym roku dziadek kupił na targu (Przym
 
 Na czubek zamiast gwiazdy dziadek włożył {b}(Rzeczownik). Bombki są stare, jeszcze po prababci. Jedna wygląda jak (Warzywo), a druga jak (Postać historyczna). Łańcuch zrobiliśmy z {d}(Jedzenie).
 
-Kot oczywiście wskoczył na choinkę i siedzi teraz na czubku jak (Ptak). Pies chowa pod choinką {b}(Ubranie) taty i nikomu nie pozwala go ruszać.
+Kot oczywiście wskoczył na choinkę i siedzi teraz na czubku jak (Ptak). Pies chowa pod choinką {b}(Ubranie) taty i nikomu nie pozwala tego ruszać.
 
 Kiedy wszystko jest gotowe, gasimy światło. Choinka świeci, kot mruczy, a dziadek mówi: „(Okrzyk)” Sąsiedzi przychodzą ją oglądać aż z {d}(Miasto).
 

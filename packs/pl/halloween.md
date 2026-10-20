@@ -18,7 +18,7 @@ W poczekalni siedział już utopiec z (Ryba) pod pachą. Obok czyta gazetę (Ba�
 
 — W (Miesiąc) — odpowiedziała strzyga. — Ale którego roku, nie pamiętam.
 
-W jednym zębie utknął kawałek {d}(Jedzenie), a w drugim mieszka (Owad). Doktor założył plombę z {d}(Materiał), bo strzyga chciała, żeby pasowała do jej (Kolor) (Ubranie). Na koniec dostała naklejkę dzielnego pacjenta i lizaka o smaku {d}(Warzywo).
+W jednym zębie utknął kawałek {d}(Jedzenie), a w drugim mieszka (Owad). Doktor założył plombę z {d}(Materiał), bo strzyga chciała, żeby pasowała do jej {d}(Kolor) (Ubranie). Na koniec dostała naklejkę dzielnego pacjenta i lizaka o smaku {d}(Warzywo).
 
 Wyszła z gabinetu z takim uśmiechem, że cała poczekalnia krzyknęła „(Okrzyk 2)”. Teraz strzyga chodzi do dentysty co {b}(Dzień tygodnia) i mówi, że nie boi się już niczego oprócz {d}(Zwierzę).
 
@@ -135,6 +135,6 @@ Czarownica (Imię żeńskie 1) w końcu zapisała się na kurs latania na miotle
 
 — Proszę ruszyć (Przysłówek) — powiedział. (Imię żeńskie 1) poleciała nad (Budynek), skręciła przy (Miejsce) i o mało nie wleciała w {b}(Ptak). Na rondzie nad (Miasto) zatrzymał ją smok z drogówki.
 
-Potem musiała zaparkować między (Pojazd 1) a (Pojazd 2). Jej kot, (Imię), przez cały egzamin miauczał „(Dźwięk)”.
+Potem musiała zaparkować między (Pojazd 1) a {n}(Pojazd 2). Jej kot, (Imię), przez cały egzamin miauczał „(Dźwięk)”.
 
 Egzaminator był (Uczucie), ale wystawił jej ocenę: (Liczba) na dziesięć. W nagrodę (Imię żeńskie 1) kupiła sobie nową miotłę z {d}(Materiał).

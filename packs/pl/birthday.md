@@ -5,7 +5,7 @@ Planowaliśmy to od miesiąca. Przyjęcie niespodzianka dla {d}(Imię żeńskie 
 
 Kiedy usłyszeliśmy klucz w zamku, wujek (Imię męskie 1) kichnął, babcia nadepnęła na {b}(Rzeczownik), a pies zaczął szczekać. Drzwi się otworzyły. Wszyscy wyskoczyliśmy i krzyknęliśmy: „(Okrzyk)”
 
-Ale to nie była (Imię żeńskie 1). To był listonosz z paczką. Listonosz był tak (Uczucie), że upuścił paczkę wujkowi na (Część ciała).
+Ale to nie była (Imię żeńskie 1). To był listonosz z paczką. Listonosz był tak (Uczucie), że upuścił paczkę wujkowi na {b}(Część ciała).
 
 Wtedy weszła (Imię żeńskie 1), zobaczyła listonosza w urodzinowej czapeczce i powiedziała: „To najlepsze urodziny w moim życiu!”. Listonosz został na kawałek tortu i zatańczył z babcią {b}(Taniec).
 
@@ -21,7 +21,7 @@ Wznieśmy więc toast {n}(Napój)! Sto lat, {w}(Imię 1)! Niech w tym roku speł
 ## Katastrofa z tortem
 Na urodziny Kuby tata postanowił sam upiec tort. Pierwszy raz w życiu. „Co może pójść nie tak?” — zapytał.
 
-Przepis był prosty: mąka, jajka, cukier i szczypta {d}(Rzeczownik 1). Tata nie miał wagi, więc mąkę odmierzał {n}(Rzeczownik 2). Zamiast cukru wsypał trochę {d}(Materiał). Potem włączył piekarnik na maksimum i poszedł oglądać (Program telewizyjny).
+Przepis był prosty: mąka, jajka, cukier i szczypta {d}(Rzeczownik 1). Tata nie miał wagi, więc mąkę odmierzał {n}(Rzeczownik 2). Zamiast cukru wsypał trochę {d}(Materiał). Potem włączył piekarnik na maksimum i poszedł oglądać w telewizji program (Program telewizyjny).
 
 Po godzinie z kuchni rozległo się „(Dźwięk)” i poczuliśmy zapach {d}(Jedzenie). Tort był (Kolor) i twardy jak (Mebel). Tata przykrył go grubo {n}(Deser) i wbił świeczki młotkiem.
 
@@ -32,10 +32,10 @@ Wszyscy wstają, podnoszą szklanki {d}(Napój) i śpiewają na melodię „Sto 
 
 Sto lat, sto lat, niech żyje, żyje nam!
 Niech je {b}(Jedzenie) i tańczy {b}(Taniec) tam!
-Sto lat, sto lat, niech ma (Przymiotnik) (Zwierzę domowe),
+Sto lat, sto lat, niech ma {b}(Przymiotnik) (Zwierzę domowe),
 niech w (Miasto) mieszka, a w ogrodzie niech rosną (Owoc w l.mn.)!
 
-Kto ma dziś urodziny? (Imię 1)! A kto dostanie najwięcej prezentów? (Imię 1)! Zdrowie {d}(Imię 1), w czterech kątach wesoło i do tortu {d}(Deser) dużo!
+Kto ma dziś urodziny? (Imię 1)! A kto dostanie najwięcej prezentów? (Imię 1)! Zdrowie {d}(Imię 1), w czterech kątach wesoło, a na stole dużo {d}(Deser)!
 
 Na koniec wszyscy krzyczą: „(Okrzyk)” Wujek gra na (Instrument muzyczny), a babcia klaszcze (Przysłówek) i woła o jeszcze jeden kawałek tortu.
 
@@ -44,7 +44,7 @@ Ciocia (Imię żeńskie) co roku przynosi mi na urodziny coś dziwnego. Rok temu
 
 W tym roku paczka jest ogromna, ciężka i od czasu do czasu robi „(Dźwięk)”. Rozpakowuję ją przez (Okres czasu).
 
-W środku jest (Przymiotnik) (Instrument muzyczny) i kartka: „Ćwicz codziennie, a zostaniesz {n}(Zawód)!”.
+W środku: (Przymiotnik) (Instrument muzyczny) i kartka: „Ćwicz codziennie, a zostaniesz {n}(Zawód)!”.
 
 Ćwiczę. Sąsiedzi z bloku pukają w ściany i wołają: „(Okrzyk)” Ale ja się nie poddam. Na następnych imieninach cioci zagram jej (Piosenka). Niech wie.
 
@@ -98,9 +98,9 @@ PS Prezent jest w (Mebel). Nie pytaj, dlaczego pachnie {n}(Ryba).
 ## Piracka impreza
 Na urodziny Antka cała klasa przebrała się za piratów. Mama zrobiła z kanapy statek, a z {d}(Mebel 1) bocianie gniazdo. Papugą został pies Reksio w (Ubranie).
 
-Pierwsze zadanie: przejść po desce nad (Rzeczownik w l.mn.) i nie wpaść. Drugie zadanie: znaleźć skarb. Mapa prowadziła do (Pomieszczenie), potem pod (Mebel 2), a na końcu do (Miejsce).
+Pierwsze zadanie: przejść po desce nad (Rzeczownik w l.mn.) i nie wpaść. Drugie zadanie: znaleźć skarb. Mapa prowadziła do (Pomieszczenie), potem pod {b}(Mebel 2), a na końcu do (Miejsce).
 
-W skrzyni zamiast złota leży (Przymiotnik) (Deser). Piraci krzyczą „(Okrzyk)” i zjadają go w minutę. Potem wszyscy śpiewają (Piosenka).
+W skrzyni zamiast złota leży (Przymiotnik) (Deser). Piraci krzyczą „(Okrzyk)” i zjadają wszystko w minutę. Potem wszyscy śpiewają (Piosenka).
 
 Na koniec wpada wujek przebrany za {b}(Baśniowe stworzenie) i ogłasza, że statek tonie. Ostatni pirat zasnął o (Liczba) w nocy, z opaską na oku i kawałkiem tortu w ręce.
 

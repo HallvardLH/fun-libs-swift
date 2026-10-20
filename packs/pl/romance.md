@@ -73,13 +73,13 @@ Kiedy (Imię żeńskie 1) weszła, w tle leciała piosenka (Piosenka), a z pieka
 Zjedli wszystko, chociaż smakowało jak (Napój). Potem zamówili pizzę i do północy tańczyli w kuchni {b}(Taniec). To był najbardziej (Przymiotnik) wieczór w ich życiu.
 
 ## Walentynka
-Czternastego lutego w naszej klasie stoi skrzynka na walentynki. (Imię męskie) przez cały tydzień pisał kartkę dla (Imię żeńskie).
+Czternastego lutego w naszej klasie stoi skrzynka na walentynki. (Imię męskie) przez cały tydzień pisał kartkę dla (Imię żeńskie 1).
 
 „Kocham cię bardziej niż {b}(Jedzenie 1). Bardziej niż (Członek rodziny) kocha (Program telewizyjny). Jesteś piękna jak (Pogoda) i mądra jak (Postać historyczna). Kiedy się uśmiechasz, w brzuchu robi mi się (Dźwięk)”.
 
 Nie podpisał się, tylko narysował w rogu {b}(Zwierzę) z sercem. Takie rysunki robi na każdej lekcji, więc wszyscy od razu wiedzieli, od kogo jest kartka.
 
-Na przerwie (Imię żeńskie) podeszła do niego z (Deser) w ręce. Powiedziała tylko: „(Okrzyk) Ja też lubię {b}(Jedzenie 1)”. Od tamtej pory dzielą się kanapkami.
+Na przerwie (Imię żeńskie 1) podeszła do niego z (Deser) w ręce. Powiedziała tylko: „(Okrzyk) Ja też lubię {b}(Jedzenie 1)”. Od tamtej pory dzielą się kanapkami.
 
 ## Oświadczyny na Giewoncie
 (Imię męskie 1) zaplanował oświadczyny na szczycie Giewontu. Pierścionek schował w (Rzeczownik 1). Ale od rana wszystko szło nie tak. W pociągu do Zakopanego (Imię żeńskie 1) zgubiła {b}(Ubranie), a na Krupówkach zjedli wszystkie zapasy {d}(Deser).
