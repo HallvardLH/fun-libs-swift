@@ -23,9 +23,9 @@ Setiap tahun, Pak Cik Rahman membeli bunga api paling (Kata Sifat 1) di (Bandar)
 
 Bunga api pertama meletup dan membentuk gambar sebuah (Kata Nama). Yang kedua berbunyi “(Bunyi)” dan berwarna (Warna). Yang ketiga terbang masuk ke dalam (Bilik) rumah jiran.
 
-Jiran itu, Auntie (Nama Perempuan), keluar memakai (Pakaian) sambil memegang sebuah (Alat). Kami semua sangat (Perasaan).
+Jiran itu, Auntie (Nama Perempuan 1), keluar memakai (Pakaian) sambil memegang sebuah (Alat). Kami semua sangat (Perasaan).
 
-Nasib baik Auntie (Nama Perempuan) cuma mahu menumpang tengok. Dia membawa (Makanan) dan kami makan bersama sambil menunggu bunga api terakhir, yang rupa-rupanya (Kata Sifat 2).
+Nasib baik Auntie (Nama Perempuan 1) cuma mahu menumpang tengok. Dia membawa (Makanan) dan kami makan bersama sambil menunggu bunga api terakhir, yang rupa-rupanya (Kata Sifat 2).
 
 ## Makan Besar Malam Tahun Baru Cina
 Malam sebelum Tahun Baru Cina, keluarga (Nama Keluarga) berkumpul untuk makan besar. Meja penuh dengan ikan kukus, yee sang, dan (Makanan 1).
@@ -41,7 +41,7 @@ Pagi Tahun Baru Cina, saya dan sepupu-sepupu saya beratur di depan Ah Kong untuk
 
 Sepupu pertama dapat RM(Nombor). Sepupu kedua dapat sebuah (Kata Nama 1). Bila tiba giliran saya, Ah Kong memberi saya sampul merah yang sangat (Kata Sifat 1) dan berbau (Makanan).
 
-Saya membukanya perlahan-lahan. Di dalamnya ada sekeping gambar (Haiwan), sebiji (Buah) dan nota bertulis “(Kata Lucu)”.
+Saya membukanya perlahan-lahan. Di dalamnya ada sekeping gambar (Haiwan), sebuah (Buah) dan nota bertulis “(Kata Lucu)”.
 
 “Itu ang pau bertuah,” kata Ah Kong sambil (Kata Kerja). “Simpan sampai tahun depan.” Saya berasa sangat (Perasaan), tetapi tahun itu saya menang cabutan bertuah sebuah (Kata Nama 2) yang (Kata Sifat 2).
 
@@ -52,7 +52,7 @@ Pemain gendang, (Nama Lelaki), memukul gendang dengan kuat sehingga sebuah (Kata
 
 Tiba-tiba, singa itu ternampak kedai (Makanan) dan terus berlari ke sana. Penonton menjerit “(Seruan)” dan mengejarnya dengan telefon bimbit.
 
-Akhirnya singa itu kembali, sambil memegang sebatang (Sayur) di mulutnya. Pengurus pusat membeli-belah sangat (Perasaan) dan memberi pasukan itu ang pau berisi RM(Nombor).
+Akhirnya singa itu kembali, sambil memegang sebuah (Sayur) di mulutnya. Pengurus pusat membeli-belah sangat (Perasaan) dan memberi pasukan itu ang pau berisi RM(Nombor).
 
 ## Sepanjang Tahun dalam Ingatan
 Tahun lepas ialah tahun yang sangat (Kata Sifat 1). Mari kita imbas kembali.
@@ -73,13 +73,13 @@ Saya keluar ke ruang tamu. (Ahli Keluarga) sedang (Kata Kerja) dan menonton (Ran
 Saya rasa sangat (Perasaan). Azam pertama tahun ini: jangan menari dengan (Haiwan) lagi.
 
 ## Ramalan Tahun Baru
-Mak Cik (Nama Perempuan) ialah peramal paling (Kata Sifat 1) di pasar malam. Dengan RM(Nombor), dia akan meramal tahun baru kamu.
+Mak Cik (Nama Perempuan 1) ialah peramal paling (Kata Sifat 1) di pasar malam. Dengan RM(Nombor), dia akan meramal tahun baru kamu.
 
 “Tahun ini,” katanya sambil merenung sebiji bola kaca, “kamu akan bertemu sebuah (Pekerjaan) yang suka (Kata Kerja). Kamu juga akan menjumpai (Kata Nama) di bawah (Perabot).”
 
 “Bulan (Bulan), kamu akan menang (Kata Nama Jamak). Tapi hati-hati dengan (Haiwan) dan jangan makan (Makanan) pada hari (Hari).”
 
-Saya bertanya sama ada ramalan itu tepat. Mak Cik (Nama Perempuan) menjawab, “Entahlah. Tapi bola kaca ini sangat (Kata Sifat 2).”
+Saya bertanya sama ada ramalan itu tepat. Mak Cik (Nama Perempuan 1) menjawab, “Entahlah. Tapi bola kaca ini sangat (Kata Sifat 2).”
 
 ## Kapsul Masa
 Hari terakhir tahun lalu, kelas kami menanam sebuah kapsul masa di belakang sekolah. Kapsul itu akan dibuka dalam (Nombor) tahun.
@@ -93,11 +93,11 @@ Dalam surat saya, saya menulis: “Hai, diri saya di masa depan! Adakah kamu sud
 ## Parti Tahun Baru Pejabat
 Parti Tahun Baru di pejabat kami tahun ini sangat (Kata Sifat 1). Tema parti ialah “(Kata Lucu)”, dan tiada siapa tahu maksudnya.
 
-Bos kami, Encik (Nama Keluarga), datang memakai (Pakaian) dan menyanyikan lagu (Lagu) di karaoke. Suaranya seperti (Haiwan) yang sedang (Kata Kerja).
+Bos kami, Encik (Nama Keluarga 1), datang memakai (Pakaian) dan menyanyikan lagu (Lagu) di karaoke. Suaranya seperti (Haiwan) yang sedang (Kata Kerja).
 
 Bahagian akaun membawa (Makanan). Bahagian IT membawa sebuah (Kata Nama) yang tidak berfungsi. Pemenang cabutan bertuah mendapat sebuah (Perabot) dan cuti selama (Tempoh Masa).
 
-Pada akhir malam, semua orang berasa (Perasaan). Encik (Nama Keluarga) berjanji parti tahun depan akan lebih (Kata Sifat 2).
+Pada akhir malam, semua orang berasa (Perasaan). Encik (Nama Keluarga 1) berjanji parti tahun depan akan lebih (Kata Sifat 2).
 
 ## Surat untuk Tahun Depan
 Kepada Tahun Depan yang dihormati,

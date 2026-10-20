@@ -133,6 +133,6 @@ Abah membeli pemanggang baharu dan menjemput (Nombor) orang jiran untuk barbeku 
 
 Menunya: sosej, satay ayam, jagung dan (Makanan). Pak Cik (Nama Lelaki) dari rumah sebelah membawa sebuah (Kata Nama) yang katanya “resipi turun-temurun”. Tiada siapa berani bertanya apa isinya.
 
-Arang tidak mahu menyala. Abah meniup, mengipas dengan (Pakaian) dan akhirnya (Kata Kerja). Tiba-tiba api naik setinggi (Bahagian Badan) dan semua orang menjerit, “(Seruan)”
+Arang tidak mahu menyala. Abah meniup, mengipas dengan (Pakaian) dan akhirnya (Kata Kerja). Tiba-tiba api naik setinggi pokok kelapa dan semua orang menjerit, “(Seruan)”
 
 Akhirnya kami makan pukul sebelas malam. Sosejnya hitam, jagungnya mentah, tetapi semua orang bersetuju bahawa itu barbeku yang paling (Kata Sifat) pernah diadakan di taman kami.
