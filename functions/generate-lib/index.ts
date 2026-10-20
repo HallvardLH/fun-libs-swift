@@ -34,7 +34,7 @@ const LENGTHS = {
 type Length = keyof typeof LENGTHS;
 
 // The app's languages (its i18n Language type). Older apps and the website send none, which means English.
-type Language = "en" | "nb" | "es" | "de" | "pt" | "fr" | "sv" | "da" | "it" | "nl" | "hi" | "zh" | "ja" | "id" | "ko" | "vi" | "tr" | "bn" | "ru" | "pl" | "uk" | "th";
+type Language = "en" | "nb" | "es" | "de" | "pt" | "fr" | "sv" | "da" | "it" | "nl" | "hi" | "zh" | "ja" | "id" | "ko" | "vi" | "tr" | "bn" | "ru" | "pl" | "uk" | "th" | "mr" | "ta" | "te";
 
 // Added to the instructions for stories that aren't in English. The blank types follow the app's editor in that language
 // (create.blankTypes in src/i18n/nb.ts, es.ts, de.ts, pt.ts, fr.ts, sv.ts, da.ts, it.ts and nl.ts); the placement rules keep answers from clashing with gendered words around them.
@@ -473,7 +473,7 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
 
 /** The language a request asks for, from the POST body or ?language= on a GET. */
 function languageOf(value: unknown): Language {
-  return value === "nb" || value === "es" || value === "de" || value === "pt" || value === "fr" || value === "sv" || value === "da" || value === "it" || value === "nl" || value === "hi" || value === "zh" || value === "ja" || value === "id" || value === "ko" || value === "vi" || value === "tr" || value === "bn" || value === "ru" || value === "pl" || value === "uk" || value === "th" ? value : "en";
+  return value === "nb" || value === "es" || value === "de" || value === "pt" || value === "fr" || value === "sv" || value === "da" || value === "it" || value === "nl" || value === "hi" || value === "zh" || value === "ja" || value === "id" || value === "ko" || value === "vi" || value === "tr" || value === "bn" || value === "ru" || value === "pl" || value === "uk" || value === "th" || value === "mr" || value === "ta" || value === "te" ? value : "en";
 }
 
 const corsHeaders = {
