@@ -10,7 +10,7 @@ Po piąte: posprzątam wreszcie {b}(Pomieszczenie). Po szóste: pojadę do (Kraj
 Stan na drugiego stycznia: lista leży pod (Mebel), a na niej śpi (Zwierzę domowe). Ale jest też dobra wiadomość: punkt pierwszy wykonany w (Liczba) procentach. Do zobaczenia za rok!
 
 ## Odliczanie na rynku
-Sylwester w (Miasto). Na rynku stoi tłum, a na scenie śpiewa (Sławna osoba). Ja stoję między (Członek rodziny 1) a (Członek rodziny 2). Ktoś obok trzyma na smyczy {b}(Zwierzę), a ktoś inny przebrał się za {b}(Owoc).
+Sylwester w (Miasto). Na rynku stoi tłum, a na scenie śpiewa (Sławna osoba). Ja stoję między (Członek rodziny 1) a {n}(Członek rodziny 2). Ktoś obok trzyma na smyczy {b}(Zwierzę), a ktoś inny przebrał się za {b}(Owoc).
 
 Za pięć dwunasta. Wszyscy otwierają szampana, a my {b}(Napój). Dziesięć! Dziewięć! Osiem! Przy „pięć” (Członek rodziny 1) gubi {b}(Ubranie). Przy „trzy” zaczyna się (Pogoda).
 
@@ -52,7 +52,7 @@ W styczniu w (Miasto) zamiast śniegu spadły (Owoc w l.mn.). W marcu (Sławna o
 
 W lipcu nad Bałtykiem widziano {b}(Zwierzę) na (Pojazd). W październiku najczęściej wyszukiwanym słowem w internecie było „(Śmieszne słowo)”. W grudniu ceny {d}(Deser) wzrosły o (Liczba) procent.
 
-A prognoza na przyszły rok? (Pogoda), a do tego bardzo (Przymiotnik) nastrój. Dobranoc państwu!
+A prognoza na przyszły rok: (Pogoda), a do tego bardzo (Przymiotnik) nastrój. Dobranoc państwu!
 
 ## Pierwszy stycznia
 Pierwszy stycznia, dwunasta w południe. Cały dom jeszcze śpi. Tata leży na kanapie w (Ubranie 1), a mama śpi w fotelu z (Rzeczownik) w ręce.
@@ -93,7 +93,7 @@ Nasza firma organizuje imprezę sylwestrową w sali konferencyjnej. Szef, pan Zd
 
 O dziesiątej zaczyna się karaoke. Pani z kadr śpiewa (Piosenka), a stażysta tańczy {b}(Taniec) na (Mebel).
 
-Szef wygłasza przemówienie: — Drodzy pracownicy! W tym roku sprzedaliśmy więcej {d}(Rzeczownik) niż kiedykolwiek! W nagrodę każdy dostaje {b}(Owoc) i dzień wolny w {b}(Dzień tygodnia).
+Szef wygłasza przemówienie: — Drodzy pracownicy! W tym roku nasz nowy produkt, (Rzeczownik), podbił cały świat! W nagrodę każdy dostaje {b}(Owoc) i dzień wolny w {b}(Dzień tygodnia).
 
 O północy wszyscy krzyczą „(Okrzyk)”, a ksero samo zaczyna drukować zdjęcia {d}(Część ciała) jednego z pracowników. Do dziś nikt się nie przyznał, czyje to.
 
