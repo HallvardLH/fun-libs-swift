@@ -220,10 +220,17 @@ function caseBefore(text: string): { case: Case; text: string } {
 	return { case: found ?? 'nom', text: clean };
 }
 
-/** "о (Животное)" with "осёл" → "об осле"; "с (Предмет)" with "стул" → "со стулом". */
-function fixPreposition(text: string, answer: string): string {
+/** Places that take "на" rather than "в": "на пляже", "на стадионе", "на даче". */
+const NA_PLACES = new Set('пляж, стадион, каток, рынок, почта, вокзал, остров, дача, кухня, улица, площадь, концерт, луна, балкон, чердак, завод, фабрика, север, юг, запад, восток, урок, работа, свадьба, экзамен, выставка, станция, остановка, кавказ, урал, камчатка, аляска, кладбище, болото, поляна, крыша, этаж, сцена, ярмарка, корабль, пикник, футбол, хоккей, лекция, площадка, детская площадка, автобусная остановка'
+	.split(', '));
+
+/** "о (Животное)" with "осёл" → "об осле"; "с (Предмет)" with "стул" → "со стулом"; "в (Место)" with "пляж" → "на пляже", with "Владивосток" → "во Владивостоке". */
+function fixPreposition(text: string, answer: string, c: Case): string {
 	const a = answer.trim().toLowerCase();
+	const place = a.replace(/^.*\s/, '');
+	const na = (c === 'pre' || c === 'acc') && (NA_PLACES.has(a) || NA_PLACES.has(place));
 	return text
+		.replace(/(^|[^а-яё])([Вв])(\s+)$/u, (m, before: string, v: string, space: string) => (na ? `${before}${v === 'В' ? 'Н' : 'н'}а${space}` : /^[вф][^аеёиоуыэюя]/.test(a) ? `${before}${v}о${space}` : m))
 		.replace(/(^|[^а-яё])([Оо])(\s+)$/u, (m, before: string, o: string, space: string) => (/^[аоуэи]/.test(a) ? `${before}${o}б${space}` : m))
 		.replace(/(^|[^а-яё])([Сс])(\s+)$/u, (m, before: string, c: string, space: string) => (/^[сзшжщ][^аеёиоуыэюя]/.test(a) ? `${before}${c}о${space}` : m));
 }
@@ -258,7 +265,9 @@ export function agree(segments: StorySegment[], prompts: string[], answered: boo
 		let j = i - 1;
 		// Adjective blanks before a noun share its case; the case comes from the text before the first of them.
 		while (j >= 2 && /^\s+$/.test(segments[j].text) && infoAt(j - 1)?.category.kind === 'adjective') j -= 2;
-		if (!infoAt(i) || segments[j]?.kind !== 'text') continue;
+		// An adjective right before a noun blank takes the noun's case: leave the marker before it for the noun.
+		const beforeNoun = infoAt(i)?.category.kind === 'adjective' && /^\s+$/.test(segments[i + 1]?.text ?? 'x') && (infoAt(i + 2)?.category.kind === 'noun' || infoAt(i + 2)?.category.kind === 'adjective');
+		if (!infoAt(i) || beforeNoun || segments[j]?.kind !== 'text') continue;
 		const { case: c, text } = caseBefore(segments[j].text);
 		segments[j].text = text;
 		cases[i] = c;
@@ -276,7 +285,7 @@ export function agree(segments: StorySegment[], prompts: string[], answered: boo
 			segments[j - 1].text = segments[j - 1].text.replace(/[а-яё]+$/i, (w) => (isAdjective(w) ? declineAdjective(w, c, form) : w));
 			j -= 2;
 		}
-		if (segments[j]?.kind === 'text' && c !== 'nom') segments[j].text = fixPreposition(segments[j].text, j === i - 1 ? answer : segments[j + 1].text);
+		if (segments[j]?.kind === 'text' && c !== 'nom') segments[j].text = fixPreposition(segments[j].text, j === i - 1 ? answer : segments[j + 1].text, c);
 	}
 
 	// A predicative adjective after its subject: "(Животное) — очень (Прилагательное)".
