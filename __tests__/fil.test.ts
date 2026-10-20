@@ -73,6 +73,13 @@ describe('Filipino linker', () => {
 		['pizza', 'pizza na'],
 		['pogi', 'poging'],
 		['Malaki', 'Malaking'],
+		['mangga', 'manggang'],
+		['kayumanggi', 'kayumangging'],
+		['elepante', 'elepanteng'],
+		['penguin', 'penguin na'],
+		['sari-sari store', 'sari-sari store na'],
+		['remote', 'remote na'],
+		['saging', 'saging na'],
 	])('%s → %s', (word, out) => expect(link(word)).toBe(out));
 
 	it('reads English spellings', () => {

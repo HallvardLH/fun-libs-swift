@@ -216,11 +216,11 @@ export function fill(prompt: string): string {
 // ---- The linker na / -ng ----
 
 /** Spellings native Tagalog words don't have: c f j q v x z, English digraphs and vowel pairs, doubled consonants (but "ngg": mangga). */
-const ENGLISH_SPELLING = /[cfjqvxz]|th|sh|ph|gh|wh|ck|ee|ea|ou|oa|ie|ue|ui|io|([bdhklmnprstwy])\1|(?<!n)gg/;
+const ENGLISH_SPELLING = /[cfjqvxz]|th|sh|ph|gh|wh|ck|ee|ea|ou|oa|ie|ue|ui|io|([bdhklmnprstwy])\1|(^|[^n])gg/;
 /** Tagalog words ending in -e, which takes -ng like the other vowels (most other words ending in -e are English, with a silent e). */
 const TAGALOG_E = new Set(
 	('babae kape bote kotse pare mare kumpare kumare suwerte presidente tsokolate kalye sine berde tigre elepante sayote kamote sobre lente poste ' +
-		'pasahe garahe biyahe klase ate ale lalake higante kapre duwende takure kapote bigote niyebe kare estante balkonahe liyabe palengke sabe').split(' '),
+		'pasahe garahe biyahe klase ate ale lalake higante kapre duwende takure kapote bigote niyebe kare estante balkonahe liyabe palengke').split(' '),
 );
 
 /** Whether a word looks English (Taglish) rather than Tagalog, so it keeps the long linker: "cute na", "brown na". */
