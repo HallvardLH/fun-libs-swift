@@ -1,5 +1,5 @@
 // App language. The UI follows the device's language when the app has it, English otherwise, unless the
-// user picked one in the app. Strings live in ./en.ts, ./nb.ts, ./es.ts, ./de.ts, ./pt.ts, ./fr.ts, ./sv.ts, ./da.ts, ./it.ts, ./nl.ts, ./hi.ts, ./zh.ts, ./ja.ts and ./id.ts; screens read them with useStrings().
+// user picked one in the app. Strings live in ./en.ts, ./nb.ts, ./es.ts, ./de.ts, ./pt.ts, ./fr.ts, ./sv.ts, ./da.ts, ./it.ts, ./nl.ts, ./hi.ts, ./zh.ts, ./ja.ts, ./id.ts and ./ko.ts; screens read them with useStrings().
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { getLocales, useLocales, type Locale } from 'expo-localization';
 import { create } from 'zustand';
@@ -13,6 +13,7 @@ import { hi } from './hi';
 import { id } from './id';
 import { it } from './it';
 import { ja } from './ja';
+import { ko } from './ko';
 import { nb } from './nb';
 import { nl } from './nl';
 import { pt } from './pt';
@@ -20,7 +21,7 @@ import { sv } from './sv';
 import { zh } from './zh';
 
 /** Languages the app is translated into, and the only ones stories can be written in. Matches the database's `locale` values. */
-export type Language = 'en' | 'nb' | 'es' | 'de' | 'pt' | 'fr' | 'sv' | 'da' | 'it' | 'nl' | 'hi' | 'zh' | 'ja' | 'id';
+export type Language = 'en' | 'nb' | 'es' | 'de' | 'pt' | 'fr' | 'sv' | 'da' | 'it' | 'nl' | 'hi' | 'zh' | 'ja' | 'id' | 'ko';
 
 export const LANGUAGES: { code: Language; name: string }[] = [
 	{ code: 'en', name: 'English' },
@@ -37,9 +38,10 @@ export const LANGUAGES: { code: Language; name: string }[] = [
 	{ code: 'zh', name: '中文' },
 	{ code: 'ja', name: '日本語' },
 	{ code: 'id', name: 'Bahasa Indonesia' },
+	{ code: 'ko', name: '한국어' },
 ];
 
-const STRINGS: Record<Language, Strings> = { en, nb, es, de, pt, fr, sv, da, it, nl, hi, zh, ja, id };
+const STRINGS: Record<Language, Strings> = { en, nb, es, de, pt, fr, sv, da, it, nl, hi, zh, ja, id, ko };
 
 /** The device's preferred app language: the first of its languages the app has, else English. Nynorsk and plain "no" get Bokmål. */
 function fromLocales(locales: Locale[]): Language {
@@ -59,6 +61,7 @@ function fromLocales(locales: Locale[]): Language {
 		if (code === 'zh') return 'zh';
 		if (code === 'ja') return 'ja';
 		if (code === 'id' || code === 'in') return 'id';
+		if (code === 'ko') return 'ko';
 	}
 	return 'en';
 }
