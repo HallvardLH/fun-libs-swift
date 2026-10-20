@@ -71,3 +71,68 @@ Hari ketiga: emak mencipta “rendang lasagna” dengan lapisan (Bahan). Hari ke
 Hari keenam, peti sejuk masih penuh. Ada bekas yang tertulis “(Kata Lucu)” dan tiada siapa ingat isinya. Bila dibuka, baunya macam (Haiwan) dan warnanya (Warna).
 
 Hari ketujuh, kami makan di kedai mamak. Emak berkata, “Tahun depan kita masak sikit sahaja.” Kami semua tahu itu tidak akan berlaku.
+
+## Gotong-Royong Memasak Rendang
+Malam sebelum kenduri, semua mak cik berkumpul di belakang rumah untuk memasak rendang dalam kawah yang sebesar sebuah (Kenderaan). Ketuanya ialah Mak Cik (Nama Perempuan 1), yang memegang senduk kayu seperti (Tokoh Sejarah).
+
+Pak cik-pak cik ditugaskan memarut kelapa. Pak Cik (Nama Lelaki) memarut dengan sangat (Kata Keterangan) sehingga hampir terparut (Bahagian Badan) sendiri. Budak-budak pula disuruh mengupas bawang, dan semua orang menangis macam menonton (Filem).
+
+Pukul (Nombor) pagi, rendang itu masih belum siap. Seseorang terjatuhkan (Kata Nama) ke dalam kawah. Mak Cik (Nama Perempuan 1) hanya berkata, “(Seruan)” dan terus mengacau.
+
+Pagi esoknya, rendang itu berwarna (Warna) dan rasanya sangat (Kata Sifat). Tetamu bertanya apa resipi rahsianya. Mak Cik (Nama Perempuan 1) tersenyum dan berkata, “Kasih sayang dan sedikit (Makanan).”
+
+## Surat Terima Kasih kepada Nenek
+Nenek yang dikasihi,
+
+Terima kasih atas hadiah hari jadi yang nenek pos dari (Bandar). Saya tidak pernah ada sebuah (Kata Nama) yang sangat (Kata Sifat 1) seperti ini. Saya belum pasti apa fungsinya, tetapi (Haiwan Peliharaan) saya suka tidur di atasnya.
+
+Terima kasih juga atas sehelai (Pakaian) yang nenek kait sendiri. Warnanya (Warna) dan ada gambar (Haiwan) di depannya. Saya memakainya ke sekolah, dan kawan-kawan terus (Kata Kerja). Saya fikir itu tanda mereka cemburu.
+
+Akhir sekali, terima kasih atas duit poket RM(Nombor) yang nenek selitkan dalam kad. Saya sudah membelanjakannya untuk (Makanan Manis) dan (Mainan).
+
+Saya rindu masakan nenek, terutamanya (Makanan). Jumpa cuti sekolah nanti. Sayang nenek selalu.
+
+## Rumah Terbuka Jiran-Jiran
+Taman kami ada tradisi: setiap kali ada perayaan, semua jiran buka rumah. Hari Raya, Tahun Baru Cina, Deepavali dan Krismas, semuanya ada jamuan. Tahun ini saya cuba melawat (Nombor 1) buah rumah dalam satu hari.
+
+Rumah pertama, Aunty (Nama Perempuan) menghidangkan muruku dan (Makanan 1). Rumah kedua, Uncle (Nama Lelaki) memaksa saya makan (Nombor 2) buah (Makanan 2). Rumah ketiga, ada kek yang bentuknya macam sebuah (Haiwan).
+
+Menjelang petang, perut saya sudah sebesar sebuah (Kata Nama). Saya berjalan dengan (Kata Keterangan) dan setiap jiran yang saya jumpa berkata, “Eh, masuklah dulu!” Saya tidak sampai hati menolak.
+
+Malam itu saya berbaring di ruang tamu dan berasa sangat (Perasaan). Kami tidak sama perayaan, tetapi kami sama lapar. Itulah yang saya paling syukuri tentang taman ini.
+
+## Gambar Keluarga Tahunan
+Setiap tahun selepas kenduri, nenek mahu gambar keluarga. Jurugambarnya ialah sepupu saya, (Nama Lelaki 1), yang memegang telefon dengan (Bahagian Badan) yang terketar-ketar.
+
+Mengatur (Nombor) orang ahli keluarga mengambil masa (Tempoh Masa). Atuk mahu duduk di atas (Perabot). Mak Su mahu berdiri di sebelah kiri kerana itu “sisi cantik” dia. Adik saya memegang sebuah (Haiwan) yang tidak mahu diam.
+
+“Semua sebut (Kata Lucu)!” jerit (Nama Lelaki 1). Tepat ketika itu, Pak Long bersin, kucing melompat, dan budak kecil mula (Kata Kerja). Klik.
+
+Gambar itu sangat (Kata Sifat). Muka semua orang kabur, kecuali kucing. Nenek mencetaknya sebesar sebuah (Kata Nama) dan menggantungnya di ruang tamu. Dia kata itu gambar yang paling jujur.
+
+## Rancangan Masakan Edisi Istimewa
+Selamat datang ke rancangan “Dapur (Kata Lucu)”! Saya chef anda, Chef (Nama), dan hari ini kita akan memasak hidangan kesyukuran untuk (Nombor) orang tetamu dalam masa (Tempoh Masa) sahaja.
+
+Pertama, ambil sebuah (Makanan) yang besar dan rendamkan dalam (Minuman) semalaman. Kemudian, masukkan segenggam (Sayur), secubit (Bahan) dan sebiji telur yang sudah dipukul dengan (Kata Keterangan).
+
+Sekarang, bahagian paling penting: kacau sambil (Kata Kerja). Jangan berhenti! Kalau dapur berbunyi (Bunyi), itu tandanya sudah hampir siap. Kalau dapur meletup, itu tandanya tetamu boleh makan di luar.
+
+Hiaskan dengan daun (Warna) dan hidangkan dengan senyuman (Kata Sifat). Selamat menjamu selera! Minggu depan: cara membuat ketupat dalam (Kenderaan).
+
+## Tidur Selepas Makan
+Kenduri sudah selesai. Semua orang sudah makan (Nombor) pinggan. Kini bermulalah acara paling popular dalam keluarga kami: pertandingan tidur selepas makan.
+
+Atuk terus tertidur di atas (Perabot) sambil memegang (Makanan). Pak Long berdengkur dengan bunyi “(Bunyi)” sehingga cawan di atas meja bergegar. Mak Long tidur dengan mata separuh terbuka, macam sebuah (Haiwan).
+
+Sepupu saya, (Nama Perempuan), cuba (Kata Kerja) supaya tidak tertidur, tetapi gagal dalam masa (Tempoh Masa). Kucing kami pula tidur di atas (Bahagian Badan) abah, dan abah tidak sedar.
+
+Pukul lima petang, nenek mengejutkan semua orang dengan menjerit, “(Seruan)” Rupa-rupanya minum petang sudah siap. Semua orang bangun dengan (Kata Keterangan) dan kembali ke meja makan.
+
+## Pertandingan Kuih Kampung
+Sempena majlis kesyukuran kampung, Persatuan Wanita menganjurkan pertandingan kuih. Hadiah utamanya ialah sebuah (Perabot) dan gelaran “Ratu Kuih (Kata Lucu)”.
+
+Mak Cik (Nama Perempuan 1) membawa kuih seri muka berwarna (Warna). Mak Cik (Nama Perempuan 2) membawa onde-onde berisi (Makanan) sebagai “rahsia”. Pak Cik (Nama Lelaki), satu-satunya peserta lelaki, membawa sebuah (Makanan Manis) yang masih panas.
+
+Juri pertama ialah Tok Ketua, yang merasa setiap kuih dengan (Kata Keterangan). Selepas onde-onde, dia terdiam dan berkata, “(Seruan)” Selepas kuih Pak Cik, dia terus (Kata Kerja).
+
+Akhirnya, pemenangnya ialah seorang budak berumur (Nombor) tahun yang membawa kuih bahulu buatan neneknya. Semua mak cik berasa (Perasaan), tetapi semua juga minta resipi.

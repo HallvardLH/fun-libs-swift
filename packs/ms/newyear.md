@@ -12,11 +12,11 @@ Akhir sekali, saya akan menabung RM(Nombor 2) untuk membeli sebuah (Kenderaan). 
 ## Kira Detik di Dataran
 Malam 31 Disember, saya dan (Nama 1) pergi ke dataran di tengah bandar untuk kira detik. Orang sangat ramai, dari (Bandar) sampai ke (Negara).
 
-Kami berdiri di sebelah seorang (Pekerjaan) yang membawa sebuah (Kata Nama) yang sangat besar. Di belakang kami, sekumpulan pelancong menyanyi lagu (Lagu) dengan penuh perasaan.
+Kami berdiri di sebelah sebuah (Pekerjaan) yang membawa sebuah (Kata Nama) yang sangat besar. Di belakang kami, sekumpulan pelancong menyanyi lagu (Lagu) dengan penuh perasaan.
 
-Sepuluh, sembilan, lapan… (Nama 1) tiba-tiba sedar dompetnya tertinggal di (Bangunan). Tujuh, enam, lima… dia berlari sambil (Kata Kerja). Empat, tiga, dua… dia tersangkut di belakang seekor (Haiwan) yang memakai topi parti.
+Sepuluh, sembilan, lapan… (Nama 1) tiba-tiba sedar dompetnya tertinggal di (Bangunan). Tujuh, enam, lima… dia berlari sambil (Kata Kerja). Empat, tiga, dua… dia tersangkut di belakang sebuah (Haiwan) yang memakai topi parti.
 
-Satu! Bunga api meletup dan semua orang menjerit “(Seruan)”. (Nama 1) pulang dengan dompet di tangan dan muka yang sangat (Kata Sifat). Selamat Tahun Baru!
+Satu! Bunga api meletup dan semua orang menjerit “(Seruan)” (Nama 1) pulang dengan dompet di tangan dan muka yang sangat (Kata Sifat). Selamat Tahun Baru!
 
 ## Bunga Api Pak Cik Rahman
 Setiap tahun, Pak Cik Rahman membeli bunga api paling (Kata Sifat 1) di (Bandar). Tahun ini, dia membeli (Nombor) kotak.
@@ -32,7 +32,7 @@ Malam sebelum Tahun Baru Cina, keluarga (Nama Keluarga) berkumpul untuk makan be
 
 Ah Ma memakai baju berwarna (Warna) dan duduk di kepala meja. Uncle (Nama Lelaki) datang lambat sebab keretanya tersekat di belakang sebuah (Kenderaan) selama (Tempoh Masa).
 
-Semua orang mengangkat yee sang tinggi-tinggi sambil menjerit “Lou hei!” dan “(Seruan)”. Sepupu kecil, (Nama Perempuan), tergelincir dan jatuh ke dalam pinggan (Makanan 1).
+Semua orang mengangkat yee sang tinggi-tinggi sambil menjerit “Lou hei!” dan “(Seruan)” Sepupu kecil, (Nama Perempuan), tergelincir dan jatuh ke dalam pinggan (Makanan 1).
 
 Selepas makan, semua orang menonton (Rancangan TV) dan menunggu ang pau. Ah Ma berkata tahun ini akan menjadi tahun yang sangat (Kata Sifat).
 
@@ -57,7 +57,7 @@ Akhirnya singa itu kembali, sambil memegang sebuah (Sayur) di mulutnya. Pengurus
 ## Sepanjang Tahun dalam Ingatan
 Tahun lepas ialah tahun yang sangat (Kata Sifat 1). Mari kita imbas kembali.
 
-Bulan Januari, saya mula belajar (Hobi). Bulan Mac, saya terjatuh ke dalam (Tempat) dan terpaksa diselamatkan oleh seekor (Haiwan). Bulan Jun, sebuah (Makhluk Khayalan) pindah ke rumah sebelah.
+Bulan Januari, saya mula belajar (Hobi). Bulan Mac, saya terjatuh ke dalam (Tempat) dan terpaksa diselamatkan oleh sebuah (Haiwan). Bulan Jun, sebuah (Makhluk Khayalan) pindah ke rumah sebelah.
 
 Bulan Ogos, saya menang pertandingan makan (Makanan) dengan rekod (Nombor) pinggan. Bulan Oktober, saya bertemu (Orang Terkenal) di kedai mamak dan dia mencuri teh tarik saya.
 
@@ -66,7 +66,7 @@ Bulan Disember, saya hanya duduk di rumah sambil (Kata Kerja). Saya harap tahun 
 ## Pagi 1 Januari
 Pagi 1 Januari, saya terjaga pukul (Nombor) tengah hari di atas (Perabot). Saya tidak tahu bagaimana saya sampai ke situ.
 
-Kepala saya berbunyi “(Bunyi)”. Pada muka saya ada lukisan sebuah (Kata Nama) berwarna (Warna). Di dalam poket saya ada sebungkus (Makanan) dan resit dari (Tempat).
+Kepala saya berbunyi “(Bunyi)”. Pada muka saya ada lukisan sebuah (Kata Nama) berwarna (Warna). Di dalam poket saya ada sebuah (Makanan) dan resit dari (Tempat).
 
 Saya keluar ke ruang tamu. (Ahli Keluarga) sedang (Kata Kerja) dan menonton (Rancangan TV). “Selamat Tahun Baru,” katanya. “Kamu menari sampai pukul tiga pagi.”
 
@@ -84,7 +84,7 @@ Saya bertanya sama ada ramalan itu tepat. Mak Cik (Nama Perempuan 1) menjawab, �
 ## Kapsul Masa
 Hari terakhir tahun lalu, kelas kami menanam sebuah kapsul masa di belakang sekolah. Kapsul itu akan dibuka dalam (Nombor) tahun.
 
-Di dalamnya, kami masukkan surat untuk diri sendiri, gambar kelas, sebuah (Mainan) dan sebungkus (Makanan) yang sangat (Kata Sifat 1). (Nama Lelaki) memasukkan (Pakaian) kesayangannya.
+Di dalamnya, kami masukkan surat untuk diri sendiri, gambar kelas, sebuah (Mainan) dan sebuah (Makanan) yang sangat (Kata Sifat 1). (Nama Lelaki) memasukkan (Pakaian) kesayangannya.
 
 Cikgu (Nama Perempuan) memasukkan sekeping nota rahsia. Kami cuba mengintai, tetapi yang tertulis hanya “(Perkataan)”.
 
@@ -104,7 +104,7 @@ Kepada Tahun Depan yang dihormati,
 
 Saya harap kamu lebih (Kata Sifat 1) daripada tahun ini. Tolong kurangkan (Cuaca), jerebu dan hari Isnin. Tolong tambahkan (Makanan) dan cuti umum.
 
-Saya ada beberapa permintaan: sebuah (Kenderaan) baharu, seekor (Haiwan Peliharaan) yang tidak (Kata Kerja) di atas katil, dan peluang untuk berjumpa (Orang Terkenal).
+Saya ada beberapa permintaan: sebuah (Kenderaan) baharu, sebuah (Haiwan Peliharaan) yang tidak (Kata Kerja) di atas katil, dan peluang untuk berjumpa (Orang Terkenal).
 
 Kalau boleh, biarlah pasukan (Sukan) negara kita menang. Biarlah saya lulus (Mata Pelajaran). Dan biarlah (Ahli Keluarga) berhenti bertanya bila saya nak kahwin.
 
@@ -125,15 +125,15 @@ Malam Tahun Baru di rumah (Nama 1), kami bermain macam-macam permainan sementara
 
 Permainan pertama: teka gerak. (Nama 1) cuba berlakon sebagai sebuah (Kata Nama), tetapi semua orang menyangka dia (Haiwan). Permainan kedua: kerusi muzik dengan lagu (Lagu). Pak Cik kami jatuh atas (Perabot).
 
-Permainan ketiga: siapa paling lama boleh (Kata Kerja). Pemenangnya bertahan selama (Tempoh Masa) dan mendapat hadiah sebungkus (Makanan).
+Permainan ketiga: siapa paling lama boleh (Kata Kerja). Pemenangnya bertahan selama (Tempoh Masa) dan mendapat hadiah sebuah (Makanan).
 
-Tepat jam 12 malam, semua orang menjerit “(Seruan)”. Kami tidak sedar tahun sudah bertukar sebab terlalu (Kata Sifat).
+Tepat jam 12 malam, semua orang menjerit “(Seruan)” Kami tidak sedar tahun sudah bertukar sebab terlalu (Kata Sifat).
 
 ## Mandi Laut Pagi Tahun Baru
 Kawan saya, (Nama 1), ada idea yang (Kata Sifat 1): mandi di laut pada pagi 1 Januari di (Tempat).
 
-Pukul (Nombor) pagi, kami sampai di pantai. Hujan monsun turun lebat. Angin bertiup kencang. Seekor (Burung) memandang kami seolah-olah kami gila.
+Pukul (Nombor) pagi, kami sampai di pantai. Hujan monsun turun lebat. Angin bertiup kencang. Sebuah (Burung) memandang kami seolah-olah kami gila.
 
-(Nama 1) memakai (Pakaian) dan berlari ke dalam air sambil menjerit “(Seruan)”. Ombak besar datang dan menghanyutkan (Kata Nama) miliknya.
+(Nama 1) memakai (Pakaian) dan berlari ke dalam air sambil menjerit “(Seruan)” Ombak besar datang dan menghanyutkan (Kata Nama) miliknya.
 
 Kami keluar dari air dengan badan menggigil dan (Bahagian Badan) yang kebiruan. Selepas itu, kami minum (Minuman) panas di gerai. Kata (Nama 1), ini tradisi baharu kami. Saya rasa ini tradisi yang sangat (Kata Sifat 2).

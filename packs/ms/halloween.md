@@ -50,7 +50,7 @@ Malam Halloween di taman perumahan kami agak berbeza. Kanak-kanak mengetuk pintu
 
 Rumah pertama memberi (Makanan Manis). Rumah kedua memberi sebuah (Sayur). Rumah ketiga, Mak Cik (Nama Perempuan), memberi sebungkus nasi lemak dan nasihat supaya belajar (Mata Pelajaran) bersungguh-sungguh.
 
-Di rumah keempat, seekor (Haiwan Peliharaan) membuka pintu sambil memakai (Pakaian). Kami semua terkejut dan menjerit “(Seruan)”.
+Di rumah keempat, sebuah (Haiwan Peliharaan) membuka pintu sambil memakai (Pakaian). Kami semua terkejut dan menjerit “(Seruan)”
 
 Kami pulang dengan (Nombor) buah (Kata Nama) dan perut yang (Kata Sifat). Tahun depan, kata adik saya, dia mahu jadi (Makhluk Khayalan) supaya dapat lebih banyak gula-gula.
 
@@ -61,7 +61,7 @@ Pertandingan kostum Halloween di sekolah kami tahun ini sangat (Kata Sifat 1).
 
 Cikgu (Nama Keluarga) datang dengan kostum (Makhluk Khayalan). Sebenarnya, kata dia, itu bukan kostum. Itu muka dia selepas menanda (Nombor) buah kertas peperiksaan.
 
-Pemenangnya ialah seekor (Haiwan) yang tersesat masuk ke dewan. Semua orang sangka itu kostum yang paling (Kata Sifat 2) pernah dilihat.
+Pemenangnya ialah sebuah (Haiwan) yang tersesat masuk ke dewan. Semua orang sangka itu kostum yang paling (Kata Sifat 2) pernah dilihat.
 
 ## Rancangan Masakan Nenek Kebayan
 Selamat datang ke “Dapur Nenek Kebayan”! Hari ini kita akan memasak rendang (Haiwan), resipi turun-temurun dari Gunung Ledang.
@@ -79,7 +79,7 @@ Zombi itu mengangguk perlahan. Sebelah (Bahagian Badan) jatuh ke atas meja. “M
 
 “Apa kekuatan awak?” tanya pengurus. Zombi itu berfikir selama (Tempoh Masa), kemudian menjawab, “Saya tak perlu tidur, saya tak pernah cuti, dan saya boleh menebar roti canai sambil (Kata Kerja).”
 
-“Kelemahan?” Zombi itu menjawab, “Kadang-kadang saya mengejar pelanggan sambil berkata (Kata Lucu).” Pengurus itu sangat (Perasaan), tetapi akhirnya menawarkan gaji RM(Nombor) sebulan dan sepinggan (Makanan) percuma setiap malam.
+“Kelemahan?” Zombi itu menjawab, “Kadang-kadang saya mengejar pelanggan sambil berkata (Kata Lucu).” Pengurus itu sangat (Perasaan), tetapi akhirnya menawarkan gaji RM(Nombor) sebulan dan sebuah (Makanan) percuma setiap malam.
 
 ## Hantu yang Takut Gelap
 Di sebuah rumah usang di (Bandar), tinggal seekor hantu kecil bernama (Nama 1). Dia ada satu rahsia: dia takut gelap.
@@ -93,7 +93,7 @@ Kini, rumah usang itu menjadi tempat paling terang di kampung. Orang datang dari
 ## Raksasa di Bawah Katil
 Adik saya, (Nama 1), yakin ada raksasa di bawah katilnya. Malam tadi, kami memutuskan untuk menyiasat.
 
-Kami membawa lampu suluh, sebuah (Alat) dan sebungkus (Makanan) sebagai umpan. Apabila kami menjenguk ke bawah katil, kami nampak dua biji mata (Warna) dan terdengar bunyi “(Bunyi)”.
+Kami membawa lampu suluh, sebuah (Alat) dan sebuah (Makanan) sebagai umpan. Apabila kami menjenguk ke bawah katil, kami nampak dua biji mata (Warna) dan terdengar bunyi “(Bunyi)”.
 
 Rupa-rupanya raksasa itu sangat (Kata Sifat 1). Namanya (Kata Lucu) dan dia sudah tinggal di situ selama (Tempoh Masa). Dia mengaku dia cuma suka (Kata Kerja) dan mengumpul (Kata Nama Jamak) yang kami jatuhkan.
 
@@ -106,7 +106,7 @@ Masa cuti sekolah, kami sepupu-sepapat tidur beramai-ramai di rumah atuk di (Tem
 
 Tepat ketika itu, tingkap berbunyi kuat. Semua orang menjerit “(Seruan)” dan melompat ke atas (Perabot). (Nama Perempuan) terus menyorok di dalam (Pakaian) atuk.
 
-Rupa-rupanya cuma atuk yang balik dari kedai membawa sebungkus (Makanan) yang sangat (Kata Sifat). Kami makan bersama sampai pagi dan lupa langsung tentang hantu.
+Rupa-rupanya cuma atuk yang balik dari kedai membawa sebuah (Makanan) yang sangat (Kata Sifat). Kami makan bersama sampai pagi dan lupa langsung tentang hantu.
 
 ## Kucing Hitam Mak Cik Kiah
 Mak Cik Kiah ada seekor kucing hitam bernama (Kata Lucu 1). Orang kampung kata kucing itu bukan kucing biasa.
@@ -129,7 +129,7 @@ Bila matahari terbit, semuanya kembali ke tempat asal. Pengurus muzium cuma berk
 ## Bas Terakhir ke Kampung
 Malam itu, (Nama 1) tertinggal bas terakhir dari (Bandar). Nasib baik, sebuah bas lama berwarna (Warna) berhenti di depannya.
 
-Pemandu bas itu memakai (Pakaian) dan tidak bercakap langsung. Penumpangnya pelik: seekor (Haiwan) yang membaca surat khabar, seorang nenek yang (Kata Kerja) tanpa henti, dan sebuah (Makhluk Khayalan) yang sedang makan (Makanan).
+Pemandu bas itu memakai (Pakaian) dan tidak bercakap langsung. Penumpangnya pelik: sebuah (Haiwan) yang membaca surat khabar, seorang nenek yang (Kata Kerja) tanpa henti, dan sebuah (Makhluk Khayalan) yang sedang makan (Makanan).
 
 Setiap kali bas melalui jambatan, semua penumpang berkata “(Kata Lucu)” serentak. (Nama 1) rasa sangat (Perasaan), tetapi ikut sahaja.
 

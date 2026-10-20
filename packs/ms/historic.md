@@ -21,7 +21,7 @@ Akhirnya, guru itu memberi mereka ujian terakhir: memasak (Makanan) yang paling 
 ## Kereta Api Pertama di Tanah Melayu
 Tahun 1885, kereta api pertama di Tanah Melayu bersedia untuk bergerak dari Taiping ke Port Weld. Pemandunya, Encik (Nama Keluarga), sangat (Perasaan).
 
-Penumpang pertama terdiri daripada seorang (Pekerjaan), (Nombor) buah (Kata Nama) dan seekor (Haiwan) yang tidak mahu turun. Semua orang membawa bekal (Makanan) dan memakai (Pakaian) terbaik.
+Penumpang pertama terdiri daripada sebuah (Pekerjaan), (Nombor) buah (Kata Nama) dan sebuah (Haiwan) yang tidak mahu turun. Semua orang membawa bekal (Makanan) dan memakai (Pakaian) terbaik.
 
 Apabila wisel berbunyi “(Bunyi)”, kereta api mula bergerak dengan kelajuan seekor kura-kura yang (Kata Sifat 1). Orang kampung berlari di sebelahnya sambil (Kata Kerja), dan ramai yang sampai lebih awal.
 
@@ -32,7 +32,7 @@ Tahun 1912, (Nama 1) berjaya membeli tiket kapal Titanic dengan harga (Nombor) p
 
 Di atas kapal, semuanya sangat (Kata Sifat 1). Ada kolam renang, orkestra yang memainkan (Alat Muzik), dan hidangan malam berupa (Makanan). (Nama 1) menari dengan sebuah (Pekerjaan) sehingga lewat malam.
 
-Tiba-tiba, kapal itu berlanggar dengan sebuah bongkah ais. Semua orang menjerit “(Seruan)”. (Nama 1) cepat-cepat mengambil (Pakaian) dan (Kata Nama 2) lalu berlari ke sekoci.
+Tiba-tiba, kapal itu berlanggar dengan sebuah bongkah ais. Semua orang menjerit “(Seruan)” (Nama 1) cepat-cepat mengambil (Pakaian) dan (Kata Nama 2) lalu berlari ke sekoci.
 
 Nasib baik (Nama 1) selamat. Sampai sekarang, setiap kali makan ais kepal, (Nama 1) berasa sedikit (Perasaan).
 
@@ -48,7 +48,7 @@ Sebelum pulang, dia makan (Makanan) dari tiub. Rasanya sangat (Kata Sifat 2). Di
 ## Zaman Lanun di Selat Melaka
 Kapten (Kata Lucu) ialah lanun paling (Kata Sifat 1) di Selat Melaka. Kapalnya, “Si (Warna)”, ditakuti semua orang, terutama penjual (Makanan).
 
-Anak kapalnya terdiri daripada (Nombor) orang lanun, seekor (Burung) yang pandai bercakap dan seorang (Pekerjaan) yang selalu mabuk laut.
+Anak kapalnya terdiri daripada (Nombor) orang lanun, sebuah (Burung) yang pandai bercakap dan sebuah (Pekerjaan) yang selalu mabuk laut.
 
 Suatu hari mereka menemui peta harta karun. Selepas belayar selama (Tempoh Masa), mereka sampai di sebuah pulau dan menggali di bawah pokok kelapa sambil (Kata Kerja).
 
@@ -59,23 +59,23 @@ Tahun 1903, Wilbur dan Orville Wright sudah bersedia untuk menerbangkan kapal te
 
 “Adakah ia selamat?” tanya Orville. “Tidak langsung,” jawab Wilbur sambil memakai (Pakaian). “Tapi ia sangat (Kata Sifat 1).”
 
-Kapal terbang itu terbang selama (Nombor) saat, melepasi seekor (Haiwan) yang sedang (Kata Kerja) dan sebuah (Bangunan). Orang ramai menjerit “(Seruan)”
+Kapal terbang itu terbang selama (Nombor) saat, melepasi sebuah (Haiwan) yang sedang (Kata Kerja) dan sebuah (Bangunan). Orang ramai menjerit “(Seruan)”
 
-Selepas itu, mereka meraikan kejayaan dengan secawan (Minuman) dan sepinggan (Makanan). Mereka tidak tahu bahawa satu hari nanti, orang akan beratur selama (Tempoh Masa) di lapangan terbang untuk tempat duduk tepi tingkap.
+Selepas itu, mereka meraikan kejayaan dengan sebuah (Minuman) dan sebuah (Makanan). Mereka tidak tahu bahawa satu hari nanti, orang akan beratur selama (Tempoh Masa) di lapangan terbang untuk tempat duduk tepi tingkap.
 
 ## Makam Firaun yang Hilang
 Ahli arkeologi (Nama 1) sudah menggali di padang pasir Mesir selama (Tempoh Masa). Akhirnya, dia menjumpai pintu sebuah makam lama.
 
 Di dinding makam ada gambar firaun sedang (Kata Kerja) bersama sebuah (Haiwan). Ada juga tulisan purba yang berbunyi “(Kata Lucu)”.
 
-Di dalam makam, (Nama 1) menjumpai (Nombor 1) buah (Kata Nama), sebuah peti emas dan sepinggan (Makanan) yang masih (Kata Sifat).
+Di dalam makam, (Nama 1) menjumpai (Nombor 1) buah (Kata Nama), sebuah peti emas dan sebuah (Makanan) yang masih (Kata Sifat).
 
 Tiba-tiba, sebuah mumia bangun dan berkata, “Akhirnya! Saya dah tunggu (Nombor 2) tahun untuk penghantar makanan!” (Nama 1) berasa sangat (Perasaan).
 
 ## Revolusi Perindustrian
 Pada tahun 1800-an, mesin-mesin baharu mula mengubah dunia. Di sebuah kilang di England, (Nama 1) mencipta mesin yang boleh membuat (Kata Nama Jamak) dengan pantas.
 
-Mesin itu dikuasakan oleh wap, (Bahan) dan seekor (Haiwan) yang berlari di dalam roda. Bunyinya “(Bunyi)” sepanjang hari.
+Mesin itu dikuasakan oleh wap, (Bahan) dan sebuah (Haiwan) yang berlari di dalam roda. Bunyinya “(Bunyi)” sepanjang hari.
 
 Pekerja kilang bekerja selama (Tempoh Masa) sehari. Mereka makan (Makanan) dan bermimpi tentang hujung minggu yang (Kata Sifat).
 
@@ -93,7 +93,7 @@ Akhirnya mereka pulang ke Norway. Bila ditanya tentang perjalanan itu, Leif cuma
 ## Buku Nota Leonardo
 Leonardo da Vinci ada sebuah buku nota rahsia. Di dalamnya ada lukisan ciptaan yang sangat (Kata Sifat 1).
 
-Halaman pertama: sebuah mesin terbang yang dikuasakan oleh (Haiwan Jamak). Halaman kedua: sebuah (Kenderaan) yang boleh (Kata Kerja) di bawah air. Halaman ketiga: lukisan seekor (Haiwan) memakai (Pakaian).
+Halaman pertama: sebuah mesin terbang yang dikuasakan oleh (Haiwan Jamak). Halaman kedua: sebuah (Kenderaan) yang boleh (Kata Kerja) di bawah air. Halaman ketiga: lukisan sebuah (Haiwan) memakai (Pakaian).
 
 Ada juga senarai barang: (Nombor) buah (Buah), cat berwarna (Warna), dan sebuah (Alat) untuk Mona Lisa.
 
@@ -104,7 +104,7 @@ Tahun 776 sebelum Masihi, Sukan Olimpik yang pertama diadakan di Olympia. Atlet 
 
 Acara pertama ialah lumba lari. Pemenangnya, (Nama Lelaki), berlari sambil membawa sebuah (Kata Nama). Acara kedua ialah melontar (Kata Nama Jamak), dan acara ketiga, yang paling popular, ialah (Sukan).
 
-Penonton bersorak “(Seruan)” dan makan (Makanan) di tempat duduk batu. Seekor (Haiwan) masuk ke stadium dan menang tempat ketiga.
+Penonton bersorak “(Seruan)” dan makan (Makanan) di tempat duduk batu. Sebuah (Haiwan) masuk ke stadium dan menang tempat ketiga.
 
 Hadiahnya bukan pingat emas, tetapi mahkota daun zaitun dan bekalan (Minuman) selama (Tempoh Masa). Para atlet sangat (Perasaan).
 
@@ -113,14 +113,14 @@ William Shakespeare duduk di mejanya sambil memandang kertas kosong. Pementasan 
 
 “Wujud atau tidak wujud,” dia menulis, kemudian memadamnya. “Makan (Makanan 1) atau tidak makan (Makanan 1)?” Tidak, itu terlalu (Kata Sifat 1).
 
-Dia cuba (Kata Kerja), minum (Minuman) dan bercakap dengan seekor (Haiwan). Akhirnya, dia mendapat idea tentang dua orang kekasih dari keluarga (Nama Keluarga 1) dan keluarga (Nama Keluarga 2).
+Dia cuba (Kata Kerja), minum (Minuman) dan bercakap dengan sebuah (Haiwan). Akhirnya, dia mendapat idea tentang dua orang kekasih dari keluarga (Nama Keluarga 1) dan keluarga (Nama Keluarga 2).
 
 Pementasan itu sangat (Kata Sifat 2). Penonton menangis, ketawa dan membaling (Sayur Jamak) ke pentas, sebagai tanda sayang.
 
 ## Penemuan Teh Tarik
 Menurut cerita orang tua-tua yang mungkin tidak benar langsung, teh tarik dicipta secara tidak sengaja di sebuah kedai di (Bandar).
 
-Seorang tukang teh bernama (Nama Lelaki) sedang membancuh teh apabila seekor (Haiwan) melompat ke atas kaunter. Terkejut, dia mengangkat jag tinggi-tinggi sambil (Kata Kerja), dan teh itu tertuang dari satu jag ke jag lain.
+Seorang tukang teh bernama (Nama Lelaki) sedang membancuh teh apabila sebuah (Haiwan) melompat ke atas kaunter. Terkejut, dia mengangkat jag tinggi-tinggi sambil (Kata Kerja), dan teh itu tertuang dari satu jag ke jag lain.
 
 Pelanggan menjerit “(Seruan)” dan meminta (Nombor 1) gelas lagi. Rasanya sangat (Kata Sifat) dan buihnya setinggi (Bahagian Badan).
 
@@ -129,7 +129,7 @@ Sejak hari itu, tukang teh di seluruh Malaysia menarik teh dengan cara yang sama
 ## Kapal Laksamana Cheng Ho
 Laksamana Cheng Ho datang ke Melaka dengan armada kapal yang sangat besar. Kapal utamanya sebesar (Bangunan) dan dihiasi kain berwarna (Warna).
 
-Di dalam kapal ada (Nombor) orang anak kapal, seekor (Haiwan) yang menjadi maskot, dan seorang (Pekerjaan) yang tugasnya hanya (Kata Kerja).
+Di dalam kapal ada (Nombor) orang anak kapal, sebuah (Haiwan) yang menjadi maskot, dan sebuah (Pekerjaan) yang tugasnya hanya (Kata Kerja).
 
 Orang Melaka beratur di pelabuhan untuk melihat hadiah dari jauh: sutera, tembikar, dan sebuah (Kata Nama) yang sangat (Kata Sifat). Mereka pula menghadiahkan (Makanan) dan sebuah (Buah).
 
