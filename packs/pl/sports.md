@@ -34,7 +34,7 @@ Trener macha chorągiewką. Wiatr wieje (Przysłówek). Pod skocznią ktoś gra 
 
 Ląduje na (Liczba 1). metrze! Telemark? Nie do końca: ląduje na (Część ciała), ale z uśmiechem. Komentator krzyczy «(Okrzyk)», a sędziowie dają notę za styl: (Liczba 2).
 
-Wywiad pod skocznią: „Jak się czułeś w powietrzu?”. „(Uczucie)! I trochę głodny. Mama obiecała mi po konkursie {b}(Jedzenie)”.
+Wywiad pod skocznią: „Jak się czułeś w powietrzu?”. „Czułem się (Uczucie)! I trochę głodny. Mama obiecała mi po konkursie {b}(Jedzenie)”.
 
 ## Siatkówka na WF-ie
 Pani od WF-u, pani (Nazwisko 1), ogłasza: dziś siatkówka. Cała klasa wzdycha jak (Zwierzę). Kapitanką jednej drużyny zostaje (Imię żeńskie 1), drugiej — (Imię męskie 1).
@@ -91,7 +91,7 @@ Wieczorem w karczmie jemy {b}(Jedzenie 2) i pijemy {b}(Napój). Góral gra na (I
 Ostatniego dnia tata ma gips na (Część ciała 2), mama ma medal ze szkółki, a ja mam (Okrzyk) na końcu języka. W przyszłym roku jedziemy nad morze.
 
 ## Finał na osiedlowym korcie
-Kort za szkołą, finał Wielkiego Szlema Osiedla Słonecznego. Pani (Imię żeńskie 1) z trzeciej klatki gra z panem (Imię męskie 1) z bloku naprzeciwko. Publiczność, czyli trzech emerytów i (Zwierzę), siedzi w napięciu.
+Kort za szkołą, finał Wielkiego Szlema Osiedla Słonecznego. Pani (Imię żeńskie 1) z trzeciej klatki gra z panem {n}(Imię męskie 1) z bloku naprzeciwko. Publiczność, czyli trzech emerytów i (Zwierzę), siedzi w napięciu.
 
 (Imię żeńskie 1) serwuje z prędkością (Liczba) kilometrów na godzinę. Pan (Imię męskie 1) odbija {n}(Narzędzie), bo jego rakietę pogryzł pies. Piłka ląduje w (Pojazd) i trzeba ją wyciągać przez okno.
 

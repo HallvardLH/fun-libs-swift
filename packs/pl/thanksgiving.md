@@ -21,16 +21,16 @@ Do domu wracamy z pełnymi brzuchami i siatkami słoików, bo babcia nikogo nie 
 ## Za co dziękuję
 Dziękuję za mamę i tatę, nawet kiedy każą mi jeść {b}(Warzywo). Dziękuję za {b}(Zwierzę domowe), bo zawsze wita mnie w drzwiach.
 
-Dziękuję za mojego najlepszego przyjaciela, {b}(Imię męskie 1), który umie (Czasownik) jak nikt inny. Dziękuję {c}(Członek rodziny 1) za pyszne {b}(Jedzenie) i {c}(Członek rodziny 2) za to, że zawsze ma w kieszeni cukierka.
+Dziękuję za mojego najlepszego przyjaciela, {b}(Imię męskie 1), który umie (Czasownik) jak nikt inny. Dziękuję {c}(Członek rodziny 1) za {b}(Jedzenie) na niedzielę i {c}(Członek rodziny 2) za to, że zawsze ma w kieszeni cukierka.
 
 Dziękuję za {b}(Pogoda) w {b}(Dzień tygodnia) i za to, że w telewizji jest (Program telewizyjny). Dziękuję nawet za {b}(Choroba), bo dzięki temu nie było klasówki.
 
 A najbardziej dziękuję za to, że przy naszym stole zawsze jest miejsce dla jeszcze jednej osoby i jeszcze jednego kawałka {d}(Deser). (Okrzyk)
 
 ## Indyk, który uciekł
-Mike, nasz sąsiad z Teksasu, co roku urządza w bloku amerykańskie Thanksgiving. W tym roku kupił na targu żywego indyka i nazwał go (Imię męskie 1).
+Mike, nasz sąsiad z Teksasu, co roku urządza w bloku amerykańskie Thanksgiving. W tym roku kupił na targu żywego indyka i dał mu na imię (Imię męskie 1).
 
-Rano okazało się, że (Imię męskie 1) uciekł przez balkon. Widziano go w (Budynek), potem w (Miejsce), gdzie zjadł komuś {b}(Jedzenie 1). Sąsiadka z parteru twierdzi, że odjechał {n}(Pojazd).
+Rano okazało się, że {m}(Imię męskie 1) uciekł przez balkon. Widziano go w (Budynek), potem w (Miejsce), gdzie zjadł komuś {b}(Jedzenie 1). Sąsiadka z parteru twierdzi, że odjechał {n}(Pojazd).
 
 Mike biegał po osiedlu z (Narzędzie) i krzyczał «(Okrzyk)». Wieczorem (Imię męskie 1) wrócił sam, z (Ubranie) na głowie, i usiadł przy stole jak gość.
 
@@ -66,7 +66,7 @@ Sołtys próbuje wszystkiego i robi się (Kolor) na twarzy. Pani dyrektor ocenia
 Wygrywa babcia (Imię żeńskie 2)! W nagrodę dostaje {b}(Rzeczownik 2) i wycieczkę do (Miasto). A potem wszyscy razem jemy placki i dziękujemy gospodyniom za {b}(Przymiotnik) (Deser).
 
 ## Stolik dla dzieci
-Na wielkim rodzinnym obiedzie dorośli siedzą przy dużym stole, a dzieci przy małym, w (Pomieszczenie). Nasz stolik to tak naprawdę (Mebel) przykryty obrusem.
+Na wielkim rodzinnym obiedzie dorośli siedzą przy dużym stole, a dzieci przy małym, w (Pomieszczenie). Nasz stolik to tak naprawdę (Mebel) pod obrusem w kratkę.
 
 Kuzyn (Imię męskie 1) ogłasza się prezesem stolika i zarządza, że każdy musi zjeść {b}(Warzywo). Kuzynka (Imię żeńskie 1) karmi pod stołem {b}(Zwierzę domowe) babci kawałkami {d}(Jedzenie).
 
@@ -95,7 +95,7 @@ Mecz kończy się, kiedy robi się ciemno albo kiedy dziadek mówi «(Okrzyk)».
 ## Liścik z podziękowaniem
 Droga Ciociu {w}(Imię żeńskie 1)!
 
-Bardzo dziękuję za prezent. (Kolor) sweter z (Zwierzę 1) na brzuchu jest naprawdę wyjątkowy i nikt w szkole takiego nie ma. Mama mówi, że jest trochę za duży, ale to nic: zmieści się w nim jeszcze (Zwierzę domowe).
+Bardzo dziękuję za prezent. Ten (Kolor) sweter z (Zwierzę 1) na brzuchu jest naprawdę wyjątkowy i nikt w szkole takiego nie ma. Mama mówi, że jest trochę za duży, ale to nic: zmieści się w nim jeszcze (Zwierzę domowe).
 
 Dziękuję też za kartkę z (Owoc) i za słoik {d}(Jedzenie). Tata otworzył go od razu i powiedział «(Okrzyk)». Sweter pachnie trochę jak (Rzeczownik), ale bardzo ładnie.
 

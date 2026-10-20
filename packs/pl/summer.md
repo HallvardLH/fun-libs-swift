@@ -18,7 +18,7 @@ W naszym domku mieszka nas sześcioro, a pod łóżkiem jeszcze (Owad). Wczoraj 
 
 Przyślijcie mi, proszę, paczkę: {b}(Deser), skarpetki i {b}(Rzeczownik). Bardzo tęsknię za (Zwierzę domowe). Pozdrówcie też babcię.
 
-PS Pani wychowawczyni mówi, że (Ubranie) na pewno się znajdzie.
+PS Pani wychowawczyni mówi, że {m}(Ubranie) na pewno się znajdzie.
 
 ## Pod żaglami na Mazurach
 Wujek (Imię męskie 1) wynajął łódkę na Mazurach i ogłosił się kapitanem. Łódka nazywa się „(Śmieszne słowo)”. Załoga to ja, kuzynka (Imię żeńskie 1) i (Zwierzę domowe) wujka w kamizelce ratunkowej.
@@ -32,7 +32,7 @@ Wieczorem cumujemy w małym porcie. Jemy {b}(Ryba) z frytkami i patrzymy na zach
 ## Wakacje na działce
 Na cały lipiec jadę do babci na działkę. Działka ma altankę, (Kolor) płot i krasnala, który według dziadka pilnuje porządku. Babcia hoduje tam {b}(Warzywo w l.mn.), {b}(Owoc w l.mn.) i jednego bardzo groźnego koguta.
 
-Rano podlewamy grządki konewką, a dziadek podlewa swoje pomidory {n}(Napój), bo twierdzi, że rosną po nim jak szalone. Sąsiad zza płotu, pan (Nazwisko), co wieczór przynosi {b}(Jedzenie) i opowiada, jak w (Miesiąc) widział na swojej działce {b}(Baśniowe stworzenie).
+Rano podlewamy grządki konewką, a dziadek podlewa swoje pomidory {n}(Napój), bo twierdzi, że wtedy rosną jak szalone. Sąsiad zza płotu, pan (Nazwisko), co wieczór przynosi {b}(Jedzenie) i opowiada, jak w (Miesiąc) widział na swojej działce {b}(Baśniowe stworzenie).
 
 Najgorzej jest z kretem. Kret kopie kopce, a dziadek goni go z (Narzędzie). Wieczorem siedzimy w altanie, gramy w karty i słuchamy, jak dziadek gra na (Instrument muzyczny).
 
@@ -61,7 +61,7 @@ Najlepsza budka z lodami w (Miasto) jest otwarta tylko latem, a kolejka ciągnie
 
 Pani w budce ma czapkę z daszkiem i (Kolor) fartuch. Smaki: śmietankowy, czekoladowy, truskawkowy i nowość, o smaku {d}(Jedzenie). Brat zamawia trzy gałki z (Owoc w l.mn.), a ja biorę rożek o smaku {d}(Deser).
 
-Zanim zdążę polizać, lód spada mi na {b}(Część ciała). Tata mówi «(Okrzyk)» i kupuje drugi. Ten ląduje na {b}(Zwierzę domowe) sąsiadki, a sąsiadka śmieje się, że jej pupil i tak uwielbia lody.
+Zanim zdążę polizać, lód spada mi na {b}(Część ciała). Tata mówi «(Okrzyk)» i kupuje drugi. Ten ląduje na (Zwierzę domowe) sąsiadki, a sąsiadka śmieje się, że jej pupil i tak uwielbia lody.
 
 Wracamy do domu z lepkimi rękami i postanowieniem, że jutro przyjdziemy wcześniej.
 
@@ -99,7 +99,7 @@ Nad jeziorem lekcję pływania prowadzi ratownik, pan (Imię męskie 1). Ma gwiz
 
 Potem wchodzimy do wody. Jest zimna jak (Deser). (Imię żeńskie 1) pływa z (Zabawka), a (Imię męskie 2) boi się głębokiej wody, więc pływa na (Mebel).
 
-Pan (Imię męskie 1) pokazuje, jak skakać na główkę, i ląduje na (Część ciała). (Dźwięk)! Fala zalewa pół plaży i koc pewnej pani, która mówi «(Okrzyk)».
+Pan (Imię męskie 1) pokazuje, jak skakać na główkę, i ląduje na (Część ciała). Słychać tylko: (Dźwięk)! Fala zalewa pół plaży i koc pewnej pani, która mówi «(Okrzyk)».
 
 Na koniec każdy dostaje dyplom i {b}(Jedzenie). Najlepiej z nas wszystkich pływa jednak (Zwierzę domowe) pana ratownika. Tu żadna lekcja nie jest potrzebna.
 
