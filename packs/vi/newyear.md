@@ -28,13 +28,13 @@ Bố bật tivi xem Táo Quân. Mẹ thắp hương, khấn rất (Trạng từ)
 Dù vậy, năm mới vẫn đến đúng giờ. Pháo hoa nở rộ màu (Màu sắc) trên bầu trời (Thành phố). Cả nhà ôm nhau, ai cũng thấy (Cảm xúc) và (Tính từ).
 
 ## Người xông đất
-Năm nay, nhà (Họ) chọn người xông đất rất kỹ. Người đó phải hợp tuổi, vui tính và mang đến may mắn.
+Năm nay, nhà (Họ 1) chọn người xông đất rất kỹ. Người đó phải hợp tuổi, vui tính và mang đến may mắn.
 
 Sau (Khoảng thời gian) bàn bạc, cả nhà mời chú (Tên con trai), người tuổi (Con vật), làm nghề (Nghề nghiệp) và lúc nào cũng cười. Chú hứa sẽ đến đúng (Số) giờ sáng mùng Một.
 
 Nhưng đúng giờ, người bước vào nhà đầu tiên lại là anh shipper giao (Món ăn). Anh vừa vào cửa đã hét: "(Câu cảm thán)" vì vấp phải cái (Đồ nội thất).
 
-Cả nhà hơi (Cảm xúc), nhưng năm đó lại là năm may mắn nhất. Từ đó, Tết nào nhà (Họ) cũng đặt một đơn (Món ăn 2) lúc giao thừa để mời anh shipper xông đất.
+Cả nhà hơi (Cảm xúc), nhưng năm đó lại là năm may mắn nhất. Từ đó, Tết nào nhà (Họ 1) cũng đặt một đơn (Món ăn 2) lúc giao thừa để mời anh shipper xông đất.
 
 ## Dọn nhà đón Tết
 Hai mươi ba tháng Chạp, mẹ tuyên bố: "Năm nay nhà mình phải dọn thật (Tính từ 1)!" Cả nhà rùng mình.
@@ -55,13 +55,13 @@ Mẹ muốn mua một chậu quất, bố muốn một cành đào, còn em (Tê
 Trên đường về, cành đào cứ quẹt vào (Bộ phận cơ thể) của bố. Về đến nhà, hoa rụng gần hết, nhưng cả nhà vẫn thấy năm nay Tết rất (Tính từ 2).
 
 ## Những lời hứa đầu năm
-Năm nay, tôi (Tên) xin hứa những điều sau đây:
+Năm nay, tôi (Tên 1) xin hứa những điều sau đây:
 
 Một, mỗi sáng tôi sẽ dậy lúc (Số 1) giờ để (Động từ 1). Hai, tôi sẽ bỏ ăn (Món ngọt) và chỉ ăn (Rau củ). Ba, tôi sẽ học xong môn (Môn học) và đọc ít nhất (Số 2) cuốn sách.
 
 Bốn, tôi sẽ đi tập (Môn thể thao) đều đặn và không ngủ quên trên cái (Đồ nội thất) nữa. Năm, tôi sẽ đối xử thật (Tính từ) với cái (Thú cưng) của mình.
 
-Ký tên: (Tên). Ghi chú thêm vào ngày mùng Bốn: Đã thất hứa hết. Năm sau tôi sẽ cố gắng (Động từ 2) hơn.
+Ký tên: (Tên 1). Ghi chú thêm vào ngày mùng Bốn: Đã thất hứa hết. Năm sau tôi sẽ cố gắng (Động từ 2) hơn.
 
 ## Bữa cơm tất niên
 Chiều ba mươi, cả họ về nhà bác cả ăn cơm tất niên. Mâm cơm có giò, nem, canh măng và một đĩa (Món ăn) mà bác gái gọi là đặc sản.

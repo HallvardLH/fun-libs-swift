@@ -19,13 +19,13 @@ Tôi vẫn nhớ hồi đi học, (Tên 1) từng mang một cái (Con vật) v�
 Tuổi mới, chúc bạn luôn khỏe như (Siêu anh hùng), đẹp như (Người nổi tiếng), và giàu đến mức mua được cả (Thành phố). Xin mời mọi người nâng ly và cùng hô: "(Câu cảm thán)"
 
 ## Thảm họa bánh kem
-Năm nay, bố quyết định tự làm bánh sinh nhật cho (Tên con gái). Bố bảo: "Có gì khó đâu, xem video là làm được."
+Năm nay, bố quyết định tự làm bánh sinh nhật cho (Tên con gái 1). Bố bảo: "Có gì khó đâu, xem video là làm được."
 
 Bố trộn bột với (Số) quả trứng, một ít (Món ăn) và, vì hết đường, một thìa (Đồ uống). Bố nướng bánh trong nồi chiên không dầu suốt (Khoảng thời gian).
 
 Chiếc bánh ra lò có màu (Màu sắc), cứng như (Chất liệu) và có mùi giống (Rau củ). Con mèo ngửi thử rồi bỏ chạy (Trạng từ).
 
-Bố không nản. Bố phủ kem lên trên, cắm nến và viết chữ (Chữ cái) thật to. Khi (Tên con gái) thổi nến, cả nhà vỗ tay và ăn thử. Ai cũng khen "(Tính từ)", nhưng sau đó cả nhà rủ nhau đi ăn (Món ngọt) ở tiệm đầu ngõ.
+Bố không nản. Bố phủ kem lên trên, cắm nến và viết chữ (Chữ cái) thật to. Khi (Tên con gái 1) thổi nến, cả nhà vỗ tay và ăn thử. Ai cũng khen "(Tính từ)", nhưng sau đó cả nhà rủ nhau đi ăn (Món ngọt) ở tiệm đầu ngõ.
 
 ## Mừng sinh nhật bạn
 Đọc theo giai điệu bài "Happy Birthday".
@@ -57,13 +57,13 @@ Nhân viên mang vào một đĩa (Món ăn) và (Số 2) cốc (Đồ uống). 
 Đến bài (Bài hát 2), cả phòng đồng thanh hát, to đến mức phòng bên cạnh cũng hát theo. Cuối buổi, ai cũng khản giọng nhưng rất (Cảm xúc).
 
 ## Bước sang tuổi ba mươi
-Sáng nay (Tên) thức dậy và nhận ra mình đã ba mươi tuổi. Chuyện đầu tiên xảy ra là đau (Bộ phận cơ thể) khi bước xuống giường.
+Sáng nay (Tên 1) thức dậy và nhận ra mình đã ba mươi tuổi. Chuyện đầu tiên xảy ra là đau (Bộ phận cơ thể) khi bước xuống giường.
 
-Bữa sáng, (Tên) không còn ăn (Món ngọt) nữa mà uống một cốc (Đồ uống) "cho khỏe". Đi làm về, việc thú vị nhất là ngắm (Đồ nội thất) mới mua.
+Bữa sáng, (Tên 1) không còn ăn (Món ngọt) nữa mà uống một cốc (Đồ uống) "cho khỏe". Đi làm về, việc thú vị nhất là ngắm (Đồ nội thất) mới mua.
 
-Mẹ gọi điện hỏi: "Bao giờ lấy vợ lấy chồng?" Bà hàng xóm thì hỏi: "Lương tháng bao nhiêu?" (Tên) chỉ biết trả lời: "(Câu cảm thán)"
+Mẹ gọi điện hỏi: "Bao giờ lấy vợ lấy chồng?" Bà hàng xóm thì hỏi: "Lương tháng bao nhiêu?" (Tên 1) chỉ biết trả lời: "(Câu cảm thán)"
 
-Nhưng tối đến, bạn bè kéo đến với bánh kem và một cái (Danh từ) làm quà. Mọi người nhảy (Điệu nhảy) đến khuya. (Tên) kết luận: ba mươi tuổi cũng (Tính từ) lắm chứ, chỉ cần ngủ sớm một chút.
+Nhưng tối đến, bạn bè kéo đến với bánh kem và một cái (Danh từ) làm quà. Mọi người nhảy (Điệu nhảy) đến khuya. (Tên 1) kết luận: ba mươi tuổi cũng (Tính từ) lắm chứ, chỉ cần ngủ sớm một chút.
 
 ## Chú hề ở bữa tiệc
 Mẹ thuê một chú hề đến tiệc sinh nhật của bé (Tên con gái). Chú hề tên là (Từ ngộ nghĩnh), mũi đỏ, tóc màu (Màu sắc) và đi một đôi giày to bằng cái (Phương tiện).
@@ -75,9 +75,9 @@ Tiết mục thứ ba: chú làm ảo thuật, rút từ trong mũ ra một cái
 Cuối cùng chú hề ngồi xuống ăn bánh và kể rằng ban ngày chú là (Nghề nghiệp). Bọn trẻ thấy chú (Tính từ) đến mức xin chú năm sau quay lại.
 
 ## Điều ước sinh nhật
-Trước khi thổi nến, bà dặn (Tên con trai): "Nhắm mắt lại và ước một điều thật (Tính từ)."
+Trước khi thổi nến, bà dặn (Tên con trai 1): "Nhắm mắt lại và ước một điều thật (Tính từ)."
 
-(Tên con trai) nhắm mắt, nghĩ suốt (Khoảng thời gian). Cậu ước có một cái (Sinh vật tưởng tượng) biết bay, một kho (Món ngọt) không bao giờ hết, và được nghỉ học môn (Môn học) mãi mãi.
+(Tên con trai 1) nhắm mắt, nghĩ suốt (Khoảng thời gian). Cậu ước có một cái (Sinh vật tưởng tượng) biết bay, một kho (Món ngọt) không bao giờ hết, và được nghỉ học môn (Môn học) mãi mãi.
 
 Cậu thổi nến thật mạnh. Nến tắt, nhưng bánh kem cũng bay vào (Bộ phận cơ thể) của chú (Tên). Cả nhà cười lăn lộn.
 
@@ -95,9 +95,9 @@ Tuổi mới, chúc bạn ăn nhiều (Món ăn) mà không béo, học (Môn h�
 Quà của bạn đi kèm tấm thiệp này là một cái (Đồ chơi). Đừng hỏi tại sao. Thương bạn nhiều. "(Câu cảm thán)"
 
 ## Bữa tiệc cướp biển
-Sinh nhật năm nay của (Tên con trai) có chủ đề cướp biển. Ai đến cũng phải đội mũ, bịt một mắt và mặc (Quần áo).
+Sinh nhật năm nay của (Tên con trai 1) có chủ đề cướp biển. Ai đến cũng phải đội mũ, bịt một mắt và mặc (Quần áo).
 
-Thuyền trưởng (Tên con trai) ra lệnh: "Các thủy thủ, kho báu được giấu trong (Phòng)!" Bản đồ kho báu được vẽ trên một tờ giấy ăn dính (Món ăn).
+Thuyền trưởng (Tên con trai 1) ra lệnh: "Các thủy thủ, kho báu được giấu trong (Phòng)!" Bản đồ kho báu được vẽ trên một tờ giấy ăn dính (Món ăn).
 
 Cả đoàn bò qua ghế sofa, leo lên (Đồ nội thất) và đánh nhau bằng kiếm làm bằng (Chất liệu). Con chó nhà bên được phong làm cái (Con vật) cướp biển và sủa "(Âm thanh)".
 
@@ -113,11 +113,11 @@ Lần thứ hai, cậu đến năm (Số), khi con người đi lại bằng (Ph
 Lần thứ ba, cỗ máy kêu "(Âm thanh)" rồi hỏng. Cậu bước ra và thấy mình vẫn đang ở trong (Phòng), mẹ gọi xuống ăn cơm. Cậu bảo đó là chuyến đi (Tính từ) nhất đời.
 
 ## Sinh nhật ở sở thú
-Lớp của bé (Tên con gái) tổ chức sinh nhật ở sở thú. Cô giáo dặn: "Không được cho thú ăn (Món ăn)!"
+Lớp của bé (Tên con gái 1) tổ chức sinh nhật ở sở thú. Cô giáo dặn: "Không được cho thú ăn (Món ăn)!"
 
 Ở chuồng khỉ, một con khỉ giật mất (Quần áo) của bạn (Tên con trai) và đội lên đầu. Ở chuồng voi, chú voi phun nước làm cả lớp ướt như vừa đi trong (Thời tiết).
 
-Ở chuồng hổ, bé (Tên con gái) hát bài (Bài hát) thật to, và con hổ nằm ngủ ngay lập tức. Ai cũng thấy (Cảm xúc).
+Ở chuồng hổ, bé (Tên con gái 1) hát bài (Bài hát) thật to, và con hổ nằm ngủ ngay lập tức. Ai cũng thấy (Cảm xúc).
 
 Cuối buổi, cả lớp ngồi ăn bánh dưới gốc cây. Một cái (Chim) bay xuống, mổ một miếng kem, rồi bay đi (Trạng từ). Cô giáo bảo: "Thôi, coi như nó cũng được mời."
 
@@ -128,7 +128,7 @@ Cụ vẫn minh mẫn lắm. Cụ nhớ tên từng đứa cháu, trừ những 
 
 Các cháu lần lượt lên chúc thọ. Một đứa đọc thơ, một đứa nhảy (Điệu nhảy), còn một đứa chơi (Nhạc cụ) dở đến mức con gà ngoài sân phải bỏ chạy.
 
-Khi được hỏi bí quyết sống lâu, cụ cười móm mém và nói: "Mỗi ngày ăn một bát (Món ăn), đi bộ (Khoảng thời gian), và không bao giờ cãi nhau với (Người thân)." Cả nhà vỗ tay (Trạng từ).
+Khi được hỏi bí quyết sống lâu, cụ cười móm mém và nói: "Mỗi ngày ăn một cái (Món ăn), đi bộ (Khoảng thời gian), và không bao giờ cãi nhau với (Người thân)." Cả nhà vỗ tay (Trạng từ).
 
 ## Truy tìm kho báu sinh nhật
 Sáng sinh nhật, (Tên con gái) thức dậy thấy một mẩu giấy trên gối: "Manh mối đầu tiên ở chỗ lạnh nhất nhà."

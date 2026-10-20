@@ -32,7 +32,7 @@ Cuối buổi, mỗi đứa có (Số) quả trứng đẹp lung linh, còn bà 
 
 Nhưng tháng Tư ở Sài Gòn nóng đến (Số) độ. Đến trưa, tai trái của chú bắt đầu cong xuống. Đến chiều, chú đã trông giống một cái (Danh từ).
 
-Một bạn nhỏ đi ngang qua, chỉ vào chú và hỏi: "Mẹ ơi, sao con (Con vật) kia lại buồn vậy?" Chú thỏ cảm thấy vô cùng (Cảm xúc).
+Một bạn nhỏ đi ngang qua, chỉ vào chú và hỏi: "Mẹ ơi, sao cái (Con vật) kia lại buồn vậy?" Chú thỏ cảm thấy vô cùng (Cảm xúc).
 
 Cô chủ tiệm thương tình, đặt chú vào tủ lạnh, cạnh một hộp (Món ngọt) và một chai (Đồ uống). Chú cứng lại, đẹp trở lại, và từ đó chỉ ra ngoài sau (Số 2) giờ tối.
 
@@ -57,13 +57,13 @@ Ngay khi ra đời, chú gà con đã kêu: "(Âm thanh)" Theo các chuyên gia,
 Người dân khắp nơi đổ về xem, mang theo (Món ăn) và (Rau củ) làm quà. Gà mẹ thì trông rất (Cảm xúc). Chúng tôi sẽ tiếp tục cập nhật khi chú gà con học được cách (Động từ). Xin chào và hẹn gặp lại.
 
 ## Chiếc mũ diễu hành Phục sinh
-Trường quốc tế của (Tên con gái) tổ chức diễu hành Phục sinh, ai cũng phải đội mũ tự làm.
+Trường quốc tế của (Tên con gái 1) tổ chức diễu hành Phục sinh, ai cũng phải đội mũ tự làm.
 
 Mẹ giúp cô bé làm một chiếc mũ khổng lồ bằng (Chất liệu). Trên mũ gắn hoa màu (Màu sắc), một cái tổ chim, và một cái (Con vật) bằng giấy đang (Động từ).
 
 Bạn (Tên con trai) thì đội một cái mũ có cả một cái (Trái cây) thật ở trên. Thầy giáo thể dục đội mũ hình (Tòa nhà), cao đến mức không qua được cửa.
 
-Giữa buổi diễu hành, trời nổi (Thời tiết). Chiếc mũ của (Tên con gái) bay lên như cánh diều, bay qua (Địa điểm) rồi đáp xuống (Bộ phận cơ thể) của cô hiệu trưởng. Cô hiệu trưởng hét lên: "(Câu cảm thán)" và trao cho cô bé giải nhất.
+Giữa buổi diễu hành, trời nổi (Thời tiết). Chiếc mũ của (Tên con gái 1) bay lên như cánh diều, bay qua (Địa điểm) rồi đáp xuống (Bộ phận cơ thể) của cô hiệu trưởng. Cô hiệu trưởng hét lên: "(Câu cảm thán)" và trao cho cô bé giải nhất.
 
 ## Chuyến dã ngoại mùa xuân
 Kỳ nghỉ lễ Phục sinh, cả nhóm bạn rủ nhau đi dã ngoại ở hồ Tây. Mỗi người mang một món.
@@ -84,11 +84,11 @@ Quả trứng không trả lời. Người ngoài hành tinh cho rằng đó là
 Sáng hôm sau, cả nhà ra vườn và thấy quả trứng đang ngồi trên một chiếc ngai bằng (Chất liệu), xung quanh đầy (Món ngọt). Không ai giải thích được. Bố chỉ nói: "(Câu cảm thán)"
 
 ## Khu vườn thức dậy
-Sáng Phục sinh, khu vườn nhỏ sau nhà (Tên con gái) bỗng thức dậy sau một mùa (Thời tiết) dài.
+Sáng Phục sinh, khu vườn nhỏ sau nhà (Tên con gái 1) bỗng thức dậy sau một mùa (Thời tiết) dài.
 
 Hoa nở màu (Màu sắc), luống (Rau củ) mọc cao vụt, và một cái (Chim) đến làm tổ trên cành. Cả khu vườn tràn ngập tiếng (Âm thanh).
 
-(Tên con gái) đi một vòng và tìm thấy những quả trứng giấu dưới lá, cạnh một cái (Côn trùng) đang ngủ say. Cô bé thấy vô cùng (Cảm xúc).
+(Tên con gái 1) đi một vòng và tìm thấy những quả trứng giấu dưới lá, cạnh một cái (Côn trùng) đang ngủ say. Cô bé thấy vô cùng (Cảm xúc).
 
 Cuối cùng, cô bé ngồi xuống bên gốc cây, ăn một miếng (Món ngọt), và thì thầm cảm ơn mùa xuân. Một cơn gió nhẹ thổi qua, như thể khu vườn đang trả lời: "(Câu cảm thán)"
 
@@ -102,22 +102,22 @@ Nghi phạm thứ nhất là một cái (Con vật) đang ăn (Rau củ) trong g
 Sau (Khoảng thời gian) suy nghĩ, thám tử chỉ tay và tuyên bố: "Thủ phạm chính là... thỏ Phục sinh!" Ông ấy ăn đêm vì quá (Cảm xúc). Cả phòng hét lên: "(Câu cảm thán)"
 
 ## Lạc ở hội chợ Phục sinh
-Hội chợ Phục sinh ở nhà thờ đông nghịt người. Bé (Tên con trai) mải nhìn gian hàng bán (Món ngọt) nên lạc mất mẹ.
+Hội chợ Phục sinh ở nhà thờ đông nghịt người. Bé (Tên con trai 1) mải nhìn gian hàng bán (Món ngọt) nên lạc mất mẹ.
 
 Bé đi qua gian hàng ném vòng, nơi phần thưởng là một cái (Thú cưng). Bé đi qua sân khấu, nơi một nhóm nhạc đang hát bài (Bài hát) và một bác (Nghề nghiệp) đang nhảy (Điệu nhảy).
 
 Bé bắt đầu thấy (Cảm xúc), nhưng nhớ lời mẹ dặn: "Lạc thì đứng yên một chỗ." Bé đứng yên cạnh một cái (Đồ chơi) khổng lồ suốt (Khoảng thời gian).
 
-Cuối cùng loa phát thanh vang lên: "Mẹ của bé (Tên con trai) đang đợi ở cổng." Bé chạy ra, ôm chầm lấy mẹ và hét: "(Câu cảm thán)"
+Cuối cùng loa phát thanh vang lên: "Mẹ của bé (Tên con trai 1) đang đợi ở cổng." Bé chạy ra, ôm chầm lấy mẹ và hét: "(Câu cảm thán)"
 
 ## Giỏ quà bất ngờ
 Sáng Phục sinh, (Tên con gái) tìm thấy một giỏ quà trước cửa. Trong giỏ có (Số) quả trứng sô-cô-la, một cái (Đồ chơi) và một tấm thiệp màu (Màu sắc).
 
 Nhưng khi cô bé nhấc giỏ lên, giỏ bỗng kêu "(Âm thanh)". Dưới lớp cỏ giả có một cái (Con vật) đang nằm ngủ ngon lành.
 
-Nó mở mắt, nhìn cô bé, rồi ăn mất một quả trứng sô-cô-la. Cô bé thấy rất (Cảm xúc) và đặt tên cho nó là (Từ ngộ nghĩnh).
+Nó mở mắt, nhìn cô bé, rồi ăn mất một quả trứng sô-cô-la. Cô bé thấy rất (Cảm xúc) và đặt tên cho nó là (Từ ngộ nghĩnh 1).
 
-Từ đó, (Từ ngộ nghĩnh) sống cùng cả nhà, ngủ trên (Đồ nội thất) và chỉ thích ăn (Món ngọt). Mỗi năm vào dịp Phục sinh, nó lại tự chui vào giỏ, như để nhắc mọi người ngày nó đến.
+Từ đó, (Từ ngộ nghĩnh 1) sống cùng cả nhà, ngủ trên (Đồ nội thất) và chỉ thích ăn (Món ngọt). Mỗi năm vào dịp Phục sinh, nó lại tự chui vào giỏ, như để nhắc mọi người ngày nó đến.
 
 ## Cô thỏ mất cú nhảy
 Ở đồi cỏ gần Đà Lạt, có một cô thỏ tên (Tên con gái) nhảy cao nhất vùng. Nhưng sáng Phục sinh năm ấy, cô bỗng không nhảy được nữa.

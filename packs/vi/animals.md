@@ -30,13 +30,13 @@ Hãy nhìn kỹ. Con đực trẻ này sắp trình diễn điệu múa tỏ tì
 Con cái đứng xem. Nó không hề ấn tượng. Nó quay lưng đi và ăn một miếng (Món ăn 2). Con đực thất bại, lẩm bẩm: "(Câu cảm thán)" Thiên nhiên thật là khắc nghiệt.
 
 ## Chú chó muốn làm mèo
-Con chó nhà (Tên con gái) tên là Mực. Mực có một ước mơ rất (Tính từ): nó muốn làm mèo.
+Con chó nhà (Tên con gái 1) tên là Mực. Mực có một ước mơ rất (Tính từ): nó muốn làm mèo.
 
 Sáng nào nó cũng tập trèo lên (Đồ nội thất), nhưng lần nào cũng ngã chổng vó. Nó thử liếm chân rửa mặt như mèo, nhưng kết quả là (Bộ phận cơ thể) dính đầy nước miếng.
 
 Nó còn học kêu "meo", nhưng âm thanh phát ra lại là "(Âm thanh)". Con mèo hàng xóm nhìn nó với vẻ mặt (Cảm xúc) suốt (Khoảng thời gian).
 
-Cuối cùng (Tên con gái) ôm Mực vào lòng và nói: "Em không cần làm mèo, em là chó giỏi nhất thế giới." Mực vẫy đuôi tít mù, rồi chạy đi gặm một cái (Danh từ) cho đỡ xúc động.
+Cuối cùng (Tên con gái 1) ôm Mực vào lòng và nói: "Em không cần làm mèo, em là chó giỏi nhất thế giới." Mực vẫy đuôi tít mù, rồi chạy đi gặm một cái (Danh từ) cho đỡ xúc động.
 
 ## Hội thi thú cưng của phường
 Chủ nhật vừa rồi, phường tổ chức hội thi thú cưng lần thứ (Số) ở sân nhà văn hóa. Ban giám khảo gồm bác tổ trưởng, cô (Nghề nghiệp) và một ông khách lạ mặc (Quần áo).
@@ -133,7 +133,7 @@ Bác ấy chỉ đường bằng một tấm bản đồ vẽ trên (Danh từ),
 Cuối cùng, cả đàn cừu nghe tiếng chú và chạy ra đón. Chú kể chuyến phiêu lưu (Tính từ) của mình suốt cả tối, và từ đó chú được mọi con cừu gọi là "nhà thám hiểm".
 
 ## Đêm hội tài năng của muôn thú
-Tối thứ (Thứ), cả khu rừng kéo nhau đến xem đêm hội tài năng. Người dẫn chương trình là bác hổ, mặc một chiếc (Quần áo) màu (Màu sắc).
+Tối thứ (Thứ), cả khu rừng kéo nhau đến xem đêm hội tài năng. Người dẫn chương trình là bác hổ, mặc một cái (Quần áo) màu (Màu sắc).
 
 Tiết mục đầu tiên: một cái (Con vật 1) chơi (Nhạc cụ) bằng (Bộ phận cơ thể). Khán giả vỗ tay rất (Trạng từ).
 

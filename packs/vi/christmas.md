@@ -16,7 +16,7 @@ Năm nay tuần lộc của ông già Noel bị (Bệnh), nên ông thuê một 
 
 Ông bị kẹt xe ở Phố Cổ suốt (Khoảng thời gian), bị một bác (Nghề nghiệp) mời uống trà đá, và lạc vào một đám cưới, nơi người ta bắt ông hát bài (Bài hát).
 
-Gần sáng, ông mới giao xong món quà cuối cùng: một cái (Đồ chơi) cho bé (Tên con gái). Ông ngồi nghỉ ở vỉa hè, ăn một bát (Món ăn) và thở dài: "(Câu cảm thán)"
+Gần sáng, ông mới giao xong món quà cuối cùng: một cái (Đồ chơi) cho bé (Tên con gái). Ông ngồi nghỉ ở vỉa hè, ăn một cái (Món ăn) và thở dài: "(Câu cảm thán)"
 
 ## Lá thư gửi ông già Noel
 Ông già Noel kính mến,
@@ -50,7 +50,7 @@ Khi sếp mở quà, cả phòng nín thở. Sếp nhìn món quà rất lâu, r
 ## Vở kịch Giáng sinh ở nhà thờ
 Năm nay các bạn nhỏ ở nhà thờ giáo xứ dựng vở kịch Giáng sinh. Bé (Tên con gái) đóng vai thiên thần, mặc áo trắng và đôi cánh làm bằng (Chất liệu).
 
-Bé (Tên con trai) đóng vai một con cừu nhưng cứ kêu "(Âm thanh)" như con (Con vật). Ba nhà thông thái mang đến ba món quà: vàng, nhũ hương và một hộp (Món ăn).
+Bé (Tên con trai) đóng vai một con cừu nhưng cứ kêu "(Âm thanh)" như một cái (Con vật). Ba nhà thông thái mang đến ba món quà: vàng, nhũ hương và một hộp (Món ăn).
 
 Đến cảnh quan trọng nhất, ngôi sao làm bằng giấy bạc rơi xuống trúng (Bộ phận cơ thể) của cha xứ. Cả nhà thờ im lặng suốt (Khoảng thời gian).
 
@@ -131,3 +131,14 @@ Mỗi năm, khi lũ trẻ hát bài (Bài hát) trước cửa, ông lại hét:
 Năm nay, bé (Tên con gái) mang đến cho ông một cái bánh (Món ngọt) và một tấm thiệp vẽ hình một cái (Con vật) đang cười. Ông nhìn tấm thiệp suốt (Khoảng thời gian).
 
 Đêm đó, lần đầu tiên sau nhiều năm, nhà ông sáng đèn màu (Màu sắc). Ông mở cửa, mời cả xóm vào uống (Đồ uống) và thậm chí còn nhảy (Điệu nhảy). Người ta bảo ông trông rất (Tính từ) khi cười.
+
+## Leng keng xe máy
+Đọc theo giai điệu bài "Jingle Bells".
+
+Leng keng, leng keng, xe máy chạy (Trạng từ)! Chở theo (Số) người, thêm một cái (Con vật) ngồi sau yên!
+
+Băng qua phố Hàng Mã, đèn treo màu (Màu sắc), bác (Nghề nghiệp) đứng bán (Món ngọt), mời ai cũng thấy (Cảm xúc)!
+
+Leng keng, leng keng, kẹt xe mất (Khoảng thời gian)! Ông già Noel đi bộ, vác bao (Danh từ) trên (Bộ phận cơ thể)!
+
+Leng keng, leng keng, về nhà ăn (Món ăn)! Cả nhà cùng hát vang: "(Câu cảm thán)"
