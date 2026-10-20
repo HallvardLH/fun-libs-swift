@@ -14,7 +14,7 @@ it('render', () => {
 		const text = rest.join('\n').trim();
 		const lib = { ...parseTextToLib(text), language_code: 'uk' } as any;
 		const answers = lib.parsed_prompts.map((pr: any, i: number) => {
-			const label = String(pr.label ?? pr.type ?? pr).toLowerCase().replace(/\s*\d+$/, '').replace(/ мн\.$/, '');
+			const label = Object.keys(pr)[0].toLowerCase().replace(/\s*\d+$/, '').replace(/^\{.\}/, '').replace(/\s*\d+$/, '').replace(/ мн\.$/, '');
 			const c = CATEGORIES[label];
 			return c ? c.words[(i * 7 + 3) % c.words.length] : 'X';
 		});
