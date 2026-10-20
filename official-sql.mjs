@@ -1,10 +1,10 @@
 // Turns official stories in supabase/official/<language>.md into SQL for libs, and checks them.
 // Each story is "## [id] Title" (updates that row) or "## Title" (a new row), then a "tags:" line with the
-// app's tag ids and optionally "barnevennlig", "apta para niños" or "kinderfreundlich", "para crianças", "pour les enfants", "barnvänlig", "børnevenlig", "adatta ai bambini", "kindvriendelijk", "बच्चों के लिए", "适合儿童", "子ども向け", "ramah anak", "어린이용", "cho trẻ em", "çocuklar için", "ছোটদের জন্য", "для детей", "dla dzieci", "для дітей", "สำหรับเด็ก", "मुलांसाठी", "குழந்தைகளுக்கு" or "పిల్లల కోసం" (kid-friendly), then its text in the editor's "(Adjektiv)" syntax.
+// app's tag ids and optionally "barnevennlig", "apta para niños" or "kinderfreundlich", "para crianças", "pour les enfants", "barnvänlig", "børnevenlig", "adatta ai bambini", "kindvriendelijk", "बच्चों के लिए", "适合儿童", "子ども向け", "ramah anak", "어린이용", "cho trẻ em", "çocuklar için", "ছোটদের জন্য", "для детей", "dla dzieci", "для дітей", "สำหรับเด็ก", "मुलांसाठी", "குழந்தைகளுக்கு", "పిల్లల కోసం", "pambata", "kwa watoto" or "mesra kanak-kanak" (kid-friendly), then its text in the editor's "(Adjektiv)" syntax.
 // New rows are skipped if the Fun Libs account already has a story with that title in that language, so the
 // SQL can be run again after adding stories.
 //   node scripts/official-sql.mjs              checks every file and prints warnings
-//   node scripts/official-sql.mjs out.sql nb es de pt fr sv da it nl hi zh ja id ko vi tr bn ru pl uk th mr ta te   also writes the SQL for those languages
+//   node scripts/official-sql.mjs out.sql nb es de pt fr sv da it nl hi zh ja id ko vi tr bn ru pl uk th mr ta te fil sw ms   also writes the SQL for those languages
 import { readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { AUTHOR, check, parse, q, readStories } from './stories.mjs';
@@ -25,7 +25,7 @@ for (const file of readdirSync(DIR).filter((f) => f.endsWith('.md') && (!only.le
 		const [tagList, flags = ''] = (meta?.[1] ?? '').split(';');
 		const tags = tagList.split(',').map((t) => t.trim()).filter(Boolean);
 		for (const t of tags) if (!TAGS.includes(t)) console.warn(`[${language}] ${title}: unknown tag "${t}"`);
-		const kidFriendly = /barnevennlig|kid-friendly|apta para niños|kinderfreundlich|para crianças|pour les enfants|barnvänlig|børnevenlig|adatta ai bambini|kindvriendelijk|बच्चों के लिए|适合儿童|子ども向け|ramah anak|어린이용|cho trẻ em|çocuklar için|ছোটদের জন্য|для детей|dla dzieci|для дітей|สำหรับเด็ก|मुलांसाठी|குழந்தைகளுக்கு|పిల్లల కోసం/i.test(flags);
+		const kidFriendly = /barnevennlig|kid-friendly|apta para niños|kinderfreundlich|para crianças|pour les enfants|barnvänlig|børnevenlig|adatta ai bambini|kindvriendelijk|बच्चों के लिए|适合儿童|子ども向け|ramah anak|어린이용|cho trẻ em|çocuklar için|ছোটদের জন্য|для детей|dla dzieci|для дітей|สำหรับเด็ก|मुलांसाठी|குழந்தைகளுக்கு|పిల్లల కోసం|pambata|kwa watoto|mesra kanak-kanak/i.test(flags);
 		const text = (meta ? rest.join('\n') : body).trim();
 		const lib = parse(text);
 		check(language, title, text, lib);
