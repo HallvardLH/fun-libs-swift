@@ -34,7 +34,7 @@ const LENGTHS = {
 type Length = keyof typeof LENGTHS;
 
 // The app's languages (its i18n Language type). Older apps and the website send none, which means English.
-type Language = "en" | "nb" | "es" | "de" | "pt" | "fr" | "sv" | "da" | "it" | "nl" | "hi" | "zh" | "ja" | "id" | "ko";
+type Language = "en" | "nb" | "es" | "de" | "pt" | "fr" | "sv" | "da" | "it" | "nl" | "hi" | "zh" | "ja" | "id" | "ko" | "vi";
 
 // Added to the instructions for stories that aren't in English. The blank types follow the app's editor in that language
 // (create.blankTypes in src/i18n/nb.ts, es.ts, de.ts, pt.ts, fr.ts, sv.ts, da.ts, it.ts and nl.ts); the placement rules keep answers from clashing with gendered words around them.
@@ -132,6 +132,12 @@ Language: write the title, the story, the blanks and any "message" in natural Ko
 - Glue particles straight onto a blank in either form ("(동물)이", "(음식)를", "(이름)은", "(장소)으로", "(이름)아" when calling someone); the game picks 이/가, 을/를, 은/는, 으로/로, 아/야 for the answer.
 - (형용사) and (기분) are the form that goes before a noun ("큰", "신난"): use them only right before a noun ("(형용사) 고양이"). (동사) is the dictionary form; glue only these endings to it: 고, 기, 는, 지, 게 ("(동사)고 싶었다", "(동사)기 시작했다", "(동사)는 것을 좋아했다"). Never another conjugation.
 - (감탄사) answers bring their own "!": write "(감탄사)" with nothing added.`,
+  vi: `
+
+Language: write the title, the story, the blanks and any "message" in natural, friendly Vietnamese that reads well in both the North and the South (avoid strongly regional words). Set the story in Vietnam unless the idea says otherwise.
+- Instead of the English word types above, use these, as written: (Tính từ), (Danh từ), (Động từ), (Trạng từ), (Tên), (Tên con trai), (Tên con gái), (Địa điểm), (Con vật), (Món ăn), (Đồ uống), (Cảm xúc), (Nghề nghiệp), (Âm thanh), (Quần áo), (Thời tiết), (Số), (Siêu anh hùng), (Nhân vật lịch sử), (Nhạc cụ), (Chất liệu).
+- Before a noun blank that needs a classifier write "cái" ("một cái (Con vật)", "hai cái (Món ăn)"); the game turns it into con, quả, chiếc… for the answer. Adjective blanks come after the noun as usual ("con mèo (Tính từ)", "rất (Tính từ)").
+- (Câu cảm thán) answers bring their own "!": write "(Câu cảm thán)" with nothing added.`,
 };
 
 const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed" | "declined" | "wrong" | "usedPlus" | "usedFree" | "stillUsed" | "generic", string> & { tooLong: (max: number) => string }> = {
@@ -304,6 +310,19 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
     generic: "問題が発生しました。もう一度お試しください。",
     tooLong: (max) => `アイデアは ${max} 文字以内にしてください。`,
   },
+  ko: {
+    signIn: "AI로 이야기를 쓰려면 로그인해 주세요.",
+    describe: "어떤 이야기를 원하는지 알려 주세요.",
+    busy: "지금 이야기를 쓰는 사람이 너무 많아요. 1분 정도 뒤에 다시 시도해 주세요.",
+    failed: "지금은 이야기를 쓰지 못했어요. 잠시 후 다시 시도해 주세요.",
+    declined: "이 아이디어로는 Fun Libs 이야기를 만들 수 없어요. 다른 아이디어로 해 보세요.",
+    wrong: "이야기가 제대로 만들어지지 않았어요. 다시 시도해 주세요.",
+    usedPlus: "이번 달 AI 이야기를 다 썼어요. 다음 달에 다시 쓸 수 있어요!",
+    usedFree: "이번 달 무료 AI 이야기를 다 썼어요. 더 쓰고 싶다면 Fun Libs Plus를 이용해 보세요.",
+    stillUsed: "이번에도 AI 이야기 1개가 사용됐어요.",
+    generic: "문제가 생겼어요. 다시 시도해 주세요.",
+    tooLong: (max) => `아이디어는 ${max}자 이내로 적어 주세요.`,
+  },
   id: {
     signIn: "Masuk dulu untuk menulis cerita dengan AI.",
     describe: "Ceritakan tentang apa cerita ini.",
@@ -321,7 +340,7 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
 
 /** The language a request asks for, from the POST body or ?language= on a GET. */
 function languageOf(value: unknown): Language {
-  return value === "nb" || value === "es" || value === "de" || value === "pt" || value === "fr" || value === "sv" || value === "da" || value === "it" || value === "nl" || value === "hi" || value === "zh" || value === "ja" || value === "id" || value === "ko" ? value : "en";
+  return value === "nb" || value === "es" || value === "de" || value === "pt" || value === "fr" || value === "sv" || value === "da" || value === "it" || value === "nl" || value === "hi" || value === "zh" || value === "ja" || value === "id" || value === "ko" || value === "vi" ? value : "en";
 }
 
 const corsHeaders = {
