@@ -86,7 +86,7 @@ Yıl 1969. Astronot (Erkek adı) Ay'ın yüzeyine ilk adımını atmak üzereydi
 
 Kapı açıldı. Astronot merdivenden (Zarf) indi. Ayağı yere değince bir ses geldi: (Ses). Tarihi sözünü söyleyecekti, ama heyecandan unuttu ve sadece "(Ünlem)" dedi.
 
-Sonra bayrağı dikti, (Sıfat) bir taş topladı ve bir (Spor) maçı yapmaya çalıştı. Ama yerçekimi azdı ve top (Gezegen)e kadar uçtu.
+Sonra bayrağı dikti, (Sıfat) bir taş topladı ve bir (Spor) maçı yapmaya çalıştı. Ama yerçekimi azdı ve top ta (Gezegen) gezegenine kadar uçtu.
 
 Dünyaya döndüğünde gazeteciler sordu: "Ay nasıldı?" Astronot düşündü. "(Renk) ve tozluydu. Bir de orada (Yemek) yoktu. Bir dahaki sefere yanıma çay getireceğim."
 

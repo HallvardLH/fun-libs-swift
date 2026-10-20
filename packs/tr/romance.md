@@ -5,7 +5,7 @@ Annem bir sabah çok (Sıfat 1) bir sesle "Akşama misafir geliyor" dedi. Bu cü
 
 Akşam (Soyadı) ailesi geldi. Yanlarında oğulları (Erkek adı) vardı. Üstünde (Renk) bir takım elbise, elinde de bir kutu (Tatlı) vardı. Çok (Duygu) görünüyordu, ben de öyle.
 
-Büyükler konuştu: hava, (Hastalık), komşunun aldığı yeni (Taşıt), bir de (Şehir)deki akrabalar. Biz hiç konuşmadık. Sadece arada bir birbirimize bakıp (Zarf) gülümsedik.
+Büyükler konuştu: hava, (Hastalık), komşunun aldığı yeni (Taşıt), bir de (Şehir)de oturan akrabalar. Biz hiç konuşmadık. Sadece arada bir birbirimize bakıp (Zarf) gülümsedik.
 
 Sonunda annem "Gençler biraz balkonda konuşsun" dedi. Balkonda (Süre) sustuk. Sonra o bana döndü ve sordu: "Sen de (Hobi) için vakit ayırır mısın?" Sevmiyordum, ama "Evet" dedim. Düğünümüz (Ay) ayında.
 

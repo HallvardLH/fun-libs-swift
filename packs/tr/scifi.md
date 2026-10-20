@@ -19,11 +19,11 @@ Akşam olunca hep beraber horon tepildi. Uzaylılar giderken köye hediye olarak
 "Sağ tarafınızda bir kara delik görüyorsunuz. Lütfen içine (İsim) atmayınız. Sol tarafınızda ise (Sıfat 2) bir yıldız var. Fotoğraf çekebilirsiniz. (Gün) günü dönüş seferimizde görüşmek üzere, iyi yolculuklar."
 
 ## Robot uşak
-Babam internetten bir robot uşak sipariş etti. Adını (Erkek adı) koyduk. Kutudan çıkar çıkmaz "Merhaba efendim, size nasıl (Fiil) yapabilirim?" dedi. Ayarlarında bir sorun vardı.
+Babam internetten bir robot uşak sipariş etti. Adını (Erkek adı) koyduk. Kutudan çıkar çıkmaz "Merhaba efendim, bugün (Fiil) istiyorum" dedi. Ayarlarında bir sorun vardı.
 
 İlk gün çay demlemesini istedik. Robot çaydanlığa (İçecek) koydu ve (Süre) boyunca kaynattı. Sonra bize (Sıfat 1) bir gülümsemeyle (Renk) bir sıvı ikram etti. Kimse içmedi.
 
-İkinci gün evi temizledi. Yani (Mobilya)ları pencereden attı, (Evcil hayvan)ı çamaşır makinesine koydu ve halıyı (Hava) yaparken balkona astı. Annem "(Ünlem)" diye bağırdı.
+İkinci gün evi temizledi. Yani (Mobilya)ları pencereden attı, (Evcil hayvan)ı çamaşır makinesine koydu ve halıyı (Hava) altında balkona astı. Annem "(Ünlem)" diye bağırdı.
 
 Üçüncü gün robotu geri göndermeye karar verdik. Ama robot ağlamaya başladı. Meğer (Sıfat 2) bir kalbi varmış. Şimdi bizimle yaşıyor. Hâlâ hiçbir işe yaramıyor, ama her akşam bize (Şarkı) şarkısını söylüyor.
 
@@ -37,18 +37,18 @@ Diğer astronotlar önce (Duygu) oldular, sonra kahvaltıyı çok sevdiler. Rus 
 Şimdi istasyonda her pazar Türk kahvaltısı var. Dünya'ya döndüğümde bana (Meslek) nişanı verdiler. Sadece çayın uzayda nasıl demleneceğini hâlâ çözemedik.
 
 ## Zaman yolcusunun hatası
-(Ad) zaman makinesine bindi ve tarihi değiştirmemeye söz verdi. Hedefi (Sayı 1) yılıydı. Düğmeye bastı ve bir (Ses) ile kayboldu.
+(Ad 1) zaman makinesine bindi ve tarihi değiştirmemeye söz verdi. Hedefi (Sayı 1) yılıydı. Düğmeye bastı ve bir (Ses) ile kayboldu.
 
-Gözünü açtığında kendini (Tarihi kişi)ın yanında buldu. Tarihi kişi ona baktı ve sordu: "Üstündeki o (Renk) şey nedir?" (Ad) panikledi ve cebinden bir (Yemek) çıkarıp ona verdi.
+Gözünü açtığında kendini (Tarihi kişi)ın yanında buldu. Tarihi kişi ona baktı ve sordu: "Üstündeki o (Renk) şey nedir?" (Ad 1) panikledi ve cebinden bir (Yemek) çıkarıp ona verdi.
 
-Tarihi kişi yemeği çok beğendi. "Bunu herkese yedireceğim!" dedi. (Ad) hemen makineye koştu ve kendi zamanına döndü. Ama her şey değişmişti.
+Tarihi kişi yemeği çok beğendi. "Bunu herkese yedireceğim!" dedi. (Ad 1) hemen makineye koştu ve kendi zamanına döndü. Ama her şey değişmişti.
 
-Artık herkes (Fiil)ı ulusal spor olarak yapıyordu. Kediler (Giysi) giyiyordu. Ve okullarda (Ders) dersi yerine bütün gün o yemeğin tarihi anlatılıyordu. (Ad) iç çekti ve dedi ki: "Bir dahaki sefere (Sıfat) bir şey götüreceğim."
+Artık herkes (Fiil)ı ulusal spor olarak yapıyordu. Kediler (Giysi) giyiyordu. Ve okullarda (Ders) dersi yerine bütün gün o yemeğin tarihi anlatılıyordu. (Ad 1) iç çekti ve dedi ki: "Bir dahaki sefere (Sıfat) bir şey götüreceğim."
 
 ## Uzaylı değişim öğrencisi
-Bu dönem sınıfımıza (Gezegen)den bir değişim öğrencisi geldi. Adı (Komik kelime) idi. Mavi tenliydi ve (Sayı) tane kolu vardı.
+Bu dönem sınıfımıza (Gezegen) gezegeninden bir değişim öğrencisi geldi. Adı (Komik kelime) idi. Mavi tenliydi ve (Sayı) tane kolu vardı.
 
-İlk gün öğretmen ona "Kendini tanıt" dedi. Uzaylı ayağa kalktı ve (Ses) diye bir ses çıkardı. Sonra en sevdiği yemeğin (Yemek) olduğunu ve boş zamanlarında (Hobi) olarak (Böcek) topladığını anlattı.
+İlk gün öğretmen ona "Kendini tanıt" dedi. Uzaylı ayağa kalktı ve (Ses) diye bir ses çıkardı. Sonra en sevdiği yemeğin (Yemek), en sevdiği hobinin (Hobi) olduğunu ve cebinde bir (Böcek) taşıdığını anlattı.
 
 Teneffüste ona (Spor) öğrettik. Kollarının çokluğu sayesinde bütün topları aynı anda yakaladı. Beden eğitimi öğretmeni ona (Sıfat 1) bir madalya verdi.
 
@@ -64,7 +64,7 @@ Kardeşim Marslı bir (Hayali yaratık)la arkadaş oldu. Beraber kraterlerde (Sp
 Burada her şey güzel, ama bazı şeyler eksik. Simit yok, vapur yok, deniz yok. Ama dedem yine de mutlu, çünkü burada (Hava) hiç olmuyor ve dizleri ağrımıyor.
 
 ## Uzay gemisi tamiri
-Gemimiz (Gezegen)ın yörüngesinde bozuldu. Kaptan (Kız adı) bana baktı ve "Tamir senin işin" dedi. Oysa ben gemiye (Meslek) olarak alınmıştım.
+Gemimiz (Gezegen) gezegeninin yörüngesinde bozuldu. Kaptan (Kız adı) bana baktı ve "Tamir senin işin" dedi. Oysa ben gemiye (Meslek) olarak alınmıştım.
 
 Motor dairesine indim. Her şey (Sıfat 1) bir sesle titriyordu. Elimde sadece bir (Alet), bir rulo (Malzeme) ve yarım paket (Tatlı) vardı. Gerisini doğaçlama yapacaktım.
 
@@ -97,7 +97,7 @@ Ama klon biraz farklıydı. Saçları (Renk) idi, (Yemek)tan nefret ediyordu ve 
 
 Bilim insanı klonu işe gönderdi. Klon toplantıda (Sıfat 1) bir konuşma yaptı ve herkesi (Dans) oynamaya ikna etti. Patron onu çok sevdi ve ona zam yaptı.
 
-Şimdi gerçek bilim insanı evde (Hobi) ile vakit geçiriyor, klon ise işe gidiyor. İkisi de çok (Duygu). Tek sorun, annesi hangisinin hangisi olduğunu hâlâ (Sıfat 2) bir şekilde karıştırıyor.
+Şimdi gerçek bilim insanı evde kalıp hobisiyle uğraşıyor: (Hobi). Klon ise işe gidiyor. İkisi de çok (Duygu). Tek sorun, annesi hangisinin hangisi olduğunu hâlâ (Sıfat 2) bir şekilde karıştırıyor.
 
 ## Görev kontrol
 "Görev kontrol, burası (Taşıt) Bir. Beni duyuyor musunuz?" Astronot (Erkek adı) mikrofona konuşuyordu ve sesi (Sıfat 1) çıkıyordu.
@@ -127,7 +127,7 @@ Gezegene indiğinde onu (Sayı) tane yerli karşıladı. Hepsi (Renk) ve (Sıfat
 Sonunda bir kurtarma ekibi geldi. Ama (Ad 1) dönmek istemedi. "Burada herkes çok mutlu," dedi. "Sadece bana her ay bir paket (Tatlı) ve biraz çay gönderin, yeter."
 
 ## Işınlayıcı
-Bilim fuarı için bir ışınlayıcı yaptım. (Malzeme)dan bir kutu, bir (Alet) ve babamın eski (Taşıt)ının parçalarını kullandım.
+Bilim fuarı için bir ışınlayıcı yaptım. (Malzeme)dan bir kutu, bir (Alet) ve eski bir (Taşıt)dan sökülmüş parçalar kullandım.
 
 İlk deneyi (Evcil hayvan) ile yaptım. Kutuya girdi, düğmeye bastım ve bir (Ses) duyuldu. Hayvan mutfaktaki (Mobilya)ın üstünde belirdi. Ama rengi (Renk) olmuştu.
 
