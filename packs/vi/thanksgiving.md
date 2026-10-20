@@ -70,7 +70,7 @@ Sau bữa cơm đoàn viên, tủ lạnh nhà tôi chật cứng đồ ăn thừ
 
 Thứ Hai, chúng tôi ăn (Món ăn 1) với cơm. Thứ Ba, mẹ biến nó thành cháo (Món ăn 1). Thứ Tư, nó được chiên với (Rau củ) và đổi tên thành "(Từ ngộ nghĩnh)".
 
-Đến thứ Năm, bố bắt đầu nhìn tủ lạnh rất (Cảm xúc). Con (Thú cưng) nhà tôi cũng không thèm ăn nữa. Em tôi lén đi mua (Món ngọt) và bị phát hiện.
+Đến thứ Năm, bố bắt đầu nhìn tủ lạnh rất (Cảm xúc). Cái (Thú cưng) nhà tôi cũng không thèm ăn nữa. Em tôi lén đi mua (Món ngọt) và bị phát hiện.
 
 Đến Chủ nhật thì hết sạch. Cả nhà ăn mừng bằng cách gọi (Số) suất đồ ăn ngoài. Mẹ nói: "Năm sau mẹ sẽ nấu ít thôi." Không ai tin cả.
 
@@ -99,7 +99,7 @@ Cháu yêu bà rất (Tính từ 2).
 ## Mẹ nấu món mới
 Năm nay mẹ xem chương trình (Chương trình TV) và quyết định nấu một món hoàn toàn mới cho bữa cơm đoàn viên: (Món ăn) sốt (Trái cây).
 
-Mẹ chuẩn bị suốt (Khoảng thời gian). Trong bếp vang lên những tiếng "(Âm thanh)" và mùi (Tính từ 1) bay khắp nhà. Con (Thú cưng) chạy trốn vào (Phòng).
+Mẹ chuẩn bị suốt (Khoảng thời gian). Trong bếp vang lên những tiếng "(Âm thanh)" và mùi (Tính từ 1) bay khắp nhà. Cái (Thú cưng) chạy trốn vào (Phòng).
 
 Đến lúc dọn ra, món ăn có màu (Màu sắc) và hình giống một cái (Danh từ). Cả nhà nhìn nhau. Bố là người dũng cảm nếm đầu tiên.
 
@@ -131,3 +131,12 @@ Rồi bà nội bắt đầu gói đồ ăn mang về: một túi (Món ăn), m�
 Đến cửa, bác lại kéo vào nói chuyện về (Sở thích). Đến cổng, cô lại hỏi: "Bao giờ về nữa?" Đến xe, ông lại dúi vào tay một chai (Đồ uống).
 
 Cuối cùng cũng lên được (Phương tiện), ai cũng ôm đầy đồ và rất (Cảm xúc). Đi được (Số) mét thì mẹ hét lên: "(Câu cảm thán)" Hóa ra quên cái (Thú cưng) ở nhà bà.
+
+## Rửa bát sau bữa giỗ
+Bữa giỗ vừa xong, khách đã ra về, trong bếp còn lại (Số) cái bát, mấy chục đôi đũa và một cái nồi to như (Đồ nội thất).
+
+Mẹ tuyên bố: "Hôm nay đàn ông rửa bát!" Bố và chú (Tên con trai) nhìn nhau rất (Cảm xúc), rồi xắn tay áo, đeo găng tay làm bằng (Chất liệu).
+
+Chú rửa rất (Trạng từ), vừa rửa vừa hát (Bài hát). Bố thì làm rơi một cái đĩa kêu "(Âm thanh)", rồi đổ lỗi cho cái (Thú cưng) đang ngồi ngoài cửa.
+
+Rửa suốt (Khoảng thời gian) thì xong. Bố và chú đứng chống nạnh, tự hào như vừa vô địch (Môn thể thao). Mẹ vào kiểm tra, gật đầu, rồi mang ra thêm một chồng bát nữa: "Còn mâm dưới nhé!"

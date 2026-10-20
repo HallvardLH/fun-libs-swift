@@ -131,3 +131,12 @@ Vũ khí của chúng tôi gồm súng nước, bóng bay đựng nước và m�
 Trận đánh kéo dài suốt (Khoảng thời gian). Ai cũng ướt từ (Bộ phận cơ thể) đến chân. (Tên con trai 1) trốn sau cái (Đồ nội thất) nhưng vẫn bị bắn trúng và hét: "(Câu cảm thán)"
 
 Cuối cùng bà cụ đầu ngõ cầm vòi nước tưới cây đi ra và xịt cả hai phe. Bà là người thắng cuộc, và bà cười rất (Tính từ).
+
+## Cắm trại ở bờ hồ
+Cuối tuần, lớp tôi đi cắm trại ở bờ hồ ngoài (Thành phố). Mỗi tổ được phát một cái lều, một cái (Dụng cụ) và một túi (Món ăn).
+
+Tổ tôi dựng lều mất (Khoảng thời gian). Lều vừa dựng xong thì đổ sập, vì (Tên con trai) lấy mất cái cọc để nướng (Rau củ). Cô giáo nhìn chúng tôi rất (Cảm xúc).
+
+Buổi tối, cả lớp đốt lửa trại, hát bài (Bài hát) và nhảy (Điệu nhảy) quanh đống lửa. Bỗng trong bụi cây vang lên tiếng "(Âm thanh)". Cả lớp hét: "(Câu cảm thán)"
+
+Hóa ra đó chỉ là một cái (Con vật) đi lạc, muốn xin ăn (Món ngọt). Nó ngủ lại với tổ tôi đến sáng, và được cả lớp bầu làm lớp phó văn nghệ.

@@ -68,7 +68,7 @@ Nhưng tối đến, bạn bè kéo đến với bánh kem và một cái (Danh 
 ## Chú hề ở bữa tiệc
 Mẹ thuê một chú hề đến tiệc sinh nhật của bé (Tên con gái). Chú hề tên là (Từ ngộ nghĩnh), mũi đỏ, tóc màu (Màu sắc) và đi một đôi giày to bằng cái (Phương tiện).
 
-Tiết mục đầu tiên: chú tung hứng (Số) quả (Trái cây). Rơi hết. Tiết mục thứ hai: chú thổi bóng bay thành hình một cái (Con vật). Ai nhìn cũng thấy giống cái (Rau củ).
+Tiết mục đầu tiên: chú tung hứng (Số) cái (Trái cây). Rơi hết. Tiết mục thứ hai: chú thổi bóng bay thành hình một cái (Con vật). Ai nhìn cũng thấy giống cái (Rau củ).
 
 Tiết mục thứ ba: chú làm ảo thuật, rút từ trong mũ ra một cái (Danh từ). Bọn trẻ hét lên: "(Câu cảm thán)"
 

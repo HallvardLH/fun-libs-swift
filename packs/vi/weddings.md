@@ -46,13 +46,13 @@ Bạn thân thì bỏ nhiều. Đồng nghiệp thì bỏ vừa. Còn người b
 Về nhà, tôi mới phát hiện mình bỏ nhầm phong bì có tờ hóa đơn tiền (Danh từ 2). Sáng hôm sau, cô dâu gọi điện cảm ơn tôi rất nhiều, vì đó là món quà (Tính từ) nhất cô từng nhận.
 
 ## Rạp cưới trong hẻm
-Nhà bác (Tên con trai) dựng rạp cưới ngay trong hẻm, chắn cả lối đi của (Số) hộ gia đình. Rạp màu (Màu sắc), treo đèn nhấp nháy như (Tòa nhà).
+Nhà bác (Tên con trai 1) dựng rạp cưới ngay trong hẻm, chắn cả lối đi của (Số) hộ gia đình. Rạp màu (Màu sắc), treo đèn nhấp nháy như (Tòa nhà).
 
 Bàn ghế kê kín hẻm. Người đi xe máy phải dắt xe len qua bàn tiệc, có chú còn được mời ngồi xuống ăn (Món ăn) luôn.
 
 Loa thùng to như cái (Đồ nội thất), mở từ năm giờ sáng. cái (Thú cưng) nhà bên cạnh sợ quá, trốn vào (Phòng) không chịu ra suốt (Khoảng thời gian).
 
-Đến tối, cả hẻm đều đến dự, kể cả những người không được mời. Ai cũng ăn uống rất (Trạng từ), và bác (Tên con trai) bảo năm sau sẽ cưới thêm cho đứa con thứ hai.
+Đến tối, cả hẻm đều đến dự, kể cả những người không được mời. Ai cũng ăn uống rất (Trạng từ), và bác (Tên con trai 1) bảo năm sau sẽ cưới thêm cho đứa con thứ hai.
 
 ## Karaoke đám cưới
 Tiệc cưới vừa ăn xong món thứ ba, chú (Tên con trai) đã cầm micro lên sân khấu. Chú hắng giọng "(Âm thanh)" rồi tuyên bố sẽ hát tặng cô dâu chú rể bài (Bài hát 1).

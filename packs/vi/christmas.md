@@ -32,7 +32,7 @@ Cháu cảm ơn ông. "(Câu cảm thán)"
 ## Bữa tiệc Giáng sinh thảm họa
 Năm nay mẹ mời cả họ (Họ) đến ăn tiệc Giáng sinh. Mẹ quyết định nấu món gà tây theo công thức trên mạng.
 
-Vấn đề là chợ không bán gà tây, nên mẹ mua một con (Chim) thay thế. Mẹ nhồi vào bụng nó (Món ăn), (Trái cây) và một ít (Rau củ), rồi nướng suốt (Khoảng thời gian).
+Vấn đề là chợ không bán gà tây, nên mẹ mua một cái (Chim) thay thế. Mẹ nhồi vào bụng nó (Món ăn), (Trái cây) và một ít (Rau củ), rồi nướng suốt (Khoảng thời gian).
 
 Khi mở lò, khói bay mù mịt, chuông báo cháy kêu "(Âm thanh)". Bác (Tên) chạy vào với một cái (Dụng cụ) để dập lửa. Món gà cháy đen như (Chất liệu).
 
@@ -61,7 +61,7 @@ Vào ngày đầu tiên của mùa Giáng sinh, người yêu tặng tôi một 
 
 Ngày thứ hai, người yêu tặng tôi hai cái (Con vật) và một chiếc khăn màu (Màu sắc).
 
-Ngày thứ ba, người yêu tặng tôi ba bát (Món ăn) và một cốc (Đồ uống) nóng hổi.
+Ngày thứ ba, người yêu tặng tôi ba cái (Món ăn) và một cốc (Đồ uống) nóng hổi.
 
 Ngày thứ năm, người yêu tặng tôi năm cái (Danh từ), và tôi bắt đầu thấy (Cảm xúc).
 
@@ -72,7 +72,7 @@ Ngày thứ mười hai, tôi gửi tin nhắn: "(Câu cảm thán)" Người y�
 ## Người tuyết ở Đà Lạt
 Năm đó, Đà Lạt bỗng có (Thời tiết) lạnh chưa từng thấy. Bé (Tên con gái) và em trai quyết định làm người tuyết, dù chẳng có tuyết.
 
-Hai chị em gom sương muối, bông gòn và một ít (Chất liệu). Mắt người tuyết là hai hạt (Món ăn), mũi là một củ (Rau củ), còn tay là hai cái (Dụng cụ).
+Hai chị em gom sương muối, bông gòn và một ít (Chất liệu). Mắt người tuyết là hai hạt (Món ăn), mũi là một cái (Rau củ), còn tay là hai cái (Dụng cụ).
 
 Người tuyết cao (Số) phân, trông hơi (Tính từ), nhưng hai chị em vẫn đặt tên cho nó là (Từ ngộ nghĩnh) và quàng cho nó một cái (Quần áo).
 

@@ -86,7 +86,7 @@ Sáng hôm sau, cả nhà ra vườn và thấy quả trứng đang ngồi trên
 ## Khu vườn thức dậy
 Sáng Phục sinh, khu vườn nhỏ sau nhà (Tên con gái) bỗng thức dậy sau một mùa (Thời tiết) dài.
 
-Hoa nở màu (Màu sắc), cây (Rau củ) mọc cao vụt, và một cái (Chim) đến làm tổ trên cành. Cả khu vườn tràn ngập tiếng (Âm thanh).
+Hoa nở màu (Màu sắc), luống (Rau củ) mọc cao vụt, và một cái (Chim) đến làm tổ trên cành. Cả khu vườn tràn ngập tiếng (Âm thanh).
 
 (Tên con gái) đi một vòng và tìm thấy những quả trứng giấu dưới lá, cạnh một cái (Côn trùng) đang ngủ say. Cô bé thấy vô cùng (Cảm xúc).
 
@@ -126,7 +126,7 @@ Cô thử uống (Đồ uống), thử ăn (Rau củ), thử cả tập (Môn th
 
 Bác sĩ khám kỹ (Bộ phận cơ thể) của cô và kết luận cô bị (Bệnh). Cách chữa duy nhất là được ai đó kể một chuyện thật (Tính từ).
 
-Cả đồi cỏ thay nhau kể chuyện suốt (Khoảng thời gian). Cuối cùng một cái (Chim) kể chuyện bị trượt chân vào bát (Món ăn), và cô thỏ cười đến mức nhảy vọt lên cao hơn cả cây thông. Cả đồi reo hò: "(Câu cảm thán)"
+Cả đồi cỏ thay nhau kể chuyện suốt (Khoảng thời gian). Cuối cùng một cái (Chim) kể chuyện bị trượt chân vào nồi (Món ăn), và cô thỏ cười đến mức nhảy vọt lên cao hơn cả cây thông. Cả đồi reo hò: "(Câu cảm thán)"
 
 ## Trứng bị tráo
 Nhà (Họ) chuẩn bị hai rổ trứng: một rổ trứng luộc để ăn, một rổ trứng nhựa để chơi trò tìm trứng.
