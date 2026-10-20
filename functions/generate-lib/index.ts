@@ -297,6 +297,19 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
     generic: "問題が発生しました。もう一度お試しください。",
     tooLong: (max) => `アイデアは ${max} 文字以内にしてください。`,
   },
+  id: {
+    signIn: "Masuk dulu untuk menulis cerita dengan AI.",
+    describe: "Ceritakan tentang apa cerita ini.",
+    busy: "Lagi banyak yang menulis cerita sekarang. Coba lagi sekitar satu menit lagi, ya.",
+    failed: "Ceritanya belum bisa ditulis sekarang. Coba lagi sebentar lagi.",
+    declined: "Ide ini nggak bisa dijadikan cerita Fun Libs. Coba ide lain, ya.",
+    wrong: "Ada yang salah saat membuat cerita. Coba lagi.",
+    usedPlus: "Cerita AI bulan ini sudah kamu pakai semua. Bulan depan ada lagi!",
+    usedFree: "Cerita AI gratis bulan ini sudah kamu pakai semua. Dapatkan Fun Libs Plus untuk menulis lebih banyak.",
+    stillUsed: "Percobaan ini tetap memakai satu cerita AI-mu.",
+    generic: "Ada yang salah. Coba lagi.",
+    tooLong: (max) => `Idenya maksimal ${max} karakter, ya.`,
+  },
 };
 
 /** The language a request asks for, from the POST body or ?language= on a GET. */
