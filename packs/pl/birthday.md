@@ -33,7 +33,7 @@ Wszyscy wstają, podnoszą szklanki {d}(Napój) i śpiewają na melodię „Sto 
 Sto lat, sto lat, niech żyje, żyje nam!
 Niech je {b}(Jedzenie) i tańczy {b}(Taniec) tam!
 Sto lat, sto lat, niech ma (Przymiotnik) (Zwierzę domowe),
-niech w (Miasto) mieszka, a w ogrodzie niech mu rosną (Owoc w l.mn.)!
+niech w (Miasto) mieszka, a w ogrodzie niech rosną (Owoc w l.mn.)!
 
 Kto ma dziś urodziny? (Imię 1)! A kto dostanie najwięcej prezentów? (Imię 1)! Zdrowie {d}(Imię 1), w czterech kątach wesoło i do tortu {d}(Deser) dużo!
 
