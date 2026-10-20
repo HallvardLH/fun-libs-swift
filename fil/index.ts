@@ -215,19 +215,13 @@ export function fill(prompt: string): string {
 
 // ---- The linker na / -ng ----
 
-/** Spellings native Tagalog words don't have: c f j q v x z, English digraphs and vowel pairs, doubled consonants. */
-const ENGLISH_SPELLING = /[cfjqvxz]|th|sh|ph|gh|wh|ck|ee|ea|ou|oa|ie|ue|io|([bdghklmnprstwy])\1/;
-/** Tagalog words ending in -e, which takes -ng like the other vowels (most English words ending in -e are spelled with a silent e). */
+/** Spellings native Tagalog words don't have: c f j q v x z, English digraphs and vowel pairs, doubled consonants (but "ngg": mangga). */
+const ENGLISH_SPELLING = /[cfjqvxz]|th|sh|ph|gh|wh|ck|ee|ea|ou|oa|ie|ue|ui|io|([bdhklmnprstwy])\1|(?<!n)gg/;
+/** Tagalog words ending in -e, which takes -ng like the other vowels (most other words ending in -e are English, with a silent e). */
 const TAGALOG_E = new Set(
-	'babae kape bote kotse pare mare kumpare kumare suwerte presidente tsokolate kalye sine berde tigre elepante sayote sobre lente poste pasahe garahe biyahe klase ate ale lalake'.split(' '),
+	('babae kape bote kotse pare mare kumpare kumare suwerte presidente tsokolate kalye sine berde tigre elepante sayote kamote sobre lente poste ' +
+		'pasahe garahe biyahe klase ate ale lalake higante kapre duwende takure kapote bigote niyebe kare estante balkonahe liyabe palengke sabe').split(' '),
 );
-for (const category of Object.values(CATEGORIES)) {
-	if (category.kind !== 'adjective' && category.kind !== 'noun') continue;
-	for (const word of category.words) {
-		const last = word.toLowerCase().split(/[\s-]+/).at(-1) ?? '';
-		if (/e$/.test(last) && !ENGLISH_SPELLING.test(last)) TAGALOG_E.add(last);
-	}
-}
 
 /** Whether a word looks English (Taglish) rather than Tagalog, so it keeps the long linker: "cute na", "brown na". */
 export function looksEnglish(word: string): boolean {
