@@ -37,13 +37,13 @@ Saat yirmi üç elli dokuzda geri sayım başladı. "On, dokuz, sekiz..." Tam o 
 Yeni yıl geldiğinde kimse fark etmedi. Ama hepimiz sarılıp (Dans) oynadık. Eve dönmek (Süre) sürdü. Yine de bu yıl gördüğüm en (Sıfat 2) yılbaşıydı.
 
 ## Havai fişek gösterisi
-Mahallemizin yılbaşı havai fişek gösterisini bu yıl (Soyadı) Amca hazırladı. Kendisi emekli (Meslek)tı ve hayatında hiç havai fişek görmemişti.
+Mahallemizin yılbaşı havai fişek gösterisini bu yıl (Soyadı 1) Amca hazırladı. Kendisi emekli bir (Meslek) idi ve hayatında hiç havai fişek görmemişti.
 
 Fişekleri (Malzeme)dan bir kutuya koydu ve bahçenin ortasına yerleştirdi. (Sayı) tanesi (Renk 1), birkaçı da (Renk 2) olacaktı. Herkes balkonlardan izliyordu.
 
-Gece yarısı fitili yaktı. İlk fişek (Ses 1) diye patladı ve gökyüzünde kocaman bir (Hayvan) şekli oluştu. İkincisi (Ses 2) diye patladı ve komşunun (Mobilya)ının üstüne düştü.
+Gece yarısı fitili yaktı. İlk fişek (Ses 1) diye patladı ve gökyüzünde kocaman bir (Hayvan) şekli oluştu. İkincisi (Ses 2) diye patladı ve komşunun balkonundaki (Mobilya)ın üstüne düştü.
 
-Üçüncüsü yanlışlıkla yatay gitti ve bir (Taşıt)ın etrafında üç tur attı. Bütün mahalle alkışladı. (Soyadı) Amca eğilip selam verdi. "Seneye daha (Sıfat) olacak" dedi. Muhtar bu söze çok güldü.
+Üçüncüsü yanlışlıkla yatay gitti ve bir (Taşıt)ın etrafında üç tur attı. Bütün mahalle alkışladı. (Soyadı 1) Amca eğilip selam verdi. "Seneye daha (Sıfat) olacak" dedi. Muhtar bu söze çok güldü.
 
 ## Ofisin yılbaşı partisi
 Şirketimizin yılbaşı partisi bu yıl bir (Bina)de yapıldı. Müdürümüz (Soyadı) Bey "Bu yıl çok (Sıfat 1) bir yıl oldu" diye konuşmaya başladı ve (Süre) konuştu.
@@ -88,12 +88,12 @@ Yılbaşı gecesi ailece bir zaman kapsülü hazırladık. Kutuyu (Malzeme)dan y
 
 İçine herkes bir şey koydu. Babam bir (Alet) ve maaş bordrosunu koydu. Annem en sevdiği (Yemek) tarifini yazdı. Kardeşim (Kız adı) ise içine canlı bir (Böcek) koymak istedi, izin vermedik.
 
-Ben de bir mektup yazdım: "Sevgili on yıl sonraki ben. Şu an (Sayı) yaşındayım, en sevdiğim şarkı (Şarkı) ve en büyük hayalim (Meslek) olmak. Umarım hâlâ (Hobi) seviyorsundur."
+Ben de bir mektup yazdım: "Sevgili on yıl sonraki ben. Şu an (Sayı) yaşındayım, en sevdiğim şarkı (Şarkı) ve en büyük hayalim (Meslek) olmak. Umarım hobin hâlâ (Hobi)."
 
-Kutuyu bahçeye gömdük. Ertesi sabah köpeğimiz (Evcil hayvan)ı çıkarmış ve içindeki (Tatlı)ı yemişti. Zaman kapsülümüz on yıl değil, sadece (Süre) dayanabildi.
+Kutuyu bahçeye gömdük. Ertesi sabah (Evcil hayvan) kutuyu çıkarmış ve içindeki (Tatlı)ı yemişti. Zaman kapsülümüz on yıl değil, sadece (Süre) dayanabildi.
 
 ## Ocak'ın birinci sabahı
-1 Ocak sabahı saat (Sayı)'te uyandım. Başım (Sıfat 1) bir şekilde dönüyordu ve neden bir ayağımda (Giysi) olduğunu hiç bilmiyordum.
+1 Ocak sabahı saat (Sayı 1) sularında uyandım. Başım (Sıfat 1) bir şekilde dönüyordu ve neden bir ayağımda (Giysi) olduğunu hiç bilmiyordum.
 
 Salona çıktım. Kanepede (Akraba) uyuyordu, masada yarım kalmış (Yemek) vardı ve tavandan bir (Oyuncak) sarkıyordu. Kedi ise (Mobilya)ın üstünde bana (Duygu) bir şekilde bakıyordu.
 
@@ -102,7 +102,7 @@ Mutfağa girdim, kendime (İçecek) yaptım. Telefonuma baktım: (Sayı 2) mesaj
 Pencereden dışarı baktım. Sokak bomboştu, sadece bir (Hayvan) yürüyordu. Bu yıl iyi başlamadı ama olsun, daha (Sıfat 2) olamaz, değil mi?
 
 ## Uğur getiren kırmızı
-Anneannem yılbaşında kırmızı giymenin uğur getirdiğine inanır. Bu yıl da bütün aileye (Renk) değil, mutlaka kırmızı bir şey giydirmeye karar verdi.
+Anneannem yılbaşında kırmızı giymenin uğur getirdiğine inanır. Bu yıl da bütün aileye mutlaka kırmızı bir şey giydirmeye karar verdi.
 
 Babama kırmızı bir (Giysi 1) aldı. Anneme kırmızı bir (Giysi 2). Kedimize bile kırmızı bir tasma taktı. Bana ise el örgüsü, (Sıfat 1) ve kocaman bir kırmızı kazak ördü. Kazakta bir de (Hayvan) resmi vardı.
 

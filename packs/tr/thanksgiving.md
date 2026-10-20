@@ -73,7 +73,7 @@ Pazartesi kahvaltıda (Yemek 1) yedik. Salı öğlen (Yemek 1) ile (Sebze) karı
 Perşembe günü kapı çaldı. Kapıda elinde kocaman bir tepsiyle (Akraba) duruyordu. "(Ünlem)" dedik hep beraber. Tepsinin içinde ne mi vardı? Daha fazla börek.
 
 ## Mahallenin Börek Yarışması
-Mahallemizde her yıl büyük bir börek yarışması yapılır. Bu yıl (Sayı 1) teyze katıldı ve jüride (Meslek) ile muhtar (Erkek adı) Bey vardı.
+Mahallemizde her yıl büyük bir börek yarışması yapılır. Bu yıl (Sayı 1) teyze katıldı ve jüride bir aşçı ile muhtar (Erkek adı) Bey vardı.
 
 (Kız adı 1) Teyze'nin böreğinin içinde (Sebze) ve (Yemek) vardı. (Kız adı 2) Teyze ise içine gizli bir malzeme koymuştu: (Malzeme). Jüri ısırınca "(Ses)" diye bir ses çıktı.
 

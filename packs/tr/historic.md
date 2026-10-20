@@ -125,3 +125,12 @@ Antik Yunan'da ilk olimpiyat oyunları başlamak üzereydi. Sporcular (Sıfat) z
 İkinci yarışma (Spor) idi. Bu, o zamanlar çok yeni bir spordu ve kurallarını kimse bilmiyordu. Hakem (Erkek adı 2) sürekli "(Ünlem)" diye bağırdı ve sonunda herkesi diskalifiye etti.
 
 Kazananlara altın madalya yerine (Renk) zeytin dalından taçlar verildi. Biri tacına baktı ve sordu: "Bunu yiyebilir miyim?" Hakem cevap verdi: "Hayır, ama yanında (Tatlı) var."
+
+## Nasreddin Hoca'nın kazanı
+Nasreddin Hoca bir gün komşusu (Erkek adı)den bir kazan ödünç aldı. Birkaç gün sonra geri getirdi, kazanın içinde de küçük bir (Alet) vardı.
+
+Komşu şaşırdı. "Hocam, bu ne?" Hoca (Zarf) cevap verdi: "Kazanın doğurdu." Komşu çok (Duygu) oldu, aleti aldı ve teşekkür etti. Akşam bütün mahalleye (Sıfat 1) kazanını anlattı.
+
+Bir ay sonra Hoca yine kazanı istedi. Bu sefer günler geçti, kazan gelmedi. Komşu sonunda kapıya dayandı. Hoca elinde bir tabak (Yemek) ile kapıyı açtı ve üzgün bir sesle "Başın sağ olsun, kazanın öldü" dedi.
+
+Komşu "(Ünlem)" diye bağırdı. "Kazan ölür mü hiç?" Hoca gülümsedi ve bir kaşık (Tatlı) aldı: "Doğurduğuna inandın da öldüğüne neden inanmıyorsun?" O günden beri mahallede herkes ödünç verdiği eşyanın yanına bir de (Sıfat 2) bir not koyar: "(Sayı) gün içinde iade edilecektir."

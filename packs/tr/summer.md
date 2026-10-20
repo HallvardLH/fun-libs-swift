@@ -28,13 +28,13 @@ Dondurmacı amca dondurmayı hiç kolay vermez. Külahı uzatır, sonra çeker. 
 Sonunda dondurmamı aldım. Ama ilk lokmada dondurma (Vücut parçası 2)a düştü. Dondurmacı amca bana gülümsedi ve "(Ünlem)" diyerek yenisini verdi.
 
 ## Yazlıkta Komşular
-Her yaz yazlığımıza gittiğimizde aynı komşularla karşılaşırız. Sağımızda (Soyadı 1) ailesi, solumuzda ise (Sıfat 1) (Akraba 1)larla birlikte (Soyadı 2) ailesi oturur.
+Her yaz yazlığımıza gittiğimizde aynı komşularla karşılaşırız. Sağımızda (Soyadı 1) ailesi, solumuzda ise (Akraba 1)larla birlikte (Soyadı 2) ailesi oturur.
 
 (Soyadı 1) ailesinin babası her sabah (Sayı) kez havuza atlar ve "(Ünlem)" diye bağırır. (Soyadı 2) ailesinin kedisi ise her gün bizim balkona gelip bir (İsim) çalar.
 
 Akşamları bütün komşular bahçede toplanır ve uzun bir masaya (Yemek), (Tatlı) ve karpuz dizilir. Biri (Çalgı) çalar, herkes (Dans) yapar.
 
-Yaz bittiğinde komşularla vedalaşırız. (Soyadı 2) ailesi bize her yıl bir kavanoz (Meyve) reçeli verir, biz de onlara (Sıfat 2) bir (Giysi) hediye ederiz.
+Yaz bittiğinde komşularla vedalaşırız. (Soyadı 2) ailesi bize her yıl bir kavanoz (Meyve) reçeli verir, biz de onlara (Sıfat) bir (Giysi) hediye ederiz.
 
 ## Ege'de Kamp
 Arkadaşlarımla Ege'de bir koyda kamp yapmaya karar verdik. Çadırımızı (Sıfat 1) bir zeytin ağacının altına kurduk, ama çadırın talimatları (Ülke) dilindeydi.

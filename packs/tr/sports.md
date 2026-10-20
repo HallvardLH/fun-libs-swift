@@ -7,7 +7,7 @@ Maç başladı! Top hemen kaptan (Erkek adı 1)da. Rakibini geçiyor, bir (Hayva
 
 Devre arasında sahaya (Kız adı) adında bir taraftar iniyor ve hakeme bir tabak (Yemek) ikram ediyor. Hakem çok (Duygu) görünüyor ama tabağı bitiriyor.
 
-Son dakika! (Erkek adı 1) topu (Vücut parçası)la vuruyor ve GOOOL! Skor (Sayı 2)-(Sayı 3)! Taraftarlar (Dans) yapıyor, teknik direktör ağlıyor, ben de mikrofonu bırakıp "(Ünlem 2)" diye bağırıyorum!
+Son dakika! (Erkek adı 1) topu (Vücut parçası)la vuruyor ve GOOOL! Skor (Sayı 2)-0! Taraftarlar (Dans) yapıyor, teknik direktör ağlıyor, ben de mikrofonu bırakıp "(Ünlem 2)" diye bağırıyorum!
 
 ## Mahalle Maçı
 Bizim sokağın maçları her akşam ezandan önce, (Sıfat 1) bir topla oynanır. Kale direği olarak bir (İsim 1) ile kimsenin nereden geldiğini bilmediği bir (İsim 2) kullanırız. İkisi de bakkal (Erkek adı) amcanındır.
