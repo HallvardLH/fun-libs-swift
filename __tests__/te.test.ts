@@ -40,7 +40,16 @@ describe('Telugu blanks', () => {
 		expect(getPromptDescription('ప్రదేశాలు', 'te')).toMatch(/బహువచనంలో: బడులు, గ్రంథాలయాలు, మార్కెట్\u200Cలు\.$/);
 		expect(getPromptDescription('జంతువు బహువచనం', 'te')).toBe(getPromptDescription('జంతువులు', 'te'));
 		expect(getPromptDescription('Animals', 'te')).toBe(getPromptDescription('జంతువులు', 'te'));
-		expect(looksPlural(getPromptFill('పండ్లు', 'te'))).toBe(true);
+		expect(getPromptFill('పండ్లు', 'te')).toMatch(/(లు|ళ్ళు)$/);
+		expect(getPromptFill('వృత్తులు', 'te')).toMatch(/(లు|ళ్ళు)$/);
+	});
+
+	it('gives every noun wand word a plural that reads as one', () => {
+		const shortLoans = new Set(['టీ', 'టై', 'జూ', 'ఫ్లూ', 'ఖో ఖో']);
+		for (const category of Object.values(CATEGORIES)) {
+			if (category.kind !== 'noun' && category.kind !== 'human') continue;
+			for (const word of category.words) if (!shortLoans.has(word)) expect([word, looksPlural(pluralOf(word))]).toEqual([word, true]);
+		}
 	});
 });
 
@@ -87,6 +96,9 @@ describe('Telugu word forms', () => {
 		['కర్నూలు', false],
 		['రైలు', false],
 		['మనవరాలు', false],
+		['పావురాలు', true],
+		['బత్తాయిలు', true],
+		['శ్రీకృష్ణదేవరాయలు', true],
 	])('%s looks plural: %s', (w, p) => expect(looksPlural(w)).toBe(p));
 
 	it('leaves text without an ending alone', () => {
@@ -118,6 +130,23 @@ describe('Telugu stories', () => {
 		expect(story('(పేరు)ని చూసింది.', 'సీత')).toBe(nfc('సీతను చూసింది.'));
 		expect(story('(పేరు)కి చెప్పింది.', 'రాము')).toBe(nfc('రాముకు చెప్పింది.'));
 		expect(story('(పేరు)కి చెప్పింది.', 'అర్జున్')).toBe(nfc(`అర్జున్${ZWNJ}కు చెప్పింది.`));
+		expect(story('(బంధువు)కి చెప్పింది.', 'తమ్ముడు')).toBe(nfc('తమ్ముడికి చెప్పింది.'));
+		expect(story('(బంధువు)లు వచ్చారు.', 'తమ్ముడు')).toBe(nfc('తమ్ముళ్ళు వచ్చారు.'));
+		expect(story('(బంధువు)ని పిలిచింది.', 'మనవరాలు')).toBe(nfc('మనవరాలిని పిలిచింది.'));
+		expect(story('(వృత్తి)గా పని చేసింది.', 'డాక్టర్')).toBe(nfc(`డాక్టర్${ZWNJ}గా పని చేసింది.`));
+		expect(story('(చారిత్రక వ్యక్తి)కి నమస్కారం.', 'పొట్టి శ్రీరాములు')).toBe(nfc('పొట్టి శ్రీరాములకు నమస్కారం.'));
+	});
+
+	it('does not take a short -ాడు word for a man', () => {
+		expect(story('(నామవాచకం)ని లాగింది.', 'తాడు')).toBe(nfc('తాడును లాగింది.'));
+		expect(story('(నామవాచకం)లు', 'తాడు')).toBe(nfc('తాళ్ళు'));
+		expect(story('(బంధువు)ని పిలిచింది.', 'కుర్రాడు')).toBe(nfc('కుర్రాడిని పిలిచింది.'));
+	});
+
+	it('treats plural-only words as plurals', () => {
+		expect(story('(పానీయం)ని తాగింది.', 'పాలు')).toBe(nfc('పాలను తాగింది.'));
+		expect(story('(పానీయం)లో పడింది.', 'కొబ్బరి నీళ్ళు')).toBe(nfc('కొబ్బరి నీళ్ళలో పడింది.'));
+		expect(story('(పక్షి)లు ఎగిరాయి.', 'పావురం')).toBe(nfc('పావురాలు ఎగిరాయి.'));
 	});
 
 	it('picks ని/కి after i-stems and ను/కు after the others', () => {

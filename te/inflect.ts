@@ -9,7 +9,6 @@ const TELUGU = /[\u0C00-\u0C7F]/;
 const VIRAMA = '\u0C4D';
 const ZWNJ = '\u200C';
 const isConsonant = (c: string | undefined) => !!c && c >= '\u0C15' && c <= '\u0C39';
-const isVowelSign = (c: string | undefined) => !!c && ((c >= '\u0C3E' && c <= '\u0C4C') || c === '\u0C55' || c === '\u0C56');
 
 /** Irregular nouns: the oblique stem and the forms that don't follow from it. */
 interface Irregular {

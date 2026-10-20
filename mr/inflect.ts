@@ -49,8 +49,10 @@ const shorten = (word: string) =>
  * The सामान्यरूप of a singular noun, the stem every ending glues onto: "घोडा" → "घोड्या", "ससा" → "सशा", "वाघ" → "वाघा", "शाळा" → "शाळे",
  * "मांजर" → "मांजरी", "केळे" → "केळ्या", "लिंबू" → "लिंबा", "नदी" → "नदी". The list's own stem wins. Unknown words in a consonant stay as they are.
  */
-export function stemOf(word: string, gender: Gender | null, entry: NounEntry | null = null): string {
-	if (entry?.oblique && fold(entry.word) === fold(word)) return entry.oblique;
+export function stemOf(typed: string, gender: Gender | null, entry: NounEntry | null = null): string {
+	// A known word is built from the list's spelling ("घोड़ा" typed with a nukta → "घोड्या").
+	const word = entry && fold(entry.word) === fold(typed) ? entry.word : typed;
+	if (entry?.oblique && word === entry.word) return entry.oblique;
 	if (!DEVANAGARI.test(word.slice(-1))) return word;
 	const g = entry?.gender ?? gender;
 	if (/्या$/.test(word) || UNCHANGING.has(fold(word))) return word;
@@ -68,7 +70,8 @@ export function stemOf(word: string, gender: Gender | null, entry: NounEntry | n
 }
 
 /** The plural सामान्यरूप: "घोडा" → "घोड्यां", "वाघ" → "वाघां", "शाळा" → "शाळां", "नदी" → "नद्यां", "मांजर" → "मांजरीं", "घर" → "घरां". */
-export function pluralStemOf(word: string, gender: Gender | null, entry: NounEntry | null = null): string {
+export function pluralStemOf(typed: string, gender: Gender | null, entry: NounEntry | null = null): string {
+	const word = entry && fold(entry.word) === fold(typed) ? entry.word : typed;
 	if (entry?.plural) return stemOf(word, gender, entry);
 	const stem = stemOf(word, gender, entry);
 	const g = entry?.gender ?? gender;
