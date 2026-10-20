@@ -258,6 +258,19 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
     generic: "कुछ गड़बड़ हो गई। फिर से कोशिश करें।",
     tooLong: (max) => `आइडिया ${max} अक्षरों से छोटा रखें।`,
   },
+  zh: {
+    signIn: "登录后才能用 AI 写故事。",
+    describe: "说说这个故事要写什么吧。",
+    busy: "现在写故事的人太多了，请过一分钟再试。",
+    failed: "暂时没能写出故事，请稍后再试。",
+    declined: "这个点子没法写成 Fun Libs 故事，换一个试试吧。",
+    wrong: "故事生成出了点问题，请再试一次。",
+    usedPlus: "你已用完本月的 AI 故事。下个月还有更多！",
+    usedFree: "你已用完本月的免费 AI 故事。开通 Fun Libs Plus 就能写更多。",
+    stillUsed: "这次仍然消耗了你的一个 AI 故事。",
+    generic: "出了点问题，请再试一次。",
+    tooLong: (max) => `点子请控制在 ${max} 个字以内。`,
+  },
 };
 
 /** The language a request asks for, from the POST body or ?language= on a GET. */
