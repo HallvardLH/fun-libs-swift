@@ -15,6 +15,7 @@ import * as it from './it';
 import * as ja from './ja';
 import * as ko from './ko';
 import { levenshtein } from './levenshtein';
+import * as mr from './mr';
 import * as nb from './nb';
 import * as nl from './nl';
 import * as pl from './pl';
@@ -22,6 +23,8 @@ import { MORE_EXPLANATIONS, MORE_FILLS } from './promptWords';
 import * as pt from './pt';
 import * as ru from './ru';
 import * as sv from './sv';
+import * as ta from './ta';
+import * as te from './te';
 import * as th from './th';
 import * as tr from './tr';
 import * as uk from './uk';
@@ -29,10 +32,10 @@ import * as vi from './vi';
 import * as zh from './zh';
 
 /** Languages a story can be written in. Each has its own word rules. Matches the app's languages. */
-export type GameLanguage = 'en' | 'nb' | 'es' | 'de' | 'pt' | 'fr' | 'sv' | 'da' | 'it' | 'nl' | 'hi' | 'zh' | 'ja' | 'id' | 'ko' | 'vi' | 'tr' | 'bn' | 'ru' | 'pl' | 'uk' | 'th';
+export type GameLanguage = 'en' | 'nb' | 'es' | 'de' | 'pt' | 'fr' | 'sv' | 'da' | 'it' | 'nl' | 'hi' | 'zh' | 'ja' | 'id' | 'ko' | 'vi' | 'tr' | 'bn' | 'ru' | 'pl' | 'uk' | 'th' | 'mr' | 'ta' | 'te';
 
 /** The word rules of the languages other than English: hints, wand words, and agreement in the finished story. */
-const RULES = { nb, es, de, pt, fr, sv, da, it, nl, hi, zh, ja, id, ko, vi, tr, bn, ru, pl, uk, th } satisfies Record<Exclude<GameLanguage, 'en'>, {
+const RULES = { nb, es, de, pt, fr, sv, da, it, nl, hi, zh, ja, id, ko, vi, tr, bn, ru, pl, uk, th, mr, ta, te } satisfies Record<Exclude<GameLanguage, 'en'>, {
 	describe: (prompt: string) => string;
 	fill: (prompt: string) => string;
 	agree: (segments: StorySegment[], prompts: string[], answered: boolean[]) => void;
