@@ -1,9 +1,10 @@
 // App language. The UI follows the device's language when the app has it, English otherwise, unless the
-// user picked one in the app. Strings live in ./en.ts, ./nb.ts, ./es.ts, ./de.ts, ./pt.ts, ./fr.ts, ./sv.ts, ./da.ts, ./it.ts, ./nl.ts, ./hi.ts, ./zh.ts, ./ja.ts, ./id.ts, ./ko.ts, ./vi.ts and ./tr.ts; screens read them with useStrings().
+// user picked one in the app. Strings live in ./en.ts, ./nb.ts, ./es.ts, ./de.ts, ./pt.ts, ./fr.ts, ./sv.ts, ./da.ts, ./it.ts, ./nl.ts, ./hi.ts, ./zh.ts, ./ja.ts, ./id.ts, ./ko.ts, ./vi.ts, ./tr.ts and ./bn.ts; screens read them with useStrings().
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { getLocales, useLocales, type Locale } from 'expo-localization';
 import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
+import { bn } from './bn';
 import { da } from './da';
 import { de } from './de';
 import { en, type Strings } from './en';
@@ -23,7 +24,7 @@ import { vi } from './vi';
 import { zh } from './zh';
 
 /** Languages the app is translated into, and the only ones stories can be written in. Matches the database's `locale` values. */
-export type Language = 'en' | 'nb' | 'es' | 'de' | 'pt' | 'fr' | 'sv' | 'da' | 'it' | 'nl' | 'hi' | 'zh' | 'ja' | 'id' | 'ko' | 'vi' | 'tr';
+export type Language = 'en' | 'nb' | 'es' | 'de' | 'pt' | 'fr' | 'sv' | 'da' | 'it' | 'nl' | 'hi' | 'zh' | 'ja' | 'id' | 'ko' | 'vi' | 'tr' | 'bn';
 
 export const LANGUAGES: { code: Language; name: string }[] = [
 	{ code: 'en', name: 'English' },
@@ -43,9 +44,10 @@ export const LANGUAGES: { code: Language; name: string }[] = [
 	{ code: 'ko', name: '한국어' },
 	{ code: 'vi', name: 'Tiếng Việt' },
 	{ code: 'tr', name: 'Türkçe' },
+	{ code: 'bn', name: 'বাংলা' },
 ];
 
-const STRINGS: Record<Language, Strings> = { en, nb, es, de, pt, fr, sv, da, it, nl, hi, zh, ja, id, ko, vi, tr };
+const STRINGS: Record<Language, Strings> = { en, nb, es, de, pt, fr, sv, da, it, nl, hi, zh, ja, id, ko, vi, tr, bn };
 
 /** The device's preferred app language: the first of its languages the app has, else English. Nynorsk and plain "no" get Bokmål. */
 function fromLocales(locales: Locale[]): Language {
@@ -68,6 +70,7 @@ function fromLocales(locales: Locale[]): Language {
 		if (code === 'ko') return 'ko';
 		if (code === 'vi') return 'vi';
 		if (code === 'tr') return 'tr';
+		if (code === 'bn') return 'bn';
 	}
 	return 'en';
 }
