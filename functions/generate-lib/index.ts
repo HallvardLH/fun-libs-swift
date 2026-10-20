@@ -409,6 +409,32 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
     generic: "Что-то пошло не так. Попробуй ещё раз.",
     tooLong: (max) => `Идея должна быть не длиннее ${max} символов.`,
   },
+  pl: {
+    signIn: "Zaloguj się, żeby pisać historie z AI.",
+    describe: "Opisz, o czym ma być historia.",
+    busy: "Teraz za dużo osób pisze historie. Spróbuj jeszcze raz za minutę.",
+    failed: "Nie udało się teraz napisać historii. Spróbuj trochę później.",
+    declined: "Z tego pomysłu nie wyjdzie historia Fun Libs. Spróbuj innego pomysłu.",
+    wrong: "Coś poszło nie tak z historią. Spróbuj jeszcze raz.",
+    usedPlus: "Historie z AI na ten miesiąc się skończyły. W przyszłym miesiącu będą nowe!",
+    usedFree: "Darmowe historie z AI na ten miesiąc się skończyły. Wykup Fun Libs Plus, żeby pisać więcej.",
+    stillUsed: "Ta próba i tak liczy się jako jedna historia z AI.",
+    generic: "Coś poszło nie tak. Spróbuj jeszcze raz.",
+    tooLong: (max) => `Pomysł może mieć maksymalnie ${max} znaków.`,
+  },
+  uk: {
+    signIn: "Увійди, щоб писати історії з ШІ.",
+    describe: "Опиши, про що має бути історія.",
+    busy: "Зараз забагато людей пишуть історії. Спробуй ще раз за хвилину.",
+    failed: "Зараз не вдалося написати історію. Спробуй трохи згодом.",
+    declined: "З цієї ідеї не вийде історія Fun Libs. Спробуй іншу ідею.",
+    wrong: "З історією щось пішло не так. Спробуй ще раз.",
+    usedPlus: "ШІ-історії на цей місяць закінчилися. Наступного місяця будуть нові!",
+    usedFree: "Безкоштовні ШІ-історії на цей місяць закінчилися. Оформи Fun Libs Plus, щоб писати більше.",
+    stillUsed: "Ця спроба все одно зарахована як одна ШІ-історія.",
+    generic: "Щось пішло не так. Спробуй ще раз.",
+    tooLong: (max) => `Ідея має бути не довшою за ${max} символів.`,
+  },
 };
 
 /** The language a request asks for, from the POST body or ?language= on a GET. */
