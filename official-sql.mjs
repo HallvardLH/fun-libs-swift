@@ -4,7 +4,7 @@
 // New rows are skipped if the Fun Libs account already has a story with that title in that language, so the
 // SQL can be run again after adding stories.
 //   node scripts/official-sql.mjs              checks every file and prints warnings
-//   node scripts/official-sql.mjs out.sql nb es de pt fr sv da it nl hi zh ja id ko vi tr bn ru pl uk th mr ta te fil sw ms   also writes the SQL for those languages
+//   node scripts/official-sql.mjs out.sql nb es de pt fr sv da it nl hi zh ja id ko vi tr bn ru pl uk th ta ms   also writes the SQL for those languages
 import { readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { AUTHOR, check, parse, q, readStories } from './stories.mjs';
