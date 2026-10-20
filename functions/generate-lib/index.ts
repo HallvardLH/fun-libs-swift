@@ -34,7 +34,7 @@ const LENGTHS = {
 type Length = keyof typeof LENGTHS;
 
 // The app's languages (its i18n Language type). Older apps and the website send none, which means English.
-type Language = "en" | "nb" | "es" | "de" | "pt" | "fr" | "sv" | "da" | "it" | "nl" | "hi" | "zh" | "ja";
+type Language = "en" | "nb" | "es" | "de" | "pt" | "fr" | "sv" | "da" | "it" | "nl" | "hi" | "zh" | "ja" | "id";
 
 // Added to the instructions for stories that aren't in English. The blank types follow the app's editor in that language
 // (create.blankTypes in src/i18n/nb.ts, es.ts, de.ts, pt.ts, fr.ts, sv.ts, da.ts, it.ts and nl.ts); the placement rules keep answers from clashing with gendered words around them.
@@ -119,6 +119,12 @@ Language: write the title, the story, the blanks and any "message" in natural Ja
 - Players type an answer without seeing the sentence, so verbs can't be conjugated for them. Use (動詞) only where the dictionary form fits ("(動詞)のが好き", "(動詞)ことにした", "(動詞)ために") and (動詞の過去形) only where the plain past fits ("(動詞の過去形)ら", "(動詞の過去形)ことがある", or at the end of a plain-form sentence). Never use a blank for the て-form or ます-form.
 - Put an adjective blank right before a noun ("(形容詞)ネコ") or before です ("とても(形容詞)です"); the game adds な or の after a な-adjective before a noun. Never write な, の or だった right after an adjective blank, and never conjugate it (no -くて, -かった, -すぎる).
 - (感嘆詞) answers bring their own "！": write 「(感嘆詞)」 without adding punctuation. (映画) and (歌) answers bring their own 『』 or 「」.`,
+  id: `
+
+Language: write the title, the story, the blanks and any "message" in Indonesian: natural, friendly everyday Bahasa Indonesia (not stiff formal language, not heavy slang), "kamu" when the story addresses someone. Set the story in Indonesia unless the idea says otherwise.
+- Instead of the English word types above, use these, as written: (Kata sifat), (Kata benda), (Kata benda jamak), (Kata kerja), (Kata keterangan), (Nama), (Nama laki-laki), (Nama perempuan), (Tempat), (Hewan), (Makanan), (Minuman), (Perasaan), (Pekerjaan), (Suara), (Pakaian), (Cuaca), (Angka), (Pahlawan super), (Tokoh sejarah), (Alat musik), (Bahan).
+- Before a noun blank that needs a classifier write "sebuah", or "buah" after a number ("sebuah (Hewan)", "dua buah (Makanan)"); the game turns it into seekor, seorang, sepiring… for the answer. Adjective blanks come after the noun as usual ("seekor kucing (Kata sifat)", "rumah yang (Kata sifat)").
+- (Kata kerja) is the verb as used in a sentence (menari, berlari, makan): put it where any verb fits ("mulai (Kata kerja)", "suka (Kata kerja)", "sambil (Kata kerja)").`,
 };
 
 const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed" | "declined" | "wrong" | "usedPlus" | "usedFree" | "stillUsed" | "generic", string> & { tooLong: (max: number) => string }> = {
@@ -295,7 +301,7 @@ const MESSAGES: Record<Language, Record<"signIn" | "describe" | "busy" | "failed
 
 /** The language a request asks for, from the POST body or ?language= on a GET. */
 function languageOf(value: unknown): Language {
-  return value === "nb" || value === "es" || value === "de" || value === "pt" || value === "fr" || value === "sv" || value === "da" || value === "it" || value === "nl" || value === "hi" || value === "zh" || value === "ja" ? value : "en";
+  return value === "nb" || value === "es" || value === "de" || value === "pt" || value === "fr" || value === "sv" || value === "da" || value === "it" || value === "nl" || value === "hi" || value === "zh" || value === "ja" || value === "id" ? value : "en";
 }
 
 const corsHeaders = {
