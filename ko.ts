@@ -532,8 +532,6 @@ export const ko: Strings = {
 		restInPack: '나머지는 팩에서',
 		watchAdStory: '광고 보고 이 이야기 플레이',
 		word: '단어',
-		/** Shown on packs in other languages than the app's. */
-		englishOnly: '이 팩의 이야기는 영어로 되어 있어요.',
 		list: {
 			christmas: { title: '크리스마스 팩', label: '크리스마스', description: '산타, 요정, 촌스러운 스웨터, 그리고 새롭게 다시 쓴 크리스마스 명작들.' },
 			halloween: { title: '핼러윈 팩', label: '핼러윈', description: '귀신의 집, 배고픈 좀비, 치과를 싫어하는 뱀파이어. 으스스하지만 잔인하진 않아요.' },

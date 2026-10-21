@@ -527,8 +527,6 @@ export const it: Strings = {
 		restInPack: 'Il resto è nel pacchetto',
 		watchAdStory: 'Guarda una pubblicità per giocare a questa storia',
 		word: 'Parola',
-		/** Shown on packs in other languages than the app's. */
-		englishOnly: 'Le storie di questo pacchetto sono in inglese.',
 		list: {
 			christmas: { title: 'Il pacchetto di Natale', label: 'Natale', description: 'Babbo Natale, elfi, maglioni brutti e qualche classico natalizio raccontato a modo nostro.' },
 			halloween: { title: 'Il pacchetto di Halloween', label: 'Halloween', description: 'Case stregate, zombie affamati e un vampiro che odia il dentista. Da brividi, mai splatter.' },

@@ -527,8 +527,6 @@ export const da: Strings = {
 		restInPack: 'Resten er i pakken',
 		watchAdStory: 'Se en reklame for at spille denne historie',
 		word: 'Ord',
-		/** Shown on packs in other languages than the app's. */
-		englishOnly: 'Historierne i denne pakke er på engelsk.',
 		list: {
 			christmas: { title: 'Julepakken', label: 'Jul', description: 'Julemanden, nisser, grimme julesweatre og et par juleklassikere i ny udgave.' },
 			halloween: { title: 'Halloweenpakken', label: 'Halloween', description: 'Spøgelseshuse, sultne zombier og en vampyr, der hader tandlægen. Uhyggeligt, aldrig blodigt.' },

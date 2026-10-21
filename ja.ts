@@ -530,8 +530,6 @@ export const ja: Strings = {
 		restInPack: '続きはパックで',
 		watchAdStory: '広告を見てこのストーリーを遊ぶ',
 		word: '単語',
-		/** Shown on packs in other languages than the app's. */
-		englishOnly: 'このパックのストーリーは英語です。',
 		list: {
 			christmas: { title: 'クリスマスパック', label: 'クリスマス', description: 'サンタ、小人の妖精、ダサかわいいセーター、そして語り直したクリスマスの名作たち。' },
 			halloween: { title: 'ハロウィンパック', label: 'ハロウィン', description: 'おばけ屋敷、腹ペコのゾンビ、歯医者が大きらいな吸血鬼。ちょっぴりこわいけど、グロくはありません。' },

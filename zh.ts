@@ -528,8 +528,6 @@ export const zh: Strings = {
 		restInPack: '其余内容在故事包里',
 		watchAdStory: '看广告就能玩这个故事',
 		word: '词',
-		/** Shown on packs in other languages than the app's. */
-		englishOnly: '这个故事包里的故事是英文的。',
 		list: {
 			christmas: { title: '圣诞节故事包', label: '圣诞节', description: '圣诞老人、小精灵、丑萌毛衣，还有几个重新演绎的圣诞经典故事。' },
 			halloween: { title: '万圣节故事包', label: '万圣节', description: '鬼屋、饥肠辘辘的僵尸，还有一个超怕看牙医的吸血鬼。有点吓人，但绝不血腥。' },

@@ -527,8 +527,6 @@ export const nl: Strings = {
 		restInPack: 'De rest zit in het pakket',
 		watchAdStory: 'Bekijk een advertentie om dit verhaal te spelen',
 		word: 'Woord',
-		/** Shown on packs in other languages than the app's. */
-		englishOnly: 'De verhalen in dit pakket zijn in het Engels.',
 		list: {
 			christmas: { title: 'Het kerstpakket', label: 'Kerst', description: 'De kerstman, elfjes, foute kersttruien en een paar kerstklassiekers op een nieuwe manier verteld.' },
 			halloween: { title: 'Het Halloweenpakket', label: 'Halloween', description: 'Spookhuizen, hongerige zombies en een vampier die een hekel heeft aan de tandarts. Eng, nooit bloederig.' },

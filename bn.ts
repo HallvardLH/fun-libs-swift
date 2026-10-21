@@ -529,8 +529,6 @@ export const bn: Strings = {
 		restInPack: 'বাকিটা প্যাকে আছে',
 		watchAdStory: 'এই গল্পটা খেলতে একটা বিজ্ঞাপন দেখো',
 		word: 'শব্দ',
-		/** Shown on packs in other languages than the app's. */
-		englishOnly: 'এই প্যাকের গল্পগুলো ইংরেজিতে।',
 		list: {
 			christmas: { title: 'বড়দিনের প্যাক', label: 'বড়দিন', description: 'সান্তা, এলফ, অদ্ভুত সোয়েটার আর বড়দিনের কয়েকটা পুরোনো গল্প, নতুন করে বলা।' },
 			halloween: { title: 'হ্যালোইন প্যাক', label: 'হ্যালোইন', description: 'ভূতুড়ে বাড়ি, খিদে পাওয়া জম্বি আর এক ভ্যাম্পায়ার যে দাঁতের ডাক্তার দুচোখে দেখতে পারে না। ভূতুড়ে, তবে রক্তারক্তি নেই।' },

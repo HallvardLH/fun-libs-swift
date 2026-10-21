@@ -526,7 +526,6 @@ export const id: Strings = {
 		restInPack: 'Sisanya ada di dalam paket',
 		watchAdStory: 'Tonton iklan untuk memainkan cerita ini',
 		word: 'Kata',
-		englishOnly: 'Cerita di paket ini berbahasa Inggris.',
 		list: {
 			christmas: { title: 'Paket Natal', label: 'Natal', description: 'Sinterklas, para peri, sweter Natal norak, dan beberapa kisah Natal klasik yang diceritakan ulang.' },
 			halloween: { title: 'Paket Halloween', label: 'Halloween', description: 'Rumah berhantu, zombi kelaparan, dan vampir yang benci dokter gigi. Seram, tapi nggak sadis.' },

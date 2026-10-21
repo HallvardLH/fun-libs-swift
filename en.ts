@@ -527,8 +527,6 @@ export const en = {
 		restInPack: 'The rest is in the pack',
 		watchAdStory: 'Watch an ad to play this story',
 		word: 'Word',
-		/** Shown on packs in other languages than the app's. */
-		englishOnly: 'Stories in this pack are in English.',
 		list: {
 			christmas: { title: 'The Christmas Pack', label: 'Christmas', description: 'Santa, elves, ugly sweaters and a few Christmas classics, retold.' },
 			halloween: { title: 'The Halloween Pack', label: 'Halloween', description: 'Haunted houses, hungry zombies and a vampire who hates the dentist. Spooky, never gory.' },

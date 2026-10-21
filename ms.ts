@@ -526,7 +526,6 @@ export const ms: Strings = {
 		restInPack: 'Selebihnya ada dalam pek',
 		watchAdStory: 'Tonton iklan untuk memainkan cerita ini',
 		word: 'Perkataan',
-		englishOnly: 'Cerita dalam pek ini dalam bahasa Inggeris.',
 		list: {
 			christmas: { title: 'Pek Krismas', label: 'Krismas', description: 'Santa Claus, para elf, baju sejuk Krismas yang hodoh dan beberapa kisah Krismas klasik yang diceritakan semula.' },
 			halloween: { title: 'Pek Halloween', label: 'Halloween', description: 'Rumah berhantu, zombi kelaparan dan pontianak yang benci doktor gigi. Seram, tetapi tidak ngeri.' },

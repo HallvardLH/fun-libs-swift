@@ -527,8 +527,6 @@ export const sv: Strings = {
 		restInPack: 'Resten finns i paketet',
 		watchAdStory: 'Titta på en annons för att spela den här berättelsen',
 		word: 'Ord',
-		/** Shown on packs in other languages than the app's. */
-		englishOnly: 'Berättelserna i det här paketet är på engelska.',
 		list: {
 			christmas: { title: 'Julpaketet', label: 'Jul', description: 'Tomten, tomtenissar, fula jultröjor och några julklassiker i ny tappning.' },
 			halloween: { title: 'Halloweenpaketet', label: 'Halloween', description: 'Spökhus, hungriga zombier och en vampyr som hatar tandläkaren. Läskigt, aldrig blodigt.' },

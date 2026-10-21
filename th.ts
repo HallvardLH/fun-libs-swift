@@ -529,8 +529,6 @@ export const th: Strings = {
 		restInPack: 'ส่วนที่เหลืออยู่ในแพ็ก',
 		watchAdStory: 'ดูโฆษณาเพื่อเล่นเรื่องนี้',
 		word: 'คำ',
-		/** Shown on packs in other languages than the app's. */
-		englishOnly: 'เรื่องในแพ็กนี้เป็นภาษาอังกฤษ',
 		list: {
 			christmas: { title: 'แพ็กคริสต์มาส', label: 'คริสต์มาส', description: 'ซานต้า เอลฟ์ เสื้อไหมพรมสุดเชย และนิทานคริสต์มาสคลาสสิกฉบับเล่าใหม่' },
 			halloween: { title: 'แพ็กฮาโลวีน', label: 'ฮาโลวีน', description: 'บ้านผีสิง ซอมบี้หิวโซ และแวมไพร์ที่เกลียดหมอฟัน น่ากลัวนิด ๆ แต่ไม่สยดสยอง' },

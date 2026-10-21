@@ -528,8 +528,6 @@ export const pt: Strings = {
 		restInPack: 'O resto está no pacote',
 		watchAdStory: 'Ver um anúncio para jogar esta história',
 		word: 'Palavra',
-		/** Shown on packs in other languages than the app's. */
-		englishOnly: 'As histórias deste pacote estão em inglês.',
 		list: {
 			christmas: { title: 'O pacote de Natal', label: 'Natal', description: 'Duendes, renas, casacos de lã feios e alguns clássicos de Natal, contados de novo.' },
 			halloween: { title: 'O pacote de Halloween', label: 'Halloween', description: 'Casas assombradas, mortos-vivos esfomeados e um vampiro que odeia o dentista. Assustador, nunca sangrento.' },

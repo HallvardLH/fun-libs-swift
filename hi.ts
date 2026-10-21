@@ -528,8 +528,6 @@ export const hi: Strings = {
 		restInPack: 'बाकी पैक में है',
 		watchAdStory: 'यह कहानी खेलने के लिए विज्ञापन देखें',
 		word: 'शब्द',
-		/** Shown on packs in other languages than the app's. */
-		englishOnly: 'इस पैक की कहानियाँ अंग्रेज़ी में हैं।',
 		list: {
 			christmas: { title: 'क्रिसमस पैक', label: 'क्रिसमस', description: 'सांता, एल्फ़, अजीब स्वेटर और कुछ क्रिसमस की पुरानी कहानियाँ, नए अंदाज़ में।' },
 			halloween: { title: 'हैलोवीन पैक', label: 'हैलोवीन', description: 'भूतिया हवेलियाँ, भूखे ज़ॉम्बी और एक पिशाच जिसे दाँतों के डॉक्टर से नफ़रत है। डरावना, पर ख़ून-ख़राबा नहीं।' },

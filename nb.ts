@@ -525,7 +525,6 @@ export const nb: Strings = {
 		restInPack: 'Resten finner du i pakken',
 		watchAdStory: 'Se en reklame for å spille denne historien',
 		word: 'Ord',
-		englishOnly: 'Historiene i denne pakken er på engelsk.',
 		list: {
 			christmas: { title: 'Julepakken', label: 'Jul', description: 'Julenissen, nisser, stygge julegensere og noen juleklassikere, fortalt på nytt.' },
 			halloween: { title: 'Halloweenpakken', label: 'Halloween', description: 'Hjemsøkte hus, sultne zombier og en vampyr som hater tannlegen. Skummelt, aldri blodig.' },

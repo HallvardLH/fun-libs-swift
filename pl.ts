@@ -540,8 +540,6 @@ export const pl: Strings = {
 		restInPack: 'Reszta czeka w zestawie',
 		watchAdStory: 'Obejrzyj reklamę, żeby zagrać w tę historię',
 		word: 'Słowo',
-		/** Shown on packs in other languages than the app's. */
-		englishOnly: 'Historie w tym zestawie są po angielsku.',
 		list: {
 			christmas: { title: 'Zestaw świąteczny', label: 'Boże Narodzenie', description: 'Mikołaj, elfy, brzydkie świąteczne swetry, wigilijne pierogi i kilka klasyków w nowej odsłonie.' },
 			halloween: { title: 'Zestaw na Halloween', label: 'Halloween', description: 'Nawiedzone domy, głodne zombie i wampir, który boi się dentysty. Strasznie, ale bez krwi.' },

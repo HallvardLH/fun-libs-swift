@@ -540,8 +540,6 @@ export const ru: Strings = {
 		restInPack: 'Остальное — в наборе',
 		watchAdStory: 'Посмотри рекламу, чтобы сыграть в эту историю',
 		word: 'Слово',
-		/** Shown on packs in other languages than the app's. */
-		englishOnly: 'Истории в этом наборе на английском.',
 		list: {
 			christmas: { title: 'Рождественский набор', label: 'Рождество', description: 'Санта, эльфы, нелепые свитера и пара рождественских классик на новый лад.' },
 			halloween: { title: 'Набор на Хэллоуин', label: 'Хэллоуин', description: 'Дома с привидениями, голодные зомби и вампир, который боится стоматолога. Жутко, но без крови.' },

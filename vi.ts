@@ -526,7 +526,6 @@ export const vi: Strings = {
 		restInPack: 'Phần còn lại có trong gói',
 		watchAdStory: 'Xem quảng cáo để chơi truyện này',
 		word: 'Từ',
-		englishOnly: 'Truyện trong gói này bằng tiếng Anh.',
 		list: {
 			christmas: { title: 'Gói Giáng sinh', label: 'Giáng sinh', description: 'Ông già Noel, các chú yêu tinh, áo len Giáng sinh sặc sỡ và vài câu chuyện Giáng sinh kinh điển được kể lại.' },
 			halloween: { title: 'Gói Halloween', label: 'Halloween', description: 'Nhà ma, thây ma đói bụng và ma cà rồng ghét nha sĩ. Rùng rợn nhưng không đáng sợ quá đâu.' },

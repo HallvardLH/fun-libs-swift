@@ -532,7 +532,6 @@ export const tr: Strings = {
 		restInPack: 'Gerisi pakette',
 		watchAdStory: 'Bu hikâyeyi oynamak için reklam izle',
 		word: 'Kelime',
-		englishOnly: 'Bu paketteki hikâyeler İngilizce.',
 		list: {
 			christmas: { title: 'Noel Paketi', label: 'Noel', description: 'Noel Baba, cüceler, çirkin yılbaşı kazakları ve yeniden anlatılan birkaç Noel klasiği.' },
 			halloween: { title: 'Cadılar Bayramı Paketi', label: 'Cadılar Bayramı', description: 'Perili evler, aç zombiler ve dişçiden nefret eden bir vampir. Ürkütücü ama asla kanlı değil.' },
