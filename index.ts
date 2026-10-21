@@ -106,7 +106,8 @@ export const useLanguageStore = create<LanguageState>()(
 		(set) => ({
 			override: null,
 			storyLanguages: null,
-			setOverride: (override) => set({ override }),
+			// A new app language resets the story languages to just that language.
+			setOverride: (override) => set((s) => (s.override === override ? {} : { override, storyLanguages: null })),
 			setStoryLanguages: (storyLanguages) => set({ storyLanguages }),
 		}),
 		{ name: 'fun-libs-language', storage: createJSONStorage(() => AsyncStorage), partialize: (s) => ({ override: s.override, storyLanguages: s.storyLanguages }) },
