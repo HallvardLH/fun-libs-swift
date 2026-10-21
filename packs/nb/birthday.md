@@ -19,13 +19,17 @@ Jeg ønsker deg et år fullt av (Dessert), (Godteri) og (Tall 2) ganger mer latt
 La oss løfte et glass (Drikke). Skål for (Navn 1), som har lært oss alle hva det vil si å være en skikkelig (Yrke). Skål!
 
 ## Lagkatastrofen
-Mamma bakte en kjempestor bløtkake til bursdagen min. Den skulle ha (Tall 1) lag, jordbær og et hjerte av krem i midten.
+Mamma bakte en kjempestor bløtkake til bursdagen min. Den skulle ha (Tall 1) lag, jordbær, glasur i (Farge) og et hjerte av krem i midten.
 
 Hun satte den på bordet, og vi sang «Hipp hipp hurra». Jeg blåste ut lysene. Så kom hunden (Navn 1) farende, hoppet opp på stolen og tok en bit.
 
 Kaka veltet, og kremen rant utover gulvet og inn under en (Møbel). «(Utropsord)!», ropte mamma. Katten kom for å undersøke og satte poten i hele greia.
 
+Bestefar prøvde å redde kaka med en (Substantiv), men skled i kremen og fikk en (Klesplagg) full av jordbær. Tante (Jentenavn) filmet alt og sa at det skulle rett på nettet.
+
 Vi spiste restene av kaka med skje. Det smakte (Frukt) og (Godteri). Mamma ga hunden skylden. Hunden ga ikke noe svar.
+
+Neste år skal mamma kjøpe (Dessert) i butikken i stedet. Og hunden skal få sin helt egen kake, med (Mat) på toppen og ingen lys.
 
 ## Vi synger bursdagssangen
 «Hurra for (Navn 1), hurra for (Navn 1), hurra for (Navn 1) i dag!» Slik sang vi da klokka var (Tall 1) om morgenen og gjestene sto i døra.
@@ -75,9 +79,11 @@ Han lå på gulvet, med rød nese og en veldig (Følelse) mine. Barna klappet, f
 ## Ønsket
 Bestemor fyller (Tall 1) år i dag, og hun får ønske seg noe. Alle samles i stua mens hun ser på kaka med (Tall 2) lys.
 
-«Jeg ønsker meg …», sier hun og nøler, «… at hele familien kommer sammen oftere.» Alle blir stille. Så ler onkel (Guttenavn) og sier «(Utropsord)».
+«Jeg ønsker meg …», sier hun og nøler, «… en (Dyr) som kan (Verb).» Alle ser forvirret på hverandre. «Nei da, jeg tuller. Jeg ønsker meg at hele familien kommer sammen oftere.» Alle blir stille. Så ler onkel (Guttenavn) og sier «(Utropsord)».
 
-Hun blåser ut lysene i ett pust. Alle klapper. Vi spiser kake og drikker (Drikke), og bestemor forteller historier om da hun var ung.
+Hun blåser ut lysene i ett pust. Alle klapper. Vi spiser kake og drikker (Drikke), og bestemor forteller historier om da hun var ung og dro på dans hver lørdag i (By).
+
+Kusine (Jentenavn) gir henne en (Substantiv) som hun har laget selv. Bestemor sier at det er den mest (Adjektiv) gaven hun noensinne har fått, og setter den midt på peishylla.
 
 Etterpå lover vi alle å besøke henne oftere. Og vi gjør det, minst tre ganger i året. Det er noe. Neste år fyller hun (Tall 3), og da må vi virkelig ha kake.
 

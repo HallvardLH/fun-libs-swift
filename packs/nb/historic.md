@@ -39,9 +39,11 @@ Hun døde i år (Tall 2) og ble gravlagt i Roskilde domkirke. Folk sier at hun f
 ## Fridtjof Nansen og Fram
 Fridtjof Nansen var en forsker som ville nå Nordpolen. Han bygde et skip som het Fram, skrudd sammen av (Materiale) og så sterkt at isen ikke kunne knuse det.
 
-Han seilte mot nord og lot skipet fryse fast i isen. I (Tall 1) måneder drev de med isen mens besetningen spilte kort og spiste (Mat).
+Han seilte mot nord og lot skipet fryse fast i isen. I (Tall 1) måneder drev de med isen mens besetningen spilte kort, spilte (Instrument) og spiste (Mat). Om kveldene kom en nysgjerrig (Dyr) og kikket inn gjennom koøyet.
 
 Til slutt skjønte Nansen at skipet aldri ville nå Nordpolen. Han tok en slede, (Tall 2) hunder og en kamerat som het (Guttenavn) og gikk videre over isen.
+
+Kulda var så (Adjektiv) at skjegget frøs til is, og hver gang de nøs, sa det «(Lyd)». De overvintret i en hytte av stein og spiste hvalross hver eneste dag.
 
 De nådde ikke helt fram, men kom lengre nord enn noen før. De vendte hjem som helter, og folk ropte «(Utropsord)». Nansen fikk senere Nobels fredspris.
 
@@ -50,9 +52,11 @@ Roald Amundsen ville være først til Sydpolen. Han kjøpte (Tall 1) hunder, en 
 
 Samtidig dro engelskmannen Scott på samme ferd. Amundsen ropte «(Utropsord)» da han hørte det, og skyndte seg av sted.
 
-De gikk gjennom snøstorm og kulde. Hundene gjøv, og mennene spiste (Mat). Hver kveld sang de (Sang) for å holde motet oppe.
+De gikk gjennom snøstorm og kulde. Hundene gjøv, og mennene spiste (Mat). Hver kveld sang de (Sang) for å holde motet oppe. En dag sto en (Dyr) midt i sporet og nektet å flytte seg.
 
-14. desember 1911 sto Amundsen på Sydpolen, og det norske flagget blafret i vinden. Han var først. Han tok et bilde, drakk (Drikke) og dro hjem som helt.
+Amundsen hadde lært av samene og gikk kledd i (Klesplagg) av reinskinn. Likevel var kulda så (Adjektiv) at nesetippen hans ble (Farge).
+
+14. desember 1911 sto Amundsen på Sydpolen, og det norske flagget blafret i vinden. Han var først. Han satte opp et telt, la igjen et brev og en (Substantiv) til Scott, tok et bilde, drakk (Drikke) og dro hjem som helt. Scott kom fram (Tall 2) dager senere.
 
 ## Edvard Munch og Skrik
 Edvard Munch var en norsk maler som levde i (Tall 1) år. Han malte det berømte maleriet «Skrik», der en mann holder seg for ørene og skriker mot en (Farge) himmel.
@@ -82,38 +86,46 @@ Hver eneste planke var utskåret med mønstre av (Fantasivesen i flertall) og (D
 I dag er stavkirkene turistmål. Lukta av tjære er den samme som for 800 år siden. Og hvis du hører noen hviske «(Lyd)» i krokene, er det nok bare vinden.
 
 ## Svartedauen
-På 1300-tallet kom pesten til Norge. Folk kalte den Svartedauen, og de beskyttet seg med (Substantiv i flertall) og duftende (Frukt).
+På 1300-tallet kom pesten til Norge med et skip som la til kai i (By). Folk kalte den Svartedauen, og de beskyttet seg med (Substantiv i flertall) og duftende (Frukt).
 
 Legene, iført masker som en (Dyr), gikk rundt i gatene og prøvde å kurere de syke med (Drikke). Det virket ikke.
 
-Hele bygder døde ut, og landet ble tynt befolket. De som overlevde, ble rikere. Arbeiderne krevde høyere lønn, og godseierne sa «(Utropsord)».
+En lokal (Yrke) mente at det hjalp å gni seg på (Kroppsdel) med (Grønnsak). Det virket heller ikke, men folk holdt seg i alle fall (Tall 1) meter unna ham.
+
+Hele bygder døde ut, og landet ble tynt befolket. Det var en (Adjektiv) tid. De som overlevde, ble rikere. Arbeiderne krevde høyere lønn, og godseierne sa «(Utropsord)».
 
 Det er ikke en munter historie. Men vi lærer at selv de verste tidene går over, og at vi alltid trenger en (Substantiv) og god håndvask.
 
 ## Olav den hellige og Stiklestad
 I år 1030 falt kong Olav ved Stiklestad. Han hadde kjempet for å gjøre Norge kristent, og nå lå han på slagmarka med et (Adjektiv) smil.
 
-Etter (Tall 1) år åpnet de graven hans, og kroppen var uskadet. Folk ropte «(Utropsord)» og kalte ham helgen. Pilgrimer kom fra hele Europa.
+Slaget var hardt. Bondehæren ble ledet av en stor kar som het (Guttenavn) Hund, og han hadde en kappe av (Materiale) som ingen sverd bet på. Midt i slaget ble himmelen plutselig (Farge), og sola forsvant.
+
+Etter (Tall 1) år åpnet de graven hans, og kroppen var uskadet. Folk ropte «(Utropsord)» og kalte ham helgen. Pilgrimer kom fra hele Europa. De gikk i ukevis med (Mat) i sekken og sang (Sang) for å holde motet oppe.
 
 Over graven ble Nidarosdomen bygd. Den er (Tall 2) meter lang og fylt med skulpturer av (Dyr i flertall) og helgener. Hver 29. juli er det olsok.
 
 Olavs sverd, kalt Neite, er visstnok bevart. Eller det er et annet. Eller det er en kopi. Men historien om en konge og en helgen lever videre.
 
 ## Tordenskjold
-Peter Wessel, kalt Tordenskjold, var en sjøhelt fra Trondheim. Han var kjent for sine frekke triks og for at han aldri var redd.
+Peter Wessel, kalt Tordenskjold, var en sjøhelt fra Trondheim. Han var kjent for sine frekke triks, for hatten sin med fjær i (Farge) og for at han aldri var redd. Som gutt stakk han til sjøs med bare en (Substantiv) i sekken.
 
 Under krigen mot Sverige seilte han mot en stor svensk flåte med bare (Tall 1) skip. Han lot som om han hadde mange flere, ved å sende signaler til skip som ikke fantes.
 
 Svenskene ropte «(Utropsord)» og trakk seg tilbake. Tordenskjold lo og spiste (Mat). Han hadde vunnet uten å skyte et eneste skudd.
+
+I Marstrand gjorde han det samme trikset på land. Han lot de samme (Tall 2) soldatene marsjere rundt kvartalet igjen og igjen, med nye (Klesplagg i flertall) hver gang. Den svenske kommandanten, (Guttenavn), telte til han ble svimmel, og overga seg. Tordenskjold feiret med (Drikke) og danset (Dans) på dekk.
 
 Han døde i en duell i 1720, bare 30 år gammel. I dag står det en statue av ham i Oslo, med sverd i hånden og en (Dyr) ved føttene.
 
 ## Kvinner og stemmerett
 I 1913 fikk norske kvinner stemmerett. Det var en lang kamp, ledet av kvinner som Gina Krog og (Jentenavn).
 
-I flere tiår hadde de holdt møter, skrevet brev og delt ut flygeblader. Mennene sa «(Utropsord)» og mente at kvinner ikke forsto politikk.
+I flere tiår hadde de holdt møter, skrevet brev og delt ut flygeblader. De samlet inn (Tall 1) underskrifter og drakk liter på liter med (Drikke) på møtene. Mennene sa «(Utropsord)» og mente at kvinner ikke forsto politikk.
 
-Men kvinnene ga seg ikke. De marsjerte i (Farge) kjoler og hadde med seg plakater av (Materiale). Til slutt ga politikerne seg, og loven ble vedtatt.
+En stortingsmann som het (Guttenavn) holdt en lang tale om at kvinner heller burde holde seg til (Hobby). Kvinnene på galleriet lo så høyt at han mistet manuset.
+
+Men kvinnene ga seg ikke. De marsjerte i (Farge) kjoler og hadde med seg plakater av (Materiale). En av dem bar en (Substantiv) over hodet, og ingen vet helt hvorfor. Til slutt ga politikerne seg, og loven ble vedtatt.
 
 Første gang kvinnene stemte, stilte de seg i kø foran valglokalet i (By). De stemte, smilte og dro hjem og lagde (Mat). Som om det var det mest naturlige i verden.
 
@@ -129,7 +141,11 @@ I dag spøker vi med at hver nordmann er millionær. Vi kjøper dyr (Mat 2) og b
 ## Leif Eriksson
 Leif Eriksson var sønn av Erik den røde. Han seilte fra Grønland og kom til et land som han kalte Vinland, fordi det vokste vill (Frukt) der.
 
-Han hadde med seg (Tall 1) menn og et skip av (Materiale). De gikk i land og bygde hus av torv. Så møtte de urbefolkningen og sa «(Utropsord)».
+Han hadde med seg (Tall 1) menn og et skip av (Materiale). Underveis spiste de tørrfisk, sang (Sang) og kranglet om hvem som skulle ro. De gikk i land og bygde hus av torv. Så møtte de urbefolkningen og sa «(Utropsord)».
+
+En av mennene, en gammel kar som het (Guttenavn), forsvant en hel dag. Da han kom tilbake, var han (Følelse) og hadde munnen full av bær. «Jeg har funnet en (Substantiv)!», ropte han. Ingen forsto hva han mente.
+
+De så også en (Dyr) så stor som en låve og bestemte seg for ikke å spørre hva den het.
 
 Det var nesten 500 år før Columbus. Men ingen spurte Leif, og skolebøkene skrev om Columbus i flere hundre år.
 

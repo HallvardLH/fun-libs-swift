@@ -66,11 +66,15 @@ Honderd jaar later doorkruiste een prins, (Jongensnaam), een bos van (Zelfstandi
 ## Repelsteeltje
 Een molenaar was arm, maar hij schepte voor de koning op dat zijn dochter stro tot goud kon spinnen. De koning liet het meisje opsluiten in een kamer vol (Zelfstandig naamwoord in het meervoud): "Morgen moet alles goud zijn, anders moet je sterven."
 
-Het meisje huilde. Toen verscheen er een klein mannetje dat vroeg: "Wat geef je me als ik het voor je doe?" Ze gaf hem haar ketting van (Materiaal), en het mannetje spon alles tot goud.
+Het meisje huilde. Toen verscheen er een klein mannetje met een (Kleur) muts en een (Bijvoeglijk naamwoord) baard. "Wat geef je me als ik het voor je doe?", vroeg hij. Ze gaf hem haar ketting van (Materiaal), en het mannetje spon alles tot goud.
+
+De tweede nacht lag het stro tot aan het plafond. Het mannetje kwam weer en kreeg deze keer haar ring en een bord (Eten). Hij spon (Tijdsduur) lang, smakkend en neuriënd, tot het laatste strootje goud was.
 
 In de derde nacht had het meisje niets meer te geven. "Beloof me dan je eerste kind", zei het mannetje. Ze stemde toe. Ze werd koningin en kreeg een kind.
 
-Toen het mannetje kwam, zei ze: "Als ik je naam raad, mag je het niet meenemen." Ze raadde (Naam 1), (Naam 2) en (Naam 3), tot een bode vertelde dat hij het mannetje om een vuur had zien dansen: "Repelsteeltje heet ik!" "(Uitroep)", riep hij en stampte zo hard dat hij in de grond zonk.
+Een jaar later stond het mannetje opeens naast de wieg. De koningin bood hem al haar juwelen en al haar (Snoep) aan, maar hij schudde zijn hoofd. "Iets levends is me liever dan alle schatten van de wereld."
+
+Toen het mannetje bleef aandringen, zei ze: "Als ik je naam raad, mag je het niet meenemen." Ze raadde (Naam 1), (Naam 2) en (Naam 3), tot een bode vertelde dat hij het mannetje om een vuur had zien dansen, een wilde (Dans), terwijl hij zong: "Repelsteeltje heet ik!" "(Uitroep)", riep hij en stampte zo hard dat hij in de grond zonk.
 
 ## De Bremer Stadsmuzikanten
 Een ezel die te oud was geworden voor zijn molenaar, besloot naar Bremen te gaan en stadsmuzikant te worden. Onderweg ontmoette hij een (Dier 1), een kat en een haan, die ook allemaal waren afgedankt.
@@ -120,11 +124,13 @@ Maar de burgemeester weigerde te betalen. De rattenvanger, woedend, speelde een 
 ## De haas en de schildpad
 Een heel (Bijvoeglijk naamwoord) haas lachte een schildpad uit omdat die zo langzaam liep. "Ik ben de snelste van de (Plek)", zei hij. "(Uitroep)."
 
-De schildpad, het zat haar dwars, daagde hem uit voor een wedstrijd. "Laten we rennen tot (Stad)", zei ze. "Wie als laatste aankomt, trakteert op (Eten)." Alle dieren in het bos kwamen kijken.
+De schildpad, het zat haar dwars, daagde hem uit voor een wedstrijd. "Laten we rennen tot (Stad)", zei ze. "Wie als laatste aankomt, trakteert op (Eten)." Alle dieren in het bos kwamen kijken, zelfs een (Dier) uit (Land).
 
-De race begon. De haas schoot weg en was binnen een paar minuten ver voor. Hij dacht: "Ik heb tijd voor een dutje." Hij ging onder een boom liggen en sliep (Tijdsduur).
+De uil, juffrouw (Meisjesnaam), blies op haar (Muziekinstrument) en de race begon. De haas schoot weg en was binnen een paar minuten ver voor. Hij dacht: "Ik heb tijd voor een dutje." Hij ging onder een boom liggen en sliep (Tijdsduur), terwijl hij luid "(Geluid)" snurkte.
 
-Ondertussen liep de schildpad stap voor stap door. Ze kwam aan bij de finish voordat de haas wakker werd. Toen de haas rende, was het te laat. De dieren klapten en de schildpad zei: "Langzaam maar zeker."
+Ondertussen liep de schildpad stap voor stap door. Onderweg knabbelde ze alleen even aan een (Groente). Ze kwam aan bij de finish voordat de haas wakker werd. Toen de haas rende, was het te laat. De dieren klapten en de schildpad zei: "Langzaam maar zeker."
+
+Die avond trakteerde de haas het hele bos, zoals beloofd. Hij moest de hele nacht afwassen en zei nooit meer dat hij de snelste was.
 
 ## Holle Bolle Gijs
 Er was eens een dikke kerel die Holle Bolle Gijs heette en altijd honger had. Hij stond op het plein van (Stad 1) met zijn mond wijd open, en riep: "Papier hier!"

@@ -19,11 +19,13 @@ Jeg ønsker dig et år fuldt af (Dessert), (Slik) og (Tal 2) gange mere latter. 
 Lad os løfte et glas (Drikkevare). Til (Navn 1), som har lært os alle, hvad det vil sige at være en rigtig (Job). Skål!
 
 ## Lagkagekatastrofen
-Min mor bagte en kæmpe lagkage til min fødselsdag. Den skulle have (Tal 1) lag, jordbær og et fløde-hjerte i midten.
+Min mor bagte en kæmpe lagkage til min fødselsdag. Den skulle have (Tal 1) lag, jordbær og et fløde-hjerte i midten. Øverst skrev hun mit navn med (Farve) glasur.
 
-Hun satte den på bordet, og vi sang "Fødselsdagssang". Jeg blæste lysene ud. Så kom hunden (Navn 1) farende, hoppede op på stolen og tog en bid.
+Hun satte den på bordet, og vi sang "Fødselsdagssang". Jeg blæste lysene ud. Så kom hunden (Navn 1) farende med et (Tillægsord) blik, hoppede op på stolen og tog en bid.
 
-Kagen væltede, og fløden røg ud over gulvet og ind under en (Møbel). "(Udråb)!", råbte mor. Katten kom for at undersøge og satte poten i det hele.
+Kagen væltede med et højt "(Lyd)", og fløden røg ud over gulvet og ind under en (Møbel). "(Udråb)!", råbte mor. Katten kom for at undersøge og satte poten i det hele.
+
+Morfar gled i fløden og landede på sin (Kropsdel). Han blev liggende på gulvet og så meget (Følelse) ud, mens hunden slikkede ham i ansigtet.
 
 Vi spiste resterne af kagen med ske. Det smagte af (Frugt) og (Slik). Mor gav hunden skylden. Hunden gav ingen svar.
 
@@ -73,11 +75,11 @@ Så trak han et æg op af ørerne på (Drengenavn) og råbte "(Udråb)!" Børnen
 Han lå på gulvet, med en rød næse og en meget (Følelse) mine. Børnene klappede, fordi de troede, det var en del af showet. Det var det ikke.
 
 ## Ønsket
-Min bedstemor fylder (Tal 1) år i dag, og hun må ønske sig noget. Alle samles i stuen, mens hun kigger på kagen med (Tal 2) lys.
+Min bedstemor fylder (Tal 1) år i dag, og hun må ønske sig noget. Alle samles i stuen, mens hun kigger på kagen med (Tal 2) lys. Hun har taget sin fineste (Tøj) på i dagens anledning.
 
-"Jeg ønsker mig…", siger hun og tøver, "…at hele familien kommer sammen oftere." Alle bliver stille. Så griner onkel (Drengenavn) og siger "(Udråb)".
+"Jeg ønsker mig…", siger hun og tøver, "…at hele familien kommer sammen oftere." Alle bliver stille. Så griner onkel (Drengenavn) og siger "(Udråb)". Kusine (Pigenavn) begynder at (Udsagnsord) af ren rørelse.
 
-Hun blæser lysene ud i ét pust. Alle klapper. Vi spiser kage og drikker (Drikkevare), og mormor fortæller historier om dengang, hun var ung.
+Hun blæser lysene ud i ét pust. Alle klapper. Vi spiser kage og drikker (Drikkevare), og mormor fortæller historier om dengang, hun var ung og boede i (By) med en (Kæledyr) og en meget (Tillægsord) kæreste.
 
 Bagefter lover vi alle at besøge hende oftere. Og vi gør det, mindst tre gange om året. Det er noget. Næste år fylder hun (Tal 3), og så skal vi virkelig have kage.
 

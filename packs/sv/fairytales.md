@@ -64,13 +64,15 @@ På sin femtonde födelsedag klättrade prinsessan upp i ett torn och såg en ga
 Hundra år senare tog sig en prins, (Pojknamn), genom en skog av (Substantiv i plural) och nådde slottet. Han kysste prinsessan, och hon vaknade. Alla gäspade och festen kunde äntligen börja, med (Efterrätt) åt alla.
 
 ## Rumpelstiltskin
-En mjölnare var fattig, men han skröt för kungen att hans dotter kunde spinna halm till guld. Kungen lät stänga in flickan i en kammare full av (Substantiv i plural): "Till i morgon ska allt vara guld, annars måste du dö."
+En mjölnare var fattig, men han skröt för kungen att hans dotter kunde spinna halm till guld. Kungen, som hette (Pojknamn) och älskade guld mer än allt annat, lät stänga in flickan i en kammare full av (Substantiv i plural): "Till i morgon ska allt vara guld, annars måste du dö."
 
-Flickan grät. Då dök en liten man upp och frågade: "Vad ger du mig om jag gör det åt dig?" Hon gav honom sitt halsband av (Material), och mannen spann allt till guld.
+Flickan grät. Då dök en liten man upp och frågade: "Vad ger du mig om jag gör det åt dig?" Hon gav honom sitt halsband av (Material), och mannen spann allt till guld. Medan rocken snurrade sjöng han (Låt) om och om igen.
+
+Den andra natten var kammaren ännu större, och flickan gav honom sin ring av (Material 2). Den lille mannen spann igen, och på morgonen blev kungen så (Känsla) att han dansade (Dans) i korridoren.
 
 Den tredje natten hade flickan inget mer att ge. "Lova mig då ditt första barn", sa mannen. Hon gick med på det. Hon blev drottning och fick ett barn.
 
-När mannen kom sa hon: "Om jag gissar ditt namn får du inte ta barnet." Hon gissade (Namn 1), (Namn 2) och (Namn 3), tills ett bud berättade att han sett mannen dansa runt en eld: "Rumpelstiltskin heter jag!" "(Utrop)", ropade han och stampade så hårt att han sjönk ner i marken.
+När mannen kom sa hon: "Om jag gissar ditt namn får du inte ta barnet." Hon gissade (Namn 1), (Namn 2) och (Namn 3), och till och med Kalle Kanelbulle, tills ett bud berättade att han sett mannen dansa runt en eld vid en (Plats): "Rumpelstiltskin heter jag!" "(Utrop)", ropade han och stampade så hårt att han sjönk ner i marken.
 
 ## Bremer stadsmusikanter
 En åsna som var för gammal för sin mjölnare bestämde sig för att åka till Bremen och bli stadsmusikant. På vägen mötte han en (Djur 1), en katt och en tupp, som också hade kastats ut.
@@ -120,17 +122,17 @@ Men borgmästaren vägrade betala. Råttfångaren, rasande, spelade en annan mel
 ## Haren och sköldpaddan
 En mycket (Adjektiv) hare gjorde narr av en sköldpadda för att den gick så långsamt. "Jag är den snabbaste i (Plats)", sa han. "(Utrop)."
 
-Sköldpaddan, trött på det, utmanade honom på en tävling. "Vi springer till (Stad)", sa hon. "Den som kommer sist bjuder på (Mat)." Alla djur i skogen samlades för att titta.
+Sköldpaddan, trött på det, utmanade honom på en tävling. "Vi springer till (Stad)", sa hon. "Den som kommer sist bjuder på (Mat)." Alla djur i skogen samlades för att titta. En (Djur) sålde (Godis) vid startlinjen, och en uggla med en (Instrument) spelade (Låt).
 
-Loppet började. Haren sköt iväg som en pil och var på några minuter långt före. Han tänkte: "Jag hinner med en tupplur." Han lade sig under ett träd och sov i (Tidsperiod).
+Loppet började. Haren sköt iväg som en pil och var på några minuter långt före. Han tänkte: "Jag hinner med en tupplur." Han lade sig under ett träd, drog en (Klädesplagg) över öronen och sov i (Tidsperiod).
 
-Under tiden gick sköldpaddan vidare, steg för steg. Hon kom fram till mållinjen innan haren vaknade. När haren sprang var det för sent. Djuren applåderade och sköldpaddan sa: "Sakta men säkert."
+Under tiden gick sköldpaddan vidare, steg för steg. Hon kom fram till mållinjen innan haren vaknade av ett högt "(Ljud)" från publiken. När haren sprang var det för sent. Djuren applåderade och sköldpaddan sa: "Sakta men säkert."
 
 ## Bockarna Bruse
-Det var en gång tre bockar som hette Bruse. De skulle upp på fjället för att äta sig feta, men för att komma dit måste de över en bro. Under bron bodde ett troll med (Tal 1) ögon och en röst som sa "(Ljud)".
+Det var en gång tre bockar som hette Bruse. De skulle upp på fjället för att äta sig feta, men för att komma dit måste de över en bro. Under bron bodde ett troll med (Tal 1) ögon och en röst som sa "(Ljud)". Det hade en näsa lång som en (Grönsak) och en andedräkt som luktade (Dryck).
 
-Den minsta bocken gick först. Trip, trap, trip, trap. "Vem är det som trampar på min bro?", ropade trollet. "Det är bara den minsta Bruse", sa bocken. "Vänta på min bror, han är mycket större."
+Den minsta bocken gick först, med en (Klädesplagg) på huvudet. Trip, trap, trip, trap. "Vem är det som trampar på min bro?", ropade trollet. "Det är bara den minsta Bruse", sa bocken. "Vänta på min bror, han är mycket större." Trollet kliade sig på sin (Kroppsdel) och lät honom gå.
 
-Sedan kom den mellersta bocken. Samma sak. Till sist kom den största bocken, med hornen som (Substantiv i plural). Trollet kom fram: "(Utrop)! Nu ska jag äta upp dig!"
+Sedan kom den mellersta bocken, som sjöng (Låt) för att verka modig. Samma sak. Till sist kom den största bocken, med hornen som (Substantiv i plural). Trollet kom fram: "(Utrop)! Nu ska jag äta upp dig!"
 
-Men den stora bocken stångade trollet så hårt att det flög ända till (Land). De tre bockarna gick upp på fjället, åt (Mat) och blev feta. Och om inte sagan är slut, så går den väl än.
+Men den stora bocken stångade trollet så hårt att det flög ända till (Land) och landade mitt i en (Plats). De tre bockarna gick upp på fjället, åt (Mat) och blev feta. Och om inte sagan är slut, så går den väl än.

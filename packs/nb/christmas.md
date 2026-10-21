@@ -21,9 +21,11 @@ Etter maten tenner vi lysene i treet og holder hverandre i hendene. Så går vi 
 
 Pappa går først med en (Drikke) i hånden og synger høyest. Mamma synger falskt. Og jeg og lillesøsteren min, (Jentenavn), roper «(Utropsord)» ved hvert vers.
 
+Onkel (Guttenavn) har på seg en (Klesplagg) med blinkende lys og prøver å lære oss å danse (Dans). Han tråkker på tærne til bestemor, og hun sier «(Lyd)» så høyt at naboen banker i veggen.
+
 I år kom halen til katten for nær et lys, og vi måtte slukke den med en (Substantiv). Katten stakk under en (Møbel) og ble der resten av kvelden.
 
-Til slutt er det tid for gaver. Vi åpner dem én og én, mens alle ser på, og sier takk med et stort smil. Det er årets fineste kveld, og den slutter alltid for sent.
+Til slutt er det tid for gaver. Vi åpner dem én og én, mens alle ser på, og sier takk med et stort smil. Jeg fikk en (Leke), og lillesøsteren min fikk (Godteri) nok til et helt år. Det er årets fineste kveld, og den slutter alltid for sent.
 
 ## Julekalenderen
 I desember ser vi julekalender på tv hver kveld. I år handlet den om en nisse som het (Navn 1) og bodde på en (Bygning).
@@ -127,10 +129,14 @@ Tredje natta lærte han hunden å (Verb) og satte seg på en (Møbel) for å se 
 Julaften tok barna ham på fersken. I stedet for å avsløre ham lekte de med ham i (Tidsrom). Dagen etter fløy nissen tilbake til Nordpolen og la igjen en lapp: «Neste år mer (Godteri).»
 
 ## Rispudding med mandel
-Til dessert har vi alltid riskrem med jordbærsaus, og i den ligger det en hel mandel. Den som finner mandelen, vinner marsipangrisen.
+Til dessert har vi alltid riskrem med jordbærsaus, og i den ligger det en hel mandel. Den som finner mandelen, vinner marsipangrisen med sløyfe i (Farge).
 
 I år satt alle og spiste sakte og forsiktig. Bestefar (Guttenavn 1) sa at han hadde funnet mandelen, men det var bare en (Substantiv) som hadde forvillet seg ned i bollen.
 
+Tante (Jentenavn) spiste (Tall 1) porsjoner for å øke sjansene sine og måtte løsne beltet. Hun sa at riskremen var altfor (Adjektiv), men forsynte seg likevel en gang til.
+
 Lillebror (Guttenavn 2) spiste porsjonen sin på (Tidsrom) og gjemte i all hemmelighet mandelen under tunga. Etterpå sa han «(Utropsord)» og dro den fram. Alle klappet, og bestemor ga ham en (Leke).
+
+Marsipangrisen fikk han også. Han kalte den «(Tulleord)» og lot den sove på puta si i stedet for å spise den. Neste morgen hadde hunden spist den.
 
 Moralen er at man aldri skal la et barn spise riskrem alene. Eller man skal la ham gjøre det hver jul, for det er jo da det blir morsomst.

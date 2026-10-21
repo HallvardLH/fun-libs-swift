@@ -57,11 +57,11 @@ Til sidst skød (Pigenavn 2) det afgørende kast. Danmark vandt! Spillerne løb 
 ## Motionsløbet
 Jeg besluttede at løbe et maraton. Jeg købte løbesko i (Farve), en drikkedunk med (Drikkevare 1) og et ur, der måler mit hjerteslag.
 
-Første uge løb jeg to kilometer. Anden uge løb jeg fem. Tredje uge løb jeg ti, og mit knæ sagde "(Lyd)". Jeg gik til lægen, som sagde "(Udråb)".
+Første uge løb jeg to kilometer. Anden uge løb jeg fem. Tredje uge løb jeg ti, og mit knæ sagde "(Lyd)". Jeg gik til lægen, som sagde "(Udråb)" og ordinerede (Tal 2) skiver (Mad) om dagen.
 
-Jeg trænede videre. På løbsdagen stod jeg i en kæmpe flok af (Tal 1) løbere. Startskuddet lød, og jeg løb. Efter 35 kilometer døde jeg inden i.
+Jeg trænede videre. På løbsdagen stod jeg i en kæmpe flok af (Tal 1) løbere. Ved siden af mig stod en mand udklædt som en (Dyr) og en (Job) i fuld uniform. Startskuddet lød, og jeg løb. Efter 35 kilometer døde jeg inden i.
 
-Men jeg krøb over målstregen. Jeg fik en medalje, en banan og en kold (Drikkevare 2). Jeg lovede aldrig at gøre det igen. Næste år melder jeg mig til igen.
+Men jeg krøb over målstregen efter (Tidsrum). Jeg fik en medalje, en banan og en kold (Drikkevare 2). Min (Kropsdel) gjorde ondt i en uge. Jeg lovede aldrig at gøre det igen. Næste år melder jeg mig til igen.
 
 ## Fodboldturneringen i skolen
 I dag er det skolens fodboldturnering. Klasserne spiller mod hinanden, og lærerne er dommere. Pokalen er en kæmpe skål af (Materiale).
@@ -73,13 +73,13 @@ I første kamp vandt vi 3-0. I anden tabte vi 0-4, fordi (Pigenavn) scorede selv
 Vi kom ikke i finalen. Men vi fik en is og en følelse af, at vi var vindere alligevel. Det er, hvad man siger, når man taber.
 
 ## Tennis med far
-Far og jeg spiller tennis hver søndag. Han er (Tal 1) år og mener, at han stadig kan slå mig. Han tager en pandebånd på og en hvid skjorte.
+Far og jeg spiller tennis hver søndag. Han er (Tal 1) år og mener, at han stadig kan slå mig. Han tager et pandebånd i (Farve) på og en (Tillægsord) skjorte.
 
-Første sæt: Han serverer en bold, som lander i nettet. Jeg returnerer. Han kaster ketsjeren og råber "(Udråb)". Jeg griner.
+Første sæt: Han serverer en bold, som lander i nettet. Jeg returnerer. Han kaster ketsjeren efter en (Fugl) og råber "(Udråb)". Jeg griner.
 
-Andet sæt: Jeg vinder med 6-3. Far siger, at solen er i hans øjne. Der er ingen sol. Det er overskyet.
+Andet sæt: Jeg vinder med 6-3. Far siger, at solen er i hans øjne. Der er ingen sol. Det er overskyet, og der kommer lidt (Vejr). Bagefter siger han, at hans (Kropsdel) gør ondt.
 
-Tredje sæt: Han vinder på tiebreak. Han danser (Dans) rundt på banen og siger "(Lyd)". Så går vi ind og spiser (Mad). Jeg har ikke råd til at slå ham igen.
+Tredje sæt: Han vinder på tiebreak. Han danser (Dans) rundt på banen og siger "(Lyd)". Så går vi ind og spiser (Mad) og drikker (Drikkevare). Jeg har ikke råd til at slå ham igen.
 
 ## Gymnastik i skolen
 Til gymnastik i dag skulle vi lave en pyramide i (Tal 1) etager. Læreren, fru (Efternavn), delte os i hold og sagde: "(Udråb)."

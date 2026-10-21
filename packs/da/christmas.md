@@ -8,22 +8,24 @@ Onkel (Drengenavn) kom for sent, udklædt som (Job), med en (Navneord) pakket in
 Ved midnat skålede alle i (Drikkevare) og sang (Sang) så højt, at hunden flygtede ind i et (Sted). Mormor tørrede en tåre og sagde, at det var den dejligste jul i hendes liv. Det siger hun hvert år.
 
 ## Risalamanden med mandlen
-Til dessert har vi altid risalamande med kirsebærsauce, og i den ligger en hel mandel. Den, der finder mandlen, vinder mandelgaven.
+Til dessert har vi altid risalamande med kirsebærsauce, og i den ligger en hel mandel. Den, der finder mandlen, vinder mandelgaven. Det er altid en marcipangris, men i år var den (Tillægsord) og lavet af (Materiale).
 
-I år sad alle og spiste langsomt og forsigtigt. Morfar (Drengenavn) sagde, at han havde fundet mandlen, men det var bare en (Navneord), som havde forvildet sig ned i skålen.
+I år sad alle og spiste langsomt og forsigtigt. Morfar (Drengenavn) sagde, at han havde fundet mandlen, men det var bare en (Navneord), som havde forvildet sig ned i skålen. Moster (Pigenavn) spiste (Tal 1) portioner og måtte løsne bæltet.
 
-Lillebror (Drengenavn 2) spiste sin portion på (Tidsrum) og gemte i al hemmelighed mandlen under tungen. Bagefter sagde han "(Udråb)" og trak den frem. Alle klappede, og mormor gav ham en (Legetøj).
+Lillebror (Drengenavn 2) spiste sin portion på (Tidsrum) og gemte i al hemmelighed mandlen under tungen. Bagefter sagde han "(Udråb)" og trak den frem. Alle klappede, og mormor gav ham grisen og en (Legetøj).
+
+Resten af aftenen gik han rundt med grisen under armen og sang (Sang). Morfar sad i hjørnet, mæt og (Følelse), og påstod, at næste år var det hans tur.
 
 Moralen: man skal aldrig lade et barn spise risalamande alene. Eller også skal man lade ham gøre det hver jul, for det er jo der, det bliver sjovest.
 
 ## Dansen om juletræet
-Efter maden tænder vi levende lys i juletræet og holder hinanden i hænderne. Så går vi i ring om træet og synger (Sang).
+Efter maden tænder vi (Tal 1) levende lys i juletræet og holder hinanden i hænderne. Så går vi i ring om træet og synger (Sang).
 
-Far går forrest med en (Drikkevare) i hånden og synger højest. Mor synger falsk. Og jeg og min lillesøster (Pigenavn) råber "(Udråb)" ved hvert vers.
+Far går forrest med en (Drikkevare) i hånden og synger højest. Mor synger falsk. Og jeg og min lillesøster (Pigenavn) råber "(Udråb)" ved hvert vers. Onkel (Drengenavn) danser (Dans), selv om ingen andre gør det.
 
 I år kom kattens hale for tæt på et lys, og vi måtte slukke den med et (Navneord). Katten rendte ind under et (Møbel) og sov resten af aftenen.
 
-Til sidst er det tid til gaver. Vi åbner dem én ad gangen, mens alle ser på, og siger tak med et stort smil. Det er den bedste aften på året, og den slutter altid for sent.
+Til sidst er det tid til gaver. Vi åbner dem én ad gangen, mens alle ser på, og siger tak med et stort smil. Jeg fik en (Tøj) i (Farve) og en (Navneord 2), som jeg slet ikke havde ønsket mig. Det er den bedste aften på året, og den slutter altid for sent.
 
 ## Julekalenderen
 I december kigger vi hver aften på julekalenderen i tv. I år handlede den om en nisse, der hed (Navn 1), og som boede på et (Sted).

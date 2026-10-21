@@ -12,29 +12,35 @@ Askeladden snurret trollet rundt med en (Substantiv 2) og ropte «(Tulleord)». 
 ## De tre bukkene Bruse
 Tre bukker Bruse skulle over broen for å spise gras på den andre siden. Under broen bodde det et troll med øyne som (Substantiv i flertall) og en nese som en (Substantiv 2).
 
-Den minste bukken gikk først. Trip, trap, trip, trap. «Hvem går over brua mi?» Den lille bukken svarte: «Vent på broren min, han er mye feitere.»
+Den minste bukken gikk først. Trip, trap, trip, trap. «Hvem går over brua mi?» brølte trollet. Den lille bukken svarte med et pip: «Vent på broren min, han er mye feitere og smaker som (Mat).»
 
-Den mellomste bukken gikk neste. Trip, trap. Trollet sa «(Utropsord)», men lot ham gå. Til slutt kom den største bukken med to store horn.
+Den mellomste bukken gikk neste. Trip, trap. Trollet sa «(Utropsord)», men lot ham gå. Til slutt kom den største bukken med to store horn og en (Kroppsdel) så stor som en (Kjøretøy).
 
-Han stanget trollet ut i elva, og det drev bort. Bukkene spiste gress resten av livet. Moralen er at man ikke skal vokte en bro med (Følelse).
+«Nå kommer jeg og tar deg!» ropte trollet. Men storebukken bare sa «(Lyd)» og svarte: «Kom bare! Jeg har to spyd og (Tall 1) store steiner, og jeg er veldig (Adjektiv) i dag!»
+
+Han stanget trollet ut i elva, og det drev hele veien til (Sted). Bukkene spiste gress resten av livet og ble så feite at de knapt orket å gå hjem. Moralen er at man ikke skal vokte en bro med (Følelse).
 
 ## Gutten som gjette Kongens harer
 Det var en gang en fattig gutt som hette (Guttenavn). Kongen hadde lovet prinsessen og halve riket til den som kunne gjete hundre harer en hel dag uten å miste en.
 
 Gutten tok med seg en fløyte av (Materiale) og et brød med (Mat). Haren løp åt alle kanter, men gutten spilte (Sang), og alle kom tilbake.
 
-Prinsessen kom for å kjøpe en hare. Gutten ville bare gi henne en for (Tall 1) kyss. Hun ropte «(Utropsord)», men gikk med på det.
+Prinsessen kom for å kjøpe en hare. Gutten ville bare gi henne en for (Tall 1) kyss. Hun ropte «(Utropsord)», men gikk med på det. På vei hjem blåste gutten i fløyta, og haren hoppet ut av sekken hennes og løp tilbake.
+
+Så kom dronninga, forkledd som en (Yrke), og tilbød ham en kurv med (Frukt). Gutten tok kurven, men blåste i fløyta igjen, og haren var borte før hun rakk å si «(Lyd)».
+
+Til slutt kom kongen selv. Han måtte kysse en (Dyr) på snuten (Tall 2) ganger for å få en hare, og hele hoffet lo så de holdt på å sprekke. Men fløyta peip, og haren løp hjem til de andre.
 
 Til slutt klarte han oppgaven og fikk både prinsessen og riket. Han ble en klok konge og spilte fløyte hver kveld.
 
 ## Prinsessen på erten
-Det var en gang en prins som ville gifte seg med en ekte prinsesse. Han reiste verden rundt, men fant bare falske.
+Det var en gang en prins som het (Guttenavn) og ville gifte seg med en ekte prinsesse. Han reiste verden rundt, helt til (Land), men fant bare falske.
 
-En stormfull kveld banket det på slottsporten. Utenfor sto en jente, våt som en (Dyr). Hun sa at hun var prinsesse, men ingen trodde henne.
+En stormfull kveld med (Vær) banket det på slottsporten. Utenfor sto en jente, våt som en (Dyr). Hun hadde en (Klesplagg) på hodet og vann i skoene. Hun sa at hun var prinsesse, men ingen trodde henne.
 
-Dronninga la en erte under (Tall 1) madrasser og (Tall 2) dyner. Jenta skulle sove der om natta.
+Dronninga la en erte under (Tall 1) madrasser og (Tall 2) dyner. Jenta skulle sove der om natta. Hun måtte klatre opp med stige, og kongen ropte «(Utropsord)» da han så hvor høyt det var.
 
-Neste morgen spurte dronninga: «Hvordan sov du?» «Elendig», svarte prinsessen. «Det var noe (Adjektiv) i senga.» Hun var en ekte prinsesse. Så fikk hun prinsen og (Mat).
+Neste morgen spurte dronninga: «Hvordan sov du?» «Elendig», svarte prinsessen. «Det var noe (Adjektiv) i senga. Jeg har blåmerker på hver eneste (Kroppsdel).» Hun var en ekte prinsesse. Så fikk hun prinsen og (Mat).
 
 ## Den lille havfruen
 Dypt nede i havet, ved siden av en (Substantiv), bodde den lille havfruen (Jentenavn). Hun hadde en hale i (Farge) og elsket å samle mennesketing.
@@ -57,45 +63,51 @@ Hun hadde aldri vært stygg. Hun var bare ikke en and. Moralen er at man ikke sk
 ## Keiserens nye klær
 Det var en gang en keiser som elsket å ha (Klesplagg) på seg. Han brukte alle pengene sine på nye klær, og han skiftet (Tall 1) ganger om dagen.
 
-Så kom to svindlere til byen og sa: «Vi vever det fineste stoffet i verden. Bare kloke folk kan se det.» Keiseren bestilte en dress av (Materiale).
+Så kom to svindlere, (Guttenavn 1) og (Guttenavn 2), til byen og sa: «Vi vever det fineste stoffet i verden. Bare kloke folk kan se det.» Keiseren bestilte en dress av (Materiale) og betalte (Tall 2) sekker med gull.
 
-Svindlerne lot som om de vevde. Keiseren sendte ministrene sine, som ikke kunne se noe, men kalte stoffet «(Adjektiv)» for ikke å virke dumme.
+Svindlerne lot som om de vevde, dag og natt, mens de spiste (Mat) og lo i skjegget. Keiseren sendte ministrene sine, som ikke kunne se noe, men kalte stoffet «(Adjektiv)» for ikke å virke dumme. «Og for en nydelig (Farge) farge!» sa den eldste ministeren.
 
-Ved paraden gikk keiseren i undertøyet. Folk sa «(Utropsord)», men et lite barn ropte: «Keiseren har ingen klær på seg!» Alle brøt ut i latter.
+Ved paraden gikk keiseren i undertøyet, med en krone på hodet og en (Substantiv) i hånden. Folk sa «(Utropsord)», men et lite barn ropte: «Keiseren har ingen klær på seg!» Alle brøt ut i latter.
+
+Svindlerne var for lengst på vei til (Land) med gullet. Keiseren gikk paraden ferdig med hevet hode, for en keiser innrømmer aldri at han fryser.
 
 ## Tommelise
-En kvinne ønsket seg et barn. En heks ga henne et kornfrø, og i blomsten satt en liten jente, bare en (Kroppsdel) stor. Hun fikk navnet Tommelise.
+En kvinne ønsket seg et barn. En heks ga henne et kornfrø, og ut av det vokste en (Farge) blomst. I blomsten satt en liten jente, bare en (Kroppsdel) stor. Hun fikk navnet Tommelise og sov i et valnøttskall med en dyne av (Materiale).
 
-En natt ble hun stjålet av en padde som ville gifte henne bort til sønnen sin. Fiskene hjalp henne å komme seg unna, og en sommerfugl dro henne ut på elva.
+En natt ble hun stjålet av en padde som ville gifte henne bort til sønnen sin. Sønnen sa ikke annet enn «(Tulleord)». Fiskene hjalp henne å komme seg unna, og en sommerfugl dro henne ut på elva.
 
-Hun møtte en mus, en muldvarp og en svale som lå syk i et hull. Hun pleiet svalen, og om våren fløy de sammen sørover.
+Hun møtte en mus som ga henne (Mat) og husly gjennom vinteren, og en muldvarp som var (Adjektiv) og rik og ville gifte seg med henne. Han bodde i et mørkt hull og syntes at sola og blomstene var noe tull.
 
-Der nede i varmen møtte hun en alveprins som het (Guttenavn). De giftet seg. Hun fikk navnet Maja og levde lykkelig. Svalen sa «(Lyd)» og fløy hjem.
+I gangen hans lå en svale syk. Tommelise pleiet svalen i (Tidsrom), og om våren fløy de sammen sørover, helt til (Land).
+
+Der nede i varmen møtte hun en alveprins som het (Guttenavn). Han var ikke større enn en (Substantiv) og hadde vinger. «(Utropsord)!» sa Tommelise. De giftet seg. Hun fikk navnet Maja og levde lykkelig. Svalen sa «(Lyd)» og fløy hjem.
 
 ## Jenta med svovelstikkene
-Det var nyttårsaften, og det snødde. En fattig liten jente gikk gjennom byen med (Tall 1) esker svovelstikker, barbeint og frysende.
+Det var nyttårsaften, og det snødde. En fattig liten jente gikk gjennom (By) med (Tall 1) esker svovelstikker, barbeint og frysende. Hun hadde bare på seg en (Klesplagg) og et skjerf i (Farge).
 
-Hun turte ikke gå hjem, for hun hadde ikke solgt noe. Hun satte seg mellom to hus og tente en stikke. Flammen viste en varm ovn.
+Hun turte ikke gå hjem, for hun hadde ikke solgt noe. En (Adjektiv) mann gikk forbi og sa «(Utropsord)», men kjøpte ingenting. Hun satte seg mellom to hus og tente en stikke. Flammen viste en varm ovn.
 
-Hun tente en til og så et festbord med (Mat), (Dessert) og (Drikke). Hun tente en tredje og så et vakkert juletre med lys.
+Hun tente en til og så et festbord med (Mat), (Dessert) og (Drikke). En stekt (Dyr) hoppet ned fra fatet og kom vraltende mot henne med kniv og gaffel i ryggen. Hun tente en tredje og så et vakkert juletre med lys og (Substantiv i flertall) på grenene.
 
 Så kom bestemoren hennes, den eneste som hadde vært glad i henne, og tok henne i armene. Om morgenen fant man jenta, smilende, sittende på en (Møbel). Det er et trist, men vakkert eventyr.
 
 ## Snødronningen
-En dag ble et trollspeil knust i tusen biter. En bit traff gutten Kay i øyet og hjertet. Han ble kald og slem, og Snødronningen tok ham med til slottet sitt.
+En dag ble et trollspeil knust i (Tall 1) biter. En bit traff gutten Kay i øyet og hjertet. Han ble kald og slem og sa bare «(Tulleord)» til alle. En vinterdag kom Snødronningen kjørende i en (Kjøretøy) av is, og hun tok ham med til slottet sitt.
 
-Venninnen hans Gerda dro ut for å finne ham. Hun møtte en (Dyr) som hjalp henne, en prinsesse, en røverjente med kniv av (Materiale) og en reinsdyr.
+Venninnen hans Gerda dro ut for å finne ham. Hun møtte en (Dyr) som hjalp henne, en prinsesse, en røverjente med kniv av (Materiale) og et reinsdyr som het (Navn 1).
 
-Gerda reiste gjennom snø og storm til Snødronningens slott i (Land). Hun fant Kay, som satt og la (Substantiv i flertall) til et puslespill.
+Gerda reiste gjennom snø og storm til Snødronningens slott i (Land). Snødronningen var (Adjektiv) og kald, og veggene var av (Farge) is. Hun fant Kay, som satt og la (Substantiv i flertall) til et puslespill.
 
 Hun gråt, og tårene hennes smeltet isen i hjertet hans. Kay så på henne og sa «(Utropsord)». De gikk hjem sammen, og sommeren kom. Kjærlighet er sterkere enn is.
 
 ## Den standhaftige tinnsoldaten
-Det var en gang en tinnsoldat med ett ben, fordi det ikke var nok tinn. Han sto blant sine (Tall 1) brødre og så på en danserinne av papir.
+Det var en gang en tinnsoldat med ett ben, fordi det ikke var nok tinn. Han hadde uniform i (Farge) og sto blant sine (Tall 1) brødre på bordet til gutten (Guttenavn). Der så han en danserinne av papir, den mest (Adjektiv) danserinnen han noen gang hadde sett.
 
-En natt kom en trollmann ut av en tobakksdåse og sa: «Du skal ikke se på henne.» Neste dag falt soldaten ut av vinduet.
+En natt kom en trollmann ut av en tobakksdåse og sa: «Du skal ikke se på henne, din (Tulleord)!» Neste dag falt soldaten ut av vinduet og ble sittende fast mellom to brosteiner.
 
-Han seilte i en papirbåt gjennom kloakken, ble slukt av en (Fisk) og landet på et kjøkkenbord. Han sto igjen foran danserinnen.
+To gategutter fant ham, satte ham i en papirbåt og sendte ham av gårde i rennesteinen. Båten seilte inn i kloakken, der en stor (Dyr) bodde og krevde å få se passet hans. «(Utropsord)», ropte den, men soldaten bare sto rett.
+
+Han seilte videre, ble slukt av en (Fisk) og landet på et kjøkkenbord da kokka skar opp fisken til (Mat). Han sto igjen foran danserinnen.
 
 Så kom en gutt og kastet ham i ovnen. Danserinnen fløy etter. De smeltet sammen til et lite tinnhjerte. Det er et romantisk og veldig trist eventyr om (Følelse).
 
@@ -109,13 +121,13 @@ Så kom Askeladden. Han sa ingenting. Han bare stirret på henne, med en (Substa
 Askeladden vant. Moralen er at noen ganger er det lureste man kan gjøre å tie stille og la den andre prate seg ferdig. Og spise (Mat).
 
 ## Gjøken og Haren
-Det var en gang en gjøk som ville bo i et fuglehus. Men huset tilhørte en hare som ikke ville flytte.
+Det var en gang en gjøk som ville bo i et fuglehus med tak i (Farge). Men huset tilhørte en hare som ikke ville flytte.
 
-Gjøken sa: «Jeg bor her nå.» Haren sa: «Jeg bodde her først.» De kranglet i (Tidsrom). Til slutt gikk de til dommeren, som var en (Dyr) med (Adjektiv) stemme.
+Gjøken sa: «Jeg bor her nå.» Haren sa: «Jeg bodde her først.» De kranglet i (Tidsrom). Gjøken sa «ko-ko» så høyt at haren holdt seg for ørene, og haren dunket så hardt med labben at det sa «(Lyd)» i hele skogen. Til slutt gikk de til dommeren, som var en (Dyr) med (Adjektiv) stemme.
 
-Dommeren hørte på begge. Så sa han: «Dere kan begge bo her, men dere må dele (Mat) og (Drikke) hver dag.» De ble enige.
+Dommeren hørte på begge. Han tok på seg brillene, slo i bordet med en (Substantiv) og tenkte i (Tall 1) minutter. Så sa han: «Dere kan begge bo her, men dere må dele (Mat) og (Drikke) hver dag.» De ble enige.
 
-Siden den dagen har gjøken og haren bodd sammen i det lille huset. Og hver morgen sier de «(Utropsord)» til hverandre. Det er et venskap som varer.
+Siden den dagen har gjøken og haren bodd sammen i det lille huset. Om kveldene synger de (Sang) sammen, gjøken i fistel og haren falskt. Og hver morgen sier de «(Utropsord)» til hverandre. Det er et venskap som varer.
 
 ## Peter Plys i Nordmarka
 Peter Plys og vennene hans bestemte seg for å dra på tur til Nordmarka. De pakket en kurv med honning, (Mat) og (Drikke).
@@ -127,10 +139,12 @@ De satte seg på en benk og spiste. Peter Plys spiste all honningen og ble for t
 Til slutt poppet han ut med et «(Lyd)». Alle lo. De gikk hjem, og Peter Plys lovte å gå på diett. Tigergutt svarte «(Tulleord)» og hoppet av gårde.
 
 ## Askepott
-Askepott bodde hos stemora si og to stesøstre som behandlet henne som en tjenestejente. Hun vasket gulv, sov ved ovnen og snakket med (Dyr i flertall).
+Askepott bodde hos stemora si og to stesøstre, (Jentenavn 1) og (Jentenavn 2), som behandlet henne som en tjenestejente. Hun vasket gulv, sov ved ovnen og snakket med (Dyr i flertall).
 
-Kongen holdt ball for sønnen sin. Stesøstrene brukte (Tall 1) timer på å gjøre seg klare. Askepott måtte bli hjemme, men gudmoren hennes, et (Fantasivesen), ga henne en kjole av (Materiale).
+Kongen holdt ball for sønnen sin. Stesøstrene brukte (Tall 1) timer på å gjøre seg klare. Askepott måtte bli hjemme, men gudmoren hennes, et (Fantasivesen), ga henne en kjole av (Materiale). Med tryllestaven gjorde hun en (Grønnsak) om til en (Kjøretøy) og seks mus om til hester.
 
-Hun danset (Dans) med prinsen til klokka slo tolv. Hun løp av gårde og mistet en sko. Prinsen lette over hele landet etter den som passet.
+Hun danset (Dans) med prinsen til klokka slo tolv. Hun ropte «(Utropsord)», løp av gårde og mistet en sko av glass. Prinsen lette over hele landet etter den som passet.
+
+Stesøstrene prøvde skoen først. Den ene fikk bare inn stortåa, og den andre prøvde å presse inn foten med en (Verktøy). Det gikk ikke.
 
 Skoen passet Askepott, og hun giftet seg med prinsen. De levde lykkelig, og stesøstrene måtte rydde opp. Moralen er at (Følelse) alltid vinner.

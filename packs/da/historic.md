@@ -37,22 +37,22 @@ En nat opdagede han en ny stjerne på himlen. "(Udråb)", råbte han og vækkede
 Brahes data blev senere brugt af Kepler til at beregne planetbanerne. Så takket være en mand med en falsk næse ved vi, at (Planet) kredser om solen.
 
 ## Christian IV og byggerierne
-Kong Christian IV var en byggeglad konge. Han byggede Rosenborg, Børsen og Rundetårn, og han døde med en (Tal 1) af ideer tilbage.
+Kong Christian IV var en byggeglad konge. Han byggede Rosenborg, Børsen og Rundetårn, og han døde med en (Tal 1) af ideer tilbage. Han mistede et øje i et søslag, men blev stående og råbte til sine mænd, at de skulle (Udsagnsord).
 
-Rundetårn blev bygget til et observatorium og er fyldt med en spiralgang, så man kan køre op på hest. En dag kørte en (Dyr) op og kom aldrig ned.
+Rundetårn blev bygget til et observatorium og er fyldt med en spiralgang, så man kan køre op på hest. En dag kørte en (Dyr) op og kom aldrig ned. Vagterne siger, at det stadig lugter af (Mad) deroppe.
 
-Kongen elskede at ride, jage og drikke (Drikkevare). Han kom i krig mod Sverige og tabte (Tal 2) gange. Alligevel er han en af vores mest elskede konger.
+Kongen elskede at ride, jage og drikke (Drikkevare). Han havde en (Kæledyr) ved navn (Navn), som fulgte ham overalt. Han kom i krig mod Sverige og tabte (Tal 2) gange. Alligevel er han en af vores mest elskede konger.
 
-Hans valgsprog var: "Regna firmat pietas." Det betyder "(Udråb)" på nudansk. Det er i hvert fald, hvad hans lærer (Drengenavn) sagde.
+Hans valgsprog var: "Regna firmat pietas." Det betyder "(Udråb)" på nudansk. Det er i hvert fald, hvad hans lærer (Drengenavn) sagde, og han underviste i (Skolefag).
 
 ## Svend Tveskæg
-Svend Tveskæg var Harald Blåtands søn og blev konge af Danmark og England. Hans skæg var delt i to, og det var hans varemærke.
+Svend Tveskæg var Harald Blåtands søn og blev konge af Danmark og England. Hans skæg var delt i to og flettet med (Navneord i flertal), og det var hans varemærke. Han gjorde oprør mod sin far, som flygtede til (By).
 
-Han drog på togt til England med (Tal 1) skibe. Englændernes konge, (Drengenavn), flygtede til Normandiet og efterlod sit rige og en (Navneord).
+Han drog på togt til England med (Tal 1) skibe og en besætning, der lugtede af (Fisk). Englændernes konge, (Drengenavn), flygtede til Normandiet og efterlod sit rige og en (Navneord).
 
-Svend regerede kun i fem uger, men det var nok til, at hans søn Knud den Store kunne overtage. Knud var en klog mand, der engang satte sin trone ved havet.
+Svend regerede kun i fem uger, men det var nok til, at hans søn Knud den Store kunne overtage. Knud var en klog og (Tillægsord) mand, der engang satte sin trone ved havet.
 
-"Stop, bølger!" råbte han. Bølgerne svarede "(Lyd)" og kom videre. Knud lærte sine hoffolk, at selv en konge har sine grænser. Og (Mad).
+"Stop, bølger!" råbte han. Bølgerne svarede "(Lyd)" og kom videre og skyllede hen over hans (Tøj). Knud lærte sine hoffolk, at selv en konge har sine grænser. Og (Mad).
 
 ## Lego opfindes
 I 1932 var tømreren Ole Kirk Christiansen arbejdsløs og fattig. Han boede i Billund og lavede træleget ø af (Materiale).
@@ -73,20 +73,20 @@ Fabrikkerne fyldtes med arbejdere, og husene fyldtes med (Møbel i flertal). Fam
 I dag er Danmark et af verdens lykkeligste lande. Vi klager over skatten, men vi vil ikke bytte. Og når vi klager, siger vi "(Opfundetord)", og så drikker vi (Drikkevare).
 
 ## Hans Christian Andersens barndom
-Hans Christian Andersen blev født i Odense i 1805. Hans far var skomager, og hans mor var vaskekone. De boede i en (Tal 1) kvadratmeter stor stue.
+Hans Christian Andersen blev født i Odense i 1805. Hans far var skomager, og hans mor var vaskekone. De boede i en (Tal 1) kvadratmeter stor stue. Han var lang og tynd og havde en næse som en (Grøntsag).
 
-Som dreng elskede han teater og eventyr. Han lavede dukker af (Materiale) og spillede stykker for naboerne. Han drømte om at blive (Job).
+Som dreng elskede han teater og eventyr. Han lavede dukker af (Materiale), syede kostumer af gamle (Tøj i flertal) og spillede stykker for naboerne. Han drømte om at blive (Job).
 
-I en alder af 14 tog han til København med (Tal 2) rigsdaler og en kuffert. Han sagde: "Jeg vil blive berømt." Folk grinede og sagde "(Udråb)".
+I en alder af 14 tog han til København med (Tal 2) rigsdaler og en kuffert. Han sagde: "Jeg vil blive berømt." Folk grinede og sagde "(Udråb)". Han prøvede at blive danser, men han dansede som en (Dyr).
 
-Men han blev berømt. Hans eventyr om den lille havfrue, den grimme ælling og kejserens nye klæder læses stadig i dag. Han skrev dem med en (Navneord) og en meget stor fantasi.
+Men han blev berømt. Hans eventyr om den lille havfrue, den grimme ælling og kejserens nye klæder læses stadig i dag. Han skrev dem med en (Navneord) og en meget stor fantasi, gerne mens han spiste (Mad).
 
 ## Sorte Død i Danmark
-I 1300-tallet ramte pesten Danmark. Folk kaldte den Sorte Død og beskyttede sig med (Navneord i flertal) og duftende (Frugt).
+I 1300-tallet ramte pesten Danmark. Den kom med skibe fra (Land), sammen med en masse (Dyr i flertal). Folk kaldte den Sorte Død og beskyttede sig med (Navneord i flertal) og duftende (Frugt).
 
-Lægerne, iført masker som en (Dyr), gik rundt i gaderne og forsøgte at kurere de syge med (Drikkevare). Det virkede ikke.
+Lægerne, iført masker som en (Dyr), gik rundt i gaderne og forsøgte at kurere de syge med (Drikkevare) og en (Tillægsord) salve af (Grøntsag). Det virkede ikke.
 
-Hele landsbyer døde, og landet blev tyndt befolket. De, der overlevede, blev rigere. Arbejderne krævede højere løn, og godsejerne sagde "(Udråb)".
+Hele landsbyer døde, og landet blev tyndt befolket. De, der overlevede, blev rigere. Arbejderne krævede højere løn, og godsejerne sagde "(Udråb)". Mange flygtede ud på landet og gemte sig i (Tidsrum).
 
 Det er ikke en munter historie. Men vi lærer, at selv de værste tider går over, og at vi altid har brug for en (Navneord) og et godt håndvasken.
 
@@ -100,13 +100,13 @@ Efter tre dage overgav byen sig. Englænderne tog hele den danske flåde med sig
 I dag står en statue af en (Dyr) på pladsen til minde om begivenheden. Børnene klatrer op på den og spiser (Slik).
 
 ## Dannebrog falder ned fra himlen
-Ifølge legenden faldt Dannebrog ned fra himlen i 1219, under et slag i Estland. Kong Valdemar Sejr var ved at tabe, da en rød fane med et hvidt kors dalede ned.
+Ifølge legenden faldt Dannebrog ned fra himlen i 1219, under et slag i Estland. Kong Valdemar Sejr var ved at tabe, da en rød fane med et hvidt kors dalede ned. Den landede lige oven på ærkebiskop (Drengenavn).
 
-Danskerne råbte "(Udråb)" og kæmpede videre. De vandt slaget og sendte (Tal 1) fjender på flugt til (By). Kongen fik en medalje af (Materiale).
+Danskerne råbte "(Udråb)" og kæmpede videre med sværd, spyd og (Navneord i flertal). De vandt slaget og sendte (Tal 1) fjender på flugt til (By). Kongen fik en medalje af (Materiale).
 
-Siden da har flaget været vores. Vi hejser det til fødselsdage, til jul og når vi vinder over (Land) i fodbold.
+Siden da har flaget været vores. Vi hejser det til fødselsdage, til jul og når vi vinder over (Land) i fodbold. Vi stikker endda et lille flag i hver (Dessert).
 
-Hvis man spørger en dansker, hvorfor flaget er rødt og hvidt, svarer han: "Det er det flotteste flag i verden." Og så spiser han (Mad) under det.
+Hvis man spørger en dansker, hvorfor flaget er rødt og hvidt, svarer han: "Det er det flotteste flag i verden." Og så spiser han (Mad) under det og drikker (Drikkevare).
 
 ## Nyboder og Christian IV
 Nyboder blev bygget til flådens matroser i 1600-tallet. De gule rækkehuse står stadig i København, og der bor nu familier, kunstnere og en (Job).
@@ -127,10 +127,10 @@ Hornet blev stjålet i 1802 og smeltet om. Tyven, (Drengenavn 2), blev fanget og
 Hver gang jeg ser den, tænker jeg: "(Udråb)". Hvad drak de af den? (Drikkevare)? Eller var det bare til pynt? Det får vi aldrig at vide.
 
 ## Rejsen til Grønland
-Eskimoerne kom til Grønland for tusinde år siden. De jagtede sæler, fiskede og byggede huse af (Materiale).
+Eskimoerne kom til Grønland for tusinde år siden. De jagtede sæler, fiskede og byggede huse af (Materiale). Om vinteren sov de under skind af (Dyr) og spiste (Fisk).
 
-I år 982 kom Erik den Røde fra Island og kaldte landet Grønland, fordi det skulle tiltrække bosættere. Det var den første reklamekampagne i historien.
+I år 982 kom Erik den Røde fra Island. Han var blevet smidt ud, fordi han havde (Udsagnsord i tillægsform) for meget til et bryllup. Han kaldte landet Grønland, fordi det skulle tiltrække bosættere. Det var den første reklamekampagne i historien.
 
 Hans søn, Leif Eriksson, tog videre og opdagede (Land), som vi i dag kalder Amerika. Han spiste (Mad), mødte (Tal 1) indfødte og sagde "(Udråb)".
 
-Kolonien overlevede ikke. I dag er Grønland en del af kongeriget Danmark, og de ligner sig selv: store, iskolde og fulde af (Dyr i flertal).
+Kolonien overlevede ikke. I dag er Grønland en del af kongeriget Danmark, og de ligner sig selv: store, iskolde og fulde af (Dyr i flertal). Hvert år sejler (Tal 2) turister derop for at se (Vejr).

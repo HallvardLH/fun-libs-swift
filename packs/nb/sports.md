@@ -64,11 +64,13 @@ Det var uavgjort etter 60 minutter. Ekstraomgangen gikk uten mål. Så kom det s
 Til slutt skjøt (Jentenavn 2) det avgjørende kastet. Norge vant! Spillerne løp rundt, klemte hverandre og danset (Dans). Det var den beste kvelden i hele (Måned).
 
 ## Maraton
-Jeg bestemte meg for å løpe maraton. Jeg kjøpte joggesko i (Farge), en drikkeflaske med (Drikke 1) og en klokke som måler pulsen.
+Jeg bestemte meg for å løpe maraton i (By). Jeg kjøpte joggesko i (Farge), en drikkeflaske med (Drikke 1) og en klokke som måler pulsen.
 
 Første uke løp jeg to kilometer. Andre uke fem. Tredje uke ti, og kneet mitt sa «(Lyd)». Jeg gikk til legen, som sa «(Utropsord)».
 
-Jeg trente videre. På løpsdagen sto jeg i en kjempeflokk med (Tall 1) løpere. Startskuddet gikk, og jeg løp. Etter 35 kilometer døde jeg innvendig.
+Jeg trente videre. Jeg spiste (Mat) til frokost, lunsj og middag, og jeg løp forbi en (Dyr) som så på meg med medlidenhet.
+
+På løpsdagen sto jeg i en kjempeflokk med (Tall 1) løpere. Ved siden av meg sto (Kjendis), utkledd som en (Substantiv). Startskuddet gikk, og jeg løp. Etter 35 kilometer døde jeg innvendig. Jeg var så (Adjektiv) at en dame på hundre år gikk forbi meg.
 
 Men jeg krabbet over mållinjen. Jeg fikk en medalje, en banan og en kald (Drikke 2). Jeg lovte å aldri gjøre det igjen. Neste år melder jeg meg på igjen.
 
@@ -82,11 +84,11 @@ I første kamp vant vi 3–0. I andre tapte vi 0–4, fordi (Jentenavn) scoret s
 Vi kom ikke til finalen. Men vi fikk is og en følelse av at vi var vinnere likevel. Det er det man sier når man taper.
 
 ## Tennis med pappa
-Pappa og jeg spiller tennis hver søndag. Han er (Tall 1) år og tror fortsatt at han kan slå meg. Han tar på seg pannebånd og en hvit skjorte.
+Pappa og jeg spiller tennis hver søndag. Han er (Tall 1) år og tror fortsatt at han kan slå meg. Han tar på seg pannebånd i (Farge) og en hvit skjorte, og kaller seg selv «(Kjendis) fra (By)».
 
-Første sett: Han serverer en ball som lander i nettet. Jeg returnerer. Han kaster racketen og roper «(Utropsord)». Jeg ler.
+Første sett: Han serverer en ball som lander i nettet. Neste ball treffer en (Dyr) som sitter på gjerdet. Jeg returnerer. Han kaster racketen og roper «(Utropsord)». Jeg ler.
 
-Andre sett: Jeg vinner 6–3. Pappa sier at sola er i øynene hans. Det er ingen sol. Det er overskyet.
+Andre sett: Jeg vinner 6–3. Pappa sier at sola er i øynene hans. Det er ingen sol. Det er overskyet. Så sier han at racketen er for (Adjektiv), og han tar pause i (Tidsrom) og drikker (Drikke).
 
 Tredje sett: Han vinner på tiebreak. Han danser (Dans) rundt på banen og sier «(Lyd)». Så går vi inn og spiser (Mat). Jeg har ikke råd til å slå ham igjen.
 

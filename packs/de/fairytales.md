@@ -64,13 +64,14 @@ Am Tag ihres fünfzehnten Geburtstags stieg die Prinzessin in einen Turm und sah
 Hundert Jahre später durchquerte ein Prinz, (Jungenname), einen Wald aus (Substantiv im Plural) und erreichte das Schloss. Er küsste die Prinzessin, und sie erwachte. Alle gähnten, und das Fest konnte endlich beginnen, mit (Nachtisch) für alle.
 
 ## Rumpelstilzchen
-Ein Müller war arm, doch er prahlte vor dem König, seine Tochter könne Stroh zu Gold spinnen. Der König ließ das Mädchen in eine Kammer voll (Substantiv im Plural) sperren: „Bis morgen muss alles Gold sein, sonst musst du sterben.“
+Ein Müller war arm, doch er prahlte vor dem König, seine Tochter könne Stroh zu Gold spinnen. Der König, der (Adjektiv) und sehr geizig war, rieb sich die Hände und ließ das Mädchen in eine Kammer voll (Substantiv im Plural) sperren: „Bis morgen muss alles Gold sein, sonst musst du sterben.“
 
-Das Mädchen weinte. Da erschien ein kleines Männchen und fragte: „Was gibst du mir, wenn ich es für dich tue?“ Sie gab ihm ihre Kette aus (Material), und das Männchen spann alles zu Gold.
+Das Mädchen weinte. Da erschien ein kleines Männchen mit einem (Farbe) Hut, das leise (Lied) summte, und fragte: „Was gibst du mir, wenn ich es für dich tue?“ Sie gab ihm ihre Kette aus (Material), und das Männchen spann alles zu Gold.
 
+In der zweiten Nacht gab sie ihm ihren Ring, und das Männchen verlangte obendrein einen (Essen) als Mitternachtsimbiss. 
 In der dritten Nacht hatte das Mädchen nichts mehr zu geben. „Dann versprich mir dein erstes Kind“, sagte das Männchen. Sie willigte ein. Sie wurde Königin und bekam ein Kind.
 
-Als das Männchen kam, sagte sie: „Wenn ich deinen Namen errate, darfst du es nicht mitnehmen.“ Sie riet (Name 1), (Name 2) und (Name 3), bis ein Bote erzählte, er habe das Männchen ums Feuer tanzen sehen: „Rumpelstilzchen heiß ich!“ „(Ausruf)“, rief es und stampfte so fest auf, dass es im Boden versank.
+Als das Männchen kam, sagte sie: „Wenn ich deinen Namen errate, darfst du es nicht mitnehmen.“ Sie riet (Name 1), (Name 2) und (Name 3), sogar „(Quatschwort)“ probierte sie, doch das Männchen kicherte nur. Schließlich erzählte ein Bote, er habe das Männchen im Wald im (Ort) ums Feuer tanzen sehen: „Rumpelstilzchen heiß ich!“ „(Ausruf)“, rief es und stampfte so fest auf, dass es im Boden versank.
 
 ## Die Bremer Stadtmusikanten
 Ein Esel, der für seinen Müller zu alt geworden war, beschloss, nach Bremen zu gehen und Stadtmusikant zu werden. Unterwegs traf er einen (Tier 1), eine Katze und einen Hahn, die auch alle ausgemustert worden waren.
@@ -100,11 +101,11 @@ Er brachte ihn dem König von (Land) im Namen des „Marquis von (Ort)“. (Zeit
 Eines Tages ließ der Kater seinen Herrn im Fluss baden und rief: „Hilfe, der Marquis ertrinkt!“ Der König ließ einen (Kleidungsstück) bringen und gab ihm die Hand seiner Tochter. So heiratete der Jüngste die Prinzessin und lebte glücklich mit seinem Kater.
 
 ## Hans im Glück
-Hans hatte sieben Jahre bei seinem Herrn gearbeitet und bekam als Lohn einen Klumpen Gold, so groß wie sein (Körperteil). Er machte sich (Adverb) auf den Heimweg.
+Hans hatte sieben Jahre bei seinem Herrn als (Beruf) gearbeitet und bekam als Lohn einen Klumpen Gold, so groß wie sein (Körperteil). Er machte sich (Adverb) auf den Heimweg.
 
-Das Gold war schwer, und Hans tauschte es gegen ein Pferd. Das Pferd warf ihn ab, also tauschte er es gegen eine Kuh. Die Kuh gab keine Milch, also tauschte er sie gegen ein Schwein. Das Schwein tauschte er gegen einen (Tier).
+Das Gold war schwer, und Hans tauschte es gegen ein (Adjektiv) Pferd. Das Pferd warf ihn in einen Graben voller (Gemüse im Plural), also tauschte er es gegen eine Kuh. Die Kuh gab keine Milch, sondern nur (Getränk), also tauschte er sie gegen ein Schwein. Das Schwein tauschte er gegen einen (Tier).
 
-Mit jedem Tausch ging es ihm leichter, und er rief jedes Mal „(Ausruf)“. Am Ende hatte er einen Schleifstein, der ihm in den Brunnen fiel. „So glücklich wie ich“, rief er, „ist kein Mensch auf der Welt!“
+Mit jedem Tausch ging es ihm leichter, und er rief jedes Mal „(Ausruf)“. Am Ende hatte er einen Schleifstein, der ihm in den Brunnen fiel, als er sich bückte, um zu (Verb). „So glücklich wie ich“, rief er, „ist kein Mensch auf der Welt!“
 
 Er kam mit leeren Händen zu seiner Mutter, aber mit einem leichten Herzen. Sie machte ihm (Essen), und er erzählte ihr von seinen Abenteuern, bis die (Zeitspanne) vergangen war.
 
@@ -127,10 +128,10 @@ Der Rattenfänger spielte auf seinem (Instrument), und alle Ratten folgten ihm, 
 Aber der Bürgermeister weigerte sich zu zahlen. Der Rattenfänger, wütend, spielte eine andere Melodie, und diesmal folgten ihm die Kinder. Er führte sie in einen Berg im (Ort). Schließlich zahlte der Bürgermeister, und die Kinder kamen mit (Süßigkeit) in den Taschen nach Hause.
 
 ## Der Hase und der Igel
-Ein Hase machte sich über einen Igel lustig, weil er so kurze Beine hatte. „Ich bin der Schnellste im (Ort)“, sagte er. „(Ausruf).“
+Ein Hase mit (Farbe) Ohren machte sich über einen Igel lustig, weil er so kurze Beine hatte. Der Igel goss gerade seine (Gemüse im Plural) und tat so, als höre er nichts. „Ich bin der Schnellste im (Ort)“, prahlte der Hase. „(Ausruf).“
 
-Der Igel, verärgert, forderte ihn zu einem Wettlauf heraus. „Lass uns bis nach (Stadt) laufen“, sagte er. „Der Letzte lädt zu (Essen) ein.“ Alle Tiere im Feld kamen zum Zuschauen.
+Der Igel, verärgert, forderte ihn zu einem Wettlauf heraus. „Lass uns bis nach (Stadt) laufen“, sagte er. „Der Letzte lädt zu (Essen) ein.“ Alle Tiere im Feld kamen zum Zuschauen. Ein (Vogel) spielte Schiedsrichter und pfiff auf einem (Substantiv).
 
-Der Wettlauf begann. Der Hase raste los und war schnell weit voraus. Aber am Ziel stand schon der Igel, nämlich die Frau des Igels, die genauso aussah wie er. „Ich bin schon da!“, rief sie.
+Der Wettlauf begann. Der Hase raste los und war schnell weit voraus, so schnell wie ein (Fahrzeug). Aber am Ziel stand schon der Igel, nämlich die Frau des Igels, die genauso aussah wie er. „Ich bin schon da!“, rief sie.
 
-Der Hase lief noch (Zahl 1) Mal hin und her, bis er erschöpft umfiel. Die Tiere klatschten, und der Igel sagte: „Man muss nicht schneller sein, man muss nur klüger sein.“ Der Igel bekam seinen (Nachtisch), und der Hase schämte sich.
+Der Hase lief noch (Zahl 1) Mal hin und her, bis er erschöpft umfiel. Die Tiere klatschten, und der Igel sagte: „Man muss nicht schneller sein, man muss nur klüger sein.“ Der Igel bekam seinen (Nachtisch), und der Hase schämte sich (Zeitspanne) lang.
