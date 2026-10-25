@@ -256,6 +256,8 @@ const OWN_DETERMINER = /^((il|lo|la|i|gli|le|un|uno|una|questo|questa|quel|quell
 /** Between adjective blanks that describe the same noun: " ", ", " or " e ". */
 const ADJECTIVE_LINK = /^(\s+|\s*,\s+|\s+e\s+)$/i;
 const POSSESSIVE_FAMILIES = new Set(['mio', 'tuo', 'suo', 'nostro', 'vostro', 'loro']);
+/** Relatives that take no article after a possessive in the singular: "mia zia", "suo fratello" (but "la loro zia", "i miei zii"). */
+const KIN = new Set(['zio', 'zia', 'nonno', 'nonna', 'cugino', 'cugina', 'fratello', 'sorella', 'padre', 'madre', 'figlio', 'figlia', 'marito', 'moglie', 'nipote', 'madrina', 'padrino', 'suocero', 'suocera', 'cognato', 'cognata', 'genero', 'nuora', 'fratellastro', 'sorellastra', 'patrigno', 'matrigna', 'bisnonno', 'bisnonna']);
 
 const matchCase = (word: string, like: string) => (like[0] === like[0].toUpperCase() && like[0] !== like[0].toLowerCase() ? word[0].toUpperCase() + word.slice(1) : word);
 
@@ -338,6 +340,8 @@ export function agree(segments: StorySegment[], prompts: string[], answered: boo
 			const read = readDeterminer(subject[2]);
 			const gender = genderOf(subject[3]);
 			if (gender) return { gender: gender === 'c' ? read?.gender ?? null : gender, plural: isPlural(subject[3]) || !!read?.plural };
+			// A noun the game doesn't know: the story's determiner says it ("una lepre molto (Aggettivo)").
+			if (read?.gender) return { gender: read.gender, plural: !!read.plural };
 		}
 		return null;
 	};
@@ -377,11 +381,45 @@ export function agree(segments: StorySegment[], prompts: string[], answered: boo
 		const sound = soundOf(next);
 		if (OWN_DETERMINER.test(segments[i].text)) {
 			// The player typed their own article: drop the story's, but keep the preposition ("al" becomes "a").
-			lead.text = lead.text.replace(DETERMINER_END, (_, before: string, _p: string, _d: string, space: string) => before + (read.prep ? `${read.prep}${space}` : ''));
+			// "il mio (Sostantivo)" with "la casa" drops "il mio" too.
+			// "Il mio (Sostantivo)" at the start of a sentence: the answer takes over the capital letter.
+			const capital = (word: string) => !read.prep && word[0] !== word[0].toLowerCase();
+			const capitalise = () => (segments[i].text = segments[i].text[0].toUpperCase() + segments[i].text.slice(1));
+			const ownPoss = POSSESSIVE_FAMILIES.has(read.family) ? lead.text.match(ARTICLE_POSSESSIVE_END) : null;
+			if (ownPoss) {
+				const art = readDeterminer(ownPoss[3], ownPoss[2]);
+				if (!art?.prep && !ownPoss[2] && capital(ownPoss[3])) capitalise();
+				lead.text = lead.text.replace(ARTICLE_POSSESSIVE_END, (_m, before: string, p: string | undefined, article: string, space: string) => before + (art?.prep ? `${matchCase(art.prep, p ?? article)}${space}` : ''));
+				continue;
+			}
+			if (!m[2] && capital(m[3])) capitalise();
+			lead.text = lead.text.replace(DETERMINER_END, (_, before: string, _p: string, _d: string, space: string) => before + (read.prep ? `${matchCase(read.prep, m[3])}${space}` : ''));
 			continue;
 		}
 		// "il mio (Animale)": the article and the possessive both follow the noun.
 		const poss = POSSESSIVE_FAMILIES.has(read.family) ? lead.text.match(ARTICLE_POSSESSIVE_END) : null;
+		const kin = !plural && read.family !== 'loro' && KIN.has(segments[i].text.trim().toLowerCase().split(/\s+/)[0] ?? '');
+		if (poss && kin) {
+			// "il mio (Parente)" with "zia" → "mia zia", "al suo (Parente)" with "fratello" → "a suo fratello".
+			const art = readDeterminer(poss[3], poss[2]);
+			const joinedPoss = joinDeterminer({ ...read, prep: undefined }, gender, plural, sound);
+			if (art && joinedPoss) {
+				lead.text = lead.text.replace(ARTICLE_POSSESSIVE_END, (_m, before: string, p: string | undefined, article: string) => {
+					const prep = p ?? art.prep;
+					return before + (prep ? `${matchCase(prep, p ?? article)} ${joinedPoss.text}` : matchCase(joinedPoss.text, article)) + ' ';
+				});
+				continue;
+			}
+		}
+		if (!poss && POSSESSIVE_FAMILIES.has(read.family) && plural) {
+			// "mio (Parente)" with "cugini" → "i miei cugini", "a suo (Parente)" with "zii" → "ai suoi zii".
+			const art = joinDeterminer({ family: 'il', gender: null, plural: null, prep: read.prep }, gender, plural, 'c');
+			const joinedPoss = joinDeterminer({ ...read, prep: undefined }, gender, plural, sound);
+			if (art && joinedPoss) {
+				lead.text = lead.text.replace(DETERMINER_END, (_, before: string, prep: string | undefined, det: string, space: string) => before + matchCase(art.text, prep ?? det) + ' ' + joinedPoss.text + space);
+				continue;
+			}
+		}
 		if (poss) {
 			const art = readDeterminer(poss[3], poss[2]);
 			const artFamily = art && art.family === 'un' && art.plural ? { ...art, family: 'il', prep: 'di' } : art;
@@ -410,8 +448,8 @@ export function agree(segments: StorySegment[], prompts: string[], answered: boo
 			segments[i].text = text.replace(/^(?:(il|lo|la|i|gli|le)\s+|(l['’]))/i, '');
 			continue;
 		}
-		// "a abbracciare" is "ad abbracciare", "e entrare" is "ed entrare": the same vowel twice gets a d.
-		const vowel = text.match(/^[aeo]/i)?.[0];
+		// "a abbracciare" is "ad abbracciare", "e entrare" is "ed entrare": the same vowel twice gets a d ("od" is old-fashioned).
+		const vowel = text.match(/^[ae]/i)?.[0];
 		if (vowel) lead.text = lead.text.replace(new RegExp(`(^|[^\\p{L}'’])(${vowel})(\\s+)$`, 'iu'), (_, before: string, v: string, space: string) => `${before}${v}d${space}`);
 	}
 }

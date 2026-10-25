@@ -14,7 +14,8 @@ const APOSTROPHE = '’';
 export function soundOf(text: string): Sound {
 	const w = text.trim().toLowerCase().replace(/^[«"“(]\s*/, '');
 	if (!w) return 'c';
-	if (/^[aeiouàèéìòùh]/.test(w)) return /^i[aeiou]/.test(w) ? 'c' : 'v';
+	// "i" before a vowel is a consonant sound and takes lo/uno/gli like s+consonant: "lo iodio", "lo yogurt".
+	if (/^[aeiouàèéìòùh]/.test(w)) return /^i[aeiou]/.test(w) ? 's' : 'v';
 	if (/^(s[^aeiouàèéìòù\s]|z|gn|ps|pn|x|y)/.test(w)) return 's';
 	return 'c';
 }
@@ -44,10 +45,23 @@ const IRREGULAR_PLURALS: Record<string, string> = {
 	'lecca-lecca': 'lecca-lecca',
 	'yo-yo': 'yo-yo',
 };
+/** Plurals in -a of masculine nouns, which are feminine: "le uova", "le dita". */
+const FEMININE_PLURALS = new Set(['ali', 'armi', 'orecchie', 'uova', 'paia', 'dita', 'labbra', 'ossa', 'braccia', 'ginocchia', 'lenzuola', 'mura', 'centinaia', 'migliaia']);
 /** Words that don't change in the plural. */
-const INVARIABLE = new Set(['panda', 'lama', 'zoo', 'cinema', 'film', 'sport', 'computer', 'bar', 'hotel', 'menu', 'mouse', 'jeans', 'yogurt', 'autobus', 'camion', 'tram', 'clown', 'troll', 'robot', 'puzzle', 'peluche', 'kiwi', 'banjo', 'ukulele', 'sushi', 'hamburger', 'basket', 'rugby', 'golf', 'tennis', 'judo', 'mais', 'sci', 'garage', 'taco', 'virus', 'gol', 'video', 'foto', 'moto', 'auto', 'radio', 'specie', 'serie', 'crisi', 'tesi', 'analisi', 'bebè', 'yacht', 'marshmallow', 'tiramisù', 'caffè', 'tè', 'papà', 'città', 'università', 'età', 'virtù', 'gioventù', 're']);
-/** Words in -co/-go whose plural keeps the hard sound, and -ico words that take -chi. */
-const HARD_CO = new Set(['amico', 'nemico', 'greco', 'porco', 'cuoco', 'fuoco', 'gioco', 'fungo', 'lago', 'luogo', 'drago', 'mago', 'fico', 'poco', 'bosco', 'parco', 'cuoco', 'tedesco', 'monaco', 'carico', 'stuoco']);
+const INVARIABLE = new Set(['taxi', 'safari', 'bikini', 'alibi', 'brindisi', 'panda', 'lama', 'zoo', 'cinema', 'film', 'sport', 'computer', 'bar', 'hotel', 'menu', 'mouse', 'jeans', 'yogurt', 'autobus', 'camion', 'tram', 'clown', 'troll', 'robot', 'puzzle', 'peluche', 'kiwi', 'banjo', 'ukulele', 'sushi', 'hamburger', 'basket', 'rugby', 'golf', 'tennis', 'judo', 'mais', 'sci', 'garage', 'taco', 'virus', 'gol', 'video', 'foto', 'moto', 'auto', 'radio', 'specie', 'serie', 'crisi', 'tesi', 'analisi', 'bebè', 'yacht', 'marshmallow', 'tiramisù', 'caffè', 'tè', 'papà', 'città', 'università', 'età', 'virtù', 'gioventù', 're']);
+/** Words in -co that aren't -ico but still take -ci: "greci", "porci", "monaci". */
+const SOFT_CO = new Set(['amico', 'nemico', 'greco', 'porco', 'monaco', 'sindaco', 'parroco', 'medico', 'stomaco']);
+/** Words in -ico that keep the hard sound: "fichi", "antichi", "ombelichi". */
+const HARD_ICO = new Set(['fico', 'carico', 'antico', 'ombelico', 'solletico', 'strascico', 'intonaco', 'buco', 'cuoco', 'fuoco', 'gioco', 'poco']);
+/** -logo words that aren't people keep the hard sound: "dialoghi", "cataloghi" (but "psicologi", "biologi"). */
+const HARD_LOGO = new Set(['dialogo', 'catalogo', 'monologo', 'prologo', 'epilogo', 'decalogo']);
+
+/** Plural of a masculine word in -co or -go: "parco" → "parchi", "medico" → "medici", "lago" → "laghi", "psicologo" → "psicologi". */
+function hardPlural(w: string): string {
+	const stem = w.slice(0, -1);
+	if (/co$/.test(w)) return SOFT_CO.has(w) || (/ico$/.test(w) && !HARD_ICO.has(w)) ? `${stem}i` : `${w.slice(0, -2)}chi`;
+	return /ologo$/.test(w) && !HARD_LOGO.has(w) ? `${stem}i` : `${w.slice(0, -2)}ghi`;
+}
 
 /** Gender by ending, for a singular word that isn't in the list. Null when the ending doesn't say. */
 function genderByEnding(w: string): Gender | null {
@@ -63,17 +77,20 @@ function genderByEnding(w: string): Gender | null {
 /** True when a typed answer looks like a plural: "gatti", "mele", "amici". */
 export function isPlural(answer: string): boolean {
 	const w = headWord(answer);
+	if (FEMININE_PLURALS.has(w)) return true;
 	if (!/[ie]$/.test(w) || NOUNS[w] || INVARIABLE.has(w)) return false;
 	if (/i$/.test(w)) return singularCandidates(w).some((s) => NOUNS[s]) || /(chi|ghi|ci|gi|zi|li|ni|ri|ti|vi)$/.test(w);
-	return /(he|[^aeiou]e)$/.test(w) && singularCandidates(w).some((s) => NOUNS[s]);
+	return /(he|[^aeiou]e|ie)$/.test(w) && singularCandidates(w).some((s) => NOUNS[s]);
 }
 
 /** Guesses of a plural's singular, to look up its gender: "gatti" → "gatto", "mele" → "mela", "amici" → "amico". */
 function singularCandidates(w: string): string[] {
 	const out: string[] = [];
 	const stem = w.slice(0, -1);
-	if (w.endsWith('i')) out.push(`${stem}o`, `${stem}e`, `${stem}a`, stem);
+	if (w.endsWith('i')) out.push(`${stem}o`, `${stem}e`, `${stem}io`, `${stem}a`, stem);
 	if (w.endsWith('e')) out.push(`${stem}a`, `${stem}`);
+	// "arance" → "arancia", "piogge" → "pioggia".
+	if (/[cg]e$/.test(w)) out.push(`${stem}ia`);
 	if (w.endsWith('chi') || w.endsWith('che')) out.push(`${w.slice(0, -3)}co`, `${w.slice(0, -3)}ca`);
 	if (w.endsWith('ghi') || w.endsWith('ghe')) out.push(`${w.slice(0, -3)}go`, `${w.slice(0, -3)}ga`);
 	if (w.endsWith('ci')) out.push(`${w.slice(0, -2)}co`);
@@ -86,8 +103,11 @@ export function genderOf(answer: string): Gender | null {
 	const word = headWord(answer);
 	if (!/^[a-zàèéìòùï'’-]+$/.test(word)) return null;
 	if (NOUNS[word]) return NOUNS[word];
+	if (FEMININE_PLURALS.has(word)) return 'f';
 	if (isPlural(word)) {
-		for (const s of singularCandidates(word)) if (NOUNS[s]) return NOUNS[s];
+		// A plural in -i of a word in -a is masculine ("problemi"): "posti" isn't the plural of "posta".
+		const fromA = (s: string) => word.endsWith('i') && s.endsWith('a') && NOUNS[s] === 'f';
+		for (const s of singularCandidates(word)) if (NOUNS[s] && !fromA(s)) return NOUNS[s];
 		for (const s of singularCandidates(word)) {
 			const g = genderByEnding(s);
 			if (g) return g;
@@ -107,8 +127,7 @@ export function pluralOf(noun: string): string {
 	const stem = w.slice(0, -1);
 	if (w.endsWith('o')) {
 		if (gender === 'f') return w;
-		if (/(co)$/.test(w)) return /ico$/.test(w) && !HARD_CO.has(w) ? `${stem}i` : `${w.slice(0, -2)}chi`;
-		if (/go$/.test(w)) return `${w.slice(0, -2)}ghi`;
+		if (/[cg]o$/.test(w)) return hardPlural(w);
 		if (/io$/.test(w)) return stem;
 		return `${stem}i`;
 	}
@@ -116,7 +135,8 @@ export function pluralOf(noun: string): string {
 		if (gender === 'm') return `${stem}i`;
 		if (/ca$/.test(w)) return `${w.slice(0, -2)}che`;
 		if (/ga$/.test(w)) return `${w.slice(0, -2)}ghe`;
-		if (/[cg]ia$/.test(w)) return /[aeiou][cg]ia$/.test(w) ? `${stem}e` : `${w.slice(0, -2)}e`;
+		// "ciliegie", "camicie", but "arance", "piogge"; a stressed -ìa keeps its i: "allergie", "bugie".
+		if (/[cg]ia$/.test(w)) return /[aeiou][cg]ia$/.test(w) || /[rl]gia$/.test(w) ? `${stem}e` : `${w.slice(0, -2)}e`;
 		return `${stem}e`;
 	}
 	if (w.endsWith('e')) return `${stem}i`;
@@ -288,10 +308,9 @@ export function adjectiveForm(adjective: string, gender: 'm' | 'f' | null, plura
 	if (NEVER_CHANGE.has(w)) return w;
 	const stem = w.slice(0, -1);
 	if (w.endsWith('o')) {
-		if (g === 'f') return plural ? `${stem}e` : `${stem}a`;
+		if (g === 'f') return plural ? (/[cg]o$/.test(w) ? `${w.slice(0, -1)}he` : `${stem}e`) : `${stem}a`;
 		if (!plural) return w;
-		if (/co$/.test(w)) return /ico$/.test(w) && !HARD_CO.has(w) ? `${stem}i` : `${w.slice(0, -2)}chi`;
-		if (/go$/.test(w)) return `${w.slice(0, -2)}ghi`;
+		if (/[cg]o$/.test(w)) return hardPlural(w);
 		if (/io$/.test(w)) return stem;
 		return `${stem}i`;
 	}

@@ -145,6 +145,54 @@ describe('Italian finished stories', () => {
 		expect(story('Lui era (Aggettivo).', 'alto')).toBe('Lui era alto.');
 	});
 
+	it('handles hard plurals, stressed -ìa and plurals of -a nouns', () => {
+		expect(pluralOf('psicologo')).toBe('psicologi');
+		expect(pluralOf('dialogo')).toBe('dialoghi');
+		expect(pluralOf('medico')).toBe('medici');
+		expect(pluralOf('allergia')).toBe('allergie');
+		expect(pluralOf('arancia')).toBe('arance');
+		expect(adjectiveForm('simpatico', 'f', true)).toBe('simpatiche');
+		expect(adjectiveForm('bianco', 'f', true)).toBe('bianche');
+		expect(adjectiveForm('lungo', 'f', true)).toBe('lunghe');
+		expect(adjectiveForm('greco', 'm', true)).toBe('greci');
+		expect(genderOf('posti')).toBe('m');
+		expect(genderOf('arance')).toBe('f');
+		expect(genderOf('valigie')).toBe('f');
+		expect(genderOf('ali')).toBe('f');
+		expect(genderOf('orecchie')).toBe('f');
+	});
+
+	it('fixes the article for the answers players type', () => {
+		expect(story('Vedo un (Sostantivo).', 'arance')).toBe('Vedo delle arance.');
+		expect(story('Vedo un (Sostantivo).', 'posti')).toBe('Vedo dei posti.');
+		expect(story('Vedo il (Sostantivo).', 'iodio')).toBe('Vedo lo iodio.');
+		expect(story('Vedo un (Sostantivo).', 'pesce')).toBe('Vedo un pesce.');
+		expect(story('Il mio (Sostantivo) è qui.', 'la casa')).toBe('La casa è qui.');
+		expect(story('Un (Sostantivo) è qui.', 'il gatto')).toBe('Il gatto è qui.');
+		expect(story('Al (Luogo) si va.', 'il parco')).toBe('Al parco si va.');
+		expect(story('Ci vediamo il (Giorno della settimana).', 'domenica')).toBe('Ci vediamo la domenica.');
+		expect(story('Balla il (Ballo).', 'tarantella')).toBe('Balla la tarantella.');
+		expect(story('Adora il (Hobby).', 'yoga')).toBe('Adora lo yoga.');
+	});
+
+	it('drops the article for a singular relative after a possessive, and adds it in the plural', () => {
+		expect(story('Lo dico al mio (Parente).', 'zia')).toBe('Lo dico a mia zia.');
+		expect(story('Il suo (Parente) dorme.', 'fratello')).toBe('Suo fratello dorme.');
+		expect(story('Il mio (Parente) dorme.', 'mamma')).toBe('La mia mamma dorme.');
+		expect(story('Lo dico a mio (Parente).', 'cugini')).toBe('Lo dico ai miei cugini.');
+		expect(story('La loro (Parente) dorme.', 'zia')).toBe('La loro zia dorme.');
+	});
+
+	it('uses ad/ed but not od', () => {
+		expect(story('(Nome) e (Nome 2) o (Nome 3).', 'Anna', 'Elena', 'Olga')).toBe('Anna ed Elena o Olga.');
+	});
+
+	it('agrees adjectives with an unknown noun from its determiner, and comparatives too', () => {
+		expect(story('Una lepre molto (Aggettivo).', 'stanco')).toBe('Una lepre molto stanca.');
+		expect(story('Delle mutande (Colore).', 'giallo')).toBe('Delle mutande gialle.');
+		expect(story('La casa era (Comparativo).', 'più vecchio')).toBe('La casa era più vecchia.');
+	});
+
 	it('leaves unanswered blanks alone', () => {
 		expect(story('Un (Aggettivo) gatto.')).toBe('Un Aggettivo gatto.');
 	});
