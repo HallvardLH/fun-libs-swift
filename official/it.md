@@ -15,6 +15,11 @@ Regole di scrittura (il gioco sistema il/lo/l’/la, un/uno/una, al/allo/alla, d
 - I verbi non si coniugano: (Verbo) è l’infinito, (Verbo al presente) e (Verbo all’imperfetto) vanno solo dopo un soggetto singolare (lui/lei),
   (Verbo al participio passato) dopo "ha" o "hanno" e (Verbo al gerundio) dopo "stava".
 - (Esclamazione) e (Canzone) portano la propria punteggiatura e le virgolette: «(Esclamazione)», "canta (Canzone)".
+- Niente aggettivi o participi scritti a mano che devono accordarsi con uno spazio ("una (Frutta) avvelenata", "il (Sostantivo) è caduto"):
+  il gioco non li corregge. Con "essere" usa un soggetto scritto o (Nome maschile)/(Nome femminile); altrimenti riformula con "avere".
+- Con "di" e le quantità usa il plurale per le cose che si contano: "un sacchetto di (Caramella al plurale)". I paesi vanno con "in":
+  "in (Paese)", mai "nel/del/dal (Paese)". "mio (Parente)" senza articolo; il gioco aggiunge "i miei" al plurale e toglie l’articolo
+  da "il mio (Parente)" con zia, nonno, fratello…
 
 ## Il compleanno della nonna
 tags: Kids, Funny; adatta ai bambini
@@ -23,7 +28,7 @@ Oggi è il compleanno della nonna (Nome femminile). Alle (Numero 1) tutta la fam
 
 La nonna spegne tutte le candeline in un colpo solo e desidera (Sostantivo al plurale 2). Tutti applaudono, tranne il cane, che di nascosto si mangia un (Dolce).
 
-Poi c’è la musica. Lo zio (Nome maschile 1) balla (Ballo) (Avverbio) e perde il suo (Indumento). La nonna ride per (Durata).
+Poi c’è la musica. Lo zio (Nome maschile 1) balla il (Ballo) (Avverbio) e perde il suo (Indumento). La nonna ride per (Durata).
 
 Prima di andare via ci fa promettere di venire travestiti da (Animale) l’anno prossimo. «(Esclamazione)», dice papà. Vedremo chi avrà il coraggio.
 
@@ -36,7 +41,7 @@ Non è così. Appena scesi dal pullman, un (Animale 1) (Aggettivo) scappa dalla 
 
 Tutti corrono dietro all’animale per (Durata). La maestra (Cognome 1) corre per ultima e grida «(Esclamazione)».
 
-Alla fine un (Animale 1) restituisce lo zaino, ma tiene il (Cibo). Sul pullman del ritorno (Nome maschile 1) scrive sul quaderno: «Oggi ho imparato che gli (Animale al plurale) corrono più veloci di me.»
+Alla fine il (Animale 1) restituisce lo zaino, ma tiene il (Cibo). Sul pullman del ritorno (Nome maschile 1) scrive sul quaderno: «Oggi ho imparato che gli (Animale al plurale) corrono più veloci di me.»
 
 ## Le previsioni del tempo
 tags: Funny
@@ -69,7 +74,7 @@ tags: Food, Funny
 
 Mio padre vuole preparare il ragù perfetto per tutta la famiglia. Indossa un (Indumento) (Colore), tira fuori una pentola enorme e comincia a cucinare ascoltando (Canzone).
 
-Prima aggiunge un po’ di (Verdura), poi del (Cibo) e infine un (Frutta). «È la ricetta del mio nonno», dice serissimo.
+Prima aggiunge un po’ di (Verdura), poi del (Cibo) e infine un (Frutta). «È la ricetta di mio nonno», dice serissimo.
 
 Il piatto diventa così (Aggettivo 1) che i vicini, il postino (Nome maschile) e perfino un (Animale) vengono a vedere.
 
@@ -86,7 +91,7 @@ Ogni mattina mi sveglio con la voglia di (Verbo 1). Sogno di andare a (Città) c
 
 Ti prometto un (Sostantivo) (Aggettivo) ogni giorno e di cantare (Canzone), anche se canto malissimo.
 
-Tuo per sempre,
+Con amore per sempre,
 (Nome 2)
 
 P.S. Se non rispondi entro (Giorno della settimana), racconto tutto a tuo (Parente).
@@ -96,18 +101,18 @@ tags: School, Kids; adatta ai bambini
 
 Oggi è il primo giorno di scuola di (Nome 1). Con una maglietta (Colore) e uno zaino pieno di (Sostantivo al plurale), (Nome 1) si avvia verso la scuola.
 
-Alla porta aspetta la maestra (Cognome) con un sorriso grande. Fa l’appello e (Nome 1) deve presentarsi: «Mi chiamo (Nome 1), il mio passatempo preferito è (Hobby) e il mio animale preferito è il (Animale).»
+Alla porta aspetta la maestra (Cognome) con un gran sorriso. Fa l’appello e (Nome 1) deve presentarsi: «Mi chiamo (Nome 1), il mio passatempo preferito è il (Hobby) e il mio animale preferito è il (Animale).»
 
 Alla ricreazione un compagno regala una (Caramella) a (Nome 1), che risponde con un «(Suono)» fortissimo. È l’inizio di una bella amicizia.
 
-Sulla strada di casa (Nome 1) dice al suo (Parente): «Domani voglio (Verbo) ancora.» Ma prima bisogna dormire.
+Sulla strada di casa (Nome 1) dice a suo (Parente): «Domani voglio (Verbo) ancora.» Ma prima bisogna dormire.
 
 ## Il viaggio in macchina
 tags: Adventure, Funny
 
 La famiglia (Cognome) parte alle (Numero 1) del mattino. Nel bagagliaio ci sono (Sostantivo al plurale), un (Animale domestico) nella sua gabbia e una borsa frigo piena di (Frutta al plurale).
 
-Dopo (Durata 1) di viaggio mio fratello chiede: «Quanto manca?» e papà risponde, calmissimo: «Quasi arrivati.»
+Dopo (Durata 1) di viaggio il figlio più piccolo chiede: «Quanto manca?» e il papà risponde, calmissimo: «Quasi arrivati.»
 
 Si fermano a (Città) per mangiare un (Cibo), ma il ristorante è chiuso. Allora mangiano un (Frutta) in macchina. La mamma mette la sua canzone preferita, (Canzone), e tutti cantano (Avverbio) finché non si fora una gomma.
 
@@ -137,7 +142,7 @@ Per primo tocca a (Nome 2), che si mette in testa un (Indumento) e comincia a gi
 
 Poi (Nome 3) batte sul tavolo e fa cadere la torta. «(Esclamazione)», grida qualcuno.
 
-Alla fine tutti trovano le caramelle, e un (Animale 2) di casa (Verbo all’imperfetto) per (Durata). La sera (Nome 1) dice che è stata la festa più bella del mondo, e tutti sono d’accordo.
+Alla fine tutti trovano le caramelle, e un (Animale 2) di casa (Verbo al presente) per (Durata). La sera (Nome 1) dice che è stata la festa più bella del mondo, e tutti sono d’accordo.
 
 ## Il fantasma della vecchia casa
 tags: Spooky, Kids; adatta ai bambini
@@ -163,7 +168,7 @@ L’arbitro, (Nome maschile 1), fischia l’inizio. Al minuto (Numero 1) il gioc
 
 I tifosi cantano (Canzone) mentre un (Animale) entra in campo e ruba il pallone.
 
-Fine partita: (Numero 3) a (Numero 3). I giocatori si abbracciano e il pubblico (Verbo al presente). Da voi tutti, (Nome) al microfono, e ricordate: il calcio è come una scatola piena di (Sostantivo al plurale).
+Fine partita: (Numero 3) a (Numero 3). I giocatori si abbracciano e il pubblico (Verbo al presente). Per oggi è tutto: dalla tribuna stampa vi saluta (Nome). E ricordate: il calcio è come una scatola piena di (Sostantivo al plurale).
 
 ## Il trasloco
 tags: Funny
@@ -181,7 +186,7 @@ La sera dormiamo per terra nel (Stanza 2), stretti a un (Giocattolo 2). La casa 
 ## Il tesoro del pirata
 tags: Adventure, Kids; adatta ai bambini
 
-Il capitano (Cognome) è un pirata (Aggettivo 1) dei sette mari. La sua nave si chiama «Il (Animale 1) del mare» e l’equipaggio conta (Numero 1) marinai che sanno solo (Verbo).
+Il capitano (Cognome) è il pirata più (Aggettivo 1) dei sette mari. La sua nave si chiama «Il (Animale 1) del mare» e l’equipaggio conta (Numero 1) marinai che sanno solo (Verbo).
 
 Un giorno trovano una mappa del tesoro. C’è scritto: «Fa’ (Numero 2) passi verso nord, salta un (Animale 2) e scava accanto a un (Frutta).»
 
@@ -192,26 +197,26 @@ Il capitano non si arrabbia. Grida «(Esclamazione)» e si mangia tutto il tesor
 ## Il cenone di Capodanno
 tags: Holiday, Funny
 
-A Capodanno la mia famiglia mangia dodici chicchi d’uva, uno a ogni rintocco di mezzanotte. Quest’anno la zia (Nome femminile) ha sostituito l’uva con dodici (Frutta al plurale). «È più sano», spiega.
+A Capodanno da noi si mangiano lenticchie e cotechino, perché portano soldi. Quest’anno però la zia (Nome femminile) ha sostituito le lenticchie con (Frutta al plurale). «È più sano», spiega.
 
-Il nonno si mette in testa un (Indumento) per portare fortuna. Poco prima di mezzanotte tutti sono a tavola con la bocca piena, e l’orologio sta per (Verbo).
+Il nonno, per portare fortuna, indossa qualcosa di rosso: un (Indumento). Poco prima di mezzanotte tutti sono a tavola con la bocca piena, e l’orologio sta per (Verbo).
 
-All’ultimo rintocco mio cugino grida «(Esclamazione)» e (Nome) rischia di strozzarsi con un (Frutta). Poi esprimiamo i desideri: io desidero (Sostantivo al plurale).
+Al conto alla rovescia mio cugino grida «(Esclamazione)» e (Nome) rischia di strozzarsi con un (Frutta). Poi esprimiamo i desideri: io desidero (Sostantivo al plurale).
 
-Secondo la tradizione si esce con una valigia per partire in viaggio. Quest’anno sogniamo di andare in (Paese).
+Secondo una vecchia tradizione, a mezzanotte si butta dalla finestra qualcosa di vecchio. Papà propone le foto delle vacanze in (Paese), ma la mamma non è d’accordo.
 
-Quando rientriamo, un (Animale) di casa ha (Verbo al participio passato) tutta l’uva rimasta. Sarà un anno (Aggettivo).
+Quando torniamo a tavola, un (Animale) di casa ha (Verbo al participio passato) tutte le lenticchie rimaste. Sarà un anno (Aggettivo).
 
 ## La ricetta segreta della nonna
 tags: Food, Funny; adatta ai bambini
 
 Tutta la famiglia sa che la nonna (Nome femminile) prepara un (Dolce) che tutti adorano, ma nessuno conosce la sua ricetta segreta. Un giorno (Nome maschile 2) si nasconde dietro la tenda, zitto zitto, per vedere tutto.
 
-Prima la nonna versa (Numero) cucchiai di (Bevanda) nella ciotola e un pizzico di (Materiale). Poi canta (Canzone) (Avverbio) e balla (Ballo) tre volte.
+Prima la nonna versa (Numero) cucchiai di (Bevanda) nella ciotola e un pizzico di (Materiale). Poi canta (Canzone) (Avverbio) e balla il (Ballo) tre volte.
 
 Alla fine dà un bacio all’impasto. «È questo il segreto?», chiede (Nome maschile 2) uscendo dal nascondiglio.
 
-La nonna sorride. «Ma certo che no. Il vero segreto è fare tutto con tanto (Sostantivo).»
+La nonna sorride. «Ma certo che no. Il vero segreto è fare tutto con amore… e un (Sostantivo) nell’impasto.»
 
 ## La riunione del lunedì
 tags: Funny
@@ -237,7 +242,7 @@ Quando scende la notte sentono un rumore: «(Suono)». Vanno a controllare con l
 
 Gridano «(Esclamazione)» e corrono nella tenda, che crolla loro addosso. Dormono stretti come (Sostantivo al plurale) in una scatola.
 
-La mattina dopo qualcuno ha (Verbo al participio passato) tutta la nostra merenda.
+La mattina dopo qualcuno ha (Verbo al participio passato) tutta la loro merenda.
 
 ## Papà cucina
 tags: Funny, Kids; adatta ai bambini
@@ -255,7 +260,7 @@ La sera ordiniamo un (Cibo) a domicilio e papà promette di usare il microonde l
 ## L’interrogazione a sorpresa
 tags: School, Funny; adatta ai bambini
 
-È lunedì e (Nome 1) entra in classe sorridendo. All’improvviso il professore, il signor (Cognome), annuncia: «Oggi interrogazione a sorpresa di (Materia scolastica).»
+È lunedì e (Nome 1) entra in classe sorridendo. All’improvviso il professor (Cognome) annuncia: «Oggi interrogazione a sorpresa di (Materia scolastica).»
 
 Le (Parte del corpo al plurale) di (Nome 1) cominciano a tremare. La prima domanda è: «Chi ha inventato un (Sostantivo 1)?» (Nome 1) ci pensa un attimo e scrive: «È stato (Personaggio storico), nel (Numero 1).»
 
