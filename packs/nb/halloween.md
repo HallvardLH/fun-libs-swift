@@ -3,11 +3,11 @@
 ## Spøkelseshuset på hjørnet
 Alle i nabolaget vet at det bor et spøkelse i en (Bygning). Man sier at det kommer ut ved midnatt, drar på (Tall 1) lenker og roper «(Utropsord)».
 
-En natt turte (Guttenavn 1) og (Jentenavn 1) å gå inn. De hadde en lommelykt, en (Substantiv) og en (Frukt) som hell.
+En natt turte (Guttenavn 1) og (Jentenavn 1) å gå inn. De hadde en lommelykt, en (Substantiv) og en (Frukt) for å bringe hell.
 
-I gangen rørte noe (Adjektiv) ved skuldrene deres. Det var en (Dyr) kledd ut som et laken. Bak den kom et skjelett som spilte (Instrument) og danset (Dans).
+I gangen rørte noe (Adjektiv) ved skuldrene deres. Det var en (Dyr) kledd ut i et laken. Bak den kom et skjelett som spilte (Instrument) og danset (Dans).
 
-(Guttenavn 1) skrek, (Jentenavn 2) skrek, og de to løp helt til (By). Neste dag oppdaget de at spøkelset var herr (Etternavn), som bare ville sove i fred.
+(Guttenavn 1) skrek, (Jentenavn 1) skrek, og de to løp helt til (By). Neste dag oppdaget de at spøkelset var herr (Etternavn), som bare ville sove i fred.
 
 ## Vampyren hos tannlegen
 Grev (Guttenavn) hadde hatt vondt i en hjørnetann i (Tidsrom 1). Han var en vampyr på (Tall 1) år og hadde aldri vært hos tannlegen.
@@ -19,13 +19,13 @@ Doktor (Etternavn) hadde klinikk i (By). Ved inngangen så greven en stol, en la
 Behandlingen tok (Tidsrom 2). Til slutt smilte greven og sa «(Utropsord)». Han gikk ut med skinnende hjørnetenner og en gave: en tannbørste formet som en (Dyr).
 
 ## Knask eller knep
-I kveld gikk (Navn 1) ut og tigget godteri, utkledd som (Yrke). Han hadde en pose av (Materiale) og en plan: (Tall 1) hus før klokka ni.
+I kveld gikk (Guttenavn 1) ut og tigget godteri, utkledd som (Yrke). Han hadde en pose av (Materiale) og en plan: (Tall 1) hus før klokka ni.
 
-I det første huset fikk han (Godteri). I det andre en (Frukt), og (Navn 1) lot som han var glad. I det tredje åpnet en heks som luktet (Mat) og spurte med (Adjektiv) stemme: «Knask eller knep?»
+I det første huset fikk han (Godteri). I det andre en (Frukt), og (Guttenavn 1) lot som han var glad. I det tredje åpnet en heks som luktet (Mat) og spurte med (Adjektiv) stemme: «Knask eller knep?»
 
-«(Utropsord)», svarte (Navn 1), og heksa lo i (Tidsrom). Hun fylte posen med (Godteri 2) til randen og ga ham en (Leke) på toppen.
+«(Utropsord)», svarte (Guttenavn 1), og heksa lo i (Tidsrom). Hun fylte posen med (Godteri 2) til randen og ga ham en (Leke) på toppen.
 
-Hjemme sjekket foreldrene posen. De beholdt sjokoladen «for å kontrollere at den ikke var forgiftet». Utrolig nok smakte den bra for alle.
+Hjemme sjekket foreldrene posen. De beholdt sjokoladen «for å kontrollere at den ikke var forgiftet». Den smakte visst helt utmerket.
 
 ## Kostymekonkurransen
 I år var det (Tall 1) deltakere i skolens kostymekonkurranse og en streng jury: rektor (Etternavn), vaktmesteren og et ekte gresskar.
@@ -34,7 +34,7 @@ Den første deltakeren kom som en (Dyr 1), med vinger av papp og hale av (Materi
 
 Men prisen gikk til (Jentenavn), som kom som en (Møbel). Hun sto helt stille i (Tidsrom), og ingen kjente henne igjen før hun nøs.
 
-Juryen klappet, og vaktmesteren ropte «(Utropsord)». Premien var et års forsyning (Godteri) og en medalje av (Materiale 2).
+Juryen klappet, og vaktmesteren ropte «(Utropsord)». Premien var et helt års forsyning med (Godteri) og en medalje av (Materiale 2).
 
 ## Gresskaret som ikke ville være lykt
 I hagen hos (Guttenavn) bodde det et veldig (Adjektiv) gresskar som drømte om å bli berømt.
@@ -59,18 +59,18 @@ En zombie som het (Guttenavn) hadde vært arbeidsledig i (Tidsrom 1) og fikk end
 
 «Fortell litt om deg selv», sa personalsjef (Etternavn). «Jeg liker å gå sakte, (Verb) og spise (Mat)», svarte zombien.
 
-«Hva er din sterkeste side?» «Jeg er veldig tålmodig. Én gang ventet jeg (Tidsrom 2) i kø.» «Og din svakeste?» «Av og til faller en (Kroppsdel) av, men jeg setter den på igjen.»
+«Hva er din sterkeste side?» «Jeg er veldig tålmodig. Én gang ventet jeg (Tidsrom 2) i kø.» «Og din svakeste?» «Av og til faller en (Kroppsdel) av, men jeg har alltid teip i lomma.»
 
-Hun noterte og sa: «Du er akkurat det vi leter etter som (Yrke).» Zombien ropte «(Utropsord)» og klemte henne så hardt at en (Kroppsdel 2) falt av.
+Hun noterte og sa: «Du er akkurat den vi leter etter. Du kan begynne som (Yrke) på mandag.» Zombien ropte «(Utropsord)» og klemte henne så hardt at en (Kroppsdel 2) falt av.
 
 ## Fastelavn og katten ut av tønna
 Fastelavn er den norske versjonen av Halloween. Barna kler seg ut og slår på tønna, og den som slår sist, blir kattekonge.
 
-I år var jeg utkledd som (Superhelt) med kappe av (Materiale 1). Kusina mi (Jentenavn) kom som et (Fantasivesen), og fetteren min (Guttenavn) som (Yrke).
+I år var jeg utkledd som (Superhelt) med en kappe av (Materiale 1). Kusinen min (Jentenavn) kom som et (Fantasivesen), og fetteren min (Guttenavn) som (Yrke).
 
-Vi hengte opp tønna på en (Bygning) og slo på den med en kjepp. Første slag: «(Lyd)». Andre slag: «(Utropsord)». Til slutt gikk tønna i stykker, og ut veltet (Godteri i flertall), (Frukt i flertall) og en liten (Leke).
+Vi hengte opp tønna på en (Bygning) og slo på den med en kjepp. Første slag: «(Lyd)». Andre slag: «(Utropsord)». Til slutt gikk tønna i stykker, og ut veltet (Godteri), (Frukt i flertall) og en (Leke) i miniatyr.
 
-Kattekonge ble lille (Guttenavn 2), som fikk krone av (Materiale 2). Etterpå spiste vi fastelavnsboller med krem og drakk (Drikke). Det var den beste fastelavnen på mange år.
+Kattekonge ble lille (Guttenavn 2), som fikk en krone av (Materiale 2). Etterpå spiste vi fastelavnsboller med krem og drakk (Drikke). Det var den beste fastelavnen på mange år.
 
 ## Spøkelset som var redd for mørket
 (Navn 1) var et spøkelse på (Tall 1) år, hvitt som melk og gjennomsiktig som et glass vann. Det bodde på loftet i en (Bygning).
@@ -86,27 +86,27 @@ Alle barn vet at det bor et uhyre under senga. Mitt heter (Navn 1), har (Tall 1)
 
 Om natta, når foreldrene mine slukker lyset, kommer (Navn 1) sakte fram og leter etter (Godteri). Én gang la jeg ut en (Substantiv) til det, og det takket med et grynt.
 
-En natt hadde jeg en mareritt. Uhyret kravlet opp i senga, la de store potene sine rundt meg og sang (Sang). Da skjønte jeg at det ikke var farlig: det var bare ensomt.
+En natt hadde jeg et mareritt. Uhyret kravlet opp i senga, la de store potene sine rundt meg og sang (Sang). Da skjønte jeg at det ikke var farlig: det var bare ensomt.
 
-Nå legger jeg alltid ut noe godt. Og om morgenen finner jeg under senga en (Adjektiv) sokk, en forsvunnet (Leke) og en lapp med «(Tulleord)».
+Nå legger jeg alltid ut noe godt. Og om morgenen finner jeg under senga en (Adjektiv) sokk, en (Leke) jeg trodde var borte for alltid, og en lapp med «(Tulleord)».
 
 ## Varulven og fullmånen
-Ved hver fullmåne forvandles herr (Etternavn) til en ulv. Men denne måneden falt fullmånen akkurat på bursdagen hans.
+Ved hver fullmåne forvandles herr (Etternavn 1) til en ulv. Men denne måneden falt fullmånen akkurat på bursdagen hans.
 
-Alt gikk bra til det begynte å vokse hår på (Kroppsdel), neglene ble lengre og han ga fra seg et hyl: «(Lyd)». Gjestene ble (Adjektiv).
+Alt gikk bra til det begynte å vokse hår på (Kroppsdel i bestemt form), neglene ble lengre og han ga fra seg et hyl: «(Lyd)». Gjestene ble (Adjektiv).
 
 «Ikke vær redd», sa ulven med dyp stemme. «Jeg er bare en ulv som har lyst til å (Verb).» Og så danset han (Dans) med tante (Jentenavn).
 
-De skar en (Dessert) i måneskinnet, sang (Sang), og ulven spiste tre biter. Ved soloppgang var han herr (Etternavn 2) igjen, med full mage og et (Følelse) ansikt.
+De skar en (Dessert) i måneskinnet, sang (Sang), og ulven spiste tre biter. Ved soloppgang var han herr (Etternavn 1) igjen, med full mage og et (Følelse) ansikt.
 
 ## Dracula-hotellet
 Oppe på et fjell i (Land) ligger Hotell Transylvania, drevet av grev (Guttenavn). Det har (Tall 1) rom, ingen vinduer i det hele tatt og et basseng fullt av (Drikke).
 
-De siste gjestene var en varulv, en mumie og en (Dyr) med kappe. De bestilte frokost: (Mat), (Frukt) og masse kaffe.
+De siste gjestene var en varulv, en mumie og en (Dyr) med kappe. De bestilte frokost: (Mat), (Frukt i flertall) og masse kaffe.
 
 Greven tok imot gjestene med et smil fullt av tenner og viste dem rommene. På rom (Tall 2) sto det en seng av (Materiale), en edderkopp som het (Navn 1) og et speil som ikke viste noe.
 
-Neste dag ga gjestene fem stjerner: «Service (Adjektiv), men veldig (Adjektiv 2). Vi kommer tilbake.» Greven ropte «(Utropsord)» og la seg fornøyd i kista si.
+Neste dag ga gjestene fem stjerner: «Servicen var (Adjektiv), men rommene var veldig (Adjektiv 2). Vi kommer tilbake.» Greven ropte «(Utropsord)» og la seg fornøyd i kista si.
 
 ## Trollet på loftet
 Besteforeldrene mine forteller at det bor et troll på det mørkeste loftet i gården og kommer ut om natta for å hente barna som ikke vil sove.
@@ -115,22 +115,22 @@ Man sier at det er (Adjektiv), hårete og lukter (Mat). At det har (Tall 1) øyn
 
 Men så bestemte en modig gutt som het (Guttenavn) seg for å ta kampen. Han gikk opp på loftet med en lommelykt og en (Substantiv) og ropte: «Troll, kom fram!»
 
-Trollet kom fram: det var lite, hadde lue av (Materiale 2) og var veldig søvnig. «Kan jeg sove litt her?», spurte det. Gutten sa ja, og nå sover de der sammen. Besteforeldrene forteller ikke lenger historien på samme måte.
+Trollet kom fram: det var lite, hadde en lue av (Materiale 2) og var veldig søvnig. «Kan jeg sove litt her?» spurte det. Gutten sa ja, og nå sover de der sammen. Besteforeldrene forteller ikke lenger historien på samme måte.
 
 ## Frankenstein begynner på skolen
-Frankenstein var (Tall 1) år og hadde aldri gått på skole. Skaperen hans, doktor (Etternavn), bestemte seg for å melde ham på en (Bygning).
+Frankenstein var (Tall 1) år og hadde aldri gått på skole. Skaperen hans, doktor (Etternavn), bestemte seg for å melde ham på skolen, som holdt til i en (Bygning) fra 1800-tallet.
 
-Første dag kom monsteret med sekk av (Materiale) og matpakke med (Mat). Barna stirret med åpen munn. Fru (Jentenavn) sa: «Sett deg ved siden av (Guttenavn).»
+Første dag kom monsteret med en sekk av (Materiale) og en matpakke med (Mat). Barna stirret med åpen munn. Læreren, (Jentenavn), sa: «Sett deg ved siden av (Guttenavn).»
 
 I (Skolefag) fikk Frankenstein toppkarakter. I gym knuste han en (Substantiv). Og i friminuttet spilte han (Sport) så hardt at ballen fløy helt til (By).
 
-Ved skoledagens slutt klappet alle og ropte «(Utropsord)». Frankenstein smilte, med boltene i nakken skinnende, og tenkte at skolen slett ikke var så ille.
+Ved skoledagens slutt klappet alle og ropte «(Utropsord)». Frankenstein smilte, med blanke bolter i nakken, og tenkte at skolen slett ikke var så ille.
 
 ## Spøkelsestoget i Tusenfryd
-I Tusenfryd i (By) står det et spøkelsestog som (Tall 1) mennesker står i kø for. Vi tre, (Guttenavn 1), (Jentenavn 1) og jeg, turte å gå inn.
+I Tusenfryd står det et spøkelsestog som (Tall 1) mennesker står i kø for. Vi tre, (Guttenavn 1), (Jentenavn 1) og jeg, turte å gå inn.
 
-Vogna rullet gjennom en mørk tunnel. Noe vått streifet (Kroppsdel). En stemme hvisket: «(Utropsord)». En (Dyr) i et edderkoppspinn lo mot oss.
+Vogna rullet gjennom en mørk tunnel. Noe vått streifet (Kroppsdel i bestemt form) min. En stemme hvisket: «(Utropsord)». En (Dyr) i et edderkoppspinn lo mot oss.
 
-Plutselig sprang et skjelett fram fra veggen. (Jentenavn 2) skrek så høyt at lampene ristet, og (Guttenavn 2) dukket ned i en (Møbel) i vogna.
+Plutselig sprang et skjelett fram fra veggen. (Jentenavn 1) skrek så høyt at lampene ristet, og (Guttenavn 1) gjemte seg bak en (Møbel) som sto i vogna.
 
-Da vi gikk ut, skalv vi alle sammen. Men vi kjøpte med en gang en billett til. Vi kjørte (Tall 2) ganger til, til eieren sa: «Dere er byens modigste (Yrke).»
+Da vi gikk ut, skalv vi alle sammen. Men vi kjøpte med en gang en billett til. Vi kjørte (Tall 2) ganger til, til eieren sa: «Dere er byens modigste (Yrke i flertall).»

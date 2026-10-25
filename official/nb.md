@@ -3,7 +3,19 @@
 Hver historie er «## Tittel» (ny) eller «## [id] Tittel» (oppdaterer den raden), så en linje med «tags:» (emnene i
 appen, på engelsk, og eventuelt «barnevennlig»), så teksten med luker som i redigeringen: (Adjektiv), (Navn 1).
 Lag SQL med `node scripts/official-sql.mjs out.sql nb`. Lukene må være ordtyper spillet kjenner (src/game/nb/words.ts),
-og testen i src/game/__tests__/official-nb.test.ts sjekker det.
+og testen i src/game/__tests__/official.test.ts sjekker det.
+
+Spillet retter en/ei/et og adjektivendelser rundt svarene, men bare når ordene står rett ved siden av luka. Derfor:
+- Bare tall på slutten gjentar samme svar: (Navn 1) to ganger er samme navn, (Navn) to ganger er to navn.
+- Bruk (Guttenavn 1)/(Jentenavn 1) når «han»/«hun» viser til navnet senere.
+- Ikke skriv et adjektiv mellom artikkel og substantivluke («en stor (Dyr)» blir «en stor ekorn»). Bruk en adjektivluke
+  eller flytt adjektivet. Ikke vis tilbake til en substantivluke med «den/det» eller «sin/sitt».
+- Ved eiendomsord og etter «den/det/hele» trengs bestemt form: (Kroppsdel i bestemt form), «hele (Dessert i bestemt form)».
+- (Sted) har egen bestemt form («biblioteket», «stranda»): skriv «til (Sted)», «ved (Sted)», aldri en artikkel foran.
+- (Utropsord) har med seg sitt eget utropstegn og (Sang) sine egne anførselstegn: skriv «(Utropsord)» og (Sang) uten
+  ekstra tegn inni. Spillet fjerner punktum og komma etter «Hurra!» der det trengs.
+- Adjektivluker etter «et», «den/det», «de», «mest», «noe», «Det var», et intetkjønnsord eller et flertallsord som
+  «draktene var» får riktig endelse. Bruk (Substantiv i flertall)/(Dyr i flertall) osv. etter tall.
 
 ## Syttende mai
 tags: Holiday, Kids; barnevennlig
@@ -94,13 +106,13 @@ Det er krise i Norge: Butikkene er tomme for brunost.
 
 «Dette er en (Adjektiv 1) dag for landet vårt», sier statsminister (Navn 1) på en pressekonferanse i (By 1).
 
-Folk står i kø fra klokka (Tall 1) om morgenen. En mann fra (By 2) har byttet bort hele (Substantiv i bestemt form) sin mot én eneste skive.
+Folk står i kø fra klokka (Tall 1) om morgenen. En mann fra (By 2) har byttet bort hele (Substantiv i bestemt form) mot én eneste skive.
 
 Eksperter mener krisen skyldes en (Adjektiv 2) (Dyr) som har spist opp hele lageret. Dyret veier nå (Tall 2) kilo og nekter å flytte på seg.
 
 I mellomtiden prøver folk å finne andre ting å ha på vaflene. Populære alternativer er (Mat), (Substantiv i flertall) og (Drikke).
 
-«Det smaker ikke det samme», sier (Navn 2), (Tall 3) år, mens hun (Verb i presens) nedover gata.
+«Det smaker ikke det samme», sier (Jentenavn), (Tall 3) år, mens hun (Verb i presens) nedover gata.
 
 ## Klasseturen
 tags: School, Kids, Adventure; barnevennlig
@@ -130,7 +142,7 @@ Helt siden jeg så deg for første gang i køen ved (Sted), har jeg ikke klart �
 
 Jeg drømmer om at vi en dag kan (Verb 1) sammen i (Land), spise (Mat) i solnedgangen og (Verb 2) til vi blir gamle.
 
-Hvis du føler det samme, så møt meg ved (Bygning i bestemt form) klokka (Tall) i morgen. Jeg kommer til å ha på meg (Klesplagg 2) og holde en (Dyr) i armene.
+Hvis du føler det samme, så møt meg ved (Bygning i bestemt form) klokka (Tall) i morgen. Jeg kommer til å ha på meg en (Klesplagg 2) og holde en (Dyr) i armene.
 
 Din hemmelige beundrer,
 (Navn 2)
@@ -278,13 +290,13 @@ Velkommen til (By), der verdens beste langrennsløpere skal gå (Tall 1) kilomet
 
 Det er (Tall 2) minusgrader og (Vær) i løypa. Smøreteamene har visst brukt (Mat) under skiene.
 
-Og der går starten! Den norske løperen (Navn 3) går (Adverb 1) ut. Han har spist (Tall 3) vafler til frokost og ser (Følelse) ut.
+Og der går starten! Den norske løperen (Guttenavn 1) går (Adverb 1) ut. Han har spist (Tall 3) vafler til frokost og ser (Følelse) ut.
 
 Men hva skjer nå? En (Adjektiv 1) (Dyr) har kommet seg inn i løypa! Dyret løper (Adverb 2) ved siden av lederen!
 
 «(Navn 2), hva tenker du?» «Dette har jeg aldri sett før, (Navn 1). Det minner meg om da jeg selv gikk på ski med (Klesplagg) på hodet.»
 
-Mot slutten blir det spurt. (Navn 3) kaster seg over målstreken og vinner med (Tidsrom)! Han feirer med å (Verb) foran kongen.
+Mot slutten blir det spurt. (Guttenavn 1) kaster seg over målstreken og vinner med (Tidsrom)! Han feirer med å (Verb) foran kongen.
 
 ## Spøkelset på hytta
 tags: Spooky, Kids; barnevennlig

@@ -1,9 +1,9 @@
-# Idrettspakken
+# Sportspakken
 
 ## Cupfinalen
-Det var cupfinalen, og stadion i (By) var fylt med (Tall 1) tilskuere. Supporterne hadde (Farge) drakter og sang (Sang).
+Det var cupfinalen, og stadion i (By) var fylt med (Tall 1) tilskuere. Alle draktene på tribunen var (Farge), og supporterne sang (Sang).
 
-Kapteinen, (Guttenavn 1) (Etternavn), løp inn med et (Følelse) ansikt. Dommeren blåste i fløyta: «(Lyd)!» Kampen var i gang.
+Kapteinen, (Guttenavn 1) (Etternavn), løp inn med et (Følelse) ansikt. Dommeren blåste i fløyta: «(Lyd)». Kampen var i gang.
 
 I det femte minutt scoret (Guttenavn 3) fra (Tall 2) meters hold. Keeperen mistet ballen og sa «(Utropsord)». I andre omgang utlignet motstanderne etter et straffespark.
 
@@ -14,34 +14,34 @@ Det er verdenscup i skiskyting i Holmenkollen. Stemningen er elektrisk, og (Tall
 
 Den norske løperen (Guttenavn) kommer inn på skytebanen. Han puster tungt, tar geværet og sikter. Skudd, skudd, skudd. Han treffer (Tall 2) av fem.
 
-«(Utropsord)!» roper kommentatoren. Løperen svinger ut på løypa igjen og går som en (Dyr). Han passerer den ene konkurrenten etter den andre.
+«(Utropsord)» roper kommentatoren. Løperen svinger ut på løypa igjen og går som en (Dyr). Han passerer den ene konkurrenten etter den andre.
 
 På målstreken løfter han armene og skriker «(Lyd)». Gull! Han får en medalje av (Materiale), en blomsterbukett og en tur på skuldrene til de andre. Så spiser han (Mat) og sovner på pallen.
 
 ## Håndball med bestemor
 Bestemor (Jentenavn) har spilt håndball i (Tall 1) år. Hun spiller i veteranlaget hver torsdag, og ingen tør å utfordre henne.
 
-I går utfordret jeg henne til en kamp. Jeg tok med meg ballen og (Klesplagg). Hun møtte opp i treningsdress og med en (Substantiv) i lomma.
+I går utfordret jeg henne til en kamp. Jeg tok med meg ballen og en (Klesplagg). Hun møtte opp i treningsdress og med en (Substantiv) i lomma.
 
-Hun kastet først. Ballen suste som en (Dyr). Jeg bommet, og hun sa «(Utropsord)». Jeg bommet neste også og sa «(Lyd)».
+Hun kastet først. Ballen suste som en (Dyr). Jeg bommet, og hun sa «(Utropsord)». Jeg bommet på neste også og sa «(Lyd)».
 
 Resultatet: 21–2. Hun tilbød meg en (Dessert) som trøst. Jeg takket og lovte å trene. Neste gang tar jeg med meg broren min.
 
 ## Landslaget til EM
-Norge har kommet til EM i fotball, og hele landet er i feber. Alle flagg henger ute, og alle har på seg røde drakter og lue av (Materiale).
+Norge har kommet til EM i fotball, og hele landet er i feber. Alle flagg henger ute, og alle har på seg røde drakter og luer av (Materiale).
 
-Landslagstreneren, (Guttenavn) (Etternavn), har valgt spillerne sine: keeper (Guttenavn 2), forsvarer (Guttenavn 3) og angriper (Guttenavn 4). Han sier: «Vi spiller med (Følelse).»
+Landslagstreneren, (Guttenavn) (Etternavn), har valgt spillerne sine: keeper (Guttenavn 2), forsvarer (Guttenavn 3) og angriper (Guttenavn 4). Han sier: «Vi er (Følelse), og vi er klare.»
 
 Første kamp mot (Land) vinner vi 2–1. Andre kamp mot (Land 2) taper vi 0–1. Tredje kamp ender uavgjort. Vi går videre på målforskjell.
 
-I kvartfinalen taper vi på straffer, og alle gråter i (Tidsrom). Men vi sang (Sang) hele veien hjem. Neste år vinner vi. Det sier vi hvert år.
+I kvartfinalen taper vi på straffer, og alle gråter i (Tidsrom). Men vi synger (Sang) hele veien hjem. Neste år vinner vi. Det sier vi hvert år.
 
 ## Svømmehallen
-Mandag morgen dro jeg til svømmehallen for å komme i form. Jeg hadde kjøpt en (Farge) badedrakt og en badehette med (Dyr) på.
+Mandag morgen dro jeg til svømmehallen for å komme i form. Jeg hadde kjøpt en (Farge) badedrakt og en badehette med en (Dyr) på.
 
 Badevakta, herr (Etternavn), sa: «Husk å dusje først.» Jeg dusjet i (Tall 1) sekunder. Så hoppet jeg uti i den dype enden.
 
-Vannet var kaldt som (Substantiv). Jeg svømte (Tall 2) lengder og ble andpusten. En (Yrke) i banen ved siden av overtok meg med et bredt smil.
+Vannet var like kaldt som en (Substantiv) i fryseren. Jeg svømte (Tall 2) lengder og ble andpusten. En (Yrke) i banen ved siden av tok meg igjen med et bredt smil.
 
 Etterpå satt jeg i garderoben og spiste (Mat). Jeg lovte å komme tilbake i morgen. Det gjorde jeg ikke. Men det var en god start.
 
@@ -57,7 +57,7 @@ I mål fikk jeg en medalje av (Materiale) og en banan. Jeg kom som nummer (Tall 
 ## Kvinnelandslaget i håndball
 Kvinnelandslaget spilte finale i håndball. Hallen i (By) var fylt, og trommene dundret.
 
-Kapteinen, (Jentenavn) (Etternavn), hoppet opp og skjøt fra (Tall 1) meter. Ballen suste forbi keeperen og inn. Hallen eksploderte: «(Utropsord)!»
+Kapteinen, (Jentenavn) (Etternavn), hoppet opp og skjøt fra (Tall 1) meter. Ballen suste forbi keeperen og inn. Hallen eksploderte: «(Utropsord)»
 
 Det var uavgjort etter 60 minutter. Ekstraomgangen gikk uten mål. Så kom det straffekast, og alle holdt pusten.
 
@@ -72,14 +72,14 @@ Jeg trente videre. Jeg spiste (Mat) til frokost, lunsj og middag, og jeg løp fo
 
 På løpsdagen sto jeg i en kjempeflokk med (Tall 1) løpere. Ved siden av meg sto (Kjendis), utkledd som en (Substantiv). Startskuddet gikk, og jeg løp. Etter 35 kilometer døde jeg innvendig. Jeg var så (Adjektiv) at en dame på hundre år gikk forbi meg.
 
-Men jeg krabbet over mållinjen. Jeg fikk en medalje, en banan og en kald (Drikke 2). Jeg lovte å aldri gjøre det igjen. Neste år melder jeg meg på igjen.
+Men jeg krabbet over mållinjen. Jeg fikk en medalje, en banan og en iskald flaske (Drikke 2). Jeg lovte å aldri gjøre det igjen. Neste år melder jeg meg på igjen.
 
 ## Fotballturnering på skolen
 I dag er det skolens fotballturnering. Klassene spiller mot hverandre, og lærerne er dommere. Pokalen er en kjempestor skål av (Materiale).
 
 Klassen vår, 6A, hadde en plan: forsvar, forsvar og litt (Substantiv). Keeperen vår, (Guttenavn), var (Adjektiv) og hoppet som en (Dyr).
 
-I første kamp vant vi 3–0. I andre tapte vi 0–4, fordi (Jentenavn) scoret selvmål. I tredje kamp spilte vi uavgjort, og læreren (Etternavn) ropte «(Utropsord)».
+I første kamp vant vi 3–0. I andre tapte vi 0–4, fordi (Jentenavn) scoret selvmål. I tredje kamp spilte vi uavgjort, og lærer (Etternavn) ropte «(Utropsord)».
 
 Vi kom ikke til finalen. Men vi fikk is og en følelse av at vi var vinnere likevel. Det er det man sier når man taper.
 
@@ -104,16 +104,16 @@ Ingen ble skadet. Læreren klappet og sa det var det beste hun noen gang hadde s
 ## Alpint
 Hver vinter drar vi på skiferie i (Land). Jeg kan nesten stå på ski, men broren min (Guttenavn) er en ekte mester.
 
-Første dag sto jeg på en bakketopp i (Tall 1) minutter uten å bevege meg. Andre dag skled jeg ned og landet i en snøfonn. Tredje dag brakk jeg (Kroppsdel).
+Første dag sto jeg på en bakketopp i (Tall 1) minutter uten å bevege meg. Andre dag skled jeg ned og landet i en snøfonn. Tredje dag brakk jeg (Kroppsdel i bestemt form).
 
-Broren min kjørte ned de svarte pistene, hoppet over (Substantiv i flertall) og ropte «(Utropsord)». Jeg satt på restauranten og drakk varm (Drikke) med legen.
+Broren min kjørte ned de svarte pistene, hoppet over (Substantiv i flertall) og ropte «(Utropsord)». Jeg satt på restauranten og drakk en kopp (Drikke) sammen med legen.
 
 Selv om jeg kom hjem med gips, var det en fin ferie. Neste år vil jeg dra på ski igjen. Kanskje tar jeg på meg en lue i (Farge) for å se raskere ut.
 
 ## Golfbanen
 Bestefar spiller golf hver tirsdag. Han har en gammel bag av (Materiale), (Tall 1) køller og en caps der det står «(Tulleord)».
 
-I dag tok han meg med. Jeg slo mitt første slag, og ballen fløy ut i skogen og traff en (Dyr). «(Utropsord)!» ropte jeg.
+I dag tok han meg med. Jeg slo mitt første slag, og ballen fløy ut i skogen og traff en (Dyr). «(Utropsord)» ropte jeg.
 
 Bestefar viste meg hvordan man holder køllen. Neste slag gikk bedre: ballen rullet inn i en sandbunker. Jeg brukte (Tall 2) slag på å komme meg ut.
 
@@ -129,10 +129,10 @@ Det brøt ut slagsmål midt i andre periode. Dommerne sendte (Tall 1) spillere p
 Kampen endte 3–2 til Norge. Vi sang (Sang), spiste (Mat) og danset (Dans) på vei hjem. Det var den beste kvelden i hele sesongen.
 
 ## Fotball i gata
-Da jeg var liten, spilte vi fotball i gata hver dag etter skolen. Målene var to (Substantiv i flertall), og banen var en (Sted).
+Da jeg var liten, spilte vi fotball i gata hver dag etter skolen. Målene var to (Substantiv i flertall), og banen gikk helt bort til (Sted).
 
 Lagene var alltid de samme: jeg, (Guttenavn) og (Jentenavn) mot de andre. Vi spilte til det ble mørkt, eller til noen skjøt ballen inn i en hage.
 
-Naboen, herr (Etternavn), tok ballen i (Tall 1) tilfeller og sa «(Utropsord)». Vi lånte en ny og begynte på nytt. Det var den beste tiden i livet mitt.
+Naboen, herr (Etternavn), tok ballen (Tall 1) ganger og sa «(Utropsord)». Vi lånte en ny og begynte på nytt. Det var den beste tiden i livet mitt.
 
 Nå er jeg voksen og spiller på en ekte bane. Men jeg savner gata, ballen av (Materiale) og følelsen av at alt er mulig.

@@ -1,4 +1,4 @@
-# Historiepakken
+# Den historiske pakken
 
 ## Vikingene kommer
 Det er år 793, og en flåte på (Tall 1) langskip nærmer seg kysten av (Land). Høvdingen, (Guttenavn) Jernside, står i baugen med et sverd av (Materiale).
@@ -7,12 +7,12 @@ Munkene i klosteret ser skipene og roper «(Utropsord)». De gjemmer sølvet i e
 
 Vikingene tar (Mat), (Substantiv i flertall) og alt gull de finner. En munk spør: «Kan jeg få en (Substantiv) tilbake?» Høvdingen tenker seg om og svarer «(Lyd)».
 
-Hjemme i Norge feiret de seieren med mjød og (Dans). Skalden sang om dagen: «Det var en gang et (Adjektiv) tokt …» Og det var bare begynnelsen.
+Hjemme i Norge feirer de seieren med mjød og (Dans). Skalden dikter et kvad om dagen: «Det var en gang et (Adjektiv) tokt …» Og det var bare begynnelsen.
 
 ## Harald Hårfagre samler Norge
 Rundt år 872 ble Harald Hårfagre konge av hele Norge etter slaget ved Hafrsfjord. Han hadde lovet å ikke klippe håret før landet var samlet.
 
-Etter (Tall 1) år var han endelig ferdig og lot håret klippe. Det var (Adjektiv 1) og så langt at det trengte (Tall 2) kammer.
+Etter (Tall 1) år var han endelig ferdig og klippet håret. Det var (Adjektiv 1) og så langt at det trengte (Tall 2) kammer.
 
 Haralds menn ropte «(Utropsord)» og bar ham på skjoldene. Han bygde gårder, delte ut land og spiste (Mat) med (Drikke) hver kveld.
 
@@ -30,31 +30,31 @@ Uten Snorre ville vi ikke visst så mye om vikingtida. Så neste gang du leser e
 ## Margrete og Kalmarunionen
 Margrete den første forente tre land: Danmark, Norge og Sverige. Hun var (Adjektiv) og klok, og alle hørte på henne når hun snakket.
 
-Hun styrte fra et slott i (By). Hver dag møtte hun rådgivere, og hver kveld spiste hun (Mat) med (Familiemedlem i flertall).
+Hun styrte fra et slott i (By). Hver dag møtte hun rådgivere, og hver kveld spiste hun (Mat) med en (Familiemedlem) fra Sverige.
 
-En dag kom en utsending fra (Land) og krevde (Tall 1) gullmynter. Margrete reiste seg og sa: «(Utropsord).» Utsendingen forlot rommet med bøyd hode.
+En dag kom en utsending fra (Land) og krevde (Tall 1) gullmynter. Margrete reiste seg og sa bare «(Utropsord)», og utsendingen forlot rommet med bøyd hode.
 
 Hun døde i år (Tall 2) og ble gravlagt i Roskilde domkirke. Folk sier at hun fortsatt vandrer rundt på slottet, i en (Farge) kjole, og mumler (Sang).
 
 ## Fridtjof Nansen og Fram
 Fridtjof Nansen var en forsker som ville nå Nordpolen. Han bygde et skip som het Fram, skrudd sammen av (Materiale) og så sterkt at isen ikke kunne knuse det.
 
-Han seilte mot nord og lot skipet fryse fast i isen. I (Tall 1) måneder drev de med isen mens besetningen spilte kort, spilte (Instrument) og spiste (Mat). Om kveldene kom en nysgjerrig (Dyr) og kikket inn gjennom koøyet.
+Han seilte mot nord og lot skipet fryse fast i isen. I (Tall 1) måneder drev de med isen mens besetningen spilte kort, spilte (Instrument) og spiste (Mat). Om kveldene kom en (Dyr) og kikket nysgjerrig inn gjennom koøyet.
 
 Til slutt skjønte Nansen at skipet aldri ville nå Nordpolen. Han tok en slede, (Tall 2) hunder og en kamerat som het (Guttenavn) og gikk videre over isen.
 
 Kulda var så (Adjektiv) at skjegget frøs til is, og hver gang de nøs, sa det «(Lyd)». De overvintret i en hytte av stein og spiste hvalross hver eneste dag.
 
-De nådde ikke helt fram, men kom lengre nord enn noen før. De vendte hjem som helter, og folk ropte «(Utropsord)». Nansen fikk senere Nobels fredspris.
+De nådde ikke helt fram, men kom lenger nord enn noen før dem. De vendte hjem som helter, og folk ropte «(Utropsord)». Nansen fikk senere Nobels fredspris.
 
 ## Roald Amundsen og Sydpolen
-Roald Amundsen ville være først til Sydpolen. Han kjøpte (Tall 1) hunder, en slede og skiene som var best i verden, laget av (Materiale).
+Roald Amundsen ville være først til Sydpolen. Han kjøpte (Tall 1) hunder, en slede og verdens beste ski, laget av (Materiale).
 
 Samtidig dro engelskmannen Scott på samme ferd. Amundsen ropte «(Utropsord)» da han hørte det, og skyndte seg av sted.
 
 De gikk gjennom snøstorm og kulde. Hundene gjøv, og mennene spiste (Mat). Hver kveld sang de (Sang) for å holde motet oppe. En dag sto en (Dyr) midt i sporet og nektet å flytte seg.
 
-Amundsen hadde lært av samene og gikk kledd i (Klesplagg) av reinskinn. Likevel var kulda så (Adjektiv) at nesetippen hans ble (Farge).
+Amundsen hadde lært av samene og gikk kledd i en (Klesplagg) av reinskinn. Likevel var kulda så (Adjektiv) at nesetippen hans ble (Farge).
 
 14. desember 1911 sto Amundsen på Sydpolen, og det norske flagget blafret i vinden. Han var først. Han satte opp et telt, la igjen et brev og en (Substantiv) til Scott, tok et bilde, drakk (Drikke) og dro hjem som helt. Scott kom fram (Tall 2) dager senere.
 
@@ -70,27 +70,27 @@ I dag er maleriet verdt millioner. Det henger på et museum i Oslo, og turistene
 ## Eidsvoll 1814
 I 1814 samlet (Tall 1) menn seg på Eidsvoll for å skrive en grunnlov. De kom ridende, til fots og i vogner.
 
-Lederen, Christian Magnus Falsen, åpnet møtet med et «(Utropsord)». Så diskuterte de i (Tidsrom). De var uenige om alt: kongen, kirka og (Substantiv).
+Lederen, Christian Magnus Falsen, åpnet møtet med et «(Utropsord)». Så diskuterte de i (Tidsrom). De var uenige om alt: kongen, kirka og (Substantiv i bestemt form).
 
 Til slutt ble de enige. Grunnloven ble undertegnet 17. mai, og landet ble selvstendig. Mennene feiret med (Mat) og (Drikke).
 
 Siden da feirer vi 17. mai med barnetog, pølser og is. Eidsvollsmennene ville ha vært stolte, selv om de neppe hadde spist (Tall 2) is.
 
 ## Stavkirken
-For mange hundre år siden bygde nordmenn kirker av tre. De kalles stavkirker, og de står fortsatt, med drager på taket og tak som en (Dyr).
+For mange hundre år siden bygde nordmenn kirker av tre. De kalles stavkirker, og de står fortsatt, med drager på taket og tak formet som ryggen på en (Dyr).
 
 Mesterbyggeren, (Guttenavn), brukte (Tall 1) år på å bygge kirka i (By). Han hadde en øks, en (Verktøy) og en lærling som hette (Guttenavn 2).
 
-Hver eneste planke var utskåret med mønstre av (Fantasivesen i flertall) og (Dyr i flertall). Folk kom langveisfra for å se det og sa «(Utropsord)».
+Hver eneste planke var utskåret med mønstre av (Fantasivesen i flertall) og (Dyr i flertall). Folk kom langveisfra for å se den og sa «(Utropsord)».
 
 I dag er stavkirkene turistmål. Lukta av tjære er den samme som for 800 år siden. Og hvis du hører noen hviske «(Lyd)» i krokene, er det nok bare vinden.
 
 ## Svartedauen
-På 1300-tallet kom pesten til Norge med et skip som la til kai i (By). Folk kalte den Svartedauen, og de beskyttet seg med (Substantiv i flertall) og duftende (Frukt).
+På 1300-tallet kom pesten til Norge med et skip som la til kai i (By). Folk kalte den Svartedauen, og de beskyttet seg med (Substantiv i flertall) og duftende (Frukt i flertall).
 
-Legene, iført masker som en (Dyr), gikk rundt i gatene og prøvde å kurere de syke med (Drikke). Det virket ikke.
+Legene, iført masker som lignet en (Dyr), gikk rundt i gatene og prøvde å kurere de syke med (Drikke). Det virket ikke.
 
-En lokal (Yrke) mente at det hjalp å gni seg på (Kroppsdel) med (Grønnsak). Det virket heller ikke, men folk holdt seg i alle fall (Tall 1) meter unna ham.
+En lokal (Yrke) mente at det hjalp å gni seg på (Kroppsdel i bestemt form) med (Grønnsak). Det virket heller ikke, men folk holdt seg i alle fall (Tall 1) meter unna ham.
 
 Hele bygder døde ut, og landet ble tynt befolket. Det var en (Adjektiv) tid. De som overlevde, ble rikere. Arbeiderne krevde høyere lønn, og godseierne sa «(Utropsord)».
 
@@ -114,7 +114,7 @@ Under krigen mot Sverige seilte han mot en stor svensk flåte med bare (Tall 1) 
 
 Svenskene ropte «(Utropsord)» og trakk seg tilbake. Tordenskjold lo og spiste (Mat). Han hadde vunnet uten å skyte et eneste skudd.
 
-I Marstrand gjorde han det samme trikset på land. Han lot de samme (Tall 2) soldatene marsjere rundt kvartalet igjen og igjen, med nye (Klesplagg i flertall) hver gang. Den svenske kommandanten, (Guttenavn), telte til han ble svimmel, og overga seg. Tordenskjold feiret med (Drikke) og danset (Dans) på dekk.
+I Marstrand gjorde han det samme trikset på land. Han lot de samme (Tall 2) soldatene marsjere rundt kvartalet igjen og igjen, med nye (Klesplagg i flertall) hver gang. Den svenske kommandanten, (Guttenavn), talte til han ble svimmel, og overga seg. Tordenskjold feiret med (Drikke) og danset (Dans) på dekk.
 
 Han døde i en duell i 1720, bare 30 år gammel. I dag står det en statue av ham i Oslo, med sverd i hånden og en (Dyr) ved føttene.
 
@@ -125,7 +125,7 @@ I flere tiår hadde de holdt møter, skrevet brev og delt ut flygeblader. De sam
 
 En stortingsmann som het (Guttenavn) holdt en lang tale om at kvinner heller burde holde seg til (Hobby). Kvinnene på galleriet lo så høyt at han mistet manuset.
 
-Men kvinnene ga seg ikke. De marsjerte i (Farge) kjoler og hadde med seg plakater av (Materiale). En av dem bar en (Substantiv) over hodet, og ingen vet helt hvorfor. Til slutt ga politikerne seg, og loven ble vedtatt.
+Men kvinnene ga seg ikke. De marsjerte gjennom gatene med plakater av (Materiale), og alle kjolene var (Farge). En av dem bar en (Substantiv) over hodet, og ingen vet helt hvorfor. Til slutt ga politikerne seg, og loven ble vedtatt.
 
 Første gang kvinnene stemte, stilte de seg i kø foran valglokalet i (By). De stemte, smilte og dro hjem og lagde (Mat). Som om det var det mest naturlige i verden.
 
@@ -136,14 +136,14 @@ Oljearbeiderne tok helikopter ut til plattformene, jobbet i (Tall 1) uker og var
 
 Pengene ble satt inn i et fond, kalt Oljefondet, som i dag er verdt (Tall 3) milliarder. Politikerne sa «(Utropsord)» og lovte å bruke dem klokt.
 
-I dag spøker vi med at hver nordmann er millionær. Vi kjøper dyr (Mat 2) og bor i hus av (Materiale). Men vi skjønner at oljen en dag tar slutt, og da trenger vi nye ideer.
+I dag spøker vi med at hver nordmann er millionær. Vi kjøper (Mat 2) til overpris og bor i hus av (Materiale). Men vi skjønner at oljen en dag tar slutt, og da trenger vi nye ideer.
 
 ## Leif Eriksson
-Leif Eriksson var sønn av Erik den røde. Han seilte fra Grønland og kom til et land som han kalte Vinland, fordi det vokste vill (Frukt) der.
+Leif Eriksson var sønn av Erik den røde. Han seilte fra Grønland og kom til et land som han kalte Vinland, fordi det vokste (Frukt i flertall) overalt der.
 
 Han hadde med seg (Tall 1) menn og et skip av (Materiale). Underveis spiste de tørrfisk, sang (Sang) og kranglet om hvem som skulle ro. De gikk i land og bygde hus av torv. Så møtte de urbefolkningen og sa «(Utropsord)».
 
-En av mennene, en gammel kar som het (Guttenavn), forsvant en hel dag. Da han kom tilbake, var han (Følelse) og hadde munnen full av bær. «Jeg har funnet en (Substantiv)!», ropte han. Ingen forsto hva han mente.
+En av mennene, en gammel kar som het (Guttenavn), forsvant en hel dag. Da han kom tilbake, var han (Følelse) og hadde munnen full av bær. «Jeg har funnet en (Substantiv)!» ropte han. Ingen forsto hva han mente.
 
 De så også en (Dyr) så stor som en låve og bestemte seg for ikke å spørre hva den het.
 

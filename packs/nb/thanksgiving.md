@@ -3,23 +3,23 @@
 ## Rypa som stakk av
 Det skulle bli søndagsmiddag, men rypa (Navn 1) hadde andre planer. Den hørte familien (Etternavn) snakke om menyen og bestemte seg for å flykte.
 
-Den hoppet ut av vinduet i et (Rom) og løp gjennom hagen. Etter den kom bestefar (Guttenavn) med et (Verktøy) i hånden og ropte «(Utropsord)».
+Den hoppet ut av vinduet på (Rom i bestemt form) og løp gjennom hagen. Etter den kom bestefar (Guttenavn) med et (Verktøy) i hånden og ropte «(Utropsord)».
 
-Rypa hoppet opp på en (Kjøretøy) som kjørte forbi og havnet i (By), der den utga seg for å være (Yrke). Ingen mistenkte noe, for den hadde hatt på seg en lue av (Materiale).
+Rypa hoppet opp på en (Kjøretøy) som kjørte forbi og havnet i (By), der den utga seg for å være (Yrke). Ingen mistenkte noe, for den hadde på seg en lue av (Materiale).
 
 Til slutt spiste familien (Mat) og (Grønnsak), og rypa sendte et postkort fra (Land): «Fantastisk ferie. Ikke vent på meg.»
 
 ## Sopptur med bestemor
 Hver høst drar bestemor (Jentenavn) og jeg på sopptur i skogen ved (Sted). Hun har en kurv av (Materiale) og en kniv som hun aldri låner bort.
 
-Vi går sakte, for bestemor stopper ved hver eneste (Substantiv). «Se her!», roper hun. «En kantarell!» Det er en (Adjektiv) kongsopp, men hun sier det er en kantarell likevel.
+Vi går sakte, for bestemor stopper hver gang hun ser en (Substantiv). «Se her!» roper hun. «En kantarell!» Det er en (Adjektiv) kongsopp, men hun sier det er en kantarell likevel.
 
 Jeg finner en rød sopp med hvite prikker og roper «(Utropsord)». Bestemor tar den ut av hånden min og sier: «Den er giftig. Men den er fin å se på.»
 
 Hjemme steker vi soppen i smør og spiser den med (Mat). Det er den beste maten jeg vet, og jeg spiser (Tall 1) porsjoner. Bestemor spiser fem.
 
 ## Elgjakt
-Hver høst drar pappa og onkel (Guttenavn) på elgjakt i fjellet ved (Sted). De har med seg gevær, en termos med (Drikke) og matpakker med (Mat).
+Hver høst drar pappa og onkel (Guttenavn) på elgjakt i fjellet ovenfor (By). De har med seg gevær, en termos med (Drikke) og matpakker med (Mat).
 
 Jakta varer i (Tall 1) dager. De sitter på hvert sitt tårn og venter. Pappa sovner og sier «(Lyd)» i søvne. Onkel ser en (Dyr) og tror det er en elg.
 
@@ -28,9 +28,9 @@ Til slutt ser de en ekte elg, så stor som en (Kjøretøy). De blir så forbause
 De drar hjem med tomme hender, men med en god historie. Mamma sier at hun heller kjøper elgkjøtt i butikken. Det gjør hun.
 
 ## Høsttakkefesten
-I kirka i (By) holder de høsttakkefest. Alle tar med seg noe fra hagen: (Grønnsak i flertall), (Frukt i flertall) og en stor (Substantiv 1).
+I kirka i (By) holder de høsttakkefest. Alle tar med seg noe fra hagen: (Grønnsak i flertall), (Frukt i flertall) og en (Substantiv 1) på størrelse med et bildekk.
 
-Presten, (Guttenavn) (Etternavn), holder en preken om (Følelse 1) og høst. Han sier at vi skal være takknemlige for alt vi har, også for (Mat).
+Presten, (Guttenavn) (Etternavn), holder en preken om høsten og om å være (Følelse 1). Han sier at vi skal være takknemlige for alt vi har, også for (Mat).
 
 Koret synger (Sang), og organisten spiller så høyt at en (Substantiv 2) faller ned fra taket. Bestemor sier «(Utropsord)» og blir (Følelse 2).
 
@@ -39,7 +39,7 @@ Etter gudstjenesten deler de ut kaffe og kaker. Alle går hjem med en pose epler
 ## Høstferien
 Det er høstferie, og familien (Etternavn) skal på hytta. Bilen er full av (Substantiv i flertall), (Mat 1) og en hund som heter (Navn 1).
 
-Hytta ligger ved (Sted) og har ikke strøm. Vi tenner opp i ovnen og spiller kort med lommelykt. Pappa lager (Mat 2) på stekeovnen, og mamma sier «(Utropsord)».
+Hytta ligger ved (Sted) og har ikke strøm. Vi tenner opp i ovnen og spiller kort med lommelykt. Pappa lager (Mat 2) på vedovnen, og mamma sier «(Utropsord)».
 
 Dagene går med turer i skogen, plukking av tyttebær og lesing av (Tall 1) bøker. Lillebroren min (Guttenavn) faller i bekken og må tørke klærne foran ovnen.
 
@@ -57,7 +57,7 @@ Til lunsj spiste vi kokte poteter med (Mat) og drakk (Drikke). Det var den beste
 ## Kaker og kaffe
 Når bestemor har invitert, vet man hva man får: sju slags kaker og kaffe. Det er en gammel norsk tradisjon.
 
-Bordet bugnet av (Dessert), (Dessert 2), (Mat) og en kake med (Frukt) og krem. Tante (Jentenavn) hadde bakt en kake som lignet en (Substantiv).
+Bordet bugnet av (Dessert), (Dessert 2), (Mat) og en kake med (Frukt i flertall) og krem. Tante (Jentenavn) hadde bakt en kake som lignet en (Substantiv).
 
 Onkel (Guttenavn) spiste sju stykker og sa «(Utropsord)». Fetteren min sa at han ikke var sulten, men tok likevel (Tall 1) biter.
 
@@ -66,14 +66,14 @@ Etterpå satt vi i stua med kaffe i koppene og snakket om (Substantiv i flertall
 ## Lykkeliste
 Læreren vår, fru (Etternavn), har bedt oss skrive en liste over hva vi er takknemlige for. Her er min.
 
-Jeg er takknemlig for hunden min (Navn 1), som lukter (Mat), men som jeg elsker likevel. For mamma, som alltid lager (Mat 2). For broren min (Guttenavn), selv om han har tatt (Leke).
+Jeg er takknemlig for hunden min (Navn 1), som lukter (Mat), men som jeg elsker likevel. For mamma, som alltid lager (Mat 2). For broren min (Guttenavn), selv om han har ødelagt en (Leke) jeg fikk til jul.
 
-Jeg er takknemlig for den (Farge) himmelen i (Måned), for regnværsdager og for (Sport) på lørdager. For senga mi, for det varme (Klesplagg) mitt og for damen i kantina som av og til gir meg litt ekstra (Godteri).
+Jeg er takknemlig for den (Farge) himmelen i (Måned), for regnværsdager og for (Sport) på lørdager. For senga mi, for (Klesplagg i bestemt form) som holder meg varm, og for damen i kantina som av og til gir meg litt ekstra (Godteri).
 
 Og selvfølgelig er jeg takknemlig for at timene i (Skolefag) snart er over. Oi, det kan jeg ikke si! Da er jeg takknemlig for timene i (Skolefag 2), som er kjempefine.
 
 ## Dugnad
-Hver høst er det dugnad i borettslaget. Alle møter opp i arbeidsklær og med (Verktøy) i hånden. Formannen, herr (Etternavn), deler ut oppgaver.
+Hver høst er det dugnad i borettslaget. Alle møter opp i arbeidsklær og med en (Verktøy) i hånden. Styrelederen, herr (Etternavn), deler ut oppgaver.
 
 Jeg fikk jobben med å rake løv. Naboen (Guttenavn) skulle male gjerdet, og damen i tredje etasje, (Jentenavn), skulle lage kaffe og (Mat).
 
@@ -93,11 +93,11 @@ Etter maten sitter vi i sofaen og ser på (Tv-serie). Det er den beste tradisjon
 ## Bunadsdag i september
 En lørdag i september arrangerer bygda vår bunadsdag. Alle tar på seg bunaden og møter opp på torget i (By).
 
-Jeg hadde bunaden til oldemor, med sølv og brodert i (Farge). Den var for stor, så mamma hadde sydd inn (Tall 1) centimeter. Pappa hadde en vest som var for liten.
+Jeg hadde bunaden til oldemor, med sølvsøljer og broderier i (Farge). Den var for stor, så mamma hadde sydd inn (Tall 1) centimeter. Pappa hadde en vest som var for liten.
 
-På torget var det musikk, dans og salg av (Mat). Folk dansa (Dans) rundt et tre, og en gammel mann spilte (Instrument) så vakkert at alle ble stille.
+På torget var det musikk, dans og salg av (Mat). Folk danset (Dans) rundt et tre, og en gammel mann spilte (Instrument) så vakkert at alle ble stille.
 
-Jeg ble så stolt at jeg ropte «(Utropsord)». Etterpå spiste vi vafler med brunost og sa at bunaden var den fineste klærne i verden.
+Jeg ble så stolt at jeg ropte «(Utropsord)». Etterpå spiste vi vafler med brunost og sa at bunaden er verdens fineste plagg.
 
 ## Potetkake og lompe
 Hvert år lager familien (Etternavn) lompe og potetkaker til høsten. Vi bruker poteter fra hagen, mel og en klype salt.
@@ -109,7 +109,7 @@ De første ble brente, de neste ble rå, og så ble de perfekte. Vi spiste dem m
 Etterpå ropte alle «(Utropsord)» og lovte å lage det igjen. Det var den beste høstmaten, og potetskall er ikke så ille.
 
 ## Høsten i hagen
-Når høsten kommer, er det mye å gjøre i hagen. Jeg tok på meg (Klesplagg) og (Klesplagg 2) og gikk ut med en (Verktøy).
+Når høsten kommer, er det mye å gjøre i hagen. Jeg tok på meg en (Klesplagg) og en (Klesplagg 2) og gikk ut med en (Verktøy).
 
 Først plukket jeg epler og plommer. Det var (Tall 1) kilo, og alt skulle bli til syltetøy. Så raket jeg løv, som lå i store hauger i (Farge) og (Farge 2).
 
@@ -120,9 +120,9 @@ Til slutt tente jeg bål og stekte (Mat) på pinne. Det var en (Adjektiv) kveld 
 ## Familiebildet
 Hver høst insisterer mamma på å ta et bilde av hele familien foran en (Bygning). Hun sier det er en tradisjon, selv om det aldri går bra.
 
-I år var vi (Tall 1) personer. Mamma stilte inn selvutløseren og løp til plassen sin. Men bestefar lo, tante (Jentenavn) hadde lukkede øyne, og fetter (Guttenavn) viste fingeren bak alle.
+I år var vi (Tall 1) personer. Mamma stilte inn selvutløseren og løp til plassen sin. Men bestefar lo, tante (Jentenavn) hadde lukkede øyne, og fetter (Guttenavn) laget kaninører bak alle.
 
-Første bildet hadde en (Dyr) midt i bildet. Andre viste bestefars hånd foran linsa. På det tredje ropte alle «(Utropsord)».
+På det første bildet sto det en (Dyr) midt i bildet. Det andre viste bestefars hånd foran linsa. På det tredje ropte alle «(Utropsord)».
 
 Det fjerde ble perfekt. Mamma skrev det ut, rammet det inn og satte det på en (Møbel). Siden da leter vi alle etter hvem som ser verst ut.
 
@@ -133,4 +133,4 @@ Vi smører jernet med smør og heller på røra. Det sier «(Lyd)», og lukta av
 
 Vi spiser vaflene med brunost, syltetøy og rømme. Lillebroren min (Guttenavn) spiser (Tall 1) stykker og sier «(Utropsord)». Hunden (Navn 1) venter under bordet.
 
-Etterpå sitter vi foran ovnen med (Drikke) og ser på snøen som faller. Det er den beste kvelden i hele (Måned), og ingen vil legge seg.
+Etterpå sitter vi foran ovnen med hver vår kopp (Drikke) og ser på snøen som faller. Det er den beste kvelden i hele (Måned), og ingen vil legge seg.
