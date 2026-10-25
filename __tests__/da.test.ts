@@ -24,6 +24,14 @@ describe('Danish words', () => {
 		['glad', 'glad'],
 		['bange', 'bange'],
 		['sulten', 'sultent'],
+		['gammeldags', 'gammeldags'],
+		['tilfreds', 'tilfreds'],
+		['nervøs', 'nervøst'],
+		['super', 'super'],
+		['jaloux', 'jaloux'],
+		['pjusket', 'pjusket'],
+		['hvid', 'hvidt'],
+		['langsom', 'langsomt'],
 	])('et %s → %s', (w, n) => expect(neuterOf(w)).toBe(n));
 
 	it.each([
@@ -33,6 +41,22 @@ describe('Danish words', () => {
 		['lille', 'lille'],
 		['blå', 'blå'],
 		['bange', 'bange'],
+		['smuk', 'smukke'],
+		['grøn', 'grønne'],
+		['mørkegrøn', 'mørkegrønne'],
+		['træt', 'trætte'],
+		['tør', 'tørre'],
+		['lækker', 'lækre'],
+		['ulækker', 'ulækre'],
+		['pjusket', 'pjuskede'],
+		['klistret', 'klistrede'],
+		['forvirret', 'forvirrede'],
+		['langsom', 'langsomme'],
+		['frossen', 'frosne'],
+		['ny', 'nye'],
+		['jaloux', 'jaloux'],
+		['sort', 'sorte'],
+		['charmerende', 'charmerende'],
 	])('den %s → %s', (w, weak) => expect(weakOf(w)).toBe(weak));
 
 	it('has the plural of lille as små', () => expect(weakOf('lille', true)).toBe('små'));
@@ -45,6 +69,13 @@ describe('Danish words', () => {
 		expect(pluralOf('hund')).toBe('hunde');
 		expect(pluralOf('pige')).toBe('piger');
 		expect(pluralOf('chokoladekage')).toBe('chokoladekager');
+		expect(pluralOf('måge')).toBe('måger');
+		expect(pluralOf('klovn')).toBe('klovne');
+		expect(pluralOf('træ')).toBe('træer');
+		expect(genderOf('hagl')).toBe('t');
+		expect(genderOf('land')).toBe('t');
+		expect(genderOf('fjord')).toBe('e');
+		expect(genderOf('tyggegummi')).toBe('t');
 	});
 });
 
@@ -90,9 +121,55 @@ describe('Danish finished stories', () => {
 		expect(story('den (Tillægsord) kat', 'gammel')).toBe('den gamle kat');
 		expect(story('de (Tillægsord) hunde', 'lille')).toBe('de små hunde');
 		expect(story('min (Tillægsord) bror', 'lille')).toBe('min lille bror');
-		expect(story('(Navneord) var (Tillægsord).', 'hus', 'stor')).toBe('hus var stort.');
-		expect(story('(Navneord i flertal) var (Tillægsord).', 'hus', 'stor')).toBe('hus var store.');
+		expect(story('(Navneord) var (Tillægsord).', 'hus', 'stor')).toBe('Hus var stort.');
+		expect(story('(Navneord i flertal) var (Tillægsord).', 'hus', 'stor')).toBe('Hus var store.');
 		expect(story('Han var (Tillægsord).', 'stor')).toBe('Han var stor.');
+	});
+
+	it('uses the strong form after noget, intet, hvert and "et meget"', () => {
+		expect(story('Der var noget (Tillægsord) i sengen.', 'mærkelig')).toBe('Der var noget mærkeligt i sengen.');
+		expect(story('Der var intet (Tillægsord) ved det.', 'sjov')).toBe('Der var intet sjovt ved det.');
+		expect(story('Der boede et meget (Tillægsord) græskar.', 'stor')).toBe('Der boede et meget stort græskar.');
+		expect(story('Der boede en meget (Tillægsord) mand.', 'træt')).toBe('Der boede en meget træt mand.');
+		expect(story('Vi så hvert (Tillægsord) hus.', 'gul')).toBe('Vi så hvert gult hus.');
+	});
+
+	it('uses the weak form after "den mest" and "de mest"', () => {
+		expect(story('Du er den mest (Tillægsord) person, jeg kender.', 'sød')).toBe('Du er den mest søde person, jeg kender.');
+		expect(story('en af de mest (Tillægsord) dyr', 'smuk')).toBe('en af de mest smukke dyr');
+		expect(story('det mest (Tillægsord) dyr', 'træt')).toBe('det mest trætte dyr');
+	});
+
+	it('fixes den/det before a written adjective and a noun blank', () => {
+		expect(story('Vi sov i den nye (Rum).', 'køkken')).toBe('Vi sov i det nye køkken.');
+		expect(story('Vi sov i den nye (Rum).', 'stue')).toBe('Vi sov i den nye stue.');
+		expect(story('Hun tog min gamle (Tøj) på.', 'halstørklæde')).toBe('Hun tog mit gamle halstørklæde på.');
+	});
+
+	it("keeps the story's determiner when the player types their own article", () => {
+		expect(story('Jeg fandt en (Tillægsord) (Navneord).', 'stor', 'et æg')).toBe('Jeg fandt et stort æg.');
+		expect(story('Det er min (Navneord).', 'en kat')).toBe('Det er min kat.');
+		expect(story('Vi så den nye (Navneord).', 'et TV')).toBe('Vi så det nye TV.');
+	});
+
+	it('writes the genitive of names ending in s, x or z with an apostrophe', () => {
+		expect(story('(Drengenavn 1)s rygsæk og (Navn 2)s hat', 'Anders', 'Max')).toBe("Anders' rygsæk og Max' hat");
+		expect(story('Det er (Pigenavn)s tur.', 'Anna')).toBe('Det er Annas tur.');
+	});
+
+	it('capitalises an answer that starts a sentence', () => {
+		expect(story('(Tidsrum) går. Hun sagde: "(Lyd)".', 'tre timer', 'bum')).toBe('Tre timer går. Hun sagde: "Bum".');
+		expect(story('Klokken er syv. (Navn) kommer.', 'anna')).toBe('Klokken er syv. Anna kommer.');
+		expect(story('Han bor på (Tal). sal.', '3')).toBe('Han bor på 3. sal.');
+	});
+
+	it("doesn't double the punctuation an exclamation brings", () => {
+		expect(story('Vi råbte "(Udråb)!", og hun skreg.', 'Hurra!')).toBe('Vi råbte "Hurra!", og hun skreg.');
+		expect(story('"(Udråb)", siger far.', 'Ups!')).toBe('"Ups!" siger far.');
+		expect(story('"(Udråb)", siger far.', 'hov')).toBe('"Hov", siger far.');
+		expect(story('Han sagde: "(Udråb)."', 'Wow!')).toBe('Han sagde: "Wow!"');
+		expect(story('Folk sagde "(Udråb)", men et barn råbte.', 'Uha!')).toBe('Folk sagde "Uha!", men et barn råbte.');
+		expect(story('Mor råbte "(Udråb)".', 'Juhu!')).toBe('Mor råbte "Juhu!"');
 	});
 
 	it('leaves unanswered blanks alone', () => {

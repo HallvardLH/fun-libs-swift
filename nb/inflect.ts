@@ -39,6 +39,25 @@ const IRREGULAR_PLURALS: Record<string, string> = {
 	kjøkken: 'kjøkken',
 	is: 'is',
 	vann: 'vann',
+	bonde: 'bønder',
+	kamel: 'kameler',
+	mygg: 'mygg',
+	maur: 'maur',
+	veps: 'veps',
+	tang: 'tenger',
+	rot: 'røtter',
+	hulder: 'huldrer',
+	museum: 'museer',
+	te: 'teer',
+	mais: 'maiskolber',
+	ting: 'ting',
+	tre: 'trær',
+};
+
+const IRREGULAR_DEFINITES: Record<string, string> = {
+	museum: 'museet',
+	hulder: 'huldra',
+	iste: 'isteen',
 };
 
 /** "sykkel" → "sykl", "gammel" → "gaml": drops the unstressed e and simplifies a double consonant before it. */
@@ -68,7 +87,7 @@ export function genderOf(answer: string): Gender | null {
 	if (NOUNS[word]) return NOUNS[word];
 	const split = compoundSplit(word);
 	if (split) return NOUNS[split[1]];
-	if (/(het|ing)$/.test(word)) return 'f';
+	if (/(het|ing)$/.test(word) && syllables(word) > 1) return 'f';
 	if (/(sjon|isme|ist)$/.test(word)) return 'm';
 	if (/(eri|ment|um)$/.test(word)) return 'n';
 	return null;
@@ -93,9 +112,12 @@ export function pluralOf(noun: string): string {
 /** Definite singular: "hund" → "hunden", "kake" → "kaka", "eple" → "eplet". */
 export function definiteOf(noun: string): string {
 	const w = noun.toLowerCase();
+	if (IRREGULAR_DEFINITES[w]) return IRREGULAR_DEFINITES[w];
 	const split = compoundSplit(w);
 	if (split) return split[0] + definiteOf(split[1]);
 	const gender = NOUNS[w] ?? 'm';
+	// One-syllable words keep their -e: "kne" → "kneet", "te" → "teen", "skje" → "skjea".
+	if (w.endsWith('e') && syllables(w) === 1) return w + (gender === 'n' ? 'et' : gender === 'f' ? 'a' : 'en');
 	if (gender === 'n') return w.endsWith('e') ? `${w}t` : `${w}et`;
 	// Feminine nouns take -a here; -en is also correct Bokmål, but -a is what most people say.
 	if (gender === 'f') return w.endsWith('e') ? `${w.slice(0, -1)}a` : `${w}a`;
@@ -124,6 +146,7 @@ const ADJECTIVE_FORMS: Record<string, { neuter: string; weak: string; plural?: s
 	redd: { neuter: 'redd', weak: 'redde' },
 	fremmed: { neuter: 'fremmed', weak: 'fremmede' },
 	sprø: { neuter: 'sprøtt', weak: 'sprø' },
+	turkis: { neuter: 'turkis', weak: 'turkis' },
 };
 
 // -sk adjectives usually take no -t ("et norsk flagg"), but these do.
@@ -133,6 +156,8 @@ const SK_WITH_T = new Set(['frisk', 'fersk', 'rask', 'falsk', 'barsk', 'morsk'])
 export function neuterOf(adjective: string): string {
 	const w = adjective.toLowerCase();
 	if (ADJECTIVE_FORMS[w]) return ADJECTIVE_FORMS[w].neuter;
+	// A diphthong takes a single t: "flau" → "flaut", "grei" → "greit", "høy" → "høyt".
+	if (/(au|ei|øy|ai|oi|eu)$/.test(w)) return `${w}t`;
 	if (/[aeiouyæøå]$/.test(w)) return syllables(w) === 1 ? `${w}tt` : w;
 	if (/(ig|lig)$/.test(w)) return w;
 	if (w.endsWith('sk')) return SK_WITH_T.has(w) ? `${w}t` : w;

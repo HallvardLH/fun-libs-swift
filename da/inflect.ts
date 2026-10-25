@@ -56,26 +56,48 @@ const NEUTER: Record<string, string> = {
 	turkis: 'turkis',
 	bra: 'bra',
 	trist: 'trist',
+	fremmed: 'fremmed',
 	sulten: 'sultent',
 	doven: 'dovent',
 };
-const INVARIABLE = new Set(['lilla', 'orange', 'turkis', 'blå', 'grå', 'bra']);
+/** Adjectives that never change: "et jaloux barn", "de lilla huse". */
+const INVARIABLE = new Set(['lilla', 'orange', 'turkis', 'bra', 'jaloux', 'tilfreds', 'gratis', 'fælles', 'pink', 'beige', 'cool', 'sexy', 'super', 'mega', 'kanon', 'nice']);
+/** Adjectives with a short vowel that double the last consonant before -e: "smuk" → "smukke", "grøn" → "grønne". */
+const DOUBLING = ['smuk', 'grøn', 'tyk', 'dum', 'let', 'flot', 'træt', 'tør', 'grim', 'tom', 'slem', 'øm', 'kæk', 'glat', 'stum', 'krum', 'smal', 'skøn', 'tam', 'hot', 'plat', 'slap', 'fit', 'nem', 'kvik'];
+
+/** "tilfreds", "gammeldags", "fælles", "stakkels" never change; "nervøs" → "nervøst" does. */
+const ENDS_IN_S = /(?:[^aeiouyæøås]s|es|is)$/;
+
+const endsWithBase = (w: string, base: string) => w === base || (w.endsWith(base) && w.length >= base.length + 3);
 
 /** The form after "et": "stor" → "stort", "rød" → "rødt", "ny" → "nyt", "dansk" → "dansk". */
 export function neuterOf(adjective: string): string {
 	const w = adjective.toLowerCase();
 	if (NEUTER[w]) return NEUTER[w];
+	if (INVARIABLE.has(w) || ENDS_IN_S.test(w)) return w;
 	if (/e$/.test(w)) return w;
 	if (/(t|sk)$/.test(w) || /ende$/.test(w)) return w;
 	return `${w}t`;
 }
 
-/** The form after "den", "de", "min" and before plurals: "stor" → "store", "gammel" → "gamle", "doven" → "dovne", "lille" → "små" (plural). */
+/**
+ * The form after "den", "de", "min" and before plurals: "stor" → "store", "gammel" → "gamle", "doven" → "dovne",
+ * "lækker" → "lækre", "smuk" → "smukke", "forvirret" → "forvirrede", "langsom" → "langsomme", "lille" → "små" (plural).
+ */
 export function weakOf(adjective: string, plural = false): string {
 	const w = adjective.toLowerCase();
 	if (w === 'lille') return plural ? 'små' : 'lille';
-	if (w === 'gammel') return 'gamle';
-	if (INVARIABLE.has(w) || /e$/.test(w) || /ende$/.test(w)) return w;
-	if (/(el|en|er)$/.test(w) && syllables(w) > 1) return `${w.slice(0, -2)}${w.slice(-1)}e`;
+	if (w === 'ny' || w === 'fri') return `${w}e`;
+	if (INVARIABLE.has(w) || ENDS_IN_S.test(w) || /[aeiouyæøå]$/.test(w)) return w;
+	const double = DOUBLING.find((base) => endsWithBase(w, base));
+	if (double) return `${w}${w.slice(-1)}e`;
+	if (/som$/.test(w)) return `${w}me`;
+	// Participles: "forvirret" → "forvirrede", "klistret" → "klistrede".
+	if (/et$/.test(w) && syllables(w) > 1) return `${w.slice(0, -1)}de`;
+	// "sulten" → "sultne", "gammel" → "gamle", "lækker" → "lækre": the e goes, and a doubled consonant before it is simplified.
+	if (/(el|en|er)$/.test(w) && syllables(w) > 1) {
+		const stem = w.slice(0, -2).replace(/([^aeiouyæøå])\1$/, '$1');
+		return `${stem}${w.slice(-1)}e`;
+	}
 	return `${w}e`;
 }
