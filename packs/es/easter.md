@@ -1,27 +1,27 @@
 # El paquete de Pascua
 
 ## Las vacaciones de Semana Santa
-En Semana Santa, toda la familia (Apellido) se va a la costa. Cargamos el coche con (Número 1) maletas, una nevera llena de (Comida) y el perro (Nombre 1), que va (Verbo en gerundio) en el asiento de atrás.
+En Semana Santa, toda la familia (Apellido) se va a la costa. Cargamos el auto con (Número 1) maletas, una nevera llena de (Comida) y el perro (Nombre 1), que va (Verbo en gerundio) en el asiento de atrás.
 
 Llegamos a (Lugar) después de (Duración) de viaje. Papá dijo «(Exclamación)» cuando vio que el apartamento era más pequeño de lo que decía la foto, y mamá se puso a buscar el mar con unos prismáticos.
 
 Los días fueron perfectos: playa por la mañana, (Postre) por la tarde y paseos por la noche. El abuelo (Nombre masculino) se quedó dormido en la arena y se despertó con un cangrejo en la (Parte del cuerpo).
 
-El domingo, antes de volver, compramos un huevo de chocolate gigante. Nos lo comimos en el coche, entre todos, mientras sonaba (Canción) en la radio.
+El domingo, antes de volver, compramos un huevo de chocolate gigante. Nos lo comimos en el auto, entre todos, mientras sonaba (Canción) en la radio.
 
 ## Las torrijas de la abuela
 En Semana Santa, la abuela (Nombre femenino) hace torrijas. Es una tradición de (Número 1) generaciones y lleva (Duración) dominarla.
 
-La receta es secreta, pero me la sé. Primero, se cortan rebanadas de pan en trozos gruesos. Después, se mojan en leche con (Fruta) y un chorrito de (Bebida). Se pasan por huevo, y se fríen en aceite hasta que quedan (Color).
+La receta es secreta, pero me la sé. Primero, se corta el pan en rebanadas gruesas. Después, se mojan en leche con (Fruta) y un chorrito de (Bebida). Se pasan por huevo, y se fríen en aceite hasta que quedan de color (Color).
 
-Por último, se bañan con azúcar, canela y, el ingrediente especial de la abuela: un poco de (Dulce) rallado.
+Por último, se bañan con azúcar, canela y, el ingrediente especial de la abuela: un poco de ralladura de (Dulce).
 
 Cuando están listas, ella las coloca en una bandeja de (Material). Todos corremos a la cocina gritando «(Exclamación)». Siempre hay una pelea por la última. Y siempre la gana el abuelo.
 
 ## La búsqueda de los huevos
 El domingo de Pascua, el jardín de la abuela se convierte en un campo de aventura. El conejo de Pascua ha escondido (Número 1) huevos de chocolate en los lugares más (Adjetivo).
 
-Nos dieron una cestita de (Material) a cada uno. Mi prima (Nombre femenino) salió corriendo (Verbo en gerundio) hacia el (Mueble). Mi primo (Nombre masculino) se metió en un arbusto y encontró un huevo envuelto en papel de (Color).
+Nos dieron una cestita de (Material) a cada uno. Mi prima (Nombre femenino) salió corriendo (Verbo en gerundio) hacia el (Mueble). Mi primo (Nombre masculino) se metió en un arbusto y encontró un huevo envuelto en papel (Color).
 
 Yo me quedé quieta, observando. Vi un destello detrás del (Sustantivo) y me lancé. ¡Era el huevo dorado! Gané un premio: un (Juguete) y (Número 2) bombones.
 
@@ -34,7 +34,7 @@ Está agotado. Le duelen las patas, le pesa la cesta y tiene hambre. Se sienta e
 
 Entonces aparece un (Animal) que le pregunta: «¿Necesitas ayuda?». El conejo acepta. Juntos esconden los huevos restantes debajo del (Mueble), dentro de un (Sustantivo) y encima de un (Edificio).
 
-Cuando terminan, el conejo se va de vacaciones a (País). Lleva un sombrero de (Material), una maleta de (Color) y un mensaje para los niños: «Nos vemos el año que viene. Portaos bien y comed (Verdura)».
+Cuando terminan, el conejo se va de vacaciones a (País). Lleva un sombrero de (Material), una maleta (Color) y un mensaje para los niños: «Nos vemos el año que viene. Pórtense bien y coman (Verdura)».
 
 ## El huevo que se derritió
 Tengo un conejo de chocolate gigante. Mide (Número 1) centímetros, tiene las orejas de (Dulce) y lleva un lazo de color (Color).
@@ -66,7 +66,7 @@ Al pasar frente a la plaza, la carroza se atascó. El señor (Apellido 2) bajó,
 ## El picnic de primavera
 El primer día cálido de primavera, nos fuimos de picnic al parque de (Lugar). Mamá preparó una cesta con (Comida 1), (Comida 2) y un termo de (Bebida).
 
-Extendimos una manta (Adjetivo) sobre la hierba y nos sentamos. Papá sacó una pelota, mi hermano un (Juguete) y yo un libro sobre (Criatura).
+Extendimos una manta (Adjetivo) sobre la hierba y nos sentamos. Papá sacó una pelota, mi hermano un (Juguete) y yo un libro sobre (Criatura en plural).
 
 Todo iba bien hasta que apareció un (Animal). Se acercó despacio, olfateó la cesta y se llevó el (Postre). Mi hermano gritó «(Exclamación)» y corrió detrás de él (Verbo en gerundio).
 
@@ -91,9 +91,9 @@ Mi primo (Nombre masculino) pintó uno con la cara de su profesor, el señor (Ap
 Al final, colocamos los huevos en una cesta de (Material) y los dejamos en el (Mueble) del salón. Durante (Duración), todo el que pasa dice «(Exclamación)».
 
 ## El huevo extraterrestre
-Esta mañana, (Nombre 1) encontró un huevo extraño en el jardín. Era enorme, brillante y de color (Color), con manchas de (Color 2) y un olor a (Comida 1).
+Esta mañana, (Nombre 1) encontró un huevo extraño en el jardín. Era enorme, brillante y de color (Color), con manchas de color (Color 2) y un olor a (Comida 1).
 
-Lo cogió con cuidado y lo llevó a casa. Lo puso en una cesta de (Material) y lo cubrió con una manta. Esa noche, el huevo empezó a vibrar: «(Sonido), (Sonido 2)».
+Lo tomó con cuidado y lo llevó a casa. Lo puso en una cesta de (Material) y lo cubrió con una manta. Esa noche, el huevo empezó a vibrar: «(Sonido), (Sonido 2)».
 
 A la mañana siguiente, el cascarón se rompió. De dentro salió un pequeño extraterrestre de (Número 1) ojos, que miró a (Nombre 1) y dijo: «(Exclamación)».
 
@@ -115,7 +115,7 @@ Fue a ver al médico, el doctor (Animal 1), que la examinó durante (Duración).
 
 Probó con zanahorias, ejercicios y una receta de (Fruta) con (Verdura). Pero nada funcionó. Hasta que un día, un (Animal 2) apareció gritando «(Exclamación)» y la persiguió.
 
-Del susto, la coneja saltó (Número 1) metros de golpe. Había recuperado el salto. Desde entonces, cuando quiere saltar, solo piensa en el (Animal 3) y sale volando.
+Del susto, la coneja saltó (Número 1) metros de golpe. Había recuperado el salto. Desde entonces, cuando quiere saltar, solo piensa en el (Animal 2) y sale volando.
 
 ## El huerto que despertó
 Después de un largo invierno, el huerto del señor (Apellido 1) estaba dormido. La tierra estaba dura, las plantas secas y los pájaros apenas cantaban.
@@ -131,6 +131,6 @@ Cada primavera, la feria de Pascua llega a (Lugar). Hay puestos de dulces, juego
 
 Mis amigos y yo llegamos (Duración) después de abrir. Fuimos a la noria, al (Vehículo) de choque y a la casa de los espejos, donde nos vimos con cara de (Animal 1).
 
-Yo probé a tirar a las latas. Con (Número 1) intentos, solo derribé una, pero me dieron un premio: un (Juguete 2) de (Animal 2). (Nombre masculino) ganó un pez de colores, y (Nombre femenino) un (Juguete).
+Yo intenté derribar las latas. Con (Número 1) intentos, solo derribé una, pero me dieron un premio: un (Juguete 2) de (Animal 2). (Nombre masculino) ganó un pez de colores, y (Nombre femenino) un (Juguete).
 
 Al final, nos comimos un algodón de azúcar de color (Color) y volvimos a casa con los bolsillos vacíos, los labios pegajosos y la certeza de que, al año siguiente, ganaríamos el gran premio.

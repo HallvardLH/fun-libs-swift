@@ -19,11 +19,11 @@ La consulta de la doctora (Apellido) estaba en (Ciudad). Al entrar, el conde vio
 El tratamiento duró (Duración 2). Al terminar, el conde sonrió y dijo «(Exclamación)». Salió con colmillos relucientes y un regalo: un cepillo de dientes con forma de (Animal).
 
 ## Dulce o truco
-Esta noche, (Nombre 1) salió a pedir dulces disfrazado de (Profesión). Llevaba una bolsa de (Material) y un plan: visitar (Número 1) casas antes de las nueve.
+Esta noche, (Nombre masculino 1) salió a pedir dulces disfrazado de (Profesión). Llevaba una bolsa de (Material) y un plan: visitar (Número 1) casas antes de las nueve.
 
-En la primera casa le dieron (Dulce 1). En la segunda, (Fruta), y (Nombre 1) fingió una sonrisa. En la tercera abrió la puerta una bruja que olía a (Comida) y dijo con voz (Adjetivo): «¿Dulce o truco?».
+En la primera casa le dieron (Dulce 1). En la segunda, una (Fruta), y (Nombre masculino 1) fingió una sonrisa. En la tercera abrió la puerta una bruja que olía a (Comida) y dijo con una voz (Adjetivo): «¿Dulce o truco?».
 
-«(Exclamación)», respondió (Nombre 1), y la bruja se rio durante (Duración). Le llenó la bolsa de (Dulce 2) hasta arriba y le regaló un (Juguete) de propina.
+«(Exclamación)», respondió (Nombre masculino 1), y la bruja se rio durante (Duración). Le llenó la bolsa de (Dulce 2) hasta arriba y le regaló un (Juguete) de propina.
 
 Al volver a casa, sus papás revisaron la bolsa. Se quedaron con los chocolates «para comprobar que no estuvieran envenenados». Increíble: a todos les gustaron.
 
@@ -41,7 +41,7 @@ En el huerto de (Nombre masculino) vivía una calabaza muy (Adjetivo) que soñab
 
 Una tarde, la familia la llevó a casa para tallarla. Le dibujaron dos ojos, una nariz de (Sustantivo) y una boca llena de dientes. «Va a quedar espantosa», dijo (Nombre femenino) con orgullo.
 
-La calabaza gritó «(Exclamación)» por dentro. Pero cuando le pusieron una vela en la cabeza y la colgaron en (Lugar), vio cómo todos la miraban y se emocionaron.
+La calabaza gritó «(Exclamación)» por dentro. Pero cuando le pusieron una vela en la cabeza y la colgaron en (Lugar), vio cómo todos la miraban y se emocionó.
 
 Esa noche, (Número 1) niños vinieron a verla y le cantaron (Canción). La calabaza decidió que ser farol no estaba tan mal, y se quedó brillando hasta que salió el sol.
 
@@ -50,21 +50,21 @@ Esa noche, (Número 1) niños vinieron a verla y le cantaron (Canción). La cala
 
 Primero, calentamos el caldero a (Número 1) grados. Añadimos tres cucharadas de (Bebida), un puñado de (Sustantivo en plural) y una pizca de polvo de (Material 1).
 
-Revolvemos mientras cantamos (Canción). Si la mezcla huele a (Comida), vamos bien. Si huele a (Parte del cuerpo), vamos fatal.
+Revolvemos mientras cantamos (Canción). Si la mezcla huele a (Comida), vamos bien. Si huele a (Parte del cuerpo), vamos muy mal.
 
-Dejamos reposar (Duración) y servimos en platos de (Material 2). El invitado de hoy, el vampiro (Nombre masculino), lo probó y dijo «(Exclamación)». Suerte con vuestra receta, y recordad: nunca cocinéis con el estómago vacío.
+Dejamos reposar (Duración) y servimos en platos de (Material 2). El invitado de hoy, el vampiro (Nombre masculino), lo probó y dijo «(Exclamación)». Suerte con su receta, y recuerden: nunca cocinen con el estómago vacío.
 
 ## El zombi busca trabajo
 Un zombi llamado (Nombre masculino) llevaba (Duración 1) sin trabajo, y por fin consiguió una entrevista en (Marca).
 
 «Cuéntame sobre ti», dijo la entrevistadora, la señora (Apellido). «Me gusta caminar despacio, (Verbo) y comer (Comida)», respondió el zombi.
 
-«¿Cuál es tu mayor virtud?». «Soy muy paciente. Una vez esperé (Duración 2) en una cola». «¿Y tu mayor defecto?». «A veces se me cae un (Parte del cuerpo), pero me lo vuelvo a poner».
+«¿Cuál es tu mayor virtud?». «Soy muy paciente. Una vez esperé (Duración 2) en una fila». «¿Y tu mayor defecto?». «A veces se me cae un (Parte del cuerpo), pero siempre llevo pegamento».
 
 La entrevistadora anotó algo y dijo: «Eres exactamente lo que buscamos para el puesto de (Profesión)». El zombi gritó «(Exclamación)» y le dio un abrazo tan fuerte que se le cayó un (Parte del cuerpo 2).
 
 ## La ofrenda de Día de Muertos
-Cada primero de noviembre, la familia de (Apellido) prepara la ofrenda para los que ya no están. Es la noche más bonita del año.
+Cada primero de noviembre, la familia (Apellido) prepara la ofrenda para los que ya no están. Es la noche más bonita del año.
 
 Ponemos flores de cempasúchil de color (Color), velas, una foto de la bisabuela (Nombre femenino) y todo lo que le gustaba: (Comida), un vaso de (Bebida) y un (Juguete) para el niño que fue su hermano.
 
@@ -102,7 +102,7 @@ Resulta que era el hermano pequeño, vestido de (Animal), que quería unirse a l
 ## El hombre lobo y la luna llena
 Cada vez que hay luna llena, el señor (Apellido 1) se convierte en lobo. Pero este mes, la luna llena le cayó justo el día de su cumpleaños.
 
-Todo iba bien hasta que empezó a salirle pelo en (Parte del cuerpo), le crecieron las uñas y soltó un aullido: «(Sonido)». Los invitados se quedaron (Adjetivo).
+Todo iba bien hasta que empezó a salirle pelo en la (Parte del cuerpo), le crecieron las uñas y soltó un aullido: «(Sonido)». Los invitados quedaron (Adjetivo).
 
 «No se preocupen», dijo el lobo con una voz profunda. «Solo soy un lobo con ganas de (Verbo)». Y se puso a bailar (Baile) con la tía (Nombre femenino).
 
@@ -118,7 +118,7 @@ El conde los recibió con una sonrisa llena de dientes y les mostró las habitac
 Al día siguiente, los huéspedes dejaron cinco estrellas en la reseña: «Servicio (Adjetivo), pero muy (Adjetivo 2). Volveremos». El conde gritó «(Exclamación)» y se fue a dormir a su ataúd, feliz.
 
 ## La leyenda del Coco
-Los abuelos cuentan que el Coco vive en el (Habitación) más oscuro de la casa, y sale por la noche para llevarse a los niños que no quieren dormir.
+Los abuelos cuentan que el Coco vive en el rincón más oscuro del (Habitación), y sale por la noche para llevarse a los niños que no quieren dormir.
 
 Dicen que es (Adjetivo), peludo y que huele a (Comida). Que tiene (Número 1) ojos, una boca de (Material) y una voz que hace «(Sonido)».
 
@@ -133,4 +133,4 @@ El primer día, el monstruo llegó con una mochila de (Material) y una lonchera 
 
 En clase de (Asignatura), Frankenstein se ganó un diez. En educación física rompió el (Sustantivo). Y en el recreo jugó al (Deporte) con tanta fuerza que mandó la pelota hasta (Ciudad).
 
-Al final del día, todos lo aplaudieron y le dijeron «(Exclamación)». Frankenstein sonrió, con los tornillos del cuello brillando, y pensó que ir al cole no estaba tan mal.
+Al final del día, todos lo aplaudieron y le dijeron «(Exclamación)». Frankenstein sonrió, con los tornillos del cuello brillando, y pensó que ir a la escuela no estaba tan mal.

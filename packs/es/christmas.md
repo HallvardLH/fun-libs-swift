@@ -3,7 +3,7 @@
 ## La Nochebuena de la abuela
 Cada 24 de diciembre, la abuela (Nombre femenino) cocina para (Número 1) personas, aunque solo vienen (Número 2). La mesa se llena de (Comida 1), (Comida 2) y un (Postre) que nadie sabe de dónde salió.
 
-Mi tío (Nombre masculino) llegó tarde, vestido de (Profesión), y le trajo a la abuela un (Sustantivo) envuelto en (Material). Ella dijo «(Exclamación)» y lo guardó en el (Mueble), junto a los regalos de los últimos (Número 3) años.
+Mi tío (Nombre masculino) llegó tarde, vestido de (Profesión), y le trajo a la abuela un regalo: un (Sustantivo) en una caja de (Material). Ella dijo «(Exclamación)» y lo guardó en el (Mueble), junto a los regalos de los últimos (Número 3) años.
 
 A medianoche, todos brindamos con (Bebida) y cantamos (Canción) tan fuerte que el perro se escondió en (Lugar). La abuela se secó una lágrima y dijo que esta era la mejor Nochebuena de su vida. Lo dice todos los años.
 
@@ -14,7 +14,7 @@ Me llamo (Nombre 1) y este año me porté (Adverbio). Bueno, casi siempre. Lo de
 
 Este año quiero un (Juguete), un (Animal) de verdad y (Número 1) kilos de (Dulce). Si no es mucho pedir, también un (Vehículo) para ir a (Lugar).
 
-A Melchor le dejé un vaso de (Bebida), a Gaspar unas galletas de (Fruta 2) y a Baltasar un poco de (Comida). Para los camellos, un cubo de agua y (Verdura).
+A Melchor le dejé un vaso de (Bebida), a Gaspar unas galletas de (Fruta 2) y a Baltasar un poco de (Comida). Para los camellos, agua fresca y (Verdura).
 
 Les prometo que voy a (Verbo) más y a gritar «(Exclamación)» menos.
 
@@ -25,7 +25,7 @@ P. D.: Si pueden, dejen el regalo antes de que llegue mi prima (Nombre femenino)
 ## El nacimiento de la escuela
 Este año, la función de Navidad de la escuela fue un desastre. La maestra (Apellido) había ensayado durante (Duración), pero nada salió como esperaba.
 
-El que hacía de José se puso nervioso y dijo «(Exclamación)» en vez de su línea. La que hacía de María llegó (Verbo en gerundio) por el pasillo. Y el burro, que era en realidad un (Animal) con orejas de cartón, se comió la (Fruta) del pesebre.
+El que hacía de José se puso nervioso y dijo «(Exclamación)» en vez de su parte. La que hacía de María llegó (Verbo en gerundio) por el pasillo. Y el burro, que era en realidad un (Animal) con orejas de cartón, se comió la (Fruta) del pesebre.
 
 Los pastores cantaron (Canción) con tanta pasión que se les cayeron los (Prenda en plural). Al final, el niño que hacía de estrella se quedó dormido en el (Mueble), y se despertó justo para saludar.
 
@@ -34,14 +34,14 @@ El público aplaudió de pie. La maestra suspiró y dijo que, bueno, así sí se
 ## La posada
 Esta noche empieza la posada en (Lugar), y todos los vecinos llevan velitas, cantos y mucho (Comida).
 
-Los peregrinos tocan a la puerta y cantan (Canción). Del otro lado, la gente contesta con voz (Adjetivo): «¡Aquí no hay posada!». Es parte del juego, pero el pequeño (Nombre 1) se lo tomó en serio y se puso a llorar.
+Los peregrinos tocan a la puerta y cantan (Canción). Del otro lado, la gente contesta con una voz (Adjetivo): «¡Aquí no hay posada!». Es parte del juego, pero el pequeño (Nombre masculino) se lo tomó en serio y se puso a llorar.
 
 Después llegó lo mejor: la piñata. Era un (Animal) enorme de papel de color (Color), y colgaba de una cuerda. Los niños se turnaron con los ojos vendados para pegarle, (Verbo en gerundio) y gritando «(Exclamación)».
 
 Cuando por fin se rompió, salieron volando (Número 1) caramelos, (Número 2) mandarinas y un (Juguete) que nadie había puesto ahí. Todos nos tiramos al suelo a juntar el botín.
 
 ## El sorteo del Gordo
-Son las ocho de la mañana del 22 de diciembre y toda España está pegada a la tele. Los niños de (Lugar 1) cantan los números con voz (Adjetivo): «(Número 1), (Número 2), (Número 3)…».
+Son las ocho de la mañana del 22 de diciembre y toda España está pegada a la tele. Los niños de (Lugar 1) cantan los números con una voz (Adjetivo): «(Número 1), (Número 2), (Número 3)…».
 
 Mi vecina (Nombre femenino) lleva (Duración) esperando su número. Se había comprado un décimo de lotería con el dinero que le sobró de comprar (Comida). «Si toca, dejo el trabajo de (Profesión) y me voy a vivir a (Ciudad)», dijo.
 
@@ -54,9 +54,9 @@ Este año, Papá Noel se equivocó de ruta y aterrizó con su trineo en una play
 
 Llevaba el abrigo rojo, las botas negras y un gorro de (Material). Los renos, que no estaban acostumbrados al calor, se tumbaron bajo una palmera a tomar (Bebida).
 
-Un niño llamado (Nombre masculino) se le acercó. «¿Dónde está la nieve?», preguntó. «En mi trineo», dijo Papá Noel, y sacó un (Sustantivo) congelado.
+Un niño llamado (Nombre masculino) se le acercó. «¿Dónde está la nieve?», preguntó. «En mi trineo», dijo Papá Noel, y sacó un (Sustantivo) con escarcha.
 
-Después se cambió por un traje de baño (Color) y se puso a bailar (Baile) con los vecinos. Repartió los regalos en (Vehículo) y se despidió con un sonoro «(Exclamación)».
+Después se puso un traje de baño (Color) y se puso a bailar (Baile) con los vecinos. Repartió los regalos en (Vehículo) y se despidió con un sonoro «(Exclamación)».
 
 Se quedó tres días más «por trabajo», y volvió al Polo Norte con un bronceado digno de un (Profesión).
 
@@ -72,9 +72,9 @@ Al final lo guardamos en el (Mueble) y ahí quedó hasta marzo. Cuando lo encont
 ## El amigo invisible de la oficina
 En la oficina de (Marca), organizamos un amigo invisible. El límite de precio era de (Número 1) euros, y todos lo ignoraron por completo.
 
-A mí me tocó regalarle algo a la jefa, la señora (Apellido). Busqué por toda la ciudad y al final le compré un (Sustantivo) con forma de (Animal), envuelto en papel de (Color).
+A mí me tocó regalarle algo a la jefa, la señora (Apellido). Busqué por toda la ciudad y al final le compré un (Sustantivo) con forma de (Animal), envuelto en papel (Color).
 
-Ella me regaló a mí un (Juguete), un cupón para (Pasatiempo) y una nota que decía: «Para que (Verbo) más rápido».
+Ella me regaló a mí un (Juguete), un cupón para (Pasatiempo) y una nota que decía: «Para que aprendas a (Verbo) más rápido».
 
 El mejor regalo fue el de Julián, el de contabilidad: una caja de (Sustantivo en plural) con un cartel que decía «(Exclamación)». Nadie supo qué significaba, pero todos se rieron durante (Duración).
 
@@ -99,11 +99,11 @@ Lo volvimos a levantar entre todos, y quedó un poco torcido. Mamá dijo que as�
 ## La cena recalentada
 Cuando acaba la Nochebuena, empieza lo mejor: el recalentado. El día 25, toda la familia se junta otra vez en (Lugar) para comer lo que sobró.
 
-Hay (Comida 1) frío, (Comida 2) tibio y un (Postre) que sobrevivió a tres días. La tía (Nombre femenino) insiste en que «todo sabe mejor al día siguiente».
+Hay restos de (Comida 1), un poco de (Comida 2) y un (Postre) que sobrevivió a tres días. La tía (Nombre femenino) insiste en que «todo sabe mejor al día siguiente».
 
 Mi primo (Nombre masculino) inventó un sándwich de (Comida 1), (Verdura) y (Dulce). Dice que es el mejor que ha probado. Nadie más quiso probarlo, salvo el (Animal) de la vecina.
 
-Para la tarde, todos estábamos (Verbo en gerundio) en el sofá, con la panza llena y los pantalones desabrochados, repitiendo «(Exclamación)» cada cinco minutos.
+Por la tarde, todos estábamos (Verbo en gerundio) en el sofá, con la panza llena y los pantalones desabrochados, repitiendo «(Exclamación)» cada cinco minutos.
 
 ## Los camellos de los Reyes
 Esta noche, los Reyes Magos se perdieron. Sus camellos, cansados de caminar, decidieron parar en (Lugar) a descansar y a comer (Comida).
@@ -124,7 +124,7 @@ Mientras tanto, la abuela abría una caja con un (Herramienta) y un manual para 
 Al final nos reímos tanto que nadie pudo comer el (Postre). Cambiamos los regalos y todos quedaron contentos, menos el perro, que se quedó con la caja vacía.
 
 ## El vecino que odiaba la Navidad
-El señor (Apellido), el vecino del (Número 1) piso, odiaba la Navidad. Odiaba las luces, los villancicos y sobre todo el (Adjetivo) olor a (Comida) que subía desde el patio.
+El señor (Apellido), el vecino del piso (Número 1), odiaba la Navidad. Odiaba las luces, los villancicos y sobre todo el (Adjetivo) olor a (Comida) que subía desde el patio.
 
 Cada diciembre se encerraba en su casa a ver (Serie) con los auriculares puestos. Pero este año, alguien dejó en su puerta un (Postre) con una nota: «Feliz Navidad, de tus vecinos».
 
@@ -139,4 +139,4 @@ La primera noche, (Nombre 1) cambió todos los adornos del árbol por (Sustantiv
 
 La tercera noche, enseñó al perro a (Verbo) y se sentó en el (Mueble) a mirar cómo nos peleábamos por ver quién había sido.
 
-En Nochebuena, los niños lo pillaron con las manos en la masa. En vez de acusarlo, se pusieron a jugar con él (Duración). A la mañana siguiente, el duende se fue de vuelta al Polo Norte, y dejó una nota: «El año que viene, más (Dulce)».
+En Nochebuena, los niños lo atraparon con las manos en la masa. En vez de acusarlo, se pusieron a jugar con él (Duración). A la mañana siguiente, el duende se fue de vuelta al Polo Norte, y dejó una nota: «El año que viene, más (Dulce)».

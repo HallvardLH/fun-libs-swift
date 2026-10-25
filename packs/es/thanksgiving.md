@@ -7,7 +7,7 @@ Salió por la ventana de la (Habitación) y corrió (Verbo en gerundio) por el j
 
 El pavo se subió a un (Vehículo) que pasaba y llegó a (Ciudad), donde se hizo pasar por un (Profesión). Nadie sospechó nada, porque llevaba un sombrero de (Material).
 
-Al final, la familia cenó (Comida) y (Verdura), y el pavo les mandó una postal desde (País) con un mensaje: «Muy felices con las vacaciones. No me esperen».
+Al final, la familia cenó (Comida) y (Verdura), y el pavo les mandó una postal desde (País) con un mensaje: «Muy feliz de vacaciones. No me esperen».
 
 ## La cena de la abuela
 Cada cuarto jueves de noviembre, la abuela (Nombre femenino) cocina para toda la familia. Prepara un pavo de (Número 1) kilos, puré de (Verdura) y un relleno secreto con (Fruta).
@@ -23,7 +23,7 @@ Mi maestra (Apellido) nos pidió que escribiéramos una lista de cosas por las q
 
 Estoy agradecido por mi perro (Nombre 1), que huele a (Comida) pero me quiere igual. Por mi mamá, que siempre me prepara (Comida 2). Por mi hermano (Nombre masculino), aunque me robó mi (Juguete).
 
-Agradezco el (Color) cielo de (Mes), los días de lluvia y el (Deporte) de los sábados. Agradezco mi cama, mi (Prenda) favorita y la señora de la cafetería, que a veces me da (Dulce) extra.
+Agradezco el cielo (Color) de (Mes), los días de lluvia y el (Deporte) de los sábados. Agradezco mi cama, mi (Prenda) de la suerte y la señora de la cafetería, que a veces me da (Dulce) extra.
 
 Y, por supuesto, agradezco que ya se acaben las clases de (Asignatura). ¡Ay, perdón, eso no se dice! Entonces agradezco las clases de (Asignatura 2), que son geniales.
 
@@ -39,9 +39,9 @@ Después de (Duración), lograron bajarlo. Nadie salió herido, salvo un (Animal
 ## El Viernes Negro
 Al día siguiente de la cena, empieza la locura: el Viernes Negro. Mamá se levantó a las (Número 1) de la mañana para ir al centro comercial con su plan de batalla.
 
-En la puerta de (Marca) había (Número 2) personas haciendo cola. Cuando abrieron, mamá corrió (Verbo en gerundio) entre la gente y agarró lo primero que vio: un (Sustantivo) con descuento del (Número 3) por ciento.
+En la puerta de (Marca) había (Número 2) personas haciendo fila. Cuando abrieron, mamá corrió (Verbo en gerundio) entre la gente y agarró lo primero que vio: un (Sustantivo 1) con descuento del (Número 3) por ciento.
 
-Una señora le quitó el (Sustantivo 2). Mamá gritó «(Exclamación)» y le devolvió el empujón con un (Fruta) que llevaba en el bolso. Fue una escena digna de una película.
+Una señora le quitó el (Sustantivo 1). Mamá gritó «(Exclamación)» y le devolvió el empujón con un (Fruta) que llevaba en el bolso. Fue una escena digna de una película.
 
 Volvió a casa a las (Número 4) con ocho bolsas, ningún regalo útil y una sonrisa enorme. «Ahorré mucho dinero», dijo. Papá miró el recibo y dijo: «Mmm».
 
@@ -50,16 +50,16 @@ Esta tarde es el gran concurso de pasteles de (Lugar). Compiten (Número 1) past
 
 El favorito era el señor (Apellido 1), con su famoso pastel de (Fruta). Pero la abuela (Nombre femenino 1) había traído un arma secreta: un pastel de (Postre) relleno de (Dulce).
 
-El jurado probó el primero y dijo «(Exclamación)». Probó el segundo y se quedó callado durante (Duración). Después de deliberar, el presidente del jurado subió al escenario y gritó: «¡La ganadora es la abuela (Nombre femenino 2)!».
+El jurado probó el primero y dijo «(Exclamación)». Probó el segundo y se quedó callado durante (Duración). Después de deliberar, el presidente del jurado subió al escenario y gritó: «¡La ganadora es la abuela (Nombre femenino 1)!».
 
-El señor (Apellido 2) se fue con la cabeza baja, murmurando que le habían robado. Pero se llevó un pedazo de pastel, así que el día no estuvo perdido.
+El señor (Apellido 1) se fue con la cabeza baja, murmurando que le habían robado. Pero se llevó un pedazo de pastel, así que el día no estuvo perdido.
 
 ## La mesa de los niños
 En Acción de Gracias, los niños comemos en una mesa aparte. Es la mejor mesa de toda la casa.
 
-Allí está mi primo (Nombre masculino), que tiene (Número 1) años y todavía no sabe usar el tenedor. Mi prima (Nombre femenino), que se come todo el (Postre) de los demás. Y yo, que soy la que manda porque tengo la edad más (Adjetivo).
+Allí está mi primo (Nombre masculino), que tiene (Número 1) años y todavía no sabe usar el tenedor. Mi prima (Nombre femenino), que se come el (Postre) de los demás. Y yo, que soy la que manda porque soy la más (Adjetivo).
 
-No nos escuchan los adultos, así que hablamos de cosas importantes: quién tiene el mejor (Juguete), cuántos (Animal en plural) caben en un (Vehículo) y si el abuelo es en realidad un (Criatura).
+No nos escuchan los adultos, así que hablamos de cosas importantes: quién tiene más (Juguete en plural), si caben diez (Animal en plural) en un (Vehículo) y si el abuelo es en realidad un (Criatura).
 
 Cuando por fin nos llaman para el postre, nadie quiere moverse. Tenemos todo lo que necesitamos: pavo, risas y una guerra de (Fruta en plural) en pleno desarrollo.
 
@@ -86,7 +86,7 @@ Querida tía (Nombre femenino):
 
 Gracias por la cena de Acción de Gracias. Todo estuvo (Adjetivo), sobre todo el (Comida) y el (Postre). Me encantó que hicieras el relleno con (Fruta).
 
-También quiero agradecerte el regalo. Un (Sustantivo) de color (Color) era justo lo que necesitaba. Mi mamá dice que parece un (Animal), pero a mí me parece (Adjetivo 2).
+También quiero agradecerte el regalo. Un (Sustantivo) de color (Color) era justo lo que necesitaba. Mi mamá dice que parece un (Animal), pero a mí me parece algo (Adjetivo 2).
 
 Perdona lo de la (Sustantivo 2) que se rompió. Fue un accidente, y ya sabes que (Nombre masculino) siempre tiene la culpa de todo.
 
@@ -106,16 +106,16 @@ El pavo hizo «(Sonido)», y el público aplaudió. Los periodistas preguntaron 
 ## El programa de cocina especial
 ¡Buenas tardes, queridos televidentes! Soy el chef (Nombre masculino) y hoy les enseño a preparar la cena perfecta de Acción de Gracias.
 
-Primero, tomamos un pavo de (Número 1) kilos. Lo lavamos con (Bebida) y lo frotamos con (Verdura) picada. Lo metemos al horno a (Número 2) grados durante (Duración).
+Primero, tomamos un pavo de (Número 1) kilos. Lo lavamos con (Bebida) y lo frotamos con un poco de (Verdura). Lo metemos al horno a (Número 2) grados durante (Duración).
 
 Mientras tanto, preparamos el relleno: pan, (Fruta), una cucharada de (Comida) y un secreto que no puedo revelar. Bueno, sí: es (Dulce).
 
 El pavo sale del horno dorado y (Adjetivo). «(Exclamación)», dice mi ayudante (Nombre femenino) al probarlo. Y así, queridos amigos, queda una cena para recordar. Recuerden: la clave está en el amor… y en el (Sustantivo).
 
 ## La foto de familia
-Cada año, mamá insiste en hacer una foto de toda la familia delante de (Lugar). Dice que es una tradición, aunque nunca sale bien.
+Cada año, mamá insiste en tomar una foto de toda la familia delante de (Lugar). Dice que es una tradición, aunque nunca sale bien.
 
-Este año éramos (Número 1) personas. Mamá puso el temporizador de la cámara y corrió a su sitio. Pero el abuelo estaba (Verbo en gerundio), la tía (Nombre femenino) tenía los ojos cerrados y el primo (Nombre masculino) le hacía cuernos a todos.
+Este año éramos (Número 1) personas. Mamá puso el temporizador de la cámara y corrió a su sitio. Pero el abuelo estaba (Verbo en gerundio), la tía (Nombre femenino) tenía los ojos cerrados y el primo (Nombre masculino) les hacía cuernos a todos.
 
 La primera foto salió con un (Animal) en medio. La segunda, con la mano del abuelo tapando la lente. La tercera, con todos gritando «(Exclamación)».
 
@@ -126,7 +126,7 @@ Después de tanta comida, a la familia (Apellido) le cuesta levantarse de la mes
 
 Mi primo (Nombre masculino) ya se desabrochó (Número 1) botones. Mi tía se quedó dormida con la cabeza sobre un plato de (Comida). Y yo hace rato que no siento las (Parte del cuerpo en plural).
 
-Alguien propone un paseo para bajar la comida. Todos se miran. Nadie se mueve. Entonces, a lo lejos, se oye un (Sonido) y el perro (Nombre 1) entra corriendo con un pedazo de (Comida 2) robado.
+Alguien propone un paseo para bajar la comida. Todos se miran. Nadie se mueve. Entonces, a lo lejos, se oye un «(Sonido)» y el perro (Nombre 1) entra corriendo con un pedazo de (Comida 2) robado.
 
 Es la señal. La familia entera se pone en pie de un salto y corre detrás, (Verbo en gerundio), y por fin se mueven. Digestión resuelta.
 

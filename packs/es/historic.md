@@ -3,23 +3,23 @@
 ## El diario de un grumete
 Día (Número 1) de viaje. Soy (Nombre masculino), grumete de la carabela «La (Animal)». Hace (Duración) que salimos de (Ciudad) con rumbo a lo desconocido.
 
-El capitán, el señor (Apellido), dice que la tierra está cerca. Yo no veo más que agua, (Clima) y un (Ave) que nos sigue desde ayer. La comida es mala: solo hay (Comida) duro y (Bebida) con sabor a barril.
+El capitán, el señor (Apellido), dice que la tierra está cerca. Yo no veo más que agua, (Clima) y un (Ave) que nos sigue desde ayer. La comida es mala: (Comida) de hace un mes y (Bebida) con sabor a barril.
 
 Hoy, un marinero gritó «(Exclamación)» desde el mástil: ¡tierra a la vista! Todos corrimos a cubierta (Verbo en gerundio). Era una isla verde, con árboles altos y un (Animal 2) enorme en la orilla.
 
 Bajamos del barco con las piernas temblando. El capitán clavó una bandera y dijo unas palabras solemnes. Yo, por mi parte, me tiré al suelo y besé la arena. Nunca había estado tan contento de pisar tierra firme.
 
 ## El mensajero del Inca
-Hace (Número 1) años, en lo alto de los Andes, vivía un joven llamado (Nombre masculino). Era chasqui, un mensajero del Inca, y corría por las montañas con (Sustantivo) en la espalda.
+Hace (Número 1) años, en lo alto de los Andes, vivía un joven llamado (Nombre masculino). Era chasqui, un mensajero del Inca, y corría por las montañas con un (Sustantivo) a la espalda.
 
-Su trabajo era llevar noticias desde (Ciudad) hasta Machu Picchu. Corría día y noche por caminos de piedra, cruzando puentes de (Material 1) y pasando junto a llamas (Adjetivo).
+Su trabajo era llevar noticias desde (Ciudad) hasta Machu Picchu. Corría día y noche por caminos de piedra, cruzando puentes de (Material 1) y pasando junto a unas llamas (Adjetivo).
 
-Un día, el mensaje era urgente: «El Inca (Nombre masculino 2) quiere (Comida) para la cena de (Día de la semana)». El chasqui corrió (Verbo en gerundio) durante (Duración) sin parar.
+Un día, el mensaje era urgente: «El Inca (Nombre masculino 2) quiere (Comida) para la cena del (Día de la semana)». El chasqui corrió (Verbo en gerundio) durante (Duración) sin parar.
 
 Llegó justo a tiempo. El Inca lo recibió con una sonrisa y le dijo «(Exclamación)». Como premio, le regaló una capa de (Material 2) y un (Animal) de oro. Desde entonces, todos lo llamaron «el más veloz de los Andes».
 
 ## Don Quijote y los molinos
-Don Quijote de la Mancha era un caballero (Adjetivo) que se pasaba el día leyendo libros de (Criatura). Un día decidió salir al camino con su caballo, (Nombre 1), y su escudero, Sancho Panza.
+Don Quijote de la Mancha era un caballero (Adjetivo) que se pasaba el día leyendo libros de (Criatura en plural). Un día decidió salir al camino con su caballo, (Nombre 1), y su escudero, Sancho Panza.
 
 Cabalgaron durante (Duración) por las llanuras de (Lugar). De repente, Don Quijote vio a lo lejos (Número 1) gigantes enormes con brazos de (Material 1). «(Exclamación)», gritó. «¡Voy a luchar contra ellos!».
 
@@ -30,14 +30,14 @@ La lanza se quedó atrapada en las aspas y los dos salieron volando por los aire
 ## La pirámide
 Hace miles de años, el faraón (Nombre masculino) decidió construirse una pirámide. Quería la más grande, la más (Adjetivo) y la más brillante de todo Egipto.
 
-Contrató a (Número 1) obreros, (Número 2) arquitectos y un (Profesión) que sabía de números. Trajeron piedras de (Lugar), cada una pesaba como (Número 3) elefantes, y las arrastraron con cuerdas de (Material).
+Contrató a (Número 1) obreros, (Número 2) arquitectos y un (Profesión) que sabía de números. Trajeron de (Lugar) piedras que pesaban como (Número 3) elefantes, y las arrastraron con cuerdas de (Material).
 
 El trabajo duró (Duración). Los obreros cantaban (Canción) para animarse y comían (Comida) y (Verdura). El faraón miraba desde su (Vehículo) y gritaba «(Exclamación)».
 
-Cuando por fin terminaron, la pirámide brillaba como (Material 2) bajo el sol. El faraón se puso dentro un (Sustantivo) de oro y dijo: «Perfecto». Y allí se quedó durante miles de años.
+Cuando por fin terminaron, la pirámide brillaba como el (Material 2) bajo el sol. El faraón se metió dentro con un (Sustantivo) de oro y dijo: «Perfecto». Y allí se quedó durante miles de años.
 
 ## La llegada a la Luna
-Era el (Día de la semana) de (Mes) cuando el cohete «(Nombre 1)» despegó con tres astronautas a bordo: el comandante (Nombre masculino), el piloto (Nombre masculino 2) y el científico (Nombre masculino 3).
+Era un (Día de la semana) de (Mes) cuando el cohete «(Nombre 1)» despegó con tres astronautas a bordo: el comandante (Nombre masculino), el piloto (Nombre masculino 2) y el científico (Nombre masculino 3).
 
 Millones de personas miraban la tele, comiendo (Comida) y conteniendo la respiración. El cohete hizo «(Sonido)», subió al cielo y se perdió entre las nubes.
 
@@ -50,14 +50,14 @@ Tengo en mis manos un billete para el barco más grande del mundo: el Titanic. E
 
 Subo a bordo con una maleta de (Material), un sombrero de (Prenda) y un (Sustantivo) de la suerte. El barco tiene (Número 1) cubiertas, una piscina, un gimnasio y un salón de baile donde suena (Canción).
 
-Cada día, hago (Verbo) en cubierta, como (Comida) y conozco a gente (Adjetivo). Conozco a un pintor llamado (Nombre masculino) y a una señora que viaja con su (Animal).
+Cada día, me pongo a (Verbo) en cubierta, como (Comida) y charlo con unos pasajeros (Adjetivo). Así conozco a un pintor llamado (Nombre masculino) y a una señora que viaja con su (Animal).
 
 Una noche, siento un golpe: «(Sonido)». Todos corremos a cubierta gritando «(Exclamación)». Afortunadamente, en esta versión de la historia, el capitán esquiva el iceberg con una maniobra (Adjetivo 2) y llegamos todos sanos y salvos a puerto.
 
 ## Cleopatra
 La reina Cleopatra era la mujer más (Adjetivo) de Egipto. Tenía (Número 1) vestidos de (Material), un trono de (Material 2) y un gato llamado (Nombre 1) que dormía en un (Mueble).
 
-Cada mañana se bañaba en leche de (Animal), se ponía un collar de (Fruta en plural) y desayunaba (Comida) servida por (Número 2) criados.
+Cada mañana se bañaba en leche de (Animal), se ponía un collar de (Fruta en plural) y (Número 2) criados le servían (Comida) para desayunar.
 
 Un día llegó a su palacio el general romano (Nombre masculino). Ella lo recibió con una sonrisa y dijo: «(Exclamación)». Él se quedó sin palabras. Cleopatra lo invitó a cenar (Comida 2) y a bailar (Baile).
 
@@ -73,13 +73,13 @@ Abrió un agujero y se asomó con una linterna. «¿Ve algo?», preguntó su ayu
 La tumba estaba llena de oro, joyas, estatuas de (Animal en plural) y un (Vehículo) dorado. En el centro, un sarcófago de (Material). El arqueólogo lloró de alegría, abrazó a su ayudante y escribió en su cuaderno: «Hallazgo del siglo».
 
 ## El tesoro de los piratas
-En el siglo XVII, el pirata (Nombre masculino) «Barba (Color 1)» era el más temido del Caribe. Navegaba en un barco llamado «El (Animal) (Adjetivo)» con (Número 1) tripulantes.
+En el siglo XVII, el pirata (Nombre masculino) «Pata de (Material 2)» era el más temido del Caribe. Navegaba en un barco llamado «El (Animal) (Adjetivo)» con (Número 1) tripulantes.
 
-Había enterrado un tesoro en una isla de (País): (Número 2) monedas de oro, un cofre de (Material) y un (Sustantivo) muy valioso. El mapa tenía una gran equis y una nota: «Cava junto al (Mueble)».
+Había enterrado un tesoro en una isla de (País): (Número 2) monedas de oro, un cofre de (Material) y un (Sustantivo) de valor incalculable. El mapa tenía una gran equis y una nota: «Cava junto al (Mueble)».
 
 Pero un loro, (Nombre 1), se lo comió. Los piratas lloraron, gritaron «(Exclamación)» y buscaron por toda la isla durante (Duración).
 
-Al final, el loro hizo «(Sonido)» y escupió el mapa, un poco mojado. Encontraron el tesoro, pero estaba lleno de (Comida) podrida. «Aun así», dijo Barba (Color 2), «fue una gran aventura».
+Al final, el loro hizo «(Sonido)» y escupió el mapa, un poco mojado. Encontraron el tesoro, pero estaba lleno de (Comida) con moho. «Aun así», dijo Pata de (Material 2), «fue una gran aventura».
 
 ## El cuaderno de Leonardo
 Leonardo da Vinci era pintor, inventor, científico y, además, muy (Adjetivo). Llevaba siempre un cuaderno donde apuntaba todas sus ideas.
@@ -93,11 +93,11 @@ Pero su obra favorita era un retrato. Pintó a una mujer con una sonrisa misteri
 ## Una tarde en el Senado romano
 El Senado de Roma está lleno de hombres con togas de color (Color) y coronas de (Material). Hoy se discute algo muy importante: ¿quién debe cuidar los (Animal en plural) del emperador?
 
-El senador (Nombre masculino) se levanta y dice: «Amigos, romanos, (Sustantivo en plural): ¡les prestamos nuestras (Parte del cuerpo en plural)!». Todos aplauden.
+El senador (Nombre masculino) se levanta y dice: «Amigos, romanos, (Sustantivo en plural): ¡préstenme sus (Parte del cuerpo en plural)!». Todos aplauden.
 
 El senador (Nombre masculino 2) responde: «(Exclamación)». Se lanzan uvas, aceitunas y (Comida). Un senador se cae de la silla y rueda por las escaleras como un (Fruta).
 
-Después de (Duración) de debate, votan. Gana la opción de no hacer nada, como siempre. Se van a casa a tomar (Bebida) y a jugar a (Deporte), con la sensación de haber salvado Roma.
+Después de (Duración) de debate, votan. Gana la opción de no hacer nada, como siempre. Se van a casa a tomar (Bebida) y a jugar al (Deporte), con la sensación de haber salvado Roma.
 
 ## Los primeros Juegos Olímpicos
 Hace (Número 1) años, en la antigua Grecia, se celebraron los primeros Juegos Olímpicos. Atletas de (Ciudad), (Ciudad 2) y (Ciudad 3) llegaron a Olimpia para competir.
@@ -113,7 +113,7 @@ Hace (Número 1) siglos, el sultán (Nombre masculino) mandó construir un palac
 
 Contrató a (Número 2) artistas. Pintaron los techos de color (Color), tallaron el yeso con dibujos de (Animal en plural) y llenaron los patios de fuentes con agua de (Bebida) y flores de (Fruta).
 
-El sultán paseaba por los jardines con su (Mascota) y escribía poemas sobre la luna. Cuando terminó el palacio, organizó una fiesta que duró (Duración). Hubo música de (Instrumento), baile (Baile) y platos de (Comida).
+El sultán paseaba por los jardines con su (Mascota) y escribía poemas sobre la luna. Cuando terminó el palacio, organizó una fiesta que duró (Duración). Hubo música de (Instrumento), se bailó (Baile) y se sirvieron platos de (Comida).
 
 Hoy, la gente viene de (País) a visitar la Alhambra. Se quedan boquiabiertos, miran las paredes y gritan «(Exclamación)». Y los gatos, que viven allí desde siempre, se limitan a dormir al sol.
 
@@ -131,6 +131,6 @@ Miguel de Cervantes llevaba (Duración) sin escribir una sola línea. Se sentaba
 
 «(Exclamación)», murmuraba. «No se me ocurre nada». Su mujer, (Nombre femenino), le preparaba (Comida) y le decía: «Prueba con una historia de (Criatura)».
 
-Nada. Probó con una novela de amor, una de piratas y una de (Profesión). Todas le salían (Adjetivo). Se tumbó en la cama y se puso a pensar en el (Mueble) del cuarto.
+Nada. Probó con una novela de amor, una de piratas y una de (Profesión en plural). Pero las tres novelas eran (Adjetivo). Se tumbó en la cama y se puso a pensar en el (Mueble) del cuarto.
 
 Entonces oyó un ruido: «(Sonido)». Miró por la ventana y vio a un señor flaco montado en un (Animal 2) y a otro bajo y gordo con un burro. Sonrió y escribió: «En un lugar de (Lugar), de cuyo nombre no quiero acordarme…». Y nació una obra maestra.

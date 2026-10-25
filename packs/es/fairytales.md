@@ -1,11 +1,11 @@
 # El paquete de cuentos de hadas
 
 ## Cenicienta
-Érase una vez una joven llamada Cenicienta que vivía con su madrastra, doña (Nombre femenino), y sus dos hermanastras, (Nombre femenino 2) y (Nombre femenino 3). Todos los días tenía que fregar el suelo, hacer (Comida) y (Verbo) hasta tarde.
+Érase una vez una joven llamada Cenicienta que vivía con su madrastra, doña (Nombre femenino), y sus dos hermanastras, (Nombre femenino 2) y (Nombre femenino 3). Todos los días tenía que limpiar el piso, hacer (Comida) y (Verbo) hasta tarde.
 
 Un día llegó una invitación del palacio: el príncipe (Nombre masculino) daba un baile. Las hermanastras se pusieron vestidos de (Material 1) y se rieron de Cenicienta. «Tú no vas», dijeron.
 
-Pero apareció su hada madrina, con una varita de (Material 2). «(Exclamación)», dijo, y convirtió una calabaza en un (Vehículo) y unos ratones en (Animal en plural). El vestido, color (Color), era precioso.
+Pero apareció su hada madrina, con una varita de (Material 2). «(Exclamación)», dijo, y convirtió una calabaza en un (Vehículo) y unos ratones en (Animal en plural). A Cenicienta le dio un vestido precioso de color (Color).
 
 Bailó con el príncipe toda la noche. A medianoche salió corriendo y perdió un zapato de (Material 3). El príncipe recorrió (Ciudad) probando el zapato a todas las jóvenes, hasta encontrar a Cenicienta. Se casaron y comieron (Postre).
 
@@ -39,7 +39,7 @@ Subió y encontró tres camas. Se durmió en la más pequeña. Entonces llegaron
 ## Juan y las habichuelas mágicas
 Juan era un niño muy pobre que vivía con su madre y su vaca (Nombre 1). Un día, su madre le dijo: «Vende la vaca en (Ciudad)».
 
-Por el camino, Juan encontró a un hombre (Adjetivo) que le ofreció unas habichuelas mágicas a cambio. «(Exclamación)», dijo Juan, y aceptó. Su madre se enfadó tanto que tiró las habichuelas por la ventana.
+Por el camino, Juan encontró a un hombre (Adjetivo) que le ofreció unas habichuelas mágicas a cambio. «(Exclamación)», dijo Juan, y aceptó. Su madre se enojó tanto que tiró las habichuelas por la ventana.
 
 Al día siguiente, había crecido una planta enorme hasta el cielo. Juan trepó durante (Duración) y llegó a un castillo. Allí vivía un gigante que olía a (Comida).
 
@@ -50,23 +50,23 @@ Hansel y Gretel eran dos hermanos que vivían con su padre, un leñador, y una m
 
 Hansel había dejado un rastro de (Comida 1) para volver, pero los pájaros se lo comieron. Caminaron durante (Duración), con hambre y miedo, hasta encontrar una casita hecha de (Dulce) y (Postre).
 
-Mientras comían un trozo de tejado, salió una bruja llamada (Nombre femenino). Tenía la nariz (Adjetivo) y olía a (Comida 2). «(Exclamación)», dijo. «Pasad, queridos niños».
+Mientras comían un trozo de tejado, salió una bruja llamada (Nombre femenino). Tenía la nariz (Adjetivo) y olía a (Comida 2). «(Exclamación)», dijo. «Pasen, queridos niños».
 
 La bruja encerró a Hansel en una jaula y puso a Gretel a trabajar. Pero Gretel fue lista: empujó a la bruja al horno y liberó a su hermano. Volvieron a casa con los bolsillos llenos de (Sustantivo en plural 2). Su padre los abrazó y vivieron felices.
 
 ## Blancanieves
-Blancanieves era una princesa de piel blanca como la nieve, labios rojos como (Fruta 1) y pelo negro como (Material). Su madrastra, la reina (Nombre femenino), tenía un espejo mágico.
+Blancanieves era una princesa de piel blanca como la nieve, labios rojos como una (Fruta 1) y pelo negro como el (Material). Su madrastra, la reina (Nombre femenino), tenía un espejo mágico.
 
 Cada mañana, la reina le preguntaba: «Espejito, espejito, ¿quién es la más (Adjetivo) del reino?». Un día, el espejo respondió: «(Exclamación)... es Blancanieves».
 
 La reina, furiosa, ordenó llevar a la niña al bosque. Pero el cazador se apiadó de ella. Blancanieves corrió hasta una casita habitada por siete enanitos, que se llamaban: (Nombre 1), (Nombre 2), (Nombre 3), (Nombre 4), (Nombre 5), (Nombre 6) y (Nombre 7).
 
-La reina se disfrazó de vieja y le ofreció una (Fruta 2) envenenada. Blancanieves la mordió y cayó dormida. Un príncipe, (Nombre masculino), le dio un beso y despertó. Se casaron, y la reina se fue a vivir a (País).
+La reina se disfrazó de vieja y le ofreció una (Fruta 2) con veneno. Blancanieves le dio un mordisco y cayó dormida. Un príncipe, (Nombre masculino), le dio un beso y despertó. Se casaron, y la reina se fue a vivir a (País).
 
 ## Rapunzel
 Rapunzel vivía en una torre de (Material) en medio del bosque de (Lugar). La torre no tenía puertas ni escaleras, solo una ventana en lo alto. Allí la había encerrado una bruja llamada (Nombre femenino).
 
-Rapunzel tenía el pelo más largo que (Número 1) metros. Cada día, la bruja gritaba: «Rapunzel, Rapunzel, suelta tu pelo». Rapunzel soltaba la trenza y la bruja subía por ella.
+Rapunzel tenía una trenza de (Número 1) metros. Cada día, la bruja gritaba: «Rapunzel, Rapunzel, suelta tu pelo». Rapunzel soltaba la trenza y la bruja subía por ella.
 
 Un día, un príncipe llamado (Nombre masculino) oyó cantar a Rapunzel y se enamoró de su voz. Subió por la trenza, hablaron durante (Duración) y decidieron escapar.
 
@@ -79,7 +79,7 @@ Una noche de tormenta, alguien llamó a la puerta del castillo. Era una joven em
 
 Puso un guisante bajo (Número 1) colchones de (Material) y (Número 2) edredones. La joven durmió allí. Por la mañana, le preguntaron cómo había pasado la noche.
 
-«(Exclamación)», dijo ella. «Una cama (Adjetivo). Algo duro me ha molestado toda la noche y me ha dejado la (Parte del cuerpo) hecha polvo». ¡Era una verdadera princesa! Se casaron, y el guisante se guardó en el museo de (Ciudad).
+«(Exclamación)», dijo ella. «Una cama (Adjetivo). Algo duro no me dejó dormir en toda la noche, y ahora me duele la (Parte del cuerpo)». ¡Era una verdadera princesa! Se casaron, y el guisante se guardó en el museo de (Ciudad).
 
 ## El traje nuevo del emperador
 Había una vez un emperador al que le encantaba la ropa más que cualquier otra cosa. Tenía (Número 1) trajes, un abrigo de (Material) y zapatos de (Material 2).
@@ -97,25 +97,25 @@ Un molinero murió y dejó a sus hijos una herencia: el molino al mayor, el burr
 
 Se lo llevó al rey de (País) de parte del «marqués de (Lugar)». Durante (Duración), el gato le llevó regalos de (Comida), (Fruta) y (Sustantivo).
 
-Un día, el gato hizo que su amo se bañara en el río y gritó: «¡Socorro, el marqués se ahoga!». El rey lo vistió con ropa de (Prenda) y le dio la mano de su hija. Y así el menor se casó con la princesa y vivió feliz con su gato.
+Un día, el gato hizo que su amo se bañara en el río y gritó: «¡Socorro, el marqués se ahoga!». El rey lo vistió con ropa de (Material 2) y le dio la mano de su hija. Y así el menor se casó con la princesa y vivió feliz con su gato.
 
 ## El patito feo
-En una granja de (Lugar), nació un patito más grande y más gris que sus hermanos. Todos le decían: «(Exclamación)», qué (Adjetivo 1) eres. Nadie quería jugar con él.
+En una granja de (Lugar), nació un patito más grande y más gris que sus hermanos. Todos le decían: «(Exclamación), ¡qué (Adjetivo 1) eres!». Nadie quería jugar con él.
 
 Triste y solo, el patito se fue de la granja. Caminó (Duración) por los campos, bajo la lluvia, el viento y la nieve. Pasó el invierno escondido en una cueva con un (Animal).
 
 Cuando llegó la primavera, vio en un lago unos cisnes blancos y elegantes. Se acercó, con miedo de que lo echaran. Pero ellos lo recibieron con cariño.
 
-Al inclinarse sobre el agua, el patito vio su reflejo: ¡él también era un cisne! Tenía plumas (Color), un cuello (Adjetivo 2) y unas alas enormes. Vivió feliz en el lago, bailando (Baile) con sus nuevos amigos.
+Al inclinarse sobre el agua, el patito vio su reflejo: ¡él también era un cisne! Tenía unas plumas (Color), un cuello (Adjetivo 2) y unas alas enormes. Vivió feliz en el lago, bailando (Baile) con sus nuevos amigos.
 
 ## El flautista de Hamelín
 En la ciudad de Hamelín había una plaga de ratas. Entraban en las casas, se comían el (Comida) y dormían en los (Mueble en plural). El alcalde, el señor (Apellido), no sabía qué hacer.
 
-Un día llegó un flautista vestido de color (Color). «Les libraré de las ratas por (Número 1) monedas», dijo. El alcalde aceptó.
+Un día llegó un flautista vestido de color (Color). «Los libraré de las ratas por (Número 1) monedas», dijo. El alcalde aceptó.
 
 El flautista tocó su (Instrumento) y todas las ratas lo siguieron, bailando (Baile), hasta un río. Se ahogaron con un «(Sonido)». La ciudad se salvó.
 
-Pero el alcalde se negó a pagar. El flautista, furioso, tocó otra melodía y esta vez fueron los niños los que lo siguieron. Se los llevó a una montaña de (Lugar). Al final, el alcalde pagó y los niños volvieron a casa con (Dulce) en los bolsillos.
+Pero el alcalde se negó a pagar. El flautista, furioso, tocó otra melodía y esta vez fueron los niños los que lo siguieron. Se los llevó a una montaña cerca de (Lugar). Al final, el alcalde pagó y los niños volvieron a casa con (Dulce) en los bolsillos.
 
 ## La liebre y la tortuga
 Una liebre muy (Adjetivo) se reía de una tortuga porque caminaba muy despacio. «Soy la más veloz de (Lugar)», decía. «(Exclamación)».
@@ -124,7 +124,7 @@ La tortuga, harta, la retó a una carrera. «Corramos hasta (Ciudad)», dijo. «
 
 Empezó la carrera. La liebre salió disparada, y a los pocos minutos ya estaba lejísimos. Pensó: «Me da tiempo a echar una siesta». Se tumbó bajo un árbol y se durmió (Duración).
 
-Mientras tanto, la tortuga seguía caminando, paso a paso, (Verbo en gerundio). Llegó a la meta antes de que la liebre se despertara. Cuando esta corrió, ya era tarde. Los animales aplaudieron y la tortuga dijo: «Despacio, pero seguro».
+Mientras tanto, la tortuga seguía caminando, paso a paso, (Verbo en gerundio). Llegó a la meta antes de que la liebre se despertara. Cuando por fin echó a correr, ya era tarde. Los animales aplaudieron y la tortuga dijo: «Despacio, pero seguro».
 
 ## Tío Conejo y Tío Tigre
 Hace mucho tiempo, en las selvas de (País), vivían Tío Tigre y Tío Conejo. El tigre era fuerte y (Adjetivo 1). El conejo era pequeño, pero muy listo.

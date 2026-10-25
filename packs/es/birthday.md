@@ -3,7 +3,7 @@
 ## La fiesta sorpresa
 Todo estaba preparado. El salón de (Lugar) estaba lleno de globos de color (Color) y una pancarta que decía «¡Feliz cumpleaños, (Nombre 1)!». Éramos (Número 1) invitados escondidos detrás del (Mueble).
 
-La mamá de (Nombre 1) la llevó con una excusa: «Tengo que enseñarte un (Sustantivo)». Entraron por la puerta. Apagamos la luz. Contamos hasta tres y gritamos «(Exclamación)».
+La mamá de (Nombre 1) inventó una excusa: «Ven, tengo que mostrarte un (Sustantivo)». Entraron por la puerta. Apagamos la luz. Contamos hasta tres y gritamos «(Exclamación)».
 
 (Nombre 1) se llevó las manos a la cabeza y gritó: «¡Casi me da un infarto!». Luego se rio y nos abrazó a todos. Le dimos su regalo: un (Juguete) de color (Color 2) y un libro sobre (Animal en plural).
 
@@ -14,9 +14,9 @@ Querida (Nombre femenino), hoy cumples (Número 1) años, y eso se merece un dis
 
 Te conocí hace (Duración) en (Lugar). Eras una niña (Adjetivo) con un (Prenda) de color (Color) y una risa que se oía desde (Ciudad). Desde entonces, has sido mi mejor amiga.
 
-Recuerdo cuando te caíste en una fuente de (Bebida). Recuerdo cuando perdiste el (Sustantivo) de tu abuela. Recuerdo cuando bailaste (Baile) en una boda y te quedaste sin zapato.
+Recuerdo cuando te caíste en una fuente de (Bebida). Recuerdo cuando perdiste el (Sustantivo) de tu abuela. Recuerdo cuando bailaste (Baile) en una boda y te quedaste sin un zapato.
 
-Eres (Adjetivo 2), (Adjetivo 3) y un poco (Adjetivo 4). Pero te quiero tal como eres. Por eso, levanto mi copa de (Bebida 2) y digo: «(Exclamación)». ¡Por muchos cumpleaños más!
+Eres una amiga (Adjetivo 2), (Adjetivo 3) y (Adjetivo 4). Pero te quiero tal como eres. Por eso, levanto mi copa de (Bebida 2) y digo: «(Exclamación)». ¡Por muchos cumpleaños más!
 
 ## El desastre de la tarta
 Mamá hizo una tarta para el cumpleaños de papá. Era una tarta de (Postre) con tres pisos, cubierta de (Dulce 1) y decorada con (Fruta en plural).
@@ -37,7 +37,7 @@ Entramos en su cuarto con velas, un pastel de (Postre) y un ramo de (Fruta en pl
 Después, desayunamos juntos (Comida) y (Bebida). La abuela dice que es el mejor cumpleaños de su vida. Lo dice todos los años, pero esta vez nos lo creemos un poquito más.
 
 ## La piñata
-En el cumpleaños de mi primo (Nombre masculino) había una piñata gigante con forma de (Animal). Estaba llena de (Dulce), (Fruta) y pequeños (Juguete en plural).
+En el cumpleaños de mi primo (Nombre masculino) había una piñata gigante con forma de (Animal). Estaba llena de (Dulce), (Fruta) y (Juguete en plural) en miniatura.
 
 La colgaron de una rama del árbol. Nos pusieron una venda y un palo de (Material). Nos pusieron en fila. Primero iban los más pequeños, luego los medianos y, por último, los mayores.
 
@@ -48,7 +48,7 @@ Por fin, la piñata se rompió. Cayeron caramelos por todas partes, y los niños
 ## La fiesta en la bolera
 Para mi cumpleaños, elegí una fiesta en la bolera de (Lugar). Invité a (Número 1) amigos y alquilamos (Número 2) pistas.
 
-Empezamos con una competición. El primer lanzamiento de (Nombre masculino) fue una canaleta. El de (Nombre femenino 1), un pleno. El mío, una bola de (Color) que salió volando hacia el (Mueble).
+Empezamos con una competición. El primer lanzamiento de (Nombre masculino) fue una canaleta. El de (Nombre femenino 1), un pleno. El mío, una bola (Color) que salió volando hacia el (Mueble).
 
 Pedimos pizzas de (Comida) y refrescos de (Fruta). Cantaron (Canción) y me trajeron una tarta con una bola de bolos de (Dulce).
 
@@ -59,14 +59,14 @@ Hoy cumplo (Número 1) años. Me levanté con dolor de (Parte del cuerpo), y al 
 
 «Ya soy mayor», pensé. Y empecé a recordar cosas: que ya no aguanto (Duración 1) sin dormir, que prefiero quedarme en casa viendo (Serie) y que mi mayor ilusión es comprar un (Mueble 2).
 
-Mis amigos me prepararon una fiesta. Me regalaron un (Sustantivo), una corbata de (Color) y un vale para un masaje de (Duración 2). Mi madre me regaló calcetines. «(Exclamación)», dije.
+Mis amigos me prepararon una fiesta. Me regalaron un (Sustantivo), una corbata (Color) y un vale para un masaje de (Duración 2). Mi madre me regaló calcetines. «(Exclamación)», dije.
 
 Soplé las velas y pedí un deseo: seguir teniendo tanta energía como un (Animal). Después me tomé un (Bebida) y me fui a dormir a las (Número 2). Nunca me había sentido tan feliz.
 
 ## El payaso
 Para mi fiesta de cumpleaños contrataron a un payaso. Se llamaba (Nombre 1) y llevaba una nariz de (Material 1), zapatos de (Número 1) metros de largo y un traje de color (Color).
 
-Llegó con una maleta de (Material 2), hizo (Verbo) y sacó un conejo de su sombrero. Pero el conejo se escapó y se escondió en el (Mueble).
+Llegó con una maleta de (Material 2), se puso a (Verbo) y sacó un conejo de su sombrero. Pero el conejo se escapó y se escondió en el (Mueble).
 
 El payaso intentó atraparlo, tropezó con un (Sustantivo) y gritó «(Exclamación)». Los niños se rieron tanto que se les cayeron los (Dulce en plural).
 
@@ -75,7 +75,7 @@ Al final, el payaso hizo animales con globos: un (Animal), un (Animal 2) y una (
 ## El deseo de cumpleaños
 Cuando apagué las velas, pedí un deseo en secreto: (Sustantivo). Pero la verdad es que no sabía muy bien qué pedir.
 
-Mi madre me miró con una sonrisa. «¿Qué has deseado?». «No puedo decirlo», dije. «Si lo digo, no se cumple».
+Mi madre me miró con una sonrisa. «¿Qué deseaste?». «No puedo decirlo», dije. «Si lo digo, no se cumple».
 
 Esa noche, soñé con un genio de la lámpara. Era un genio (Adjetivo) con (Número 1) ojos y una voz de (Animal). «Tus deseos son órdenes», dijo. «Pide lo que quieras».
 
@@ -86,23 +86,23 @@ Querida abuela (Nombre femenino):
 
 ¡Feliz cumpleaños! Hoy cumples (Número 1) años y yo no sé qué regalarte. Pensé en un (Sustantivo), en un (Juguete) y en una caja de (Dulce 1).
 
-Pero luego me acordé de que a ti no te gustan las cosas. Te gusta que te cuenten historias de (Criatura), que te abracen y que te hagan (Comida).
+Pero luego me acordé de que a ti no te gustan las cosas. Te gusta que te cuenten historias de (Criatura en plural), que te abracen y que te hagan (Comida).
 
 Por eso te escribo esta tarjeta. Quiero que sepas que eres la abuela más (Adjetivo) del mundo. Siempre me das (Dulce 2) a escondidas y me cantas (Canción).
 
-Que cumplas muchos más, que no pierdas nunca la sonrisa y que sigas haciendo los mejores (Postre en plural) del planeta. Te quiere, tu nieto (Nombre 1).
+Que cumplas muchos más, que no pierdas nunca la sonrisa y que sigas haciendo (Postre en plural) como nadie en el planeta. Te quiere, tu nieto (Nombre 1).
 
 ## La fiesta de piratas
 Para mi cumpleaños, hicimos una fiesta de piratas. Todos nos disfrazamos con parches, sombreros de (Material) y espadas de (Material 2).
 
-El capitán era mi padre, (Nombre masculino), con una pata de palo y un loro de peluche en el hombro. Nos dio un mapa del tesoro y dijo: «(Exclamación)». Salimos corriendo (Verbo en gerundio) por el jardín.
+El capitán era mi padre, (Nombre masculino), con una pata de palo y un loro de peluche en el hombro. Nos dio un mapa del tesoro y dijo: «(Exclamación)». Salimos (Verbo en gerundio) por el jardín.
 
 Seguimos pistas: «Camina (Número 1) pasos hasta el (Mueble)». «Cava junto al (Animal)». «Mira debajo del (Sustantivo)». Al final, encontramos un cofre lleno de (Dulce) y monedas de chocolate.
 
-Nos lo repartimos entre todos. Y mientras comíamos, una pirata (Nombre femenino) se llevó la última moneda a escondidas. Así que, para ser justos, hay que decir que robar es parte del juego.
+Nos lo repartimos entre todos. Y mientras comíamos, una pirata (Nombre femenino) se llevó la última moneda a escondidas. Nadie protestó: al fin y al cabo, robar es cosa de piratas.
 
 ## El cumpleaños en la máquina del tiempo
-Mi cumpleaños de este año fue distinto: mi abuelo, un inventor (Adjetivo), construyó una máquina del tiempo con un (Vehículo) viejo y un (Mueble 2).
+Mi cumpleaños de este año fue distinto: mi abuelo, un inventor (Adjetivo), construyó una máquina del tiempo con un (Vehículo) de segunda mano y un (Mueble 2).
 
 Apretó un botón. «(Sonido)». La máquina empezó a temblar y, de repente, aparecimos en (Lugar), hace (Número 1) años. Había dinosaurios, (Animal en plural) gigantes y un volcán que echaba (Comida).
 
@@ -124,7 +124,7 @@ La abuela (Nombre femenino) cumple cien años, y toda la familia está en su cas
 
 Han preparado una tarta enorme, con (Número 1) velas, que el abuelo (Nombre masculino) enciende con un soplete. Los bomberos están de guardia, por si acaso.
 
-La abuela se sienta en su (Mueble) favorito, con un (Prenda) de color (Color). Todos le cantan (Canción). Ella escucha y sonríe. Después sopla, y las velas se apagan todas de golpe.
+La abuela se sienta en su (Mueble) de siempre, con un (Prenda) de color (Color). Todos le cantan (Canción). Ella escucha y sonríe. Después sopla, y las velas se apagan todas de golpe.
 
 «¿Cuál es el secreto para llegar a los cien?», le pregunta un periodista. «(Comida) todos los días, caminar (Duración) y no hacerle caso a nadie», responde. Todos aplaudimos.
 

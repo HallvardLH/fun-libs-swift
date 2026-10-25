@@ -8,7 +8,8 @@ Crea el SQL con `node scripts/official-sql.mjs out.sql es`. Los huecos deben ser
 Reglas para escribir (el juego arregla un/una, el/la y las terminaciones de los adjetivos alrededor de un hueco):
 - Un adjetivo va justo antes o justo después del sustantivo al que describe: «una (Adjetivo) (Animal)», «un (Animal) (Adjetivo)».
   Nunca pongas un adjetivo escrito a mano justo después de un hueco de sustantivo («un (Animal) rápido»).
-- Un adjetivo con sujeto escrito: «la maestra estaba muy (Adjetivo)». Con un nombre de sujeto el género no se conoce: evítalo.
+- Un adjetivo con sujeto escrito: «la maestra estaba muy (Adjetivo)». Después de (Nombre) el género no se conoce: usa (Nombre masculino) o (Nombre femenino), o evítalo.
+- Un adjetivo escrito a mano no cambia: no lo pongas junto a un hueco de sustantivo («un (Animal) volador»), ni «todos los (Animal en plural)» o «los mejores (Postre en plural)».
 - Los verbos no se conjugan: (Verbo) es infinitivo, (Verbo en gerundio) termina en -ando/-iendo, (Verbo en pasado) va solo
   tras un sujeto singular de tercera persona, y (Verbo en participio) va tras «había» o «ha».
 - (Lugar) trae su propio artículo: «fue a (Lugar)», sin artículo delante. (Exclamación) trae sus signos y (Canción) sus comillas: «(Exclamación)», cantamos (Canción).
@@ -17,7 +18,7 @@ Reglas para escribir (el juego arregla un/una, el/la y las terminaciones de los 
 ## El cumpleaños de la abuela
 tags: Kids, Funny; apta para niños
 
-Hoy es el cumpleaños de la abuela (Nombre femenino), y toda la familia llegó a su casa a las (Número 1) de la tarde. Mi tío (Nombre masculino) trajo un (Adjetivo) (Sustantivo) y mucha comida, y mi prima apareció con un (Fruta) gigante porque «a la abuela le encanta».
+Hoy es el cumpleaños de la abuela (Nombre femenino), y toda la familia llegó a su casa a las (Número 1) de la tarde. Mi tío (Nombre masculino) trajo un (Sustantivo) (Adjetivo) y mucha comida, y mi prima apareció con un (Fruta) gigante porque «a la abuela le encanta».
 
 La abuela sopló las velas de un solo intento y pidió un deseo: (Sustantivo en plural). Todos aplaudimos, menos el perro, que se comió un (Postre) de un solo bocado sin que nadie lo viera.
 
@@ -30,7 +31,7 @@ tags: School, Animals, Kids; apta para niños
 
 La clase de la maestra (Apellido) fue de excursión a (Lugar), y ella prometió que todo saldría (Adverbio).
 
-No fue así. Apenas bajaron del autobús, un (Adjetivo) (Animal 1) se escapó de su jaula y se llevó la mochila de (Nombre 1). Dentro iban el almuerzo, un (Fruta) y tres (Sustantivo en plural).
+No fue así. Apenas bajaron del autobús, un (Animal 1) (Adjetivo) se escapó de su jaula y se llevó la mochila de (Nombre 1). Dentro iban el almuerzo, un (Fruta) y tres (Sustantivo en plural).
 
 Todos corrieron detrás del animal durante (Duración). La maestra venía (Verbo en gerundio) detrás de todos, gritando «(Exclamación)».
 
@@ -39,7 +40,7 @@ Al final, el (Animal 1) devolvió la mochila, pero se quedó con el (Comida). Es
 ## El pronóstico del tiempo
 tags: Funny
 
-Buenas noches y bienvenidos al pronóstico del tiempo. Soy (Nombre) y hoy llevo una (Adjetivo 1) (Prenda) porque nuestro estilista está enfermo.
+Buenas noches y bienvenidos al pronóstico del tiempo. Soy (Nombre) y hoy llevo una (Prenda) (Adjetivo 1) porque nuestro estilista está enfermo.
 
 Mañana tendremos (Clima 1) en todo el país, con ratos de (Clima 2) y una lluvia de (Sustantivo en plural). En el norte podrían caer hasta (Número 1) centímetros de (Comida). Recomendamos quedarse en casa y (Verbo).
 
@@ -60,7 +61,7 @@ Antes de comer, el abuelo (Nombre masculino) dio un discurso que duró (Duració
 
 Entonces apareció mi primo disfrazado de (Criatura), y el gato, asustado, se subió al (Mueble). A medianoche todos cantamos (Canción) (Adverbio).
 
-Cuando abrimos los regalos, a mí me tocó un (Adjetivo 2) (Juguete), y a mi hermana, un (Verdura). Todavía no sabemos quién está más decepcionado.
+Cuando abrimos los regalos, a mí me tocó un (Juguete) (Adjetivo 2), y a mi hermana, un (Verdura). Todavía no sabemos quién está más decepcionado.
 
 ## La paella perfecta
 tags: Food, Funny
@@ -78,11 +79,11 @@ tags: Romance, Funny
 
 Hola, (Nombre 1):
 
-Desde que te vi en (Lugar), no puedo dejar de pensar en ti. Tus ojos brillan como (Sustantivo en plural) y tu sonrisa me recuerda a (Postre).
+Desde que te vi en (Lugar), no puedo dejar de pensar en ti. Tus ojos brillan como (Sustantivo en plural) y tu sonrisa me recuerda a un (Postre).
 
 Cada mañana me despierto (Verbo en gerundio) tu nombre. Quiero (Verbo 1) contigo en (Ciudad), comer (Comida) bajo la luna y (Verbo 2) hasta que seamos viejitos.
 
-Prometo regalarte cada día un (Adjetivo) (Sustantivo) y cantarte (Canción) aunque desafine.
+Prometo regalarte cada día un (Sustantivo) (Adjetivo) y cantarte (Canción) aunque desafine.
 
 Con todo mi corazón,
 (Nombre 2)
@@ -107,11 +108,11 @@ La familia (Apellido) salió de viaje a las (Número 1) de la madrugada. En el m
 
 Después de (Duración 1) de camino, mi hermano preguntó: «¿Falta mucho?», y mi papá respondió, muy serio: «Ya casi llegamos».
 
-Paramos en (Ciudad) a comer (Comida 2), pero el restaurante estaba cerrado, así que comimos (Fruta) en el auto. Mi mamá puso su canción favorita, (Canción), y todos cantamos (Adverbio) hasta que se pinchó una rueda.
+Paramos en (Ciudad) a comer (Comida 2), pero el restaurante estaba cerrado, así que comimos (Fruta en plural) en el auto. Mi mamá puso su canción favorita, (Canción), y todos cantamos (Adverbio) hasta que se pinchó una rueda.
 
 Un (Profesión) muy amable nos ayudó a cambiarla, aunque tardó (Duración 2) porque le temblaban las manos.
 
-Llegamos al hotel a la medianoche, cansados, despeinados y sin (Sustantivo). Pero fue el mejor viaje de nuestra vida.
+Llegamos al hotel a la medianoche, cansados, despeinados y sin (Sustantivo en plural). Pero fue el mejor viaje de nuestra vida.
 
 ## El diario de mi gato
 tags: Animals, Funny; apta para niños
@@ -142,7 +143,7 @@ Esa noche (Nombre 1) dijo que era la mejor fiesta del mundo, y todos estuvimos d
 ## El fantasma de la casa vieja
 tags: Spooky, Kids; apta para niños
 
-Todos en el barrio decían que en la casa vieja de la calle (Apellido) vivía un fantasma. Una noche de (Clima), (Nombre 1) y (Nombre 2) decidieron entrar con una linterna y una bolsa de (Dulce 1).
+Todos en el barrio decían que en la casa vieja de la calle (Apellido) vivía un fantasma. Una noche de (Clima), (Nombre 1) y (Nombre 2) decidieron entrar con una linterna y una bolsa de (Dulce en plural 1).
 
 La puerta se abrió con un crujido: «(Sonido)». Dentro había telarañas, un (Mueble) sin patas y un olor a (Comida).
 
@@ -150,7 +151,7 @@ De repente apareció el fantasma. Era blanco, tenía una voz de (Animal) y se ha
 
 —¡Buuu! —dijo—. Hace (Duración) que no tengo visitas.
 
-Los chicos se miraron. Entonces (Nombre 1) le ofreció (Dulce 1), y el fantasma se puso tan contento que les enseñó a (Verbo 1).
+Los chicos se miraron. Entonces (Nombre 1) le ofreció (Dulce en plural 1), y el fantasma se puso tan contento que les enseñó a (Verbo 1).
 
 Desde entonces, cada viernes los tres se reúnen en la casa vieja para (Verbo 2) hasta la medianoche.
 
@@ -198,7 +199,7 @@ Cada Nochevieja, mi familia come doce uvas cuando suenan las campanadas de media
 
 Mi abuelo se puso un (Prenda) en la cabeza para dar suerte. A las doce menos un minuto todos estábamos en la mesa, con la boca llena y el reloj a punto de (Verbo).
 
-Cuando sonó la última campanada, mi primo gritó «(Exclamación)» y (Nombre 2) se atragantó con (Fruta). Entonces pedimos nuestros deseos: yo pedí (Sustantivo en plural).
+Cuando sonó la última campanada, mi primo gritó «(Exclamación)» y (Nombre 2) se atragantó con una (Fruta). Entonces pedimos nuestros deseos: yo pedí (Sustantivo en plural).
 
 Y como manda la tradición, salimos a dar una vuelta con una maleta para viajar este año a (País). Al volver, el (Animal) de la casa se había comido todas las uvas que quedaban.
 
@@ -222,7 +223,7 @@ La abuela sonrió.
 ## La reunión de los lunes
 tags: Funny
 
-Todos los lunes a las (Número 1) de la mañana hay reunión en la oficina. Hoy el jefe, (Nombre masculino), entró con un (Adjetivo) (Sustantivo 1) y dijo: «Tengo (Número 2) noticias importantes».
+Todos los lunes a las (Número 1) de la mañana hay reunión en la oficina. Hoy el jefe, (Nombre masculino), entró con un (Sustantivo 1) (Adjetivo) y dijo: «Tengo (Número 2) noticias importantes».
 
 La primera noticia es que a partir de hoy habrá una máquina de (Comida 1) en cada piso. La segunda es que el viernes celebraremos el «día de (Sustantivo 2)», y todos deberán venir disfrazados de (Animal).
 
@@ -237,13 +238,13 @@ Para el campamento llevamos una tienda de campaña, (Número 1) linternas y una 
 
 Armar la tienda nos tomó (Duración), porque (Nombre 1) leyó las instrucciones al revés. Al final quedó con forma de (Sustantivo). Hicimos una fogata y asamos (Comida 2) y (Fruta) en la parrilla.
 
-Cuando se hizo de noche, escuchamos un ruido: «(Sonido)». Salimos con las linternas y vimos a un (Adjetivo) (Animal 1) que nos miraba fijamente.
+Cuando se hizo de noche, escuchamos un ruido: «(Sonido)». Salimos con las linternas y vimos a un (Animal 1) (Adjetivo) que nos miraba fijamente.
 
 —No se muevan —susurró (Nombre 2)—. ¿Y si es un (Criatura)?
 
 Gritamos «(Exclamación)» y corrimos a la tienda, que se cayó encima de nosotros. Dormimos apretados como (Sustantivo en plural) en una lata.
 
-A la mañana siguiente, el (Animal 1) seguía allí, y se había (Verbo en participio) todo nuestro desayuno.
+A la mañana siguiente, el (Animal 1) seguía allí: había (Verbo en participio) toda la noche encima de nuestro desayuno.
 
 ## Papá cocina hoy
 tags: Funny, Kids; apta para niños

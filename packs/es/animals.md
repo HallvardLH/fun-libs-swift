@@ -3,11 +3,11 @@
 ## La fuga del zoológico
 A las (Número 1) de la mañana, todos los animales del zoo de (Ciudad) se escaparon a la vez. Los monos habían robado las llaves del cuidador, (Nombre masculino), y abrieron todas las jaulas.
 
-Los pingüinos construyeron un (Vehículo) con (Material). El elefante se apoyó en la valla hasta derribarla. El león se echó una siesta sobre el capó de un (Vehículo 2) y la hipopótamo se bañó en la piscina del pueblo.
+Los pingüinos construyeron un (Vehículo) con (Material). El elefante se apoyó en la valla hasta derribarla. El león se echó una siesta sobre el capó de un (Vehículo 2) y el hipopótamo se bañó en la piscina del pueblo.
 
-Para media tarde, las jirafas se estaban comiendo los (Verdura en plural) de los huertos, los loros gritaban «(Exclamación)» desde los tejados y el cocodrilo hacía (Verbo) en la plaza.
+A media tarde, las jirafas se estaban comiendo los (Verdura en plural) de los huertos, los loros gritaban «(Exclamación)» desde los tejados y el cocodrilo se puso a (Verbo) en la plaza.
 
-El cuidador lo intentó todo: una pista de (Comida), la canción (Canción), un (Instrumento). Nada funcionó, hasta que recordó que era el cumpleaños del zoo. Les puso un pastel de (Postre) en el centro, y todos volvieron a sus jaulas con un gorrito de fiesta.
+El cuidador lo intentó todo: un rastro de (Comida), la canción (Canción), un (Instrumento). Nada funcionó, hasta que recordó que era el cumpleaños del zoo. Les puso un pastel de (Postre) en el centro, y todos volvieron a sus jaulas con un gorrito de fiesta.
 
 ## El gato que manda en la casa
 Oficialmente, la familia (Apellido 1) tiene un gato llamado (Nombre 1). Extraoficialmente, (Nombre 1) tiene a la familia (Apellido 2).
@@ -16,7 +16,7 @@ Cada mañana, a las (Número 1), (Nombre 1) se sienta sobre la (Parte del cuerpo
 
 Durante el día, duerme en el sitio más soleado de la casa, normalmente encima del (Mueble). Quien se siente allí recibe una mirada (Adjetivo) y tiene que moverse.
 
-Por la noche, tira un (Sustantivo) de la estantería solo para verlo caer. Después se sienta en el ordenador de mamá y le manda un correo a su jefe que dice: «(Palabra tonta)». Un día intentaron ponerlo a dieta. Respondió trayendo un (Animal) a casa y dejándolo en el (Prenda) de papá.
+Por la noche, tira un (Sustantivo) de la estantería solo para verlo caer. Después se sienta en la computadora de mamá y le manda un correo a su jefe que dice: «(Palabra tonta)». Un día intentaron ponerlo a dieta. Respondió trayendo un (Animal) a casa y dejándolo en el (Prenda) de papá.
 
 ## Documental de naturaleza
 Léanlo con su mejor voz de documental.
@@ -32,9 +32,9 @@ La hembra lo observa. No está nada impresionada. Se da la vuelta y se come un (
 ## El perro que quería ser gato
 Mi perro (Nombre 1) tiene un secreto: cree que es un gato.
 
-Se pasa el día en el (Mueble), duerme (Duración) seguidas y se lava la cara con la pata. Cuando entra un (Animal), no ladra: hace «(Sonido)». A veces intenta trepar al (Mueble 2) y se cae.
+Se pasa el día en el (Mueble), duerme (Duración) de un tirón y se lava la cara con la pata. Cuando entra un (Animal), no ladra: hace «(Sonido)». A veces intenta trepar al (Mueble 2) y se cae.
 
-Ha dejado de comer sus croquetas. Ahora solo quiere (Comida) en un platito de (Material). Si le llamas, no viene. Si le acaricias, ronronea. Y si tiras un (Juguete), lo mira con desprecio.
+Ha dejado de comer sus croquetas. Ahora solo quiere (Comida) en un platito de (Material). Si lo llamas, no viene. Si lo acaricias, ronronea. Y si tiras un (Juguete), lo mira con desprecio.
 
 Mi madre dice que es una fase. Mi padre dice «(Exclamación)». Yo creo que (Nombre 1) tiene razón: un gato vive mejor. Pero anoche lo vi ladrándole a la luna y moviendo la cola, y me dio la sensación de que, en el fondo, sigue siendo un perro feliz.
 
@@ -54,7 +54,7 @@ Todos los días miraba a las (Ave en plural) que pasaban por encima. «(Exclamac
 
 Un día, (Nombre 1) se subió a una (Sustantivo) de (Material) y saltó desde lo alto de una roca. Voló (Número 1) segundos. Después cayó con un «(Sonido)» sobre un nenúfar.
 
-Ese día entendió que no hacía falta volar. Con sus patas y su cola podía (Verbo) mejor que nadie. Y así, rodeado de amigos, nadó feliz por el canal. De vez en cuando, miraba al cielo, y sonreía.
+Ese día entendió que no hacía falta volar. Con sus patas y su cola podía (Verbo) mejor que nadie. Y así, rodeado de amigos, nadó feliz por el canal. De vez en cuando, miraba al cielo y sonreía.
 
 ## Las elecciones en la granja
 En la granja del señor (Apellido), se celebran elecciones. Los candidatos son tres: la vaca (Nombre 1), el cerdo (Nombre 2) y el gallo (Nombre 3).
@@ -63,16 +63,16 @@ La vaca promete más (Comida) para todos y un establo de (Material 1). El cerdo 
 
 Los debates son (Adjetivo). La vaca dice «(Exclamación)». El cerdo contesta «(Sonido)». El gallo canta (Canción) y todos aplauden.
 
-El día de las elecciones, votan (Número 1) animales. Gana la oveja (Nombre 4), que no se había presentado, pero era la única que sabía contar. Ahora gobierna la granja con mano de (Material 2) y una sonrisa de (Emoción).
+El día de las elecciones, votan (Número 1) animales. Gana la oveja (Nombre 4), que no se había presentado, pero era la única que sabía contar. Ahora gobierna la granja con mano de (Material 2) y una sonrisa muy (Emoción).
 
 ## El pingüino al que no le gustaba el frío
 En la Antártida vivía un pingüino llamado (Nombre 1). Tenía un problema: odiaba el frío.
 
 Mientras los demás nadaban en el agua helada, (Nombre 1) se envolvía en una bufanda de (Material) y bebía (Bebida) caliente. Se quejaba todo el día: «(Exclamación)».
 
-Un día, decidió emigrar. Se subió a un barco que iba a (País) y se instaló en una playa. El sol quemaba, la arena era caliente y los cangrejos lo miraban con curiosidad.
+Un día, decidió emigrar. Se subió a un barco que iba a (País) y se instaló en una playa. El sol quemaba, la arena ardía y los cangrejos lo miraban con curiosidad.
 
-Pasó (Duración) bajo una sombrilla, tomando (Bebida 2) y leyendo un libro de (Asignatura). Pero se aburrió. Echaba de menos a sus amigos, el hielo y el (Comida) de la abuela. Volvió a casa, abrazó a todos y dijo que el frío, bien mirado, no estaba tan mal.
+Pasó (Duración) bajo una sombrilla, tomando (Bebida 2) y leyendo un libro de (Asignatura). Pero se aburrió. Extrañaba a sus amigos, el hielo y el (Comida) de la abuela. Volvió a casa, abrazó a todos y dijo que el frío, bien mirado, no estaba tan mal.
 
 ## El colibrí y el jaguar
 En lo profundo de la selva de (País), vivía un jaguar muy (Adjetivo) que se creía el rey. Todos los animales le tenían miedo, menos un colibrí llamado (Nombre 1).
@@ -81,32 +81,32 @@ Un día, el jaguar le dijo: «Eres tan pequeño que podría comerte de un bocado
 
 El jaguar intentó atraparlo con las patas, con la cola, con la boca. Pero el colibrí era demasiado rápido. Se cansó y se tumbó junto a un (Sustantivo).
 
-«Eres muy fuerte», dijo el colibrí. «Pero yo soy más veloz. Podemos ayudarnos». Y desde entonces, el jaguar protege la selva con su fuerza y el colibrí avisa de los peligros con su vuelo. Y cada tarde, los dos comparten (Fruta).
+«Eres muy fuerte», dijo el colibrí. «Pero yo soy más veloz. Podemos ayudarnos». Y desde entonces, el jaguar protege la selva con su fuerza y el colibrí avisa de los peligros con su vuelo. Y cada tarde, los dos comparten una (Fruta).
 
 ## El consultorio del capibara
 Esta semana, en el consultorio del capibara (Nombre 1), nos llegan estas consultas.
 
-Una tortuga pregunta: «Querido capibara, siempre llego tarde a todo. ¿Qué hago?». Respuesta: «Respira, (Verbo) despacio y disfruta del camino».
+Una tortuga pregunta: «Querido capibara, siempre llego tarde a todo. ¿Qué hago?». Respuesta: «Respira, intenta (Verbo) despacio y disfruta del camino».
 
-Un mono dice: «Mi hermano me roba la (Fruta). ¿Debo enfadarme?». Respuesta: «No. Compártela y dile “(Exclamación)”».
+Un mono dice: «Mi hermano me roba la (Fruta). ¿Debo enojarme?». Respuesta: «No. Compártela y dile “(Exclamación)”».
 
-Una rana pregunta: «No me gusta saltar. ¿Qué me pasa?». Respuesta: «Quizá prefieres (Verbo en gerundio)».
+Una rana pregunta: «No me gusta saltar. ¿Qué me pasa?». Respuesta: «Quizá lo tuyo es ir por la vida (Verbo en gerundio)».
 
 Una hormiga dice: «Trabajo (Duración) al día. ¿Es normal?». Respuesta: «No. Tómate un descanso y baña tus patas en (Bebida)». Siempre tranquilo, el capibara (Nombre 1) sabe que casi todos los problemas se arreglan con un baño y un poco de (Comida).
 
 ## El loro hablador
 Mi abuela tiene un loro llamado (Nombre 1). Sabe decir (Número 1) palabras, y la mayoría no se pueden repetir.
 
-Se pasa el día en su percha de (Material), mirando a la gente y repitiendo lo que oye. Cuando entra el cartero, dice «(Exclamación)». Cuando suena el teléfono, imita el «(Sonido)». Y cuando papá pierde al (Deporte), grita lo que grita papá.
+Se pasa el día en su percha de (Material), mirando a la gente y repitiendo lo que oye. Cuando entra el cartero, dice «(Exclamación)». Cuando suena el teléfono, imita el «(Sonido)». Y cuando papá pierde jugando al (Deporte), grita lo que grita papá.
 
-Una vez, la abuela tuvo una visita importante: la señora (Apellido). El loro se subió al (Mueble) y dijo con voz (Adjetivo): «¡Abuela, esta señora es una (Palabra tonta)!». Se hizo un silencio de (Duración).
+Una vez, la abuela tuvo una visita importante: la señora (Apellido). El loro se subió al (Mueble) y dijo con una voz (Adjetivo): «¡Abuela, esta señora es una (Palabra tonta)!». Se hizo un silencio de (Duración).
 
 Desde entonces, cada vez que viene alguien, la abuela le tapa la jaula con una (Prenda). Aun así, a veces se oye un susurro: «(Palabra tonta 2)».
 
 ## La carrera de caracoles
 Hoy es la gran carrera anual de caracoles de (Lugar). Compiten (Número 1) caracoles, cada uno con su casa de color distinto.
 
-El favorito es (Nombre 1), un caracol con la concha de (Color) que ha ganado (Número 2) años seguidos. Su rival es (Nombre 2), que llega con un entrenador, una dieta de (Verdura) y unas zapatillas de (Material).
+El favorito es (Nombre 1), un caracol con la concha de color (Color) que ha ganado (Número 2) años seguidos. Su rival es (Nombre 2), que llega con un entrenador, una dieta de (Verdura) y unas zapatillas de (Material).
 
 Se da la salida: «(Sonido)». Los caracoles avanzan a un ritmo de (Número 3) milímetros por hora. El público grita «(Exclamación)» y se pone a comer (Comida) mientras espera.
 
@@ -128,7 +128,7 @@ Cuando levantó la cabeza, no había nadie. «(Sonido)», balaba. Caminó (Durac
 
 Siguieron juntos. Cruzaron un río de (Bebida), subieron una colina de (Material) y bajaron por un camino lleno de (Fruta en plural).
 
-Al anochecer, oyeron un silbido. Era el pastor, el señor (Apellido), con un perro llamado (Nombre 2). «(Exclamación)», dijo, y la cogió en brazos. (Nombre 1) volvió al redil, comió (Comida) y se durmió contando estrellas.
+Al anochecer, oyeron un silbido. Era el pastor, el señor (Apellido), con un perro llamado (Nombre 2). «(Exclamación)», dijo, y la cargó en brazos. (Nombre 1) volvió al redil, comió (Comida) y se durmió contando estrellas.
 
 ## El concurso de talentos de los animales
 Esta noche se celebra el concurso de talentos de los animales de (Lugar). El presentador es un loro llamado (Nombre 1), con una pajarita de (Material 1).
