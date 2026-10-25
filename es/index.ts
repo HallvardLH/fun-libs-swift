@@ -13,8 +13,9 @@ interface PromptInfo {
 /** Ways of writing a word type, mapped to a category (accent-free): "Cosa" → "sustantivo", "Ropa" → "prenda". The order matters. */
 const ALIASES: [RegExp, string][] = [
 	[/^(verbo|accion)\b.*(gerundio|ando\b|iendo\b|\bing\b)/, 'verbo en gerundio'],
-	[/^(verbo|accion)\b.*(participio|\bhaber\b|\bha\b|ado\b|ido\b)/, 'verbo en participio'],
+	[/^(verbo|accion)\b.*(participio|\bhaber\b|\bha\b)/, 'verbo en participio'],
 	[/^(verbo|accion)\b.*(pasado|preterito|ayer)/, 'verbo en pasado'],
+	[/^(verbo|accion)\b.*(ado|ido)\b/, 'verbo en participio'],
 	[/^(verbo|accion)\b.*(presente|ahora)/, 'verbo en presente'],
 	[/^(verbo|accion|infinitivo)\b/, 'verbo'],
 	[/comparativ/, 'comparativo'],
@@ -25,7 +26,7 @@ const ALIASES: [RegExp, string][] = [
 	[/^(nombre de (un |una )?(nina|chica|mujer)|nombre femenino|nina|chica|muchacha)$/, 'nombre de nina'],
 	[/^(nombre de (un |una )?(nino|chico|hombre)|nombre masculino|nino|chico|muchacho)$/, 'nombre de nino'],
 	[/apellido/, 'apellido'],
-	[/^(nombre propio|nombre de persona|apodo)$/, 'nombre'],
+	[/^(nombre propio|nombre de persona|apodo|persona|personaje|alguien)$/, 'nombre'],
 	[/^(sitio|localizacion|ubicacion|destino)$/, 'lugar'],
 	[/^(pueblo|capital)$/, 'ciudad'],
 	[/^(nacion)$/, 'pais'],
@@ -236,7 +237,7 @@ export function fill(prompt: string): string {
 
 // ----- Agreement in the finished story -----
 
-const MATCH_ADVERB = 'muy|tan|más|menos|demasiado|bastante|súper|super|re|poco';
+const MATCH_ADVERB = 'un poco|muy|tan|más|menos|demasiado|bastante|súper|super|re|poco';
 const MATCH_VERB = 'era|es|está|estaba|fue|parecía|parece|quedó|se veía|se ve|se sentía|resultó|eran|son|están|estaban|fueron|parecían|parecen|quedaron|estará|será';
 /** The determiner at the end of the text before a blank, with the contractions al and del. */
 const DETERMINER_END = new RegExp(`(^|[^\\p{L}])(${DETERMINER_WORDS}|al|del)(\\s+)$`, 'iu');
@@ -247,6 +248,16 @@ const NOUN_AFTER_DETERMINER_END = new RegExp(`(^|[^\\p{L}])(${DETERMINER_WORDS}|
 const NOUN_BLANK_AFTER = new RegExp(`^\\s+(?:(?:${MATCH_VERB})\\s+)?(?:(?:${MATCH_ADVERB})\\s+)?$`, 'i');
 /** What the player typed starts with a determiner of their own, "la casa de mi abuela". */
 const OWN_DETERMINER = /^(el|la|los|las|un|una|unos|unas|mi|mis|tu|tus|su|sus|este|esta|estos|estas|ese|esa|esos|esas|aquel|aquella|aquellos|aquellas|otro|otra|otros|otras|algún|alguna|algunos|algunas|nuestro|nuestra|nuestros|nuestras)\s+\S/i;
+/** "un poco (Adjetivo)" is an adverb, not an article: it says nothing about the noun. */
+const UN_POCO_END = /(^|[^\p{L}])un\s+poco\s+$/iu;
+/** "todo el (Sustantivo)": "todo" follows the noun as well as the article does. */
+const TODO_END = /(^|[^\p{L}])(todo|toda|todos|todas)(\s+)(\p{L}+)(\s+)$/iu;
+/** An answer that is a phrase with a preposition ("de color rojo", "a rayas") keeps its form. */
+const PREPOSITION_PHRASE = /^(de|a|con|sin|en|para|por)\s/i;
+/** The player's own article, capitalised mid-sentence: "Vi (Animal)" with "El perro" → "Vi el perro". */
+const CAPITAL_ARTICLE = /^(El|La|Los|Las|Un|Una|Unos|Unas)(\s+)(?=\p{Ll})/u;
+/** Text that ends a sentence (or is empty), after which a capital stays. */
+const SENTENCE_END = /(^|[.!?…:]["»”]?)\s*$|[«"“—¡¿]\s*$/u;
 /** Between adjective blanks that describe the same noun: " ", ", " or " y ". */
 const ADJECTIVE_LINK = /^(\s+|\s*,\s+|\s+(y|e)\s+)$/i;
 
@@ -317,7 +328,8 @@ export function agree(segments: StorySegment[], prompts: string[], answered: boo
 		}
 		if (!m) continue;
 		const { gender, plural } = nounHead(i);
-		const el = !plural && gender === 'f' && takesEl(firstWord(segments[i].text));
+		// "el agua", "un águila", but "una gran águila": only right before the noun.
+		const el = !plural && gender === 'f' && textBefore(i) === i - 1 && takesEl(firstWord(segments[i].text));
 		lead.text = lead.text.replace(DETERMINER_END, (_, before: string, written: string, space: string) => {
 			const contracted = written.toLowerCase();
 			if (contracted === 'al' || contracted === 'del') {
@@ -327,6 +339,13 @@ export function agree(segments: StorySegment[], prompts: string[], answered: boo
 			}
 			const fixed = determinerFor(written, gender, plural, el);
 			return before + (fixed ? matchCase(fixed, written) : written) + space;
+		});
+		// "todo el (Sustantivo)" with "pizza" → "toda la pizza".
+		lead.text = lead.text.replace(TODO_END, (all: string, before: string, todo: string, s1: string, det: string, s2: string) => {
+			const read = readDeterminer(det);
+			if (!read || /^(al|del)$/i.test(det)) return all;
+			const fixed = determinerFor(todo, read.gender, read.plural);
+			return fixed ? before + matchCase(fixed, todo) + s1 + det + s2 : all;
 		});
 		lead.text = contract(lead.text);
 	}
@@ -354,19 +373,21 @@ export function agree(segments: StorySegment[], prompts: string[], answered: boo
 			return { ...head, gender: head.gender ?? det?.gender ?? null };
 		}
 		// A noun written in the story: "una (Adjetivo) casa", "la casa era (Adjetivo)".
-		const det = lead.match(DETERMINER_ADVERB_END);
+		const det = UN_POCO_END.test(lead) ? null : lead.match(DETERMINER_ADVERB_END);
 		if (det) {
 			const read = readDeterminer(det[2]);
 			const next = after.match(/^\s+([\p{L}-]+)/u)?.[1];
 			const nextGender = next ? genderOf(next) : null;
 			if (next && nextGender) return { gender: nextGender === 'c' ? read?.gender ?? null : nextGender, plural: isPlural(next) || !!read?.plural, beforeNoun: true };
-			return read ? { gender: read.gender, plural: !!read.plural, beforeNoun: true } : null;
+			// "buen"/"gran" only when a noun follows: "un (Adjetivo) perro", not "es un (Adjetivo)."
+			return read ? { gender: read.gender, plural: !!read.plural, beforeNoun: !!next } : null;
 		}
 		const subject = lead.match(NOUN_AFTER_DETERMINER_END);
 		if (subject) {
 			const read = readDeterminer(subject[2]);
 			const gender = genderOf(subject[3]);
-			if (gender) return { gender: gender === 'c' ? read?.gender ?? null : gender, plural: isPlural(subject[3]) || !!read?.plural, beforeNoun: false };
+			// A noun of unknown gender still has the article's gender and number: "los debates son (Adjetivo)".
+			if (gender || read) return { gender: gender === 'm' || gender === 'f' ? gender : read?.gender ?? null, plural: isPlural(subject[3]) || !!read?.plural, beforeNoun: false };
 		}
 		return null;
 	};
@@ -383,14 +404,22 @@ export function agree(segments: StorySegment[], prompts: string[], answered: boo
 		const head = headFor(first, last);
 		if (!head) continue;
 		for (let j = first; j <= last; j += 2) {
+			if (PREPOSITION_PHRASE.test(segments[j].text.trim())) continue;
 			const beforeNoun = head.beforeNoun;
 			segments[j].text = inflectLastWord(segments[j].text, (w) => adjectiveForm(w, head.gender, head.plural, beforeNoun));
 		}
 	}
 
-	// "a (Lugar)" with "el parque" → "al parque".
+	// The player's own article, capitalised in the middle of a sentence: "Vi (Animal)" with "El perro" → "Vi el perro".
 	for (let i = 1; i < segments.length; i += 2) {
-		if (!wordInfo(i) || !/^el\s+\S/i.test(segments[i].text)) continue;
+		const info = wordInfo(i);
+		if (!info || !(info.category.kind === 'noun' || info.category === FOLDED.lugar) || SENTENCE_END.test(segments[i - 1].text)) continue;
+		segments[i].text = segments[i].text.replace(CAPITAL_ARTICLE, (_, article: string, space: string) => article.toLowerCase() + space);
+	}
+
+	// "a (Lugar)" with "el parque" → "al parque". A title like "El Rey León" keeps its capital "El": "a El Rey León".
+	for (let i = 1; i < segments.length; i += 2) {
+		if (!wordInfo(i) || !/^el\s+\S/.test(segments[i].text)) continue;
 		const lead = segments[i - 1];
 		const joined = contract(`${lead.text}el `);
 		if (joined === `${lead.text}el `) continue;

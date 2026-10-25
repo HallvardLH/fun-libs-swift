@@ -66,7 +66,15 @@ describe('Spanish nouns', () => {
 		expect(genderOf('ratones')).toBe('m');
 		expect(genderOf('luces')).toBe('f');
 		expect(genderOf('tarta de manzana')).toBe('f');
-		expect(genderOf('xyzzy')).toBeNull();
+		expect(genderOf('blorpe')).toBeNull();
+	});
+
+	it('guesses the gender of nouns that end in a consonant or a stressed vowel', () => {
+		for (const w of ['animal', 'collar', 'celular', 'lugar', 'jardín', 'champú', 'chef', 'club', 'robot', 'hot dog', 'Pikachu', 'rinoceronte', 'gorila', 'césped', 'disfraz']) expect([w, genderOf(w)]).toEqual([w, 'm']);
+		for (const w of ['cárcel', 'señal', 'imagen', 'razón', 'bici', 'pared', 'cancion', 'fuente', 'nariz']) expect([w, genderOf(w)]).toEqual([w, 'f']);
+		expect(genderOf('lentes')).toBe('m');
+		expect(genderOf('canciones')).toBe('f');
+		expect(genderOf('animales')).toBe('m');
 	});
 
 	it('has a gender for every wand noun', () => {
@@ -112,6 +120,10 @@ describe('Spanish determiners and adjectives', () => {
 		['rosa', 'm', true, 'rosas'],
 		['dulcísimo', 'f', false, 'dulcísima'],
 		['joven', 'm', true, 'jóvenes'],
+		['español', 'f', false, 'española'],
+		['grandote', 'f', false, 'grandota'],
+		['multicolor', 'f', false, 'multicolor'],
+		['multicolor', 'f', true, 'multicolores'],
 	])('%s (%s, plural %s) → %s', (word, gender, plural, expected) => expect(adjectiveForm(word, gender, plural)).toBe(expected));
 
 	it('shortens before a masculine singular noun', () => {
@@ -250,6 +262,49 @@ describe('Spanish finished stories', () => {
 	it("lets the player's own article win", () => {
 		expect(story('Vi un (Sustantivo) hoy.', 'la luna')).toBe('Vi la luna hoy.');
 		expect(story('Fuimos al (Sustantivo).', 'la playa')).toBe('Fuimos a la playa.');
+	});
+
+	it('reads "un poco" as an adverb, not an article', () => {
+		expect(story('La sopa estaba un poco (Adjetivo).', 'frío')).toBe('La sopa estaba un poco fría.');
+		expect(story('Siempre está un poco (Adjetivo), dice.', 'grande')).toBe('Siempre está un poco grande, dice.');
+		expect(story('Es un (Adjetivo).', 'bueno')).toBe('Es un bueno.');
+		expect(story('Es un (Adjetivo) perro.', 'bueno')).toBe('Es un buen perro.');
+	});
+
+	it('takes the gender from the article when the noun is unknown', () => {
+		expect(story('Los debates son (Adjetivo).', 'fantástico')).toBe('Los debates son fantásticos.');
+		expect(story('Las uniones estaban (Adjetivo).', 'cansado')).toBe('Las uniones estaban cansadas.');
+	});
+
+	it('uses el/un before a stressed a only right before the noun', () => {
+		expect(story('Vi una (Adjetivo) (Bebida).', 'grande', 'agua')).toBe('Vi una gran agua.');
+		expect(story('Vi un (Adjetivo) (Ave).', 'blanco', 'águila')).toBe('Vi una blanca águila.');
+		expect(story('Vi una (Ave).', 'águila')).toBe('Vi un águila.');
+	});
+
+	it('makes "todo" follow the article', () => {
+		expect(story('Se comió todo el (Fruta).', 'manzana')).toBe('Se comió toda la manzana.');
+		expect(story('Se comió todos los (Fruta en plural).', 'uvas')).toBe('Se comió todas las uvas.');
+		expect(story('Lavó todas sus (Prenda en plural).', 'calcetines')).toBe('Lavó todas sus calcetines.');
+	});
+
+	it('keeps adjective answers that are phrases', () => {
+		expect(story('Vi una casa (Adjetivo).', 'de color rojo')).toBe('Vi una casa de color rojo.');
+		expect(story('Vi unas casas (Adjetivo).', 'a rayas')).toBe('Vi unas casas a rayas.');
+	});
+
+	it("lowercases the player's own capitalised article mid-sentence, but not a title", () => {
+		expect(story('Vi (Animal) en la calle.', 'El perro')).toBe('Vi el perro en la calle.');
+		expect(story('Fui a (Lugar).', 'El parque')).toBe('Fui al parque.');
+		expect(story('(Lugar) estaba lleno.', 'El parque')).toBe('El parque estaba lleno.');
+		expect(story('Fuimos a ver (Película).', 'El Rey León')).toBe('Fuimos a ver El Rey León.');
+		expect(story('Fuimos a (Película).', 'El Rey León')).toBe('Fuimos a El Rey León.');
+	});
+
+	it('reads "Verbo (pasado)" as the past, not the participle', () => {
+		expect(getPromptDescription('Verbo (pasado)', 'es')).toBe(CATEGORIES['verbo en pasado'].hint);
+		expect(getPromptDescription('Verbo terminado en -ado', 'es')).toBe(CATEGORIES['verbo en participio'].hint);
+		expect(getPromptDescription('Persona', 'es')).toBe(CATEGORIES.nombre.hint);
 	});
 
 	it('leaves unanswered blanks alone', () => {

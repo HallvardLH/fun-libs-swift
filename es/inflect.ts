@@ -77,12 +77,16 @@ function singularCandidates(w: string): string[] {
 function genderByEnding(w: string): Gender | null {
 	if (/(pista|lista|vista|revista)$/.test(w)) return 'f';
 	if (/ista$/.test(w)) return 'c';
-	if (/(ción|sión|xión|dad|tad|tud|umbre|itis|ie|ez|eza|ura|ncia)$/.test(w)) return 'f';
-	if (/ión$/.test(w)) return null;
+	if (/(ci[oó]n|si[oó]n|xi[oó]n|dad|tad|tud|umbre|itis|ie|ez|eza|ura|ncia)$/.test(w)) return 'f';
+	if (/i[oó]n$/.test(w)) return null;
 	if (/(aje|ismo|ero|ador|ón|án|or)$/.test(w)) return 'm';
 	if (/o$/.test(w)) return 'm';
 	if (/a$/.test(w)) return 'f';
 	if (/z$/.test(w)) return 'f';
+	if (/d$/.test(w)) return 'f';
+	// Most nouns in -l, -r, -n (but -ión), a stressed or plain -i/-u/-y or a consonant from a loanword are masculine:
+	// "papel", "collar", "jardín", "kiwi", "menú", "robot", "chef". The feminine ones ("cárcel", "imagen", "ley") are in the word list.
+	if (/([lrn]|[iuyáéíóú]|[bcfghjkmptvwx])$/.test(w)) return 'm';
 	return null;
 }
 
@@ -191,6 +195,8 @@ export function determinerFor(written: string, gender: 'm' | 'f' | null, plural:
 
 /** Comparatives and a few others that are the same for both genders. */
 const SAME_GENDER = new Set(['mejor', 'peor', 'mayor', 'menor', 'superior', 'inferior', 'exterior', 'interior', 'anterior', 'posterior', 'cortés', 'marrón']);
+/** "multicolor", "bicolor": the same for both genders too. */
+const SAME_GENDER_END = /color$/;
 
 /** Adjectives that lose their ending before a masculine singular noun: "un buen perro", "un gran perro". */
 const SHORT_BEFORE_NOUN: Record<string, string> = { bueno: 'buen', malo: 'mal', primero: 'primer', tercero: 'tercer', grande: 'gran' };
@@ -203,9 +209,10 @@ export function adjectiveForm(adjective: string, gender: 'm' | 'f' | null, plura
 	let w = adjective.toLowerCase();
 	if (!plural && beforeNoun && SHORT_BEFORE_NOUN[w] && (gender !== 'f' || w === 'grande')) return SHORT_BEFORE_NOUN[w];
 	if (w === 'joven') return plural ? 'jóvenes' : w;
-	if (gender === 'f' && !SAME_GENDER.has(w)) {
+	if (gender === 'f' && !SAME_GENDER.has(w) && !SAME_GENDER_END.test(w)) {
 		if (w.endsWith('o')) w = `${w.slice(0, -1)}a`;
-		else if (/(or|ón|án|ín|és)$/.test(w)) w = `${unaccent(w)}a`;
+		else if (/(or|ón|án|ín|és)$/.test(w) || w === 'español') w = `${unaccent(w)}a`;
+		else if (/(ote|ete)$/.test(w)) w = `${w.slice(0, -1)}a`;
 	}
 	if (!plural) return w;
 	return pluralOf(w);
