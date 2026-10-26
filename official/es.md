@@ -104,7 +104,7 @@ A la hora de volver a casa, (Nombre 1) le dijo a su (Familiar): «Mañana quiero
 ## El viaje en carretera
 tags: Adventure, Funny
 
-La familia (Apellido) salió de viaje a las (Número 1) de la madrugada. En el maletero iban (Sustantivo en plural), un (Mascota) en una jaula y una nevera llena de (Comida 1).
+La familia (Apellido) salió de viaje a las (Número 1) de la madrugada. En el maletero iban (Sustantivo en plural 1), un (Mascota) en una jaula y una nevera llena de (Comida 1).
 
 Después de (Duración 1) de camino, mi hermano preguntó: «¿Falta mucho?», y mi papá respondió, muy serio: «Ya casi llegamos».
 
@@ -112,7 +112,7 @@ Paramos en (Ciudad) a comer (Comida 2), pero el restaurante estaba cerrado, así
 
 Un (Profesión) muy amable nos ayudó a cambiarla, aunque tardó (Duración 2) porque le temblaban las manos.
 
-Llegamos al hotel a la medianoche, cansados, despeinados y sin (Sustantivo en plural). Pero fue el mejor viaje de nuestra vida.
+Llegamos al hotel a la medianoche, cansados, despeinados y sin (Sustantivo en plural 2). Pero fue el mejor viaje de nuestra vida.
 
 ## El diario de mi gato
 tags: Animals, Funny; apta para niños
