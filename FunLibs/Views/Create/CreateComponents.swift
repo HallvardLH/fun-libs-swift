@@ -34,7 +34,7 @@ enum EditorColors {
 
 /// The first letter of a title, skipping a leading "The ", for story tiles.
 func editorStoryInitial(_ title: String) -> String {
-	let trimmed = title.replacing(/^the /.ignoresCase(), with: "")
+	let trimmed = title.replacing(#/^the /#.ignoresCase(), with: "")
 	return trimmed.first.map { String($0).uppercased() } ?? "?"
 }
 

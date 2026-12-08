@@ -47,31 +47,34 @@ In Xcode: FunLibs target → Signing & Capabilities → pick your team. Run on a
 | `FunLibs/Theme` | Colors from the Expo app's design tokens |
 | `ci/` | Export options for the TestFlight upload |
 
-## Roadmap to 1:1 with the Expo app
+## Shared game rules and UI text
 
-Done:
-- [x] Fun Libs and Community feeds, with paging and pull to refresh
-- [x] Search by title or author
-- [x] Playing a story word by word, with progress
-- [x] The finished story with highlighted words, a/an fixed for English, sharing
-- [x] Liquid Glass tab bar, buttons and toolbar
-- [x] CI compile check and TestFlight upload
+The word rules of all 24 story languages (hints, wand words, agreement in finished stories) and the UI text in all 24 app languages are the Expo app's own TypeScript (`fun-libs-5/src/game`, `src/i18n`), bundled into `FunLibs/Resources/FunLibsCore.js` and run with JavaScriptCore (`FunLibs/Core/Core.swift`). Screens read text through typed accessors generated from `en.ts`: `@Environment(\.str) var str` → `str.game.next`, `str.counts.words(3)`.
 
-Next, roughly in order:
-- [ ] Hints and the wand (word suggestions) for English
-- [ ] Story languages: the language picker and the word rules for all 24 languages (`src/game/<lang>/`)
-- [ ] UI translations for all 24 languages (String Catalog, ported from `src/i18n/*.ts`)
-- [ ] Sign in and sign up, guest mode, the welcome screen (supabase-swift)
-- [ ] Age gate and kids mode
-- [ ] Feed filters (sort, length, tags, hide played, kid friendly, following), story packs tab
-- [ ] Likes, the story menu, reporting and blocking
-- [ ] Profiles, avatars, following, other users' pages, stats
-- [ ] Create: writing a story, drafts, test play, publishing and editing
-- [ ] AI stories (the `generate-lib` edge function)
-- [ ] Party mode (players, turns, hand-over screen)
-- [ ] Published plays feed ("see how others played it")
-- [ ] Store: packs and Fun Libs Plus through RevenueCat; restore purchases
-- [ ] Ads (Google Mobile Ads) with the same rules as the Expo app
-- [ ] Deep links (`funlibs.app/s/<id>`), delete account, settings
-- [ ] iPad layout, accessibility pass, App Store screenshots
-- [ ] Switch to the real bundle ID and ship as the next version of Fun Libs
+After changing rules or strings in the Expo repo, regenerate both files and commit them:
+
+```sh
+cd tools/core
+npm install      # once
+npm run build    # reads ../fun-libs-5; set FUN_LIBS_5 for another path
+```
+
+## Status
+
+Every screen of the Expo app is ported: age gate and Kids mode, welcome, sign in/up and guests, the Play tab (Fun Libs, Community, packs, filters, story languages, menu), search, published plays, playing with hints and the wand, party mode, the finished story and publishing plays, Create with drafts, test play and publishing, AI stories, profiles, other users, stats, avatars, blocked users, account deletion, the store, Fun Libs Plus, purchases (RevenueCat), ads (Google Mobile Ads with consent and tracking prompts) and `funlibs://` links.
+
+Not done yet:
+- [ ] "Download my data" in the menu
+- [ ] Toasts: confirmations show as alerts for now
+- [ ] `https://funlibs.app/…` links: need the associated-domains entitlement and this bundle ID added to the site's `apple-app-site-association` (only `funlibs://` works now)
+- [ ] iPad layout pass, accessibility pass, App Store screenshots
+- [ ] Switch to the real bundle ID and ship as the next version of Fun Libs (keep the build number above the Expo app's)
+
+## Purchases and ads in the test app
+
+Products in App Store Connect belong to one app, so the test app (`com.asgalb.FunLibs.native`) needs its own copies to test buying:
+- Non-consumables: `remove_ads`, `everything_bundle`, and `<pack>_pack` for christmas, halloween, thanksgiving, newyear, easter, romance, summer, historic, birthday, weddings, fairytales, scifi, animals, sports.
+- Auto-renewable subscriptions in one group: `plus_monthly`, `plus_yearly`.
+- In RevenueCat: add the bundle ID as an iOS app, attach the products to the entitlements `plus`, `no_ads` and `pack_<pack>` and the offerings. If it gets its own public API key, put it in `PurchaseService.apiKey`.
+
+Ads use Google's test ad units and sample app ID until the switch to the real bundle ID; the real IDs are in comments in `Services/Ads.swift` and `project.yml`.

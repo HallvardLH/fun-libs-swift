@@ -394,7 +394,7 @@ struct StoryInitialTile: View {
 	}
 
 	private var initial: String {
-		let trimmed = title.replacing(/(?i)^the /, with: "")
+		let trimmed = title.replacing(#/(?i)^the /#, with: "")
 		return trimmed.first.map { String($0).uppercased() } ?? "?"
 	}
 }
