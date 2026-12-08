@@ -15,6 +15,13 @@ struct GameScreen: View {
 
 	private var total: Int { lib.prompts.count }
 	private var isLast: Bool { pointer >= total - 1 }
+	private var prompt: String { total > 0 ? lib.prompts[pointer].label : "" }
+	/// Hints and the wand are English-only for now, like the story feeds.
+	private var isEnglish: Bool { (lib.languageCode ?? "en") == "en" }
+	/// Looked up once per word, not on every keystroke: matching a prompt runs a few dozen regexes.
+	@State private var help = ""
+	@State private var canWand = false
+	@State private var wandTaps = 0
 
 	var body: some View {
 		Group {
@@ -32,6 +39,10 @@ struct GameScreen: View {
 		.background(Color.ground)
 		.navigationBarTitleDisplayMode(.inline)
 		.task { await SupabaseAPI.recordPlay(lib.id) }
+		.onChange(of: pointer, initial: true) {
+			help = isEnglish ? WordHints.describe(prompt) : ""
+			canWand = isEnglish && WordHints.hasFill(prompt)
+		}
 	}
 
 	private var prompting: some View {
@@ -83,18 +94,47 @@ struct GameScreen: View {
 				.padding(.horizontal, 10)
 				.padding(.vertical, 2)
 				.background(Color.marker, in: .rect(cornerRadius: 10))
-				.contentTransition(.numericText())
 				.id(pointer)
 
-			TextField(LibEngine.displayPrompt(lib.prompts[pointer].label), text: $answers[pointer])
-				.font(.title3)
-				.textInputAutocapitalization(.never)
-				.submitLabel(isLast ? .done : .next)
-				.focused($fieldFocused)
-				.onSubmit { advance() }
-				.padding(.horizontal, 16)
-				.frame(height: 56)
-				.background(Color.ground, in: .rect(cornerRadius: 16))
+			if !help.isEmpty {
+				Text(help)
+					.font(.callout)
+					.foregroundStyle(Color.ink2)
+			}
+
+			HStack(spacing: 10) {
+				TextField(LibEngine.displayPrompt(lib.prompts[pointer].label), text: $answers[pointer])
+					.font(.title3)
+					.textInputAutocapitalization(.never)
+					.submitLabel(isLast ? .done : .next)
+					.focused($fieldFocused)
+					.onSubmit { advance() }
+					.padding(.horizontal, 16)
+					.frame(height: 56)
+					.background(Color.ground, in: .rect(cornerRadius: 16))
+
+				if canWand {
+					// The wand fills in a random word of the right kind.
+					Button {
+						answers[pointer] = WordHints.fill(prompt)
+						wandTaps += 1
+					} label: {
+						Image(systemName: "wand.and.sparkles")
+							.font(.title3.weight(.semibold))
+							.frame(width: 44, height: 44)
+					}
+					.buttonStyle(.glass)
+					.buttonBorderShape(.circle)
+					.accessibilityLabel("Suggest a word")
+					.sensoryFeedback(.selection, trigger: wandTaps)
+				}
+			}
+
+			if canWand {
+				Label("Stuck? Tap the wand for a random word.", systemImage: "lightbulb")
+					.font(.footnote)
+					.foregroundStyle(Color.ink2)
+			}
 		}
 		.padding(20)
 		.background(Color.surface, in: .rect(cornerRadius: 28))
