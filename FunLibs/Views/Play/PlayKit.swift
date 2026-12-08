@@ -149,7 +149,8 @@ enum PackActions {
 	/// Shows a rewarded ad and, once earned, unlocks the story for a day. Returns what to tell the player;
 	/// `play` opens the story.
 	static func watchAd(for lib: Lib, passes: StoryPassStore, strings str: Strings, play: @escaping () -> Void) async -> BrowseNotice? {
-		switch await Ads.showRewardedAd() {
+		let result = await Ads.showRewardedAd()
+		switch result {
 		case .earned:
 			passes.grant(lib.id)
 			return BrowseNotice(str.packs.unlocked, str.packs.unlockedSub(lib.title), actionTitle: str.common.play, action: play)
@@ -330,7 +331,7 @@ struct FilterChip: View {
 	/// The highlighter-yellow pill, for the current sort and a "plays of" filter.
 	var marker = false
 	var dot: Color?
-	var accessibilityLabel: String?
+	var voiceLabel: String?
 	let action: () -> Void
 
 	var body: some View {
@@ -359,7 +360,7 @@ struct FilterChip: View {
 			.contentShape(.capsule)
 		}
 		.buttonStyle(.plain)
-		.accessibilityLabel(accessibilityLabel ?? label)
+		.accessibilityLabel(voiceLabel ?? label)
 		.accessibilityAddTraits(selected ? .isSelected : [])
 	}
 
