@@ -536,7 +536,7 @@ struct AdBanner: View {
 			BannerContainer(width: width) { failed = true }
 				.frame(maxWidth: .infinity)
 				// The banner's own height for this width, so it's never clipped (an AdMob rule).
-				.frame(height: width > 0 ? largeAnchoredAdaptiveBanner(width: width).size.height : 60)
+				.frame(height: width > 0 ? currentOrientationAnchoredAdaptiveBanner(width: width).size.height : 60)
 				.onGeometryChange(for: CGFloat.self) { $0.size.width } action: { width = $0 }
 		}
 	}
@@ -576,7 +576,7 @@ private struct BannerContainer: UIViewRepresentable {
 	}
 
 	func makeUIView(context: Context) -> BannerView {
-		let banner = BannerView(adSize: largeAnchoredAdaptiveBanner(width: max(width, 320)))
+		let banner = BannerView(adSize: currentOrientationAnchoredAdaptiveBanner(width: max(width, 320)))
 		banner.adUnitID = Ads.bannerUnit
 		banner.delegate = context.coordinator
 		load(banner, coordinator: context.coordinator)
@@ -591,7 +591,7 @@ private struct BannerContainer: UIViewRepresentable {
 	private func load(_ banner: BannerView, coordinator: BannerCoordinator) {
 		guard width > 0, abs(width - coordinator.loadedWidth) > 1 else { return }
 		coordinator.loadedWidth = width
-		banner.adSize = largeAnchoredAdaptiveBanner(width: width)
+		banner.adSize = currentOrientationAnchoredAdaptiveBanner(width: width)
 		banner.rootViewController = Ads.topViewController()
 		banner.load(Ads.makeRequest())
 	}
