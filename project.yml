@@ -68,7 +68,6 @@ targets:
           UIApplicationSupportsMultipleScenes: false
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
         UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
-        UIRequiresFullScreen: true
         CFBundleURLTypes:
           - CFBundleURLName: com.asgalb.FunLibs.native
             CFBundleURLSchemes: [funlibs]

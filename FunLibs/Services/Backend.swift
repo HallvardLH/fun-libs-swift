@@ -3,7 +3,7 @@ import Supabase
 
 /// Public configuration, the same as the Expo app's `src/lib/config.ts`. Nothing here is secret: the anon key
 /// is meant to ship in apps, and row-level security in Supabase decides what it can do.
-enum Config {
+nonisolated enum Config {
 	static let supabaseURL = URL(string: "https://eslrohuhvzvuxvueuziv.supabase.co")!
 	static let supabaseAnonKey = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVzbHJvaHVodnp2dXh2dWV1eml2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3MTc0MDE1OTksImV4cCI6MjAzMjk3NzU5OX0.rD-nyc4tAUlQV6BS9RNaeJkCds1IM1kY7qNoLty3dvA"
 	/// The official "Fun Libs" account; its stories make up the Fun Libs tab.
