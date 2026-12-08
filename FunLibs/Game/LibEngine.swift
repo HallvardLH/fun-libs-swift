@@ -1,8 +1,10 @@
 import Foundation
+import JavaScriptCore
 
 /// A piece of a story: plain text, or a word the player filled in.
 nonisolated enum StorySegment: Hashable, Sendable {
 	case text(String)
+	/// A filled-in word and the index of its prompt (-1 when the blank has no prompt).
 	case word(String, promptIndex: Int)
 
 	var text: String {
@@ -12,32 +14,25 @@ nonisolated enum StorySegment: Hashable, Sendable {
 	}
 }
 
-/// The game rules, ported from the Expo app's `src/game/lib.ts`.
-/// Only the English word rules for now; other languages have their own agreement rules there.
-nonisolated enum LibEngine {
+/// The game rules: the Expo app's `src/game/lib.ts`, run through `Core`. Hints, wand words and the
+/// agreement in finished stories follow the story's language, not the app's.
+enum LibEngine {
 	/// "Name 1" → "Name": the trailing number only marks a repeated answer.
-	static func displayPrompt(_ label: String) -> String {
+	nonisolated static func displayPrompt(_ label: String) -> String {
 		label.replacing(/\s*\d+$/, with: "")
 	}
 
-	/// The story split into text and filled-in words. Unfilled blanks show the prompt label.
+	/// The story split into text and filled-in words, with each language's agreement applied
+	/// ("a (Adjective)" → "an awful"). Unfilled blanks show the prompt label.
 	static func segments(_ lib: Lib, answers: [String] = []) -> [StorySegment] {
-		var segments: [StorySegment] = lib.parsedText.enumerated().map { index, text in
-			guard index % 2 == 1 else { return .text(text) }
-			guard let promptIndex = lib.prompts.firstIndex(where: { $0.positions.contains(index) }) else {
-				return .word(text, promptIndex: -1)
+		guard let array = Core.shared.call("game.storySegments", [jsLib(lib), answers])?.toArray() else { return [] }
+		return array.compactMap { item in
+			guard let dict = item as? [String: Any], let text = dict["text"] as? String else { return nil }
+			if dict["kind"] as? String == "word" {
+				return .word(text, promptIndex: (dict["promptIndex"] as? NSNumber)?.intValue ?? -1)
 			}
-			let answer = promptIndex < answers.count ? answers[promptIndex].trimmingCharacters(in: .whitespaces) : ""
-			return .word(answer.isEmpty ? displayPrompt(lib.prompts[promptIndex].label) : answer, promptIndex: promptIndex)
+			return .text(text)
 		}
-		guard (lib.languageCode ?? "en") == "en" else { return segments }
-
-		// "a (Adjective)" becomes "an awful": the article before a blank follows the word that fills it.
-		for i in segments.indices.dropFirst() {
-			guard case .word(let word, _) = segments[i], case .text(let before) = segments[i - 1] else { continue }
-			segments[i - 1] = .text(fixArticle(before: before, word: word))
-		}
-		return segments
 	}
 
 	/// The finished story as plain text, for sharing.
@@ -45,35 +40,67 @@ nonisolated enum LibEngine {
 		segments(lib, answers: answers).map(\.text).joined()
 	}
 
-	/// The opening of a story with the blanks marked, for card previews.
+	/// The opening of a story with the blanks marked (nil), for card previews.
 	static func preview(_ lib: Lib, maxSegments: Int = 9) -> [String?] {
-		lib.parsedText.prefix(maxSegments).enumerated().map { $0.offset % 2 == 1 ? nil : $0.element }
+		guard let array = Core.shared.call("game.previewSegments", [jsLib(lib), maxSegments])?.toArray() else { return [] }
+		return array.map { $0 as? String }
 	}
 
-	// MARK: - a / an
-
-	private static func fixArticle(before: String, word: String) -> String {
-		guard let match = before.firstMatch(of: /(^|[^\p{L}])([Aa]n?)(\s+)$/) else { return before }
-		let article = String(match.output.2)
-		var fixed = articleFor(word)
-		if article.first == "A" { fixed = fixed.prefix(1).uppercased() + fixed.dropFirst() }
-		return String(before[..<match.output.2.startIndex]) + fixed + match.output.3
+	/// Help text for a prompt in the story's language, or "".
+	static func describe(_ prompt: String, language: String?) -> String {
+		Core.shared.call("game.getPromptDescription", [prompt, language ?? "en"])?.toString() ?? ""
 	}
 
-	/// "a" or "an" before a word, from how it sounds rather than how it's spelled ("an hour", "a unicorn").
-	/// A simpler stand-in for the AvsAn table the Expo app uses.
-	static func articleFor(_ word: String) -> String {
-		let w = word.trimmingCharacters(in: .whitespaces).lowercased()
-		guard let first = w.first else { return "a" }
-		let anExceptions = ["hour", "honest", "honor", "honour", "heir", "herb"]
-		let aExceptions = ["uni", "use", "usu", "uti", "ure", "eu", "ewe", "one", "once", "ubi", "uk", "ufo"]
-		if anExceptions.contains(where: { w.hasPrefix($0) }) { return "an" }
-		if aExceptions.contains(where: { w.hasPrefix($0) }) { return "a" }
-		// Letters said with a vowel sound: "an FBI agent", "an X-ray".
-		if w.count == 1 || (word.first?.isUppercase == true && word.dropFirst().first?.isUppercase == true) {
-			return "aefhilmnorsx".contains(first) ? "an" : "a"
+	/// A random wand suggestion in the story's language, or "".
+	static func fill(_ prompt: String, language: String?) -> String {
+		Core.shared.call("game.getPromptFill", [prompt, language ?? "en"])?.toString() ?? ""
+	}
+
+	static func hasFill(_ prompt: String, language: String?) -> Bool {
+		Core.shared.call("game.hasAvailableFill", [prompt, language ?? "en"])?.toBool() ?? false
+	}
+
+	/// "In an (Adjective) forest…" → the stored text and prompts.
+	static func parse(_ text: String) -> (parsedText: [String], prompts: [Prompt]) {
+		guard let value = Core.shared.call("game.parseTextToLib", [text]),
+		      let parsedText = value.forProperty("parsed_text")?.toArray() as? [String],
+		      let rawPrompts = value.forProperty("parsed_prompts")?.toArray() else { return ([text], []) }
+		return (parsedText, prompts(from: rawPrompts))
+	}
+
+	/// The editable "(Prompt)" text of a stored story.
+	static func reconstruct(_ lib: Lib) -> String {
+		Core.shared.call("game.reconstructLibText", [jsLib(lib)])?.toString() ?? ""
+	}
+
+	/// How many more letters of its own a story needs before it isn't hidden as low quality (0 when fine).
+	static func lettersNeeded(_ lib: Lib) -> Int {
+		Int(Core.shared.call("game.lettersNeeded", [jsLib(lib)])?.toInt32() ?? 0)
+	}
+
+	/// Which party player writes word `index`.
+	static func playerForWord(_ index: Int, players: Int, wordsPerTurn: Int) -> Int {
+		Int(Core.shared.call("game.playerForWord", [index, players, wordsPerTurn])?.toInt32() ?? 0)
+	}
+
+	// MARK: - Bridging
+
+	/// The stored shape the game rules expect.
+	static func jsLib(_ lib: Lib) -> [String: Any] {
+		[
+			"parsed_text": lib.parsedText,
+			"parsed_prompts": lib.prompts.map { [$0.label: $0.positions] },
+			"language_code": lib.languageCode ?? "en",
+		]
+	}
+
+	/// `[{"Adjective": [1]}, …]` → prompts.
+	nonisolated static func prompts(from raw: [Any]) -> [Prompt] {
+		raw.compactMap { entry in
+			guard let dict = entry as? [String: Any], let first = dict.first else { return nil }
+			let label = first.key
+			let ints = (first.value as? [Any])?.compactMap { ($0 as? NSNumber)?.intValue } ?? []
+			return Prompt(label: label, positions: ints)
 		}
-		if first.isNumber { return ["8", "11", "18"].contains(where: { w.hasPrefix($0) }) ? "an" : "a" }
-		return "aeiou".contains(first) ? "an" : "a"
 	}
 }

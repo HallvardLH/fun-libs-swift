@@ -8,3 +8,5 @@ DerivedData/
 *.p8
 .DS_Store
 xcuserdata/
+tools/core/node_modules/
+FunLibs/Info.plist

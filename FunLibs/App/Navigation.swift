@@ -1,0 +1,119 @@
+import Observation
+import SwiftUI
+
+/// How a story is being played. 'test' plays don't count and aren't shown to anyone; 'ai' plays an unpublished AI story.
+enum GameMode: String, Hashable, Sendable {
+	case solo, party, test, ai
+}
+
+/// A party player: a name and a colour (hex).
+struct Player: Hashable, Sendable, Codable {
+	var name: String
+	var color: String
+}
+
+struct PartyConfig: Hashable, Sendable {
+	var players: [Player]
+	var wordsPerTurn: Int
+}
+
+/// Every screen that can be pushed, matching the Expo app's routes.
+enum Route: Hashable {
+	/// `/lib/[id]`: loads a story by id, then plays it solo.
+	case lib(id: Int, pack: PackID? = nil)
+	/// A story already in hand: party, test and AI games, or a feed card.
+	case play(Lib, mode: GameMode = .solo, party: PartyConfig? = nil)
+	/// `/party/setup`
+	case partySetup(Lib)
+	/// `/user/[id]`
+	case user(id: String)
+	/// The published plays feed, or the plays of one story ("See how others played it").
+	case plays(libID: Int?, title: String?)
+	case search
+	case drafts
+	case stats
+	case store
+	case plus
+	case avatar
+	case blocked
+	case deleteAccount
+	case signIn
+	case signUp
+}
+
+enum MainTab: Hashable {
+	case play, create, ai, profile, search
+}
+
+/// Programmatic navigation, shared through the environment: `router.push(.user(id: …))`.
+@Observable
+final class AppRouter {
+	var tab: MainTab = .play
+	var paths: [MainTab: [Route]] = [:]
+	/// Set to open the Play tab on a pack (the store's "See stories").
+	var openPack: PackID?
+	/// Set to open the Play tab's published plays view.
+	var openPlays: (libID: Int?, title: String?)?
+
+	func path(for tab: MainTab) -> Binding<[Route]> {
+		Binding(get: { self.paths[tab] ?? [] }, set: { self.paths[tab] = $0 })
+	}
+
+	func push(_ route: Route) {
+		paths[tab, default: []].append(route)
+	}
+
+	/// Replaces the top screen, like `router.replace` (e.g. a finished game going back to a fresh one).
+	func replaceTop(with route: Route) {
+		var path = paths[tab] ?? []
+		if !path.isEmpty { path.removeLast() }
+		path.append(route)
+		paths[tab] = path
+	}
+
+	func pop() {
+		if paths[tab]?.isEmpty == false { paths[tab]?.removeLast() }
+	}
+
+	func popToRoot(_ tab: MainTab? = nil) {
+		paths[tab ?? self.tab] = []
+	}
+
+	/// Switches tab and clears its stack, like `router.replace('/play')`.
+	func go(to tab: MainTab) {
+		paths[tab] = []
+		self.tab = tab
+	}
+}
+
+/// The screen for each route. Each screen lives in its own file under Views/.
+struct RouteDestination: View {
+	let route: Route
+
+	var body: some View {
+		switch route {
+		case .lib(let id, let pack): LibLoaderScreen(id: id, pack: pack)
+		case .play(let lib, let mode, let party): GameScreen(lib: lib, mode: mode, party: party)
+		case .partySetup(let lib): PartySetupScreen(lib: lib)
+		case .user(let id): UserScreen(userID: id)
+		case .plays(let libID, let title): PlaysScreen(libID: libID, title: title)
+		case .search: SearchScreen()
+		case .drafts: DraftsScreen()
+		case .stats: StatsScreen()
+		case .store: StoreScreen()
+		case .plus: PlusScreen()
+		case .avatar: AvatarPickerScreen()
+		case .blocked: BlockedScreen()
+		case .deleteAccount: DeleteAccountScreen()
+		case .signIn: SignInScreen()
+		case .signUp: SignUpScreen()
+		}
+	}
+}
+
+extension View {
+	/// Registers every route on a NavigationStack.
+	func withRoutes() -> some View {
+		navigationDestination(for: Route.self) { RouteDestination(route: $0) }
+	}
+}
