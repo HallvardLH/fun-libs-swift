@@ -31,6 +31,9 @@ packages:
   GoogleMobileAds:
     url: https://github.com/googleads/swift-package-manager-google-mobile-ads
     from: "12.0.0"
+  GoogleUserMessagingPlatform:
+    url: https://github.com/googleads/swift-package-manager-google-user-messaging-platform
+    from: "3.0.0"
 
 targets:
   FunLibs:
@@ -47,6 +50,8 @@ targets:
         product: RevenueCat
       - package: GoogleMobileAds
         product: GoogleMobileAds
+      - package: GoogleUserMessagingPlatform
+        product: GoogleUserMessagingPlatform
       - sdk: JavaScriptCore.framework
     info:
       path: FunLibs/Info.plist

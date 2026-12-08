@@ -52,6 +52,9 @@ final class AppRouter {
 	var paths: [MainTab: [Route]] = [:]
 	/// Set to open the Play tab on a pack (the store's "See stories").
 	var openPack: PackID?
+	/// Set when the AI tab should write a different story from the same idea (the Expo `/ai?retry=1`).
+	/// The AI tab clears it once handled.
+	var aiRetry = false
 	/// Set to open the Play tab's published plays view.
 	var openPlays: (libID: Int?, title: String?)?
 

@@ -41,6 +41,20 @@ export function t(lang, path, args) {
 	return v == null ? path : String(v);
 }
 
+/** A list of strings returned by a function, like plus.cardBullets(limit). */
+export function tl(lang, path, args) {
+	const v = lookup(lang, path);
+	const r = typeof v === 'function' ? v(...(args ?? [])) : v;
+	return Array.isArray(r) ? r.map(String) : r == null ? [] : [String(r)];
+}
+
+/** A list of objects returned by a function, like plus.benefits(limit, free): [{ title, body }]. */
+export function td(lang, path, args) {
+	const v = lookup(lang, path);
+	const r = typeof v === 'function' ? v(...(args ?? [])) : v;
+	return Array.isArray(r) ? JSON.parse(JSON.stringify(r)) : [];
+}
+
 /** A list or a group of strings, as plain data (functions left out). */
 export function value(lang, path) {
 	const v = lookup(lang, path);
@@ -109,7 +123,19 @@ function emit(obj, path, indent) {
 			const n = v.length;
 			const params = Array.from({ length: n }, (_, i) => `_ a${i}: Any`).join(', ');
 			const args = Array.from({ length: n }, (_, i) => `a${i}`).join(', ');
-			out += `${pad}func ${name}(${params}) -> String { core.t("${p}", [${args}]) }\n`;
+			// Called with sample numbers, to tell functions that return a list (plus.cardBullets) from those returning text.
+			let sample;
+			try {
+				sample = v(...Array.from({ length: n }, () => 2));
+			} catch {}
+			if (Array.isArray(sample) && sample.length && typeof sample[0] === 'object') {
+				// plus.benefits: [{ title, body }]
+				out += `${pad}func ${name}(${params}) -> [[String: String]] { core.tdicts("${p}", [${args}]) }\n`;
+			} else if (Array.isArray(sample)) {
+				out += `${pad}func ${name}(${params}) -> [String] { core.tlist("${p}", [${args}]) }\n`;
+			} else {
+				out += `${pad}func ${name}(${params}) -> String { core.t("${p}", [${args}]) }\n`;
+			}
 		} else if (Array.isArray(v)) {
 			out += `${pad}var ${name}: [String] { core.list("${p}") }\n`;
 		} else if (v && typeof v === 'object') {

@@ -65,8 +65,21 @@ final class Core {
 nonisolated struct Strings: Sendable, Equatable {
 	let language: String
 
+	/// The generated groups (`str.common`, `str.game`…) are built from this.
+	var core: Strings { self }
+
 	@MainActor func t(_ path: String, _ args: [Any] = []) -> String {
 		Core.shared.string(language, path, args)
+	}
+
+	/// A list returned by a string function, like `plus.cardBullets(limit)`.
+	@MainActor func tlist(_ path: String, _ args: [Any] = []) -> [String] {
+		Core.shared.call("tl", [language, path, args])?.toArray() as? [String] ?? []
+	}
+
+	/// A list of objects returned by a string function, like `plus.benefits(limit, free)`.
+	@MainActor func tdicts(_ path: String, _ args: [Any] = []) -> [[String: String]] {
+		Core.shared.call("td", [language, path, args])?.toArray() as? [[String: String]] ?? []
 	}
 
 	@MainActor func list(_ path: String) -> [String] {

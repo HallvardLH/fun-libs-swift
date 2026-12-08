@@ -17,6 +17,8 @@ struct FunLibsApp: App {
 	var body: some Scene {
 		WindowGroup {
 			RootView()
+				.parentalGateHost()
+				.ageGuard()
 				.environment(session)
 				.environment(age)
 				.environment(languages)
@@ -66,24 +68,23 @@ struct RootView: View {
 struct MainTabs: View {
 	@Environment(AppRouter.self) private var router
 	@Environment(AgeStore.self) private var age
-	@Environment(PurchaseStore.self) private var purchases
 	@Environment(\.str) private var str
 
 	var body: some View {
 		@Bindable var router = router
 		TabView(selection: $router.tab) {
 			Tab(str.tabs.play, systemImage: "play.fill", value: MainTab.play) {
-				NavigationStack(path: router.path(for: .play)) { PlayTab().withRoutes() }
+				NavigationStack(path: router.path(for: .play)) { PlayTab().adBannerInset().withRoutes() }
 			}
 			if !age.isKid {
 				Tab(str.tabs.create, systemImage: "pencil.and.scribble", value: MainTab.create) {
-					NavigationStack(path: router.path(for: .create)) { CreateTab().withRoutes() }
+					NavigationStack(path: router.path(for: .create)) { CreateTab().adBannerInset().withRoutes() }
 				}
 				Tab(str.tabs.ai, systemImage: "sparkles", value: MainTab.ai) {
-					NavigationStack(path: router.path(for: .ai)) { AITab().withRoutes() }
+					NavigationStack(path: router.path(for: .ai)) { AITab().adBannerInset().withRoutes() }
 				}
 				Tab(str.tabs.profile, systemImage: "person.crop.circle", value: MainTab.profile) {
-					NavigationStack(path: router.path(for: .profile)) { ProfileTab().withRoutes() }
+					NavigationStack(path: router.path(for: .profile)) { ProfileTab().adBannerInset().withRoutes() }
 				}
 			}
 			Tab(str.play.search, systemImage: "magnifyingglass", value: MainTab.search, role: .search) {
@@ -91,20 +92,7 @@ struct MainTabs: View {
 			}
 		}
 		.tabBarMinimizeBehavior(.onScrollDown)
-		.modifier(AdAccessory(showsAds: purchases.showsAds))
 		.tint(Color.primaryInk)
 	}
 }
 
-/// The ad banner rides above the tab bar, in its bottom accessory, for people who see ads.
-private struct AdAccessory: ViewModifier {
-	let showsAds: Bool
-
-	func body(content: Content) -> some View {
-		if showsAds {
-			content.tabViewBottomAccessory { AdBanner() }
-		} else {
-			content
-		}
-	}
-}

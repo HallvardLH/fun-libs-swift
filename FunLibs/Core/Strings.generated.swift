@@ -783,7 +783,7 @@ extension Strings {
 	var plus: PlusGroup { PlusGroup(core: core) }
 	struct PlusGroup {
 		let core: Strings
-		func benefits(_ a0: Any, _ a1: Any) -> String { core.t("plus.benefits", [a0, a1]) }
+		func benefits(_ a0: Any, _ a1: Any) -> [[String: String]] { core.tdicts("plus.benefits", [a0, a1]) }
 		var youHave: String { core.t("plus.youHave") }
 		var member: String { core.t("plus.member") }
 		var neverRunOut: String { core.t("plus.neverRunOut") }
@@ -800,7 +800,7 @@ extension Strings {
 		func renews(_ a0: Any) -> String { core.t("plus.renews", [a0]) }
 		var terms: String { core.t("plus.terms") }
 		var privacy: String { core.t("plus.privacy") }
-		func cardBullets(_ a0: Any) -> String { core.t("plus.cardBullets", [a0]) }
+		func cardBullets(_ a0: Any) -> [String] { core.tlist("plus.cardBullets", [a0]) }
 		func nudgeLeft(_ a0: Any, _ a1: Any) -> String { core.t("plus.nudgeLeft", [a0, a1]) }
 		var nudgeLeftRest: String { core.t("plus.nudgeLeftRest") }
 		func nudgeLabel(_ a0: Any, _ a1: Any) -> String { core.t("plus.nudgeLabel", [a0, a1]) }
