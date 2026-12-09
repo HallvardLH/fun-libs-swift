@@ -81,6 +81,8 @@ const result = await build({
 	target: 'es2022',
 	minify: true,
 	legalComments: 'none',
+	// JavaScriptCore has no `self`/`window`; some packages in the game code look for them.
+	banner: { js: 'var self = globalThis;' },
 	logLevel: 'warning',
 });
 const bundle = result.outputFiles[0].text;
