@@ -56,6 +56,8 @@ targets:
     info:
       path: FunLibs/Info.plist
       properties:
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
         CFBundleDisplayName: Fun Libs
         CFBundleAllowMixedLocalizations: true
         CFBundleDevelopmentRegion: en
