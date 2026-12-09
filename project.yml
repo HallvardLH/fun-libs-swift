@@ -7,6 +7,12 @@ options:
   deploymentTarget:
     iOS: "26.0"
   createIntermediateGroups: true
+  # The app icon is an Icon Composer bundle (FunLibs/AppIcon.icon, made by
+  # ../fun-libs-5/assets/icon-options/game/liquid-glass.mjs): one resource, not a folder of files.
+  fileTypes:
+    icon:
+      file: true
+      buildPhase: resources
 
 settings:
   base:

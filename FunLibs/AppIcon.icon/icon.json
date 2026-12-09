@@ -1,0 +1,68 @@
+{
+  "fill": {
+    "automatic-gradient": "extended-srgb:1.00000,0.87843,0.40000,1.00000"
+  },
+  "groups": [
+    {
+      "name": "Pencil",
+      "layers": [
+        {
+          "image-name": "pencil.svg",
+          "name": "pencil"
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.4
+      },
+      "specular": true
+    },
+    {
+      "name": "Words",
+      "layers": [
+        {
+          "image-name": "words.svg",
+          "name": "words"
+        },
+        {
+          "image-name": "lines.svg",
+          "name": "lines"
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.2
+      },
+      "specular": true
+    },
+    {
+      "name": "Paper",
+      "layers": [
+        {
+          "image-name": "paper.svg",
+          "name": "paper"
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.15
+      },
+      "specular": true
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared"
+  }
+}
