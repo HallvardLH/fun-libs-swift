@@ -2,15 +2,24 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-	<!-- Signs for the App Store and uploads straight to App Store Connect, where the build shows up in TestFlight. -->
+	<!-- Signs for the App Store and uploads straight to App Store Connect, where the build shows up in TestFlight.
+	     Uses the distribution certificate and App Store profile CI installs from its secrets, so no development
+	     certificate or registered device is involved. -->
 	<key>method</key>
 	<string>app-store-connect</string>
 	<key>destination</key>
 	<string>upload</string>
 	<key>signingStyle</key>
-	<string>automatic</string>
+	<string>manual</string>
+	<key>signingCertificate</key>
+	<string>Apple Distribution</string>
 	<key>teamID</key>
 	<string>TEAM_ID_PLACEHOLDER</string>
+	<key>provisioningProfiles</key>
+	<dict>
+		<key>com.asgalb.FunLibs.native</key>
+		<string>PROFILE_NAME_PLACEHOLDER</string>
+	</dict>
 	<key>manageAppVersionAndBuildNumber</key>
 	<false/>
 	<key>uploadSymbols</key>
