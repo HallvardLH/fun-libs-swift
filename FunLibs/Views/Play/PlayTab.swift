@@ -155,24 +155,41 @@ struct PlayTab: View {
 				.foregroundStyle(Color.ink2)
 				.padding(.horizontal, 20)
 
-			HStack(spacing: 10) {
-				Picker(str.play.title, selection: Binding(get: { shownSegment }, set: { new in
-					segment = new
-					pack = nil
-				})) {
-					Text(str.play.funLibs).tag(PlaySegment.funlibs)
-					if !age.isKid {
-						Text(str.play.community).tag(PlaySegment.community)
+			// Search first, with the sort and filter button beside it, like the Expo app.
+			HStack(spacing: 8) {
+				Button { router.push(.search) } label: {
+					HStack(spacing: 10) {
+						Image(systemName: "magnifyingglass")
+							.font(.body.weight(.semibold))
+						Text(str.play.search)
+						Spacer(minLength: 0)
 					}
-					Text(str.play.packs).tag(PlaySegment.packs)
+					.foregroundStyle(Color.ink2)
+					.padding(.horizontal, 16)
+					.frame(height: 48)
+					.background(Color.surface, in: .rect(cornerRadius: 16))
 				}
-				.pickerStyle(.segmented)
-				.labelsHidden()
+				.buttonStyle(.plain)
+				.accessibilityLabel(str.play.search)
 
 				if shownSegment != .packs {
 					filterButton
 				}
 			}
+			.padding(.horizontal, 20)
+
+			Picker(str.play.title, selection: Binding(get: { shownSegment }, set: { new in
+				segment = new
+				pack = nil
+			})) {
+				Text(str.play.funLibs).tag(PlaySegment.funlibs)
+				if !age.isKid {
+					Text(str.play.community).tag(PlaySegment.community)
+				}
+				Text(str.play.packs).tag(PlaySegment.packs)
+			}
+			.pickerStyle(.segmented)
+			.labelsHidden()
 			.padding(.horizontal, 20)
 
 			if shownSegment != .packs {
@@ -196,7 +213,7 @@ struct PlayTab: View {
 		return Button { filtersOpen = true } label: {
 			Image(systemName: "slider.horizontal.3")
 				.font(.body.weight(.semibold))
-				.frame(width: 22, height: 22)
+				.frame(width: 28, height: 28)
 		}
 		.buttonStyle(.glass)
 		.overlay(alignment: .topTrailing) {

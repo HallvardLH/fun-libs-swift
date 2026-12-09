@@ -80,7 +80,7 @@ enum DeepLinks {
 		case "profile":
 			return .tab(.profile)
 		case "search":
-			return .tab(.search)
+			return .route(.search)
 		case "store":
 			return .route(.store)
 		case "plus":

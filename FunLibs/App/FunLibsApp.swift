@@ -87,9 +87,6 @@ struct MainTabs: View {
 					NavigationStack(path: router.path(for: .profile)) { ProfileTab().adBannerInset().withRoutes() }
 				}
 			}
-			Tab(str.play.search, systemImage: "magnifyingglass", value: MainTab.search, role: .search) {
-				NavigationStack(path: router.path(for: .search)) { SearchScreen().withRoutes() }
-			}
 		}
 		.tabBarMinimizeBehavior(.onScrollDown)
 		.tint(Color.primaryInk)
