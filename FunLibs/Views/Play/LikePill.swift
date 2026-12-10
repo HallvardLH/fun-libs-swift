@@ -1,7 +1,7 @@
 import SwiftUI
 
 /// The heart and like count for a story, like the Expo app's `components/LikePill.tsx`. Guests are asked to
-/// make an account first.
+/// make an account first. Meant for a toolbar, which gives it its glass background.
 struct LikePill: View {
 	let libID: Int
 
@@ -28,7 +28,7 @@ struct LikePill: View {
 					.monospacedDigit()
 			}
 		}
-		.buttonStyle(.glass)
+		// No glass of its own: it sits in a toolbar, which already puts it on Liquid Glass.
 		.accessibilityLabel(liked ? str.common.unlike : str.common.like)
 		.accessibilityValue(count.map { String($0) } ?? "")
 		.accessibilityAddTraits(liked ? .isSelected : [])
