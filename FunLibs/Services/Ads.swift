@@ -1,5 +1,4 @@
 import AppTrackingTransparency
-import Combine
 import Foundation
 @preconcurrency import GoogleMobileAds
 import Observation
@@ -16,12 +15,11 @@ enum Ads {
 	// MARK: Ad units
 
 	// Google's test units for now. The real iOS units from the Expo app (`src/lib/ads.native.ts`):
-	//   banner        ca-app-pub-5996643289244524/9071474453
+	//   banner        ca-app-pub-5996643289244524/9071474453 (unused: the feed shows native ads instead, see NativeAds)
 	//   interstitial  ca-app-pub-5996643289244524/7758392788
 	//   rewarded      ca-app-pub-5996643289244524/4725035336
 	//   app open      ca-app-pub-5996643289244524/1212953707
 	// They only serve with the real app ID (GADApplicationIdentifier) and the real bundle ID.
-	static let bannerUnit = "ca-app-pub-3940256099942544/2435281174"
 	static let interstitialUnit = "ca-app-pub-3940256099942544/4411468910"
 	static let rewardedUnit = "ca-app-pub-3940256099942544/1712485313"
 	static let appOpenUnit = "ca-app-pub-3940256099942544/5575463023"
@@ -29,7 +27,7 @@ enum Ads {
 	/// Like the Expo app: child-directed, non-personalised ads in Kids mode.
 	static let adsInKidsMode = true
 
-	/// Observable ads state for views: the banner waits for `ready`, the menu shows "Privacy choices"
+	/// Observable ads state for views: native ads wait for `ready`, the menu shows "Privacy choices"
 	/// while `privacyOptions` is true, and "Watch an ad" is only offered while `rewardedReady` is.
 	static let status = AdsStatus()
 
@@ -518,110 +516,5 @@ nonisolated final class ChangeSignal: @unchecked Sendable {
 			}
 			if already { c.resume() }
 		}
-	}
-}
-
-// MARK: - Banner
-
-/// The anchored adaptive banner, full width above the tab bar on the tab screens (`.adBannerInset()`).
-/// Hidden with Plus or once ads are removed, until consent allows ads, and if no ad could be loaded.
-struct AdBanner: View {
-	@Environment(PurchaseStore.self) private var purchases
-	@Environment(AgeStore.self) private var age
-	@State private var failed = false
-	@State private var width: CGFloat = 0
-
-	var body: some View {
-		if purchases.showsAds, !age.isKid || Ads.adsInKidsMode, Ads.status.ready, !failed {
-			BannerContainer(width: width) { failed = true }
-				.frame(maxWidth: .infinity)
-				// The banner's own height for this width, so it's never clipped (an AdMob rule).
-				.frame(height: width > 0 ? currentOrientationAnchoredAdaptiveBanner(width: width).size.height : 60)
-				.onGeometryChange(for: CGFloat.self) { $0.size.width } action: { width = $0 }
-				// A rounded panel in the app's own colours, like the floating tab bar below it, so the ad
-				// sits in the bottom chrome instead of running edge to edge. The ad itself is never clipped:
-				// the padding keeps the rounded corners clear of it.
-				.padding(6)
-				.background(Color.surface, in: .rect(cornerRadius: 20))
-				.overlay { RoundedRectangle(cornerRadius: 20).strokeBorder(Color.track, lineWidth: 1) }
-				.shadow(color: Color.navy.opacity(0.10), radius: 10, y: 4)
-				.padding(.horizontal, 16)
-				.padding(.bottom, 8)
-		}
-	}
-}
-
-extension View {
-	/// The ad banner along the bottom of a tab screen, above the tab bar, like the Expo app's banner above
-	/// the dock. Hidden while the keyboard is up.
-	func adBannerInset() -> some View {
-		modifier(AdBannerInset())
-	}
-}
-
-private struct AdBannerInset: ViewModifier {
-	@State private var keyboardVisible = false
-
-	func body(content: Content) -> some View {
-		content
-			.safeAreaInset(edge: .bottom, spacing: 0) {
-				if !keyboardVisible { AdBanner() }
-			}
-			.onReceive(NotificationCenter.default.publisher(for: UIResponder.keyboardWillShowNotification)) { _ in
-				keyboardVisible = true
-			}
-			.onReceive(NotificationCenter.default.publisher(for: UIResponder.keyboardWillHideNotification)) { _ in
-				keyboardVisible = false
-			}
-	}
-}
-
-private struct BannerContainer: UIViewRepresentable {
-	let width: CGFloat
-	let onFail: @MainActor () -> Void
-
-	func makeCoordinator() -> BannerCoordinator {
-		BannerCoordinator(onFail: onFail)
-	}
-
-	func makeUIView(context: Context) -> BannerView {
-		let banner = BannerView(adSize: currentOrientationAnchoredAdaptiveBanner(width: max(width, 320)))
-		banner.adUnitID = Ads.bannerUnit
-		banner.delegate = context.coordinator
-		load(banner, coordinator: context.coordinator)
-		return banner
-	}
-
-	func updateUIView(_ banner: BannerView, context: Context) {
-		load(banner, coordinator: context.coordinator)
-	}
-
-	/// Take exactly the offered width. Without this SwiftUI uses the banner's intrinsic width, which can be
-	/// wider than the screen and widens (and clips) the whole tab screen it is inset into.
-	func sizeThatFits(_ proposal: ProposedViewSize, uiView: BannerView, context: Context) -> CGSize? {
-		guard let proposed = proposal.width, proposed.isFinite, proposed > 0 else { return nil }
-		return CGSize(width: proposed, height: currentOrientationAnchoredAdaptiveBanner(width: proposed).size.height)
-	}
-
-	/// Loads once the width is known, and again when it changes (rotation, iPad split).
-	private func load(_ banner: BannerView, coordinator: BannerCoordinator) {
-		guard width > 0, abs(width - coordinator.loadedWidth) > 1 else { return }
-		coordinator.loadedWidth = width
-		banner.adSize = currentOrientationAnchoredAdaptiveBanner(width: width)
-		banner.rootViewController = Ads.topViewController()
-		banner.load(Ads.makeRequest())
-	}
-}
-
-private nonisolated final class BannerCoordinator: NSObject, BannerViewDelegate, @unchecked Sendable {
-	let onFail: @MainActor () -> Void
-	var loadedWidth: CGFloat = 0
-
-	init(onFail: @escaping @MainActor () -> Void) {
-		self.onFail = onFail
-	}
-
-	func bannerView(_ bannerView: BannerView, didFailToReceiveAdWithError error: any Error) {
-		Task { @MainActor in self.onFail() }
 	}
 }

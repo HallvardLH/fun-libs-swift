@@ -74,17 +74,17 @@ struct MainTabs: View {
 		@Bindable var router = router
 		TabView(selection: $router.tab) {
 			Tab(str.tabs.play, systemImage: "play.fill", value: MainTab.play) {
-				NavigationStack(path: router.path(for: .play)) { PlayTab().adBannerInset().withRoutes() }
+				NavigationStack(path: router.path(for: .play)) { PlayTab().withRoutes() }
 			}
 			if !age.isKid {
 				Tab(str.tabs.create, systemImage: "pencil.and.scribble", value: MainTab.create) {
-					NavigationStack(path: router.path(for: .create)) { CreateTab().adBannerInset().withRoutes() }
+					NavigationStack(path: router.path(for: .create)) { CreateTab().withRoutes() }
 				}
 				Tab(str.tabs.ai, systemImage: "sparkles", value: MainTab.ai) {
-					NavigationStack(path: router.path(for: .ai)) { AITab().adBannerInset().withRoutes() }
+					NavigationStack(path: router.path(for: .ai)) { AITab().withRoutes() }
 				}
 				Tab(str.tabs.profile, systemImage: "person.crop.circle", value: MainTab.profile) {
-					NavigationStack(path: router.path(for: .profile)) { ProfileTab().adBannerInset().withRoutes() }
+					NavigationStack(path: router.path(for: .profile)) { ProfileTab().withRoutes() }
 				}
 			}
 		}

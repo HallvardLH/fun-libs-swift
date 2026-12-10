@@ -3,7 +3,8 @@ import SwiftUI
 
 /// The story cards of a feed, for use inside a ScrollView: pages load as the last card appears, with a spinner,
 /// an error or an empty state, and a footer once there are no more. Like the Expo app's `components/FeedList.tsx`.
-/// With `packPromos`, a story from a random pack follows every seventh story.
+/// With `packPromos`, a story from a random pack follows every seventh story. A native ad follows the third
+/// story and every seventh after it, so ads and promos alternate rather than stack.
 struct FeedRows<Footer: View>: View {
 	let loader: FeedLoader<Lib>
 	var packPromos = false
@@ -18,6 +19,8 @@ struct FeedRows<Footer: View>: View {
 
 	/// How many stories come before each pack promo.
 	private static var promoEvery: Int { 7 }
+	/// How many stories come before the first native ad; then one every `promoEvery` stories.
+	private static var adAfter: Int { 3 }
 
 	init(loader: FeedLoader<Lib>, packPromos: Bool = false, hideByline: Bool = false, emptyIcon: String = "magnifyingglass", emptyText: String? = nil, @ViewBuilder footer: @escaping () -> Footer) {
 		self.loader = loader
@@ -31,6 +34,7 @@ struct FeedRows<Footer: View>: View {
 	private enum RowKind {
 		case lib(Lib)
 		case promo(Double)
+		case ad(String)
 	}
 
 	private struct Row: Identifiable {
@@ -42,6 +46,10 @@ struct FeedRows<Footer: View>: View {
 		var rows: [Row] = []
 		for (index, lib) in loader.items.enumerated() {
 			rows.append(Row(id: "\(lib.pack?.rawValue ?? "lib")-\(lib.id)", kind: .lib(lib)))
+			if (index + 1) % Self.promoEvery == Self.adAfter {
+				let slot = "ad-\(loader.generation)-\((index + 1) / Self.promoEvery)"
+				rows.append(Row(id: slot, kind: .ad(slot)))
+			}
 			if packPromos, (index + 1) % Self.promoEvery == 0 {
 				let slot = (index + 1) / Self.promoEvery - 1
 				// A number from 0 to 1 per slot that stays put until the feed reloads.
@@ -61,6 +69,8 @@ struct FeedRows<Footer: View>: View {
 						.onAppear { loader.loadMoreIfLast(lib) }
 				case .promo(let seed):
 					PackPromoCard(seed: seed)
+				case .ad(let slot):
+					NativeAdSlot(slot: slot)
 				}
 			}
 
