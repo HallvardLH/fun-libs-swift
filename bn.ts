@@ -11,6 +11,7 @@ export const bn: Strings = {
 	common: {
 		fullStop: '।',
 		back: 'ফিরে যাও',
+		adLabel: 'বিজ্ঞাপন',
 		cancel: 'বাতিল',
 		close: 'বন্ধ করো',
 		delete: 'মুছে ফেলো',

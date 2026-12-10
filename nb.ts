@@ -8,6 +8,7 @@ export const nb: Strings = {
 	common: {
 		fullStop: '.',
 		back: 'Tilbake',
+		adLabel: 'Annonse',
 		cancel: 'Avbryt',
 		close: 'Lukk',
 		delete: 'Slett',

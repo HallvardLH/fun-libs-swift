@@ -11,6 +11,7 @@ export const th: Strings = {
 	common: {
 		fullStop: '',
 		back: 'กลับ',
+		adLabel: 'โฆษณา',
 		cancel: 'ยกเลิก',
 		close: 'ปิด',
 		delete: 'ลบ',

@@ -9,6 +9,7 @@ export const fr: Strings = {
 	common: {
 		fullStop: '.',
 		back: 'Retour',
+		adLabel: 'Annonce',
 		cancel: 'Annuler',
 		close: 'Fermer',
 		delete: 'Supprimer',

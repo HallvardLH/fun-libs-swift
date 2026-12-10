@@ -17,6 +17,7 @@ export const ta: Strings = {
 	common: {
 		fullStop: '.',
 		back: 'பின்செல்',
+		adLabel: 'விளம்பரம்',
 		cancel: 'ரத்துசெய்',
 		close: 'மூடு',
 		delete: 'நீக்கு',

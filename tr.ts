@@ -13,6 +13,7 @@ export const tr: Strings = {
 	common: {
 		fullStop: '.',
 		back: 'Geri',
+		adLabel: 'Reklam',
 		cancel: 'Vazgeç',
 		close: 'Kapat',
 		delete: 'Sil',

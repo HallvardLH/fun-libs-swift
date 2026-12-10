@@ -11,6 +11,7 @@ export const it: Strings = {
 	common: {
 		fullStop: '.',
 		back: 'Indietro',
+		adLabel: 'Annuncio',
 		cancel: 'Annulla',
 		close: 'Chiudi',
 		delete: 'Elimina',

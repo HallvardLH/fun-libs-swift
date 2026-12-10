@@ -10,6 +10,7 @@ export const ms: Strings = {
 	common: {
 		fullStop: '.',
 		back: 'Kembali',
+		adLabel: 'Iklan',
 		cancel: 'Batal',
 		close: 'Tutup',
 		delete: 'Padam',

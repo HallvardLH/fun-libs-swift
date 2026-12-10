@@ -9,6 +9,8 @@ export const en = {
 		/** Ends a sentence the screen builds from pieces (the legal notice, "pass the phone to…"). */
 		fullStop: '.',
 		back: 'Back',
+		/** The label Google requires on a native ad in a feed. */
+		adLabel: 'Ad',
 		cancel: 'Cancel',
 		close: 'Close',
 		delete: 'Delete',

@@ -12,6 +12,7 @@ export const ja: Strings = {
 	common: {
 		fullStop: '。',
 		back: '戻る',
+		adLabel: '広告',
 		cancel: 'キャンセル',
 		close: '閉じる',
 		delete: '削除',

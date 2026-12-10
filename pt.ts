@@ -10,6 +10,7 @@ export const pt: Strings = {
 	common: {
 		fullStop: '.',
 		back: 'Voltar',
+		adLabel: 'Anúncio',
 		cancel: 'Cancelar',
 		close: 'Fechar',
 		delete: 'Apagar',

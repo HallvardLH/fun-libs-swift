@@ -9,6 +9,7 @@ export const sv: Strings = {
 	common: {
 		fullStop: '.',
 		back: 'Tillbaka',
+		adLabel: 'Annons',
 		cancel: 'Avbryt',
 		close: 'Stäng',
 		delete: 'Ta bort',

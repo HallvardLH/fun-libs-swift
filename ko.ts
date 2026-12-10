@@ -14,6 +14,7 @@ export const ko: Strings = {
 	common: {
 		fullStop: '.',
 		back: '뒤로',
+		adLabel: '광고',
 		cancel: '취소',
 		close: '닫기',
 		delete: '삭제',

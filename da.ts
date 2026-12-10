@@ -11,6 +11,7 @@ export const da: Strings = {
 	common: {
 		fullStop: '.',
 		back: 'Tilbage',
+		adLabel: 'Annonce',
 		cancel: 'Annuller',
 		close: 'Luk',
 		delete: 'Slet',

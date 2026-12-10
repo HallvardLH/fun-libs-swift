@@ -10,6 +10,7 @@ export const vi: Strings = {
 	common: {
 		fullStop: '.',
 		back: 'Quay lại',
+		adLabel: 'Quảng cáo',
 		cancel: 'Hủy',
 		close: 'Đóng',
 		delete: 'Xóa',

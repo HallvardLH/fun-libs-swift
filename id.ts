@@ -10,6 +10,7 @@ export const id: Strings = {
 	common: {
 		fullStop: '.',
 		back: 'Kembali',
+		adLabel: 'Iklan',
 		cancel: 'Batal',
 		close: 'Tutup',
 		delete: 'Hapus',

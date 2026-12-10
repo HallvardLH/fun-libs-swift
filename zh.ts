@@ -10,6 +10,7 @@ export const zh: Strings = {
 	common: {
 		fullStop: '。',
 		back: '返回',
+		adLabel: '广告',
 		cancel: '取消',
 		close: '关闭',
 		delete: '删除',

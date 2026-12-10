@@ -20,6 +20,7 @@ export const pl: Strings = {
 	common: {
 		fullStop: '.',
 		back: 'Wstecz',
+		adLabel: 'Reklama',
 		cancel: 'Anuluj',
 		close: 'Zamknij',
 		delete: 'Usuń',

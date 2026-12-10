@@ -10,6 +10,7 @@ export const hi: Strings = {
 	common: {
 		fullStop: '।',
 		back: 'वापस',
+		adLabel: 'विज्ञापन',
 		cancel: 'रद्द करें',
 		close: 'बंद करें',
 		delete: 'हटाएँ',

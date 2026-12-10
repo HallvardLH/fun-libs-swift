@@ -20,6 +20,7 @@ export const uk: Strings = {
 	common: {
 		fullStop: '.',
 		back: 'Назад',
+		adLabel: 'Реклама',
 		cancel: 'Скасувати',
 		close: 'Закрити',
 		delete: 'Видалити',
