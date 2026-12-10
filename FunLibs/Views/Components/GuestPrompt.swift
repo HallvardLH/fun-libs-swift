@@ -1,7 +1,8 @@
 import SwiftUI
 
 /// What a guest sees on a tab that needs an account (Create, AI, Profile): what the tab lets you do,
-/// then Create a free account and Sign in. Centred in the space between the bars, like one screen.
+/// then Create a free account and Sign in. The buttons sit a fixed distance above the tab bar, so they
+/// line up across the three tabs however long each tab's text is; the text sits just above them.
 struct GuestPrompt: View {
 	struct Feature {
 		let systemImage: String
@@ -18,14 +19,24 @@ struct GuestPrompt: View {
 	var body: some View {
 		GeometryReader { proxy in
 			ScrollView {
-				content
-					.padding(24)
-					.frame(maxWidth: 560)
-					.frame(maxWidth: .infinity, minHeight: proxy.size.height)
+				VStack(alignment: .leading, spacing: 0) {
+					Spacer(minLength: 0)
+					content
+					buttons
+						.padding(.top, 24)
+				}
+				.padding(.horizontal, 24)
+				.padding(.top, 24)
+				.padding(.bottom, Self.buttonsAboveTabBar)
+				.frame(maxWidth: 560)
+				.frame(maxWidth: .infinity, minHeight: proxy.size.height)
 			}
 		}
 		.background(Color.ground)
 	}
+
+	/// Space between Sign in and the tab bar, the same on every tab.
+	private static let buttonsAboveTabBar: CGFloat = 120
 
 	private var content: some View {
 		VStack(alignment: .leading, spacing: 16) {
@@ -54,30 +65,32 @@ struct GuestPrompt: View {
 				}
 			}
 			.padding(.top, 4)
-			VStack(spacing: 12) {
-				Button {
-					router.push(.signUp)
-				} label: {
-					Text(str.common.createFreeAccount)
-						.font(.headline)
-						.frame(maxWidth: .infinity)
-				}
-				.buttonStyle(.glassProminent)
-				.tint(Color.marker)
-				.foregroundStyle(Color.navy)
-
-				Button {
-					router.push(.signIn)
-				} label: {
-					Text(str.common.signIn)
-						.font(.headline)
-						.frame(maxWidth: .infinity)
-				}
-				.buttonStyle(.glass)
-			}
-			.controlSize(.large)
-			.padding(.top, 8)
 		}
+	}
+
+	private var buttons: some View {
+		VStack(spacing: 12) {
+			Button {
+				router.push(.signUp)
+			} label: {
+				Text(str.common.createFreeAccount)
+					.font(.headline)
+					.frame(maxWidth: .infinity)
+			}
+			.buttonStyle(.glassProminent)
+			.tint(Color.marker)
+			.foregroundStyle(Color.navy)
+
+			Button {
+				router.push(.signIn)
+			} label: {
+				Text(str.common.signIn)
+					.font(.headline)
+					.frame(maxWidth: .infinity)
+			}
+			.buttonStyle(.glass)
+		}
+		.controlSize(.large)
 	}
 }
 
