@@ -121,7 +121,10 @@ struct FinishedStoryView: View {
 				}
 			}
 		}
-		.safeAreaInset(edge: .bottom) { actions }
+		// A bar, not a plain inset: the scroll edge effect fades the story out under the buttons, so the
+		// text doesn't show through between them.
+		.safeAreaBar(edge: .bottom) { actions }
+		.scrollEdgeEffectStyle(.hard, for: .bottom)
 		.sheet(isPresented: $sharing) {
 			StoryShareSheet(lib: lib)
 		}
