@@ -98,6 +98,9 @@ private struct StoryEditorView: View {
 			.frame(maxWidth: .infinity)
 			.animation(.smooth, value: focus == nil)
 		}
+		// A tap outside the title and story puts the keyboard away (the fields keep their own taps).
+		.contentShape(.rect)
+		.onTapGesture { focus = nil }
 		.scrollDismissesKeyboard(.interactively)
 		.background(Color.ground)
 		.safeAreaInset(edge: .bottom) {
@@ -320,6 +323,17 @@ private struct StoryEditorView: View {
 				.padding(.horizontal, 8)
 				.padding(.vertical, 8)
 			}
+			Button {
+				focus = nil
+			} label: {
+				Image(systemName: "keyboard.chevron.compact.down")
+					.font(.body.weight(.semibold))
+					.foregroundStyle(Color.ink)
+					.frame(width: 44, height: 44)
+			}
+			.buttonStyle(.plain)
+			.accessibilityLabel(str.common.close)
+			.padding(.trailing, 8)
 		}
 		.background(Color.surface)
 		.overlay(alignment: .top) { Rectangle().fill(EditorColors.line).frame(height: 1) }
