@@ -52,53 +52,10 @@ struct ProfileTab: View {
 // MARK: - Guests
 
 private struct GuestProfileView: View {
-	@Environment(AppRouter.self) private var router
 	@Environment(\.str) private var str
 
 	var body: some View {
-		ScrollView {
-			VStack(alignment: .leading, spacing: 16) {
-				Image(systemName: "person.crop.circle.badge.plus")
-					.font(.system(size: 52, weight: .semibold))
-					.foregroundStyle(Color.ink)
-					.accessibilityHidden(true)
-				Text(str.profile.yourProfile)
-					.font(.largeTitle.weight(.heavy))
-					.foregroundStyle(Color.ink)
-					.accessibilityAddTraits(.isHeader)
-				Text(str.profile.guestBody)
-					.font(.body)
-					.foregroundStyle(Color.ink2)
-				VStack(spacing: 12) {
-					Button {
-						router.push(.signUp)
-					} label: {
-						Text(str.common.createFreeAccount)
-							.font(.headline)
-							.frame(maxWidth: .infinity)
-					}
-					.buttonStyle(.glassProminent)
-					.tint(Color.marker)
-					.foregroundStyle(Color.navy)
-					.controlSize(.large)
-
-					Button {
-						router.push(.signIn)
-					} label: {
-						Text(str.common.signIn)
-							.font(.headline)
-							.frame(maxWidth: .infinity)
-					}
-					.buttonStyle(.glass)
-					.controlSize(.large)
-				}
-				.padding(.top, 8)
-			}
-			.padding(24)
-			.frame(maxWidth: 560)
-			.frame(maxWidth: .infinity)
-		}
-		.background(Color.ground)
+		GuestPrompt.profile(str)
 	}
 }
 

@@ -18,50 +18,11 @@ struct CreateTab: View {
 // MARK: - Guests
 
 private struct CreateGuestView: View {
-	@Environment(AppRouter.self) private var router
 	@Environment(\.str) private var str
 
 	var body: some View {
-		ScrollView {
-			VStack(alignment: .leading, spacing: 12) {
-				Image(systemName: "pencil.and.scribble")
-					.font(.title2.weight(.bold))
-					.foregroundStyle(Color.navy)
-					.frame(width: 52, height: 52)
-					.background(Color.marker, in: .rect(cornerRadius: 16))
-				Text(str.create.guestTitle)
-					.font(.largeTitle.weight(.heavy))
-					.foregroundStyle(Color.ink)
-					.padding(.top, 8)
-					.accessibilityAddTraits(.isHeader)
-				Text(str.create.guestBody)
-					.font(.body)
-					.foregroundStyle(Color.ink2)
-				Button {
-					router.push(.signUp)
-				} label: {
-					Text(str.common.createFreeAccount)
-						.font(.headline)
-						.frame(maxWidth: .infinity)
-						.padding(.vertical, 8)
-				}
-				.buttonStyle(.glassProminent)
-				.tint(Color.marker)
-				.foregroundStyle(Color.navy)
-				.padding(.top, 12)
-			}
-			.padding(.horizontal, 20)
-			.padding(.vertical, 12)
-			.frame(maxWidth: 560)
-			.frame(maxWidth: .infinity)
-		}
-		.background(Color.ground)
-		.navigationBarTitleDisplayMode(.inline)
-		.toolbar {
-			ToolbarItem(placement: .topBarTrailing) {
-				Button(str.common.signIn) { router.push(.signIn) }
-			}
-		}
+		GuestPrompt.create(str)
+			.navigationBarTitleDisplayMode(.inline)
 	}
 }
 

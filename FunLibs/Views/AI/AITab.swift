@@ -47,47 +47,8 @@ struct AITab: View {
 	// MARK: - Guests
 
 	private var guestView: some View {
-		ScrollView {
-			VStack(alignment: .leading, spacing: 16) {
-				AIHeading()
-				Text(str.ai.guestBody(AIService.freeLimit))
-					.font(.body)
-					.foregroundStyle(Color.ink2)
-				GlassEffectContainer(spacing: 10) {
-					VStack(spacing: 10) {
-						Button {
-							router.push(.signUp)
-						} label: {
-							Text(str.common.createFreeAccount)
-								.font(.headline)
-								.frame(maxWidth: .infinity)
-								.padding(.vertical, 6)
-						}
-						.buttonStyle(.glassProminent)
-						.tint(Color.marker)
-						.foregroundStyle(Color.navy)
-
-						Button {
-							router.push(.signIn)
-						} label: {
-							Text(str.common.signIn)
-								.font(.headline)
-								.frame(maxWidth: .infinity)
-								.padding(.vertical, 6)
-						}
-						.buttonStyle(.glass)
-						.foregroundStyle(Color.ink)
-					}
-				}
-			}
-			.padding(.horizontal, 20)
-			.padding(.top, 6)
-			.padding(.bottom, 24)
-			.frame(maxWidth: 560)
-			.frame(maxWidth: .infinity)
-		}
-		.background(Color.ground)
-		.navigationBarTitleDisplayMode(.inline)
+		GuestPrompt.ai(str)
+			.navigationBarTitleDisplayMode(.inline)
 	}
 
 	// MARK: - Maker
