@@ -169,39 +169,49 @@ private struct StoryEditorView: View {
 		.frame(maxWidth: .infinity, alignment: .leading)
 	}
 
+	/// Drafts and Write with AI on one line (stacked if a language makes them too wide), never wrapping
+	/// their text, with the save note on its own line below.
 	private var draftsRow: some View {
-		HStack(spacing: 8) {
+		VStack(alignment: .leading, spacing: 10) {
 			GlassEffectContainer(spacing: 8) {
-				HStack(spacing: 8) {
-					Button {
-						router.push(.drafts)
-					} label: {
-						Label(str.create.drafts(editor.drafts.count), systemImage: "doc.text")
-							.font(.subheadline.weight(.bold))
-					}
-					.buttonStyle(.glass)
-					.foregroundStyle(Color.ink)
-					.accessibilityAddTraits(.isLink)
-
-					Button {
-						generateOpen = true
-					} label: {
-						Label(str.create.writeWithAI, systemImage: "sparkles")
-							.font(.subheadline.weight(.bold))
-					}
-					.buttonStyle(.glassProminent)
-					.tint(Color.marker)
-					.foregroundStyle(Color.navy)
+				ViewThatFits(in: .horizontal) {
+					HStack(spacing: 8) { draftsButtons }
+					VStack(alignment: .leading, spacing: 8) { draftsButtons }
 				}
 			}
-			Spacer(minLength: 0)
 			Label(editor.title.isEmpty && editor.body.isEmpty ? str.create.savesAsYouType : str.create.draftSaved, systemImage: "checkmark")
 				.font(.footnote.weight(.semibold))
 				.foregroundStyle(Color.ink2)
-				.lineLimit(1)
-				.minimumScaleFactor(0.8)
+				.padding(.leading, 4)
 		}
 		.padding(.bottom, 4)
+	}
+
+	@ViewBuilder
+	private var draftsButtons: some View {
+		Button {
+			router.push(.drafts)
+		} label: {
+			Label(str.create.drafts(editor.drafts.count), systemImage: "doc.text")
+				.font(.subheadline.weight(.bold))
+				.lineLimit(1)
+				.fixedSize()
+		}
+		.buttonStyle(.glass)
+		.foregroundStyle(Color.ink)
+		.accessibilityAddTraits(.isLink)
+
+		Button {
+			generateOpen = true
+		} label: {
+			Label(str.create.writeWithAI, systemImage: "sparkles")
+				.font(.subheadline.weight(.bold))
+				.lineLimit(1)
+				.fixedSize()
+		}
+		.buttonStyle(.glassProminent)
+		.tint(Color.marker)
+		.foregroundStyle(Color.navy)
 	}
 
 	private var editorCard: some View {
