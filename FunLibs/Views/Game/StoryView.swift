@@ -27,6 +27,17 @@ struct FinishedStoryView: View {
 	@State private var publishing = false
 	@State private var toast: String?
 	@State private var aiStatus: GameAIStatus?
+	/// The icon whose explanation sheet is open, and the one confirmed in it (run once the sheet is gone).
+	@State private var explaining: ExplainedAction?
+	@State private var confirmed: ExplainedAction?
+	/// The explanation's own height, so its sheet fits it exactly.
+	@State private var explanationHeight: CGFloat = 360
+
+	/// Copy and Play again only say what they do in their sheet; Share words and Share open sheets of their own.
+	private enum ExplainedAction: String, Identifiable {
+		case copy, playAgain
+		var id: String { rawValue }
+	}
 
 	private var isParty: Bool { party != nil }
 	private var ai: Bool { lib.isAI }
@@ -131,6 +142,9 @@ struct FinishedStoryView: View {
 		.sheet(isPresented: $confirming) {
 			publishConfirmation
 		}
+		.sheet(item: $explaining, onDismiss: runConfirmed) { action in
+			explanation(action)
+		}
 		.gameToast($toast)
 		.task {
 			guard ai, !session.isGuest, session.userID != nil else { return }
@@ -204,61 +218,122 @@ struct FinishedStoryView: View {
 		}
 	}
 
-	@ViewBuilder
+	/// All of a finished story's actions on one row of icons, so they don't stack up over the story.
+	/// Copy and Play again open a sheet that says what they do; Share words and Share open their own.
 	private var storyActions: some View {
-		Button(action: copyText) {
-			wide(str.story.copyStory, systemImage: "doc.on.doc")
-		}
-		.buttonStyle(.glass)
-
-		if canPublish {
-			Button {
-				if session.isGuest || session.userID == nil {
-					toast = str.story.createToShare
-				} else {
-					confirming = true
-				}
-			} label: {
-				wide(published ? str.story.shared : str.story.shareWords, systemImage: published ? "checkmark" : "person.2.fill")
-			}
-			.buttonStyle(.glassProminent)
-			.tint(Color.marker)
-			.foregroundStyle(Color.navy)
-			.disabled(published)
-		}
-
 		HStack(spacing: 10) {
+			iconButton(str.story.copyStory, systemImage: "doc.on.doc") { explaining = .copy }
+
+			if canPublish {
+				iconButton(published ? str.story.shared : str.story.shareWords, systemImage: published ? "checkmark" : "person.2.fill", prominent: true) {
+					if session.isGuest || session.userID == nil {
+						toast = str.story.createToShare
+					} else {
+						confirming = true
+					}
+				}
+				.disabled(published)
+			}
+
 			if mode == .test {
-				Button {
-					router.pop()
-				} label: {
-					wide(str.story.backToEditing, systemImage: "pencil")
+				iconButton(str.story.backToEditing, systemImage: "pencil") { router.pop() }
+				iconButton(str.common.publish, systemImage: "arrow.up.circle", prominent: true) { router.go(to: .create) }
+			} else {
+				iconButton(isParty ? str.story.newRound : str.story.playAgain, systemImage: "arrow.counterclockwise") {
+					explaining = .playAgain
 				}
-				.buttonStyle(.glass)
-				Button {
-					router.go(to: .create)
-				} label: {
-					wide(str.common.publish, systemImage: "arrow.up.circle")
+				if lib.pack == nil {
+					iconButton(str.story.share, systemImage: "link", prominent: true) { sharing = true }
 				}
+			}
+		}
+	}
+
+	@ViewBuilder
+	private func iconButton(_ title: String, systemImage: String, prominent: Bool = false, action: @escaping () -> Void) -> some View {
+		let label = Image(systemName: systemImage)
+			.font(.title3.weight(.semibold))
+			.frame(maxWidth: .infinity, minHeight: 36)
+		if prominent {
+			Button(action: action) { label }
 				.buttonStyle(.glassProminent)
 				.tint(Color.marker)
 				.foregroundStyle(Color.navy)
-			} else {
-				Button(action: playAgain) {
-					wide(isParty ? str.story.newRound : str.story.playAgain, systemImage: "arrow.counterclockwise")
-				}
+				.accessibilityLabel(title)
+		} else {
+			Button(action: action) { label }
 				.buttonStyle(.glass)
-				if lib.pack == nil {
+				.accessibilityLabel(title)
+		}
+	}
+
+	// MARK: Explanations
+
+	private func explanation(_ action: ExplainedAction) -> some View {
+		let text = StoryActionStrings.forLanguage(str.language)
+		let (title, systemImage, body): (String, String, String) = switch action {
+		case .copy: (str.story.copyStory, "doc.on.doc", text.copyBody)
+		case .playAgain: isParty
+			? (str.story.newRound, "arrow.counterclockwise", text.newRoundBody)
+			: (str.story.playAgain, "arrow.counterclockwise", text.playAgainBody)
+		}
+		return VStack(alignment: .leading, spacing: 14) {
+			Image(systemName: systemImage)
+				.font(.system(size: 22, weight: .semibold))
+				.foregroundStyle(Color.navy)
+				.frame(width: 48, height: 48)
+				.background(Color.marker, in: .circle)
+				.accessibilityHidden(true)
+			Text(title)
+				.font(.title2.weight(.bold))
+				.foregroundStyle(Color.ink)
+				.accessibilityAddTraits(.isHeader)
+			Text(body)
+				.font(.body)
+				.foregroundStyle(Color.ink2)
+				.fixedSize(horizontal: false, vertical: true)
+			GlassEffectContainer(spacing: 10) {
+				VStack(spacing: 10) {
 					Button {
-						sharing = true
+						confirmed = action
+						explaining = nil
 					} label: {
-						wide(str.story.share, systemImage: "link")
+						Label(title, systemImage: systemImage)
+							.fontWeight(.bold)
+							.frame(maxWidth: .infinity, minHeight: 36)
 					}
 					.buttonStyle(.glassProminent)
 					.tint(Color.marker)
 					.foregroundStyle(Color.navy)
+
+					Button {
+						explaining = nil
+					} label: {
+						Text(str.common.notNow)
+							.fontWeight(.semibold)
+							.frame(maxWidth: .infinity, minHeight: 36)
+					}
+					.buttonStyle(.glass)
 				}
+				.controlSize(.large)
 			}
+		}
+		.padding(24)
+		.padding(.top, 8)
+		.fixedSize(horizontal: false, vertical: true)
+		.onGeometryChange(for: CGFloat.self) { $0.size.height } action: { explanationHeight = $0 }
+		.presentationDetents([.height(explanationHeight)])
+		.presentationDragIndicator(.visible)
+	}
+
+	/// Runs what was confirmed in an explanation once its sheet has gone, so the toast or new game
+	/// shows on this screen rather than under the sheet.
+	private func runConfirmed() {
+		guard let action = confirmed else { return }
+		confirmed = nil
+		switch action {
+		case .copy: copyText()
+		case .playAgain: playAgain()
 		}
 	}
 
