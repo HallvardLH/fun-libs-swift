@@ -310,6 +310,7 @@ struct GameScreen: View {
 					.buttonStyle(.plain)
 					.accessibilityLabel(storyStr.game.suggest(label))
 					.sensoryFeedback(.selection, trigger: wandTaps)
+					.keepsKeyboardOpen()
 				}
 			}
 		}
@@ -376,6 +377,9 @@ struct GameScreen: View {
 		.padding(.bottom, 8)
 		.frame(maxWidth: 560)
 		.frame(maxWidth: .infinity)
+		// Back and Next move between words with the keyboard up; a tap here mustn't close it
+		// (it would close and reopen, making the screen jump).
+		.keepsKeyboardOpen()
 	}
 
 	// MARK: Party hand-over
