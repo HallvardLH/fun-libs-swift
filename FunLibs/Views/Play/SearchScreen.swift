@@ -80,7 +80,10 @@ struct SearchScreen: View {
 		.background(Color.ground)
 		.scrollDismissesKeyboard(.immediately)
 		.navigationTitle(str.play.search)
-		.searchable(text: $text, prompt: str.search.placeholder)
+		.navigationBarTitleDisplayMode(.inline)
+		// Pinned under the navigation bar: the automatic placement on iOS 26 puts it in a bottom toolbar,
+		// which doesn't show on a screen pushed inside a tab, so there was no search field at all.
+		.searchable(text: $text, placement: .navigationBarDrawer(displayMode: .always), prompt: str.search.placeholder)
 		.autocorrectionDisabled()
 		.textInputAutocapitalization(.never)
 		.task(id: text) {

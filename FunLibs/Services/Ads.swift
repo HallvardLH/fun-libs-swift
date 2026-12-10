@@ -587,6 +587,13 @@ private struct BannerContainer: UIViewRepresentable {
 		load(banner, coordinator: context.coordinator)
 	}
 
+	/// Take exactly the offered width. Without this SwiftUI uses the banner's intrinsic width, which can be
+	/// wider than the screen and widens (and clips) the whole tab screen it is inset into.
+	func sizeThatFits(_ proposal: ProposedViewSize, uiView: BannerView, context: Context) -> CGSize? {
+		guard let proposed = proposal.width, proposed.isFinite, proposed > 0 else { return nil }
+		return CGSize(width: proposed, height: currentOrientationAnchoredAdaptiveBanner(width: proposed).size.height)
+	}
+
 	/// Loads once the width is known, and again when it changes (rotation, iPad split).
 	private func load(_ banner: BannerView, coordinator: BannerCoordinator) {
 		guard width > 0, abs(width - coordinator.loadedWidth) > 1 else { return }
