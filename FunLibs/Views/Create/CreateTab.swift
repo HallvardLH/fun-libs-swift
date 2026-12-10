@@ -98,9 +98,6 @@ private struct StoryEditorView: View {
 			.frame(maxWidth: .infinity)
 			.animation(.smooth, value: focus == nil)
 		}
-		// A tap outside the title and story puts the keyboard away (the fields keep their own taps).
-		.contentShape(.rect)
-		.onTapGesture { focus = nil }
 		.scrollDismissesKeyboard(.interactively)
 		.background(Color.ground)
 		.safeAreaInset(edge: .bottom) {
@@ -337,6 +334,8 @@ private struct StoryEditorView: View {
 		}
 		.background(Color.surface)
 		.overlay(alignment: .top) { Rectangle().fill(EditorColors.line).frame(height: 1) }
+		// Adding a blank types at the cursor, so tapping the bar mustn't close the keyboard.
+		.keepsKeyboardOpen()
 	}
 
 	// MARK: Actions

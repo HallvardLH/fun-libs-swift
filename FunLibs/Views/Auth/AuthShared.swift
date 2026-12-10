@@ -96,6 +96,7 @@ struct AuthField<Focus: Hashable>: View {
 			}
 			.contentShape(.rect)
 			.onTapGesture { focus.wrappedValue = focusValue }
+			.keepsKeyboardOpen()
 			if let hint {
 				Text(hint)
 					.font(.footnote)

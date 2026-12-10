@@ -17,6 +17,7 @@ struct FunLibsApp: App {
 	var body: some Scene {
 		WindowGroup {
 			RootView()
+				.dismissesKeyboardOnOutsideTap()
 				.parentalGateHost()
 				.ageGuard()
 				.environment(session)
