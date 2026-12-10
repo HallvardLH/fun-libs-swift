@@ -19,9 +19,7 @@ enum PlayPalette {
 	static let gold = Color(hex: 0xF5BE3C)
 	static let tintInk = Color(light: 0x12213F, dark: 0xEEF2FA)
 	/// The blanks drawn on a tinted story cover.
-	static let blankOnTint = Color(uiColor: UIColor { traits in
-		traits.userInterfaceStyle == .dark ? UIColor(white: 1, alpha: 0.16) : UIColor(white: 1, alpha: 0.88)
-	})
+	static let blankOnTint = Color(uiColor: .dynamic(light: UIColor(white: 1, alpha: 0.88), dark: UIColor(white: 1, alpha: 0.16)))
 
 	static let sky = Color(light: 0xD6E6FF, dark: 0x1D3254)
 	static let mint = Color(light: 0xD3F0DE, dark: 0x163B2E)

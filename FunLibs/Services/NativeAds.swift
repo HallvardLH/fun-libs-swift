@@ -201,7 +201,7 @@ private final class NativeAdCardView: NativeAdView {
 	private weak var shown: NativeAd?
 
 	private static func dynamic(_ light: UInt32, _ dark: UInt32) -> UIColor {
-		UIColor { $0.userInterfaceStyle == .dark ? UIColor(hex: dark) : UIColor(hex: light) }
+		.dynamic(light: UIColor(hex: light), dark: UIColor(hex: dark))
 	}
 
 	// The app's theme colours (Theme.swift), as UIColors.

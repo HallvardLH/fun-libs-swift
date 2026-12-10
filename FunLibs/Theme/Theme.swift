@@ -18,11 +18,18 @@ extension Color {
 	}
 
 	init(light: UInt32, dark: UInt32) {
-		self.init(uiColor: UIColor { $0.userInterfaceStyle == .dark ? UIColor(hex: dark) : UIColor(hex: light) })
+		self.init(uiColor: .dynamic(light: UIColor(hex: light), dark: UIColor(hex: dark)))
 	}
 }
 
 extension UIColor {
+	/// A colour for light and dark mode. Nonisolated on purpose: SwiftUI resolves colours on its render
+	/// thread during animations, and a closure made on the main actor crashes there
+	/// (`dispatch_assert_queue` in `swift_task_checkIsolated`).
+	nonisolated static func dynamic(light: UIColor, dark: UIColor) -> UIColor {
+		UIColor { $0.userInterfaceStyle == .dark ? dark : light }
+	}
+
 	nonisolated convenience init(hex: UInt32) {
 		self.init(
 			red: CGFloat((hex >> 16) & 0xFF) / 255,

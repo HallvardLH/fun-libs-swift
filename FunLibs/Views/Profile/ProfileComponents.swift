@@ -19,9 +19,7 @@ enum ProfilePalette {
 	static let onHero2 = Color(light: 0xC9D2E6, dark: 0xB9C3DA)
 	static let danger = Color(light: 0xB42318, dark: 0xFF8A80)
 	static let dangerBg = Color(light: 0xFDECEA, dark: 0x3A1A1F)
-	static let blankOnTint = Color(uiColor: UIColor { traits in
-		traits.userInterfaceStyle == .dark ? UIColor(white: 1, alpha: 0.16) : UIColor(white: 1, alpha: 0.88)
-	})
+	static let blankOnTint = Color(uiColor: .dynamic(light: UIColor(white: 1, alpha: 0.88), dark: UIColor(white: 1, alpha: 0.16)))
 
 	static let gold = Color(hex: 0xF5BE3C)
 	static let goldSoft = Color(hex: 0xFFE9A6)
