@@ -30,8 +30,6 @@ struct FinishedStoryView: View {
 	/// The icon whose explanation sheet is open, and the one confirmed in it (run once the sheet is gone).
 	@State private var explaining: ExplainedAction?
 	@State private var confirmed: ExplainedAction?
-	/// The explanation's own height, so its sheet fits it exactly.
-	@State private var explanationHeight: CGFloat = 360
 
 	/// Copy and Play again only say what they do in their sheet; Share words and Share open sheets of their own.
 	private enum ExplainedAction: String, Identifiable {
@@ -225,7 +223,7 @@ struct FinishedStoryView: View {
 			iconButton(str.story.copyStory, systemImage: "doc.on.doc") { explaining = .copy }
 
 			if canPublish {
-				iconButton(published ? str.story.shared : str.story.shareWords, systemImage: published ? "checkmark" : "person.2.fill", prominent: true) {
+				iconButton(published ? str.story.shared : str.story.shareWords, systemImage: published ? "checkmark" : "person.2.fill") {
 					if session.isGuest || session.userID == nil {
 						toast = str.story.createToShare
 					} else {
@@ -237,34 +235,27 @@ struct FinishedStoryView: View {
 
 			if mode == .test {
 				iconButton(str.story.backToEditing, systemImage: "pencil") { router.pop() }
-				iconButton(str.common.publish, systemImage: "arrow.up.circle", prominent: true) { router.go(to: .create) }
+				iconButton(str.common.publish, systemImage: "arrow.up.circle") { router.go(to: .create) }
 			} else {
 				iconButton(isParty ? str.story.newRound : str.story.playAgain, systemImage: "arrow.counterclockwise") {
 					explaining = .playAgain
 				}
 				if lib.pack == nil {
-					iconButton(str.story.share, systemImage: "link", prominent: true) { sharing = true }
+					iconButton(str.story.share, systemImage: "link") { sharing = true }
 				}
 			}
 		}
 	}
 
-	@ViewBuilder
-	private func iconButton(_ title: String, systemImage: String, prominent: Bool = false, action: @escaping () -> Void) -> some View {
-		let label = Image(systemName: systemImage)
-			.font(.title3.weight(.semibold))
-			.frame(maxWidth: .infinity, minHeight: 36)
-		if prominent {
-			Button(action: action) { label }
-				.buttonStyle(.glassProminent)
-				.tint(Color.marker)
-				.foregroundStyle(Color.navy)
-				.accessibilityLabel(title)
-		} else {
-			Button(action: action) { label }
-				.buttonStyle(.glass)
-				.accessibilityLabel(title)
+	/// One of the finished story's icon buttons: all the same grey glass, named for VoiceOver.
+	private func iconButton(_ title: String, systemImage: String, action: @escaping () -> Void) -> some View {
+		Button(action: action) {
+			Image(systemName: systemImage)
+				.font(.title3.weight(.semibold))
+				.frame(maxWidth: .infinity, minHeight: 36)
 		}
+		.buttonStyle(.glass)
+		.accessibilityLabel(title)
 	}
 
 	// MARK: Explanations
@@ -320,10 +311,7 @@ struct FinishedStoryView: View {
 		}
 		.padding(24)
 		.padding(.top, 8)
-		.fixedSize(horizontal: false, vertical: true)
-		.onGeometryChange(for: CGFloat.self) { $0.size.height } action: { explanationHeight = $0 }
-		.presentationDetents([.height(explanationHeight)])
-		.presentationDragIndicator(.visible)
+		.fittedSheet()
 	}
 
 	/// Runs what was confirmed in an explanation once its sheet has gone, so the toast or new game
@@ -394,7 +382,6 @@ struct FinishedStoryView: View {
 				confirmRow("heart", str.story.othersCanLike)
 				confirmRow("trash", str.story.deleteAnyTime)
 			}
-			Spacer(minLength: 0)
 			GlassEffectContainer(spacing: 10) {
 				VStack(spacing: 10) {
 					Button {
@@ -428,13 +415,13 @@ struct FinishedStoryView: View {
 			}
 		}
 		.padding(24)
-		.presentationDetents([.medium, .large])
-		.presentationDragIndicator(.visible)
+		.padding(.top, 8)
+		.fittedSheet()
 		.gameToast($toast)
 	}
 
 	private func confirmRow(_ systemImage: String, _ text: String) -> some View {
-		HStack(spacing: 12) {
+		HStack(alignment: .firstTextBaseline, spacing: 12) {
 			Image(systemName: systemImage)
 				.font(.body)
 				.foregroundStyle(Color.ink2)
@@ -443,6 +430,7 @@ struct FinishedStoryView: View {
 				.font(.subheadline)
 				.foregroundStyle(Color.ink)
 				.frame(maxWidth: .infinity, alignment: .leading)
+				.fixedSize(horizontal: false, vertical: true)
 		}
 	}
 }
@@ -502,8 +490,6 @@ struct StoryShareSheet: View {
 			.clipShape(.rect(cornerRadius: 22))
 			.overlay { RoundedRectangle(cornerRadius: 22).strokeBorder(GamePalette.line, lineWidth: 1) }
 
-			Spacer(minLength: 0)
-
 			GlassEffectContainer(spacing: 10) {
 				HStack(spacing: 10) {
 					Button {
@@ -529,8 +515,8 @@ struct StoryShareSheet: View {
 			}
 		}
 		.padding(24)
-		.presentationDetents([.medium])
-		.presentationDragIndicator(.visible)
+		.padding(.top, 8)
+		.fittedSheet()
 		.gameToast($toast)
 	}
 }
