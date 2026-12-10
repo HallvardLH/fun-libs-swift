@@ -198,6 +198,8 @@ struct PlayTab: View {
 			}
 			.pickerStyle(.segmented)
 			.labelsHidden()
+			// The large size matches the height of the search field above and the chips below.
+			.controlSize(.large)
 			.padding(.horizontal, 20)
 
 			if shownSegment != .packs {
