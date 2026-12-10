@@ -346,7 +346,7 @@ struct GameScreen: View {
 				} label: {
 					Label(str.common.back, systemImage: "chevron.left")
 						.fontWeight(.semibold)
-						.frame(maxWidth: .infinity, minHeight: 36)
+						.frame(maxWidth: .infinity, minHeight: 30)
 				}
 				.buttonStyle(.glass)
 				.disabled(pointer == 0 || finishing)
@@ -363,7 +363,7 @@ struct GameScreen: View {
 								.fontWeight(.bold)
 						}
 					}
-					.frame(maxWidth: .infinity, minHeight: 36)
+					.frame(maxWidth: .infinity, minHeight: 30)
 				}
 				.buttonStyle(.glassProminent)
 				.tint(Color.marker)
