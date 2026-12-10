@@ -77,4 +77,4 @@ Products in App Store Connect belong to one app, so the test app (`com.asgalb.Fu
 - Auto-renewable subscriptions in one group: `plus_monthly`, `plus_yearly`.
 - In RevenueCat: add the bundle ID as an iOS app, attach the products to the entitlements `plus`, `no_ads` and `pack_<pack>` and the offerings. If it gets its own public API key, put it in `PurchaseService.apiKey`.
 
-Ads use Google's test ad units and sample app ID until the switch to the real bundle ID; the real IDs are in comments in `Services/Ads.swift` and `project.yml`. The feed's native ad unit doesn't exist in AdMob yet: [docs/admob-native-ad-unit.md](docs/admob-native-ad-unit.md) says how to create it.
+Ads use Google's test ad units and sample app ID until the switch to the real bundle ID; the real IDs are in comments in `Services/Ads.swift`, `Services/NativeAds.swift` and `project.yml`.
