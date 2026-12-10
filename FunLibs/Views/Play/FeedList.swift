@@ -213,7 +213,7 @@ struct LabelledOpening: View {
 				let raw = promptIndex < lib.prompts.count ? lib.prompts[promptIndex].label : ""
 				promptIndex += 1
 				let label = LibEngine.displayPrompt(raw.isEmpty ? str.packs.word : raw).uppercased()
-				var pill = AttributedString("\u{2009}\(label)\u{2009}")
+				var pill = AttributedString("\u{202F}\(label)\u{202F}")
 				pill.swiftUI.font = .system(size: max(10, size * 0.72), weight: .bold)
 				pill.swiftUI.backgroundColor = PlayPalette.blankOnTint
 				result += pill

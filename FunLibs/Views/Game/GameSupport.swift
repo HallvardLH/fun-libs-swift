@@ -52,8 +52,10 @@ struct StoryTextView: View {
 			case .word(let text, let promptIndex):
 				var color: Color? = nil
 				if let wordColors, promptIndex >= 0, promptIndex < wordColors.count { color = wordColors[promptIndex] }
-				// A thin space either side keeps the highlight from touching the letters.
-				var piece = AttributedString("\u{2009}\(text)\u{2009}")
+				// A narrow space either side keeps the highlight from touching the letters. It's the
+				// no-break kind, so a word that wraps takes its padding along instead of leaving a
+				// sliver of yellow at the end of the line above.
+				var piece = AttributedString("\u{202F}\(text)\u{202F}")
 				piece.swiftUI.backgroundColor = color ?? Color.marker
 				piece.swiftUI.foregroundColor = Color.navy
 				piece.swiftUI.font = Font.system(size: size, weight: .semibold, design: .serif)
