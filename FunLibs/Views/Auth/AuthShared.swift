@@ -208,5 +208,8 @@ extension SessionStore {
 /// After signing in, signing up or going on as a guest: back to Play, like `router.replace('/play')`.
 @MainActor func finishAuth(router: AppRouter, authPath: Binding<[Route]>?) {
 	authPath?.wrappedValue = []
+	// Inside the tabs, sign in / sign up were pushed on the current tab: take them off, or they're
+	// still there, filled in, the next time that tab is opened.
+	router.popToRoot()
 	router.go(to: .play)
 }

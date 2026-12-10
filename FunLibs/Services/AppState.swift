@@ -15,6 +15,12 @@ final class SessionStore {
 	var userID: String? { session?.user.id.uuidString.lowercased() }
 	var isGuest: Bool { session == nil || session?.user.isAnonymous == true }
 	var email: String? { session?.user.email }
+	/// A guest who has signed up but not yet confirmed their email. Supabase keeps the account
+	/// anonymous until the link in the email is opened, so it can't publish or like until then.
+	var pendingEmail: String? {
+		guard let user = session?.user, user.isAnonymous else { return nil }
+		return user.newEmail
+	}
 
 	/// Starts following the auth state. Call once from the app root.
 	func listen() async {
@@ -36,6 +42,11 @@ final class SessionStore {
 
 	func signIn(email: String, password: String) async throws {
 		try await supabase.auth.signIn(email: email.trimmingCharacters(in: .whitespaces).lowercased(), password: password)
+	}
+
+	/// Fetches a fresh session, which picks up an email confirmed since (the account stops being anonymous).
+	func refresh() async {
+		_ = try? await supabase.auth.refreshSession()
 	}
 
 	func signInAsGuest() async throws {
@@ -61,7 +72,10 @@ final class SessionStore {
 				.update(["username": username.trimmingCharacters(in: .whitespaces), "email": email])
 				.eq("id", value: session.user.id.uuidString.lowercased())
 				.execute()
-			return true
+			// The session in memory is still the anonymous one; a fresh one shows the account as it is now,
+			// so the tabs switch to signed in straight away instead of after the next launch.
+			let fresh = try? await supabase.auth.refreshSession()
+			return fresh?.user.newEmail != nil || fresh?.user.isAnonymous != false
 		}
 		let response = try await supabase.auth.signUp(email: email, password: password, data: metadata)
 		return response.session == nil

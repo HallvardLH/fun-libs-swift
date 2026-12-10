@@ -14,6 +14,8 @@ struct GuestPrompt: View {
 	let features: [Feature]
 
 	@Environment(AppRouter.self) private var router
+	@Environment(SessionStore.self) private var session
+	@Environment(\.scenePhase) private var scenePhase
 	@Environment(\.str) private var str
 
 	var body: some View {
@@ -21,9 +23,16 @@ struct GuestPrompt: View {
 			ScrollView {
 				VStack(alignment: .leading, spacing: 0) {
 					Spacer(minLength: 0)
-					content
+					if let email = session.pendingEmail {
+						pending(email)
+					} else {
+						content
+					}
 					buttons
 						.padding(.top, 24)
+						.opacity(session.pendingEmail == nil ? 1 : 0)
+						.disabled(session.pendingEmail != nil)
+						.accessibilityHidden(session.pendingEmail != nil)
 				}
 				.padding(.horizontal, 24)
 				.padding(.top, 24)
@@ -33,6 +42,35 @@ struct GuestPrompt: View {
 			}
 		}
 		.background(Color.ground)
+		// Opening the link in the email confirms the account on the server; a fresh session picks it up.
+		.task(id: session.pendingEmail) {
+			if session.pendingEmail != nil { await session.refresh() }
+		}
+		.onChange(of: scenePhase) { _, phase in
+			if phase == .active, session.pendingEmail != nil {
+				Task { await session.refresh() }
+			}
+		}
+	}
+
+	/// Signed up, waiting for the email to be confirmed. The buttons keep their space so nothing jumps.
+	private func pending(_ email: String) -> some View {
+		VStack(alignment: .leading, spacing: 16) {
+			Image(systemName: "envelope.badge")
+				.font(.system(size: 52, weight: .semibold))
+				.foregroundStyle(Color.ink)
+				.accessibilityHidden(true)
+			Text(str.auth.checkInbox)
+				.font(.largeTitle.weight(.heavy))
+				.foregroundStyle(Color.ink)
+				.accessibilityAddTraits(.isHeader)
+			Text(email)
+				.font(.headline)
+				.foregroundStyle(Color.ink)
+			Text(str.auth.checkInboxSub)
+				.font(.body)
+				.foregroundStyle(Color.ink2)
+		}
 	}
 
 	/// Space between Sign in and the tab bar, the same on every tab.
