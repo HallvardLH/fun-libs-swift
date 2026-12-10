@@ -207,51 +207,55 @@ struct ReportSheet: View {
 	var body: some View {
 		NavigationStack {
 			Form {
-				Section {
-					Text(about + str.report.anonymous)
-						.font(.callout)
-						.foregroundStyle(Color.ink2)
-				}
-				Section {
-					ForEach(ReportReason.allCases, id: \.self) { item in
-						Button { reason = item } label: {
-							HStack(spacing: 12) {
-								Image(systemName: reason == item ? "largecircle.fill.circle" : "circle")
-									.font(.title3)
-									.foregroundStyle(reason == item ? Color.ink : PlayPalette.ink3)
-								Text(str.dynamic("report.reasons.\(item.rawValue)"))
-									.font(.body.weight(.semibold))
-									.foregroundStyle(Color.ink)
-								Spacer(minLength: 0)
-							}
-							.contentShape(.rect)
-						}
-						.buttonStyle(.plain)
-						.accessibilityAddTraits(reason == item ? .isSelected : [])
+				Group {
+					Section {
+						Text(about + str.report.anonymous)
+							.font(.callout)
+							.foregroundStyle(Color.ink2)
 					}
-				}
-				Section {
-					TextField(str.report.addDetails, text: $details, axis: .vertical)
-						.lineLimit(3...8)
-						.accessibilityLabel(str.report.details)
-				} header: {
-					Text("\(str.report.anythingElse) \(str.report.optional)")
-				}
-				Section {
-					Button(role: .destructive) { Task { await submit() } } label: {
-						HStack {
-							Spacer()
-							if busy {
-								ProgressView()
-							} else {
-								Label(str.report.send, systemImage: "flag.fill")
-									.fontWeight(.bold)
+					Section {
+						ForEach(ReportReason.allCases, id: \.self) { item in
+							Button { reason = item } label: {
+								HStack(spacing: 12) {
+									Image(systemName: reason == item ? "largecircle.fill.circle" : "circle")
+										.font(.title3)
+										.foregroundStyle(reason == item ? Color.ink : PlayPalette.ink3)
+									Text(str.dynamic("report.reasons.\(item.rawValue)"))
+										.font(.body.weight(.semibold))
+										.foregroundStyle(Color.ink)
+									Spacer(minLength: 0)
+								}
+								.contentShape(.rect)
 							}
-							Spacer()
+							.buttonStyle(.plain)
+							.accessibilityAddTraits(reason == item ? .isSelected : [])
 						}
 					}
-					.disabled(reason == nil || busy)
+					Section {
+						TextField(str.report.addDetails, text: $details, axis: .vertical)
+							.lineLimit(3...8)
+							.accessibilityLabel(str.report.details)
+					} header: {
+						Text("\(str.report.anythingElse) \(str.report.optional)")
+					}
+					Section {
+						Button(role: .destructive) { Task { await submit() } } label: {
+							HStack {
+								Spacer()
+								if busy {
+									ProgressView()
+								} else {
+									Label(str.report.send, systemImage: "flag.fill")
+										.fontWeight(.bold)
+								}
+								Spacer()
+							}
+						}
+						.disabled(reason == nil || busy)
+					}
 				}
+				// Rows on the app's card colour: the system default is grey in dark mode, next to navy cards.
+				.listRowBackground(Color.surface)
 			}
 			.scrollContentBackground(.hidden)
 			.background(Color.ground)

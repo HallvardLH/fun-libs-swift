@@ -47,76 +47,80 @@ struct FilterSheet: View {
 	var body: some View {
 		NavigationStack {
 			Form {
-				Section(str.filters.sortBy) {
-					ForEach(SortKey.allCases, id: \.self) { sort in
-						sortRow(sort)
+				Group {
+					Section(str.filters.sortBy) {
+						ForEach(SortKey.allCases, id: \.self) { sort in
+							sortRow(sort)
+						}
 					}
-				}
 
-				Section(str.languages.storyLanguages) {
-					DisclosureGroup(isExpanded: $languagesOpen) {
-						StoryLanguageOptions(
-							multi: true,
-							value: Binding(get: { storyLanguages }, set: { picked = $0 }),
-							counts: counts
-						)
-					} label: {
-						Text(Language.allCases.filter { storyLanguages.contains($0) }.map(\.name).joined(separator: ", "))
-							.font(.body.weight(.semibold))
-							.foregroundStyle(Color.ink)
-							.lineLimit(2)
+					Section(str.languages.storyLanguages) {
+						DisclosureGroup(isExpanded: $languagesOpen) {
+							StoryLanguageOptions(
+								multi: true,
+								value: Binding(get: { storyLanguages }, set: { picked = $0 }),
+								counts: counts
+							)
+						} label: {
+							Text(Language.allCases.filter { storyLanguages.contains($0) }.map(\.name).joined(separator: ", "))
+								.font(.body.weight(.semibold))
+								.foregroundStyle(Color.ink)
+								.lineLimit(2)
+						}
+						.accessibilityLabel(str.languages.storyLanguages)
 					}
-					.accessibilityLabel(str.languages.storyLanguages)
-				}
 
-				Section(str.filters.length) {
-					Picker(str.filters.length, selection: $filters.length) {
-						Text(str.filters.any).tag(LengthKey.any)
-						Text(str.filters.lengths.short).tag(LengthKey.short)
-						Text(str.filters.lengths.medium).tag(LengthKey.medium)
-						Text(str.filters.lengths.long).tag(LengthKey.long)
+					Section(str.filters.length) {
+						Picker(str.filters.length, selection: $filters.length) {
+							Text(str.filters.any).tag(LengthKey.any)
+							Text(str.filters.lengths.short).tag(LengthKey.short)
+							Text(str.filters.lengths.medium).tag(LengthKey.medium)
+							Text(str.filters.lengths.long).tag(LengthKey.long)
+						}
+						.pickerStyle(.segmented)
+						.labelsHidden()
 					}
-					.pickerStyle(.segmented)
-					.labelsHidden()
-				}
 
-				if !tags.isEmpty {
-					Section(str.filters.tags) {
-						ForEach(tags, id: \.self) { tag in
-							Button { toggle(tag) } label: {
-								HStack {
-									Text(str.dynamic("tags.\(tag)"))
-										.foregroundStyle(Color.ink)
-									Spacer()
-									if filters.tags.contains(tag) {
-										Image(systemName: "checkmark")
-											.fontWeight(.bold)
+					if !tags.isEmpty {
+						Section(str.filters.tags) {
+							ForEach(tags, id: \.self) { tag in
+								Button { toggle(tag) } label: {
+									HStack {
+										Text(str.dynamic("tags.\(tag)"))
 											.foregroundStyle(Color.ink)
+										Spacer()
+										if filters.tags.contains(tag) {
+											Image(systemName: "checkmark")
+												.fontWeight(.bold)
+												.foregroundStyle(Color.ink)
+										}
 									}
+									.contentShape(.rect)
 								}
-								.contentShape(.rect)
+								.buttonStyle(.plain)
+								.accessibilityAddTraits(filters.tags.contains(tag) ? .isSelected : [])
 							}
-							.buttonStyle(.plain)
-							.accessibilityAddTraits(filters.tags.contains(tag) ? .isSelected : [])
 						}
 					}
-				}
 
-				Section {
-					if !session.isGuest && following {
-						Toggle(isOn: $filters.followingOnly) {
-							ToggleText(title: str.filters.onlyFollowing, subtitle: str.filters.onlyFollowingSub)
+					Section {
+						if !session.isGuest && following {
+							Toggle(isOn: $filters.followingOnly) {
+								ToggleText(title: str.filters.onlyFollowing, subtitle: str.filters.onlyFollowingSub)
+							}
 						}
-					}
-					if !session.isGuest {
-						Toggle(isOn: $filters.hidePlayed) {
-							ToggleText(title: str.filters.hidePlayed, subtitle: nil)
+						if !session.isGuest {
+							Toggle(isOn: $filters.hidePlayed) {
+								ToggleText(title: str.filters.hidePlayed, subtitle: nil)
+							}
 						}
-					}
-					Toggle(isOn: $filters.kidFriendly) {
-						ToggleText(title: str.filters.kidFriendlyOnly, subtitle: str.filters.kidFriendlySub)
+						Toggle(isOn: $filters.kidFriendly) {
+							ToggleText(title: str.filters.kidFriendlyOnly, subtitle: str.filters.kidFriendlySub)
+						}
 					}
 				}
+				// Rows on the app's card colour: the system default is grey in dark mode, next to navy cards.
+				.listRowBackground(Color.surface)
 			}
 			.scrollContentBackground(.hidden)
 			.background(Color.ground)
@@ -285,16 +289,20 @@ struct AppLanguageSheet: View {
 	var body: some View {
 		NavigationStack {
 			List {
-				Section(str.languages.appLanguage) {
-					row(str.languages.system(Language.device.name), selected: languages.appLanguagePick == nil) {
-						languages.appLanguagePick = nil
-					}
-					ForEach(Language.allCases) { language in
-						row(language.name, selected: languages.appLanguagePick == language) {
-							languages.appLanguagePick = language
+				Group {
+					Section(str.languages.appLanguage) {
+						row(str.languages.system(Language.device.name), selected: languages.appLanguagePick == nil) {
+							languages.appLanguagePick = nil
+						}
+						ForEach(Language.allCases) { language in
+							row(language.name, selected: languages.appLanguagePick == language) {
+								languages.appLanguagePick = language
+							}
 						}
 					}
 				}
+				// Rows on the app's card colour: the system default is grey in dark mode, next to navy cards.
+				.listRowBackground(Color.surface)
 			}
 			.scrollContentBackground(.hidden)
 			.background(Color.ground)

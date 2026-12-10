@@ -12,20 +12,24 @@ struct BlockedScreen: View {
 
 	var body: some View {
 		List {
-			Section {
-				if let people {
-					ForEach(people) { person in
-						row(person)
-							.listRowBackground(Color.surface)
+			Group {
+				Section {
+					if let people {
+						ForEach(people) { person in
+							row(person)
+								.listRowBackground(Color.surface)
+						}
 					}
+				} header: {
+					Text(str.blocked.intro)
+						.font(.subheadline)
+						.foregroundStyle(Color.ink2)
+						.textCase(nil)
+						.padding(.bottom, 4)
 				}
-			} header: {
-				Text(str.blocked.intro)
-					.font(.subheadline)
-					.foregroundStyle(Color.ink2)
-					.textCase(nil)
-					.padding(.bottom, 4)
 			}
+			// Rows on the app's card colour: the system default is grey in dark mode, next to navy cards.
+			.listRowBackground(Color.surface)
 		}
 		.listStyle(.insetGrouped)
 		.scrollContentBackground(.hidden)

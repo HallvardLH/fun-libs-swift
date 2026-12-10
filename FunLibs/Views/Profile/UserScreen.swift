@@ -242,56 +242,60 @@ private struct UserReportSheet: View {
 	var body: some View {
 		NavigationStack {
 			Form {
-				Section {
-					Text(str.report.anonymous)
-						.foregroundStyle(Color.ink2)
-				}
-				Section {
-					ForEach(ReportReason.allCases, id: \.self) { option in
-						Button {
-							reason = option
-						} label: {
-							HStack {
-								Text(label(for: option))
-									.foregroundStyle(Color.ink)
-								Spacer()
-								if reason == option {
-									Image(systemName: "checkmark")
-										.fontWeight(.semibold)
+				Group {
+					Section {
+						Text(str.report.anonymous)
+							.foregroundStyle(Color.ink2)
+					}
+					Section {
+						ForEach(ReportReason.allCases, id: \.self) { option in
+							Button {
+								reason = option
+							} label: {
+								HStack {
+									Text(label(for: option))
 										.foregroundStyle(Color.ink)
+									Spacer()
+									if reason == option {
+										Image(systemName: "checkmark")
+											.fontWeight(.semibold)
+											.foregroundStyle(Color.ink)
+									}
 								}
 							}
+							.accessibilityAddTraits(reason == option ? .isSelected : [])
 						}
-						.accessibilityAddTraits(reason == option ? .isSelected : [])
 					}
-				}
-				Section {
-					TextField(str.report.addDetails, text: $details, axis: .vertical)
-						.lineLimit(3...8)
-						.accessibilityLabel(str.report.details)
-						.onChange(of: details) { _, newValue in
-							if newValue.count > 1000 { details = String(newValue.prefix(1000)) }
-						}
-				} header: {
-					Text(str.report.anythingElse + " " + str.report.optional)
-				}
-				Section {
-					Button(role: .destructive) {
-						Task { await submit() }
-					} label: {
-						HStack {
-							Spacer()
-							if busy {
-								ProgressView()
-							} else {
-								Label(str.report.send, systemImage: "flag")
-									.font(.headline)
+					Section {
+						TextField(str.report.addDetails, text: $details, axis: .vertical)
+							.lineLimit(3...8)
+							.accessibilityLabel(str.report.details)
+							.onChange(of: details) { _, newValue in
+								if newValue.count > 1000 { details = String(newValue.prefix(1000)) }
 							}
-							Spacer()
-						}
+					} header: {
+						Text(str.report.anythingElse + " " + str.report.optional)
 					}
-					.disabled(reason == nil || busy)
+					Section {
+						Button(role: .destructive) {
+							Task { await submit() }
+						} label: {
+							HStack {
+								Spacer()
+								if busy {
+									ProgressView()
+								} else {
+									Label(str.report.send, systemImage: "flag")
+										.font(.headline)
+								}
+								Spacer()
+							}
+						}
+						.disabled(reason == nil || busy)
+					}
 				}
+				// Rows on the app's card colour: the system default is grey in dark mode, next to navy cards.
+				.listRowBackground(Color.surface)
 			}
 			.navigationTitle(str.report.titleUser)
 			.navigationBarTitleDisplayMode(.inline)

@@ -183,10 +183,11 @@ struct PackSection: View {
 				.padding(.bottom, 14)
 			}
 			.onAppear {
-				if let pack { proxy.scrollTo(pack, anchor: .leading) }
+				// Centred: anchoring to the leading edge scrolled past the row's padding and cut the chip off.
+				if let pack { proxy.scrollTo(pack, anchor: .center) }
 			}
 			.onChange(of: pack) { _, new in
-				if let new { withAnimation { proxy.scrollTo(new, anchor: .leading) } }
+				if let new { withAnimation { proxy.scrollTo(new, anchor: .center) } }
 			}
 		}
 	}
@@ -278,18 +279,19 @@ struct PackSection: View {
 		.padding(20)
 		.frame(maxWidth: .infinity, alignment: .leading)
 		.background(alignment: .topTrailing) {
+			// Tucked into the corner, level with the badge, so the gift stays clear of the title
+			// (which keeps 56pt free on its right).
 			ZStack {
 				Circle()
 					.fill(PlayPalette.dot(pack).opacity(0.35))
 					.frame(width: 120, height: 120)
-					.offset(x: 18, y: -18)
+					.offset(x: 22, y: -28)
 				Image(systemName: "gift.fill")
 					.font(.system(size: 36))
 					.foregroundStyle(Color.marker)
-					.offset(x: -6, y: 4)
+					.offset(x: 10, y: -16)
 			}
-			.padding(.trailing, 20)
-			.padding(.top, 18)
+			.frame(width: 120, height: 120)
 			.accessibilityHidden(true)
 		}
 		.background(PlayPalette.hero)

@@ -24,57 +24,61 @@ struct SearchScreen: View {
 
 	var body: some View {
 		List {
-			if !session.isGuest && !age.isKid {
-				Section {
-					Toggle(isOn: $followingOnly) {
-						Label(str.search.onlyFollowing, systemImage: "person.badge.plus")
-							.foregroundStyle(Color.ink)
+			Group {
+				if !session.isGuest && !age.isKid {
+					Section {
+						Toggle(isOn: $followingOnly) {
+							Label(str.search.onlyFollowing, systemImage: "person.badge.plus")
+								.foregroundStyle(Color.ink)
+						}
 					}
 				}
-			}
 
-			if query.count < 2 {
-				Section {
-					Text(str.search.hint)
-						.font(.callout)
-						.foregroundStyle(Color.ink2)
-						.frame(maxWidth: .infinity)
-						.multilineTextAlignment(.center)
+				if query.count < 2 {
+					Section {
+						Text(str.search.hint)
+							.font(.callout)
+							.foregroundStyle(Color.ink2)
+							.frame(maxWidth: .infinity)
+							.multilineTextAlignment(.center)
+							.listRowBackground(Color.clear)
+					}
+				} else if authors.isEmpty && stories.isEmpty {
+					Section {
+						Group {
+							if loading {
+								ProgressView()
+									.frame(maxWidth: .infinity)
+							} else if let error {
+								Text(str.play.couldntLoad(error))
+									.foregroundStyle(Color.ink2)
+							} else {
+								BrowseEmptyState(systemImage: "magnifyingglass", text: followingOnly ? str.search.nothingFollowing(query) : str.search.nothing(query))
+							}
+						}
 						.listRowBackground(Color.clear)
-				}
-			} else if authors.isEmpty && stories.isEmpty {
-				Section {
-					Group {
-						if loading {
-							ProgressView()
-								.frame(maxWidth: .infinity)
-						} else if let error {
-							Text(str.play.couldntLoad(error))
-								.foregroundStyle(Color.ink2)
-						} else {
-							BrowseEmptyState(systemImage: "magnifyingglass", text: followingOnly ? str.search.nothingFollowing(query) : str.search.nothing(query))
+					}
+				} else {
+					if !authors.isEmpty {
+						Section(str.search.authors) {
+							ForEach(authors) { profile in
+								SearchAuthorRow(profile: profile, query: query)
+							}
 						}
 					}
-					.listRowBackground(Color.clear)
-				}
-			} else {
-				if !authors.isEmpty {
-					Section(str.search.authors) {
-						ForEach(authors) { profile in
-							SearchAuthorRow(profile: profile, query: query)
-						}
-					}
-				}
-				if !stories.isEmpty {
-					Section(str.search.stories) {
-						ForEach(stories) { lib in
-							NavigationLink(value: Route.lib(id: lib.id)) {
-								SearchStoryRow(lib: lib, query: query)
+					if !stories.isEmpty {
+						Section(str.search.stories) {
+							ForEach(stories) { lib in
+								NavigationLink(value: Route.lib(id: lib.id)) {
+									SearchStoryRow(lib: lib, query: query)
+								}
 							}
 						}
 					}
 				}
 			}
+			// Rows on the app's card colour: the system default is grey in dark mode, next to navy cards.
+			.listRowBackground(Color.surface)
 		}
 		.scrollContentBackground(.hidden)
 		.background(Color.ground)

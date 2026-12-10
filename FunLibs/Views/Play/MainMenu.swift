@@ -30,80 +30,84 @@ struct MainMenu: View {
 	var body: some View {
 		NavigationStack {
 			List {
-				if !kid {
+				Group {
+					if !kid {
+						Section {
+							Button { close { router.go(to: .profile) } } label: { profileRow }
+								.buttonStyle(.plain)
+								.listRowBackground(PlayPalette.hero)
+						}
+					}
+
 					Section {
-						Button { close { router.go(to: .profile) } } label: { profileRow }
-							.buttonStyle(.plain)
-							.listRowBackground(PlayPalette.hero)
+						item(str.menu.play, "play.fill", PlayPalette.sky, active: true) { close {} }
+						if !kid {
+							item(str.menu.plays, "face.smiling", PlayPalette.lemon) {
+								close { router.push(.plays(libID: nil, title: nil)) }
+							}
+						}
+						if !guest && !kid {
+							item(str.menu.following, "person.badge.plus", PlayPalette.mint) {
+								close { showFollowing() }
+							}
+						}
+						if !kid {
+							item(str.menu.create, "pencil.and.scribble", PlayPalette.peach) { close { router.tab = .create } }
+							item(str.menu.aiStory, "sparkles", PlayPalette.mint) { close { router.tab = .ai } }
+							item(str.menu.profile, "person.crop.circle", PlayPalette.lilac) { close { router.tab = .profile } }
+						}
+						item(str.menu.store, "bag.fill", PlayPalette.rose) { close { router.push(.store) } }
+						if !purchases.adsRemoved && !purchases.plus {
+							item(str.menu.removeAds, "nosign", PlayPalette.peach) { close { router.push(.store) } }
+						}
+						item(str.languages.title, "character.bubble", PlayPalette.sky) { languageOpen = true }
 					}
-				}
 
-				Section {
-					item(str.menu.play, "play.fill", PlayPalette.sky, active: true) { close {} }
-					if !kid {
-						item(str.menu.plays, "face.smiling", PlayPalette.lemon) {
-							close { router.push(.plays(libID: nil, title: nil)) }
+					Section(str.menu.support) {
+						item(str.menu.help, "envelope.fill", PlayPalette.mint) {
+							if let url = URL(string: "mailto:\(Config.supportEmail)") { openExternal(url) }
+						}
+						item(str.menu.discord, "bubble.left.and.bubble.right.fill", PlayPalette.lemon) {
+							openExternal(Config.discordURL)
 						}
 					}
-					if !guest && !kid {
-						item(str.menu.following, "person.badge.plus", PlayPalette.mint) {
-							close { showFollowing() }
-						}
-					}
-					if !kid {
-						item(str.menu.create, "pencil.and.scribble", PlayPalette.peach) { close { router.tab = .create } }
-						item(str.menu.aiStory, "sparkles", PlayPalette.mint) { close { router.tab = .ai } }
-						item(str.menu.profile, "person.crop.circle", PlayPalette.lilac) { close { router.tab = .profile } }
-					}
-					item(str.menu.store, "bag.fill", PlayPalette.rose) { close { router.push(.store) } }
-					if !purchases.adsRemoved && !purchases.plus {
-						item(str.menu.removeAds, "nosign", PlayPalette.peach) { close { router.push(.store) } }
-					}
-					item(str.languages.title, "character.bubble", PlayPalette.sky) { languageOpen = true }
-				}
 
-				Section(str.menu.support) {
-					item(str.menu.help, "envelope.fill", PlayPalette.mint) {
-						if let url = URL(string: "mailto:\(Config.supportEmail)") { openExternal(url) }
-					}
-					item(str.menu.discord, "bubble.left.and.bubble.right.fill", PlayPalette.lemon) {
-						openExternal(Config.discordURL)
-					}
-				}
-
-				Section {
-					if !guest && !kid {
-						small(str.menu.blocked, "nosign") { close { router.push(.blocked) } }
-					}
-					if Ads.status.privacyOptions {
-						small(str.menu.privacy, "lock") {
-							close { Task { await Ads.showPrivacyOptions() } }
+					Section {
+						if !guest && !kid {
+							small(str.menu.blocked, "nosign") { close { router.push(.blocked) } }
 						}
-					}
-					small(str.legal.privacy, "lock") { openExternal(Config.privacyURL) }
-					small(str.legal.terms, "checkmark") { openExternal(Config.termsURL) }
-					if kid {
-						small(str.kids.changeAge, "person") { gateForAge = true }
-					} else {
-						small(guest ? str.menu.leaveGuest : str.menu.signOut, "rectangle.portrait.and.arrow.right") {
-							Task { await signOut() }
+						if Ads.status.privacyOptions {
+							small(str.menu.privacy, "lock") {
+								close { Task { await Ads.showPrivacyOptions() } }
+							}
 						}
-					}
-					if !guest && !kid {
-						small(str.menu.deleteAccount, "person.crop.circle.badge.xmark", danger: true) {
-							close { router.push(.deleteAccount) }
-						}
-					}
-				} footer: {
-					VStack(alignment: .leading, spacing: 6) {
+						small(str.legal.privacy, "lock") { openExternal(Config.privacyURL) }
+						small(str.legal.terms, "checkmark") { openExternal(Config.termsURL) }
 						if kid {
-							Text(str.kids.info)
+							small(str.kids.changeAge, "person") { gateForAge = true }
+						} else {
+							small(guest ? str.menu.leaveGuest : str.menu.signOut, "rectangle.portrait.and.arrow.right") {
+								Task { await signOut() }
+							}
 						}
-						Text(str.menu.version(Self.version))
+						if !guest && !kid {
+							small(str.menu.deleteAccount, "person.crop.circle.badge.xmark", danger: true) {
+								close { router.push(.deleteAccount) }
+							}
+						}
+					} footer: {
+						VStack(alignment: .leading, spacing: 6) {
+							if kid {
+								Text(str.kids.info)
+							}
+							Text(str.menu.version(Self.version))
+						}
+						.font(.caption)
+						.foregroundStyle(PlayPalette.ink3)
 					}
-					.font(.caption)
-					.foregroundStyle(PlayPalette.ink3)
 				}
+				// Rows on the app's card colour: the system default is grey in dark mode, next to navy cards.
+				.listRowBackground(Color.surface)
 			}
 			.scrollContentBackground(.hidden)
 			.background(Color.ground)

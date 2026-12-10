@@ -331,53 +331,57 @@ struct ProfileSettingsSheet: View {
 		@Bindable var languages = languages
 		NavigationStack {
 			Form {
-				Section(str.languages.title) {
-					Picker(str.languages.appLanguage, selection: $languages.appLanguagePick) {
-						Text(str.languages.system(Language.device.name)).tag(Language?.none)
-						ForEach(Language.allCases) { language in
-							Text(language.name).tag(Language?.some(language))
+				Group {
+					Section(str.languages.title) {
+						Picker(str.languages.appLanguage, selection: $languages.appLanguagePick) {
+							Text(str.languages.system(Language.device.name)).tag(Language?.none)
+							ForEach(Language.allCases) { language in
+								Text(language.name).tag(Language?.some(language))
+							}
 						}
 					}
-				}
 
-				Section {
-					row(str.menu.store, systemImage: "bag") { navigate(.store) }
-					if !purchases.plus {
-						row(str.common.seePlus, systemImage: "star") { navigate(.plus) }
-					}
-					if !purchases.adsRemoved {
-						row(str.menu.removeAds, systemImage: "nosign") { navigate(.store) }
-					}
-				}
-
-				Section(str.menu.support) {
-					row(str.menu.help, systemImage: "envelope") {
-						if let url = URL(string: "mailto:\(Config.supportEmail)") { openURL(url) }
-					}
-					row(str.menu.discord, systemImage: "bubble.left.and.bubble.right") { openURL(Config.discordURL) }
-				}
-
-				Section {
-					if !session.isGuest {
-						row(str.menu.blocked, systemImage: "nosign") { navigate(.blocked) }
-					}
-					row(str.legal.privacy, systemImage: "lock") { openURL(Config.privacyURL) }
-					row(str.legal.terms, systemImage: "checkmark.seal") { openURL(Config.termsURL) }
-					row(session.isGuest ? str.menu.leaveGuest : str.menu.signOut, systemImage: "rectangle.portrait.and.arrow.right") {
-						Task { await signOut() }
-					}
-					.disabled(signingOut)
-					if !session.isGuest {
-						Button(role: .destructive) {
-							navigate(.deleteAccount)
-						} label: {
-							Label(str.menu.deleteAccount, systemImage: "person.crop.circle.badge.xmark")
-								.foregroundStyle(ProfilePalette.danger)
+					Section {
+						row(str.menu.store, systemImage: "bag") { navigate(.store) }
+						if !purchases.plus {
+							row(str.common.seePlus, systemImage: "star") { navigate(.plus) }
+						}
+						if !purchases.adsRemoved {
+							row(str.menu.removeAds, systemImage: "nosign") { navigate(.store) }
 						}
 					}
-				} footer: {
-					Text(str.menu.version(version))
+
+					Section(str.menu.support) {
+						row(str.menu.help, systemImage: "envelope") {
+							if let url = URL(string: "mailto:\(Config.supportEmail)") { openURL(url) }
+						}
+						row(str.menu.discord, systemImage: "bubble.left.and.bubble.right") { openURL(Config.discordURL) }
+					}
+
+					Section {
+						if !session.isGuest {
+							row(str.menu.blocked, systemImage: "nosign") { navigate(.blocked) }
+						}
+						row(str.legal.privacy, systemImage: "lock") { openURL(Config.privacyURL) }
+						row(str.legal.terms, systemImage: "checkmark.seal") { openURL(Config.termsURL) }
+						row(session.isGuest ? str.menu.leaveGuest : str.menu.signOut, systemImage: "rectangle.portrait.and.arrow.right") {
+							Task { await signOut() }
+						}
+						.disabled(signingOut)
+						if !session.isGuest {
+							Button(role: .destructive) {
+								navigate(.deleteAccount)
+							} label: {
+								Label(str.menu.deleteAccount, systemImage: "person.crop.circle.badge.xmark")
+									.foregroundStyle(ProfilePalette.danger)
+							}
+						}
+					} footer: {
+						Text(str.menu.version(version))
+					}
 				}
+				// Rows on the app's card colour: the system default is grey in dark mode, next to navy cards.
+				.listRowBackground(Color.surface)
 			}
 			.scrollContentBackground(.hidden)
 			.background(Color.ground)
