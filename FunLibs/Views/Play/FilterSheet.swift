@@ -71,14 +71,15 @@ struct FilterSheet: View {
 					}
 
 					Section(str.filters.length) {
-						Picker(str.filters.length, selection: $filters.length) {
-							Text(str.filters.any).tag(LengthKey.any)
-							Text(str.filters.lengths.short).tag(LengthKey.short)
-							Text(str.filters.lengths.medium).tag(LengthKey.medium)
-							Text(str.filters.lengths.long).tag(LengthKey.long)
+						// Cards, two to a row, so long names (in any language) wrap instead of being cut off.
+						LazyVGrid(columns: [GridItem(.flexible(), spacing: 10), GridItem(.flexible(), spacing: 10)], spacing: 10) {
+							lengthCard(.any, str.filters.any)
+							lengthCard(.short, str.filters.lengths.short)
+							lengthCard(.medium, str.filters.lengths.medium)
+							lengthCard(.long, str.filters.lengths.long)
 						}
-						.pickerStyle(.segmented)
-						.labelsHidden()
+						.listRowBackground(Color.clear)
+						.listRowInsets(EdgeInsets())
 					}
 
 					if !tags.isEmpty {
@@ -152,6 +153,23 @@ struct FilterSheet: View {
 			}
 		}
 		.presentationDetents([.large])
+	}
+
+	private func lengthCard(_ length: LengthKey, _ title: String) -> some View {
+		let selected = filters.length == length
+		return Button { filters.length = length } label: {
+			Text(title)
+				.font(.subheadline.weight(.semibold))
+				.multilineTextAlignment(.center)
+				.fixedSize(horizontal: false, vertical: true)
+				.foregroundStyle(selected ? Color.navy : Color.ink)
+				.frame(maxWidth: .infinity, minHeight: 52)
+				.padding(.horizontal, 10)
+				.background(selected ? Color.marker : Color.surface, in: .rect(cornerRadius: 16))
+				.contentShape(.rect)
+		}
+		.buttonStyle(.plain)
+		.accessibilityAddTraits(selected ? .isSelected : [])
 	}
 
 	private func sortRow(_ sort: SortKey) -> some View {
