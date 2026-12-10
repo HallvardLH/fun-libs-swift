@@ -503,7 +503,8 @@ struct StoryShareSheet: View {
 					.buttonStyle(.glass)
 
 					ShareLink(item: link, message: Text(str.share.message(lib.title))) {
-						Label(str.share.share, systemImage: "square.and.arrow.up")
+						// The shared text ends in "…" in some languages; a button label shouldn't.
+						Label(str.share.share.trimmingCharacters(in: CharacterSet(charactersIn: "…. ")), systemImage: "square.and.arrow.up")
 							.fontWeight(.bold)
 							.frame(maxWidth: .infinity, minHeight: 36)
 					}
