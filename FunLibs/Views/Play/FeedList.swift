@@ -14,13 +14,19 @@ struct FeedRows<Footer: View>: View {
 	@ViewBuilder var footer: () -> Footer
 
 	@Environment(\.str) private var str
+	@Environment(PurchaseStore.self) private var purchases
+	@Environment(AgeStore.self) private var age
 	/// Mixed into the promo seeds, so each launch shows other pack stories.
 	@State private var salt = Double.random(in: 0..<1)
+	/// Set once the stories have been shown, or after a short wait for the first ad.
+	@State private var revealed = false
 
 	/// How many stories come before each pack promo.
 	private static var promoEvery: Int { 7 }
 	/// How many stories come before the first native ad; then one every `promoEvery` stories.
 	private static var adAfter: Int { 3 }
+	/// The longest the first stories wait for their ad before showing without it.
+	private static var adWait: Duration { .seconds(3) }
 
 	init(loader: FeedLoader<Lib>, packPromos: Bool = false, hideByline: Bool = false, emptyIcon: String = "magnifyingglass", emptyText: String? = nil, @ViewBuilder footer: @escaping () -> Footer) {
 		self.loader = loader
@@ -42,12 +48,30 @@ struct FeedRows<Footer: View>: View {
 		let kind: RowKind
 	}
 
+	private func adSlot(after index: Int) -> String? {
+		guard (index + 1) % Self.promoEvery == Self.adAfter else { return nil }
+		return "ad-\(loader.generation)-\((index + 1) / Self.promoEvery)"
+	}
+
+	/// The ad slots among the loaded stories.
+	private var adSlots: [String] {
+		loader.items.indices.compactMap(adSlot(after:))
+	}
+
+	private var adsAllowed: Bool { NativeAds.allowed(purchases: purchases, age: age) }
+
+	/// The first stories wait for the first ad, so it is in place when the feed appears instead of
+	/// popping in and pushing the stories down.
+	private var waitingForAd: Bool {
+		guard !revealed, adsAllowed, let first = adSlots.first else { return false }
+		return !NativeAds.shared.settled(first)
+	}
+
 	private var rows: [Row] {
 		var rows: [Row] = []
 		for (index, lib) in loader.items.enumerated() {
 			rows.append(Row(id: "\(lib.pack?.rawValue ?? "lib")-\(lib.id)", kind: .lib(lib)))
-			if (index + 1) % Self.promoEvery == Self.adAfter {
-				let slot = "ad-\(loader.generation)-\((index + 1) / Self.promoEvery)"
+			if let slot = adSlot(after: index) {
 				rows.append(Row(id: slot, kind: .ad(slot)))
 			}
 			if packPromos, (index + 1) % Self.promoEvery == 0 {
@@ -62,7 +86,7 @@ struct FeedRows<Footer: View>: View {
 
 	var body: some View {
 		LazyVStack(spacing: 16) {
-			ForEach(rows) { row in
+			ForEach(waitingForAd ? [] : rows) { row in
 				switch row.kind {
 				case .lib(let lib):
 					LibCard(lib: lib, hideByline: hideByline, onDeleted: { loader.remove(lib.id) })
@@ -74,8 +98,8 @@ struct FeedRows<Footer: View>: View {
 				}
 			}
 
-			if loader.items.isEmpty {
-				if loader.isLoading || !loader.loadedOnce {
+			if loader.items.isEmpty || waitingForAd {
+				if loader.isLoading || !loader.loadedOnce || waitingForAd {
 					ProgressView()
 						.padding(.top, 40)
 				} else if let error = loader.error {
@@ -99,6 +123,17 @@ struct FeedRows<Footer: View>: View {
 		.padding(.horizontal, 20)
 		.frame(maxWidth: 560)
 		.frame(maxWidth: .infinity)
+		// Ads load as soon as their stories do, not when they scroll into view.
+		.task(id: adsAllowed ? adSlots : []) {
+			for slot in adsAllowed ? adSlots : [] { NativeAds.shared.load(slot) }
+		}
+		.task {
+			try? await Task.sleep(for: Self.adWait)
+			revealed = true
+		}
+		.onChange(of: waitingForAd) { _, waiting in
+			if !waiting, !loader.items.isEmpty { revealed = true }
+		}
 	}
 }
 

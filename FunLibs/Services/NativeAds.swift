@@ -21,13 +21,25 @@ final class NativeAds {
 	/// Google treats a loaded native ad as expired after an hour; a little sooner leaves room to show it.
 	private static let maxAge: TimeInterval = 55 * 60
 	/// Slots whose ads are kept; the oldest go first, so a long scroll doesn't hold on to every ad.
-	private static let keep = 8
+	/// Feeds preload every slot in their loaded pages, so this covers a few pages.
+	private static let keep = 12
 
 	private(set) var ads: [String: NativeAd] = [:]
 	@ObservationIgnored private var loadedAt: [String: Date] = [:]
 	@ObservationIgnored private var requests: [String: NativeAdRequest] = [:]
 	/// Slots that got no ad (no fill or offline). They stay empty rather than retrying on every scroll.
-	@ObservationIgnored private var failed: Set<String> = []
+	private var failed: Set<String> = []
+
+	/// Whether ads may show: not with Plus or once ads are removed, not in Kids mode (unless allowed
+	/// there), and not before consent.
+	static func allowed(purchases: PurchaseStore, age: AgeStore) -> Bool {
+		purchases.showsAds && (!age.isKid || Ads.adsInKidsMode) && Ads.status.ready
+	}
+
+	/// Whether the slot is done loading: it has an ad, or got none.
+	func settled(_ slot: String) -> Bool {
+		ads[slot] != nil || failed.contains(slot)
+	}
 
 	/// Loads an ad for the slot unless it has a fresh one, is loading, or got none before.
 	func load(_ slot: String) {
@@ -108,7 +120,7 @@ struct NativeAdSlot: View {
 	@Environment(AgeStore.self) private var age
 	@Environment(\.str) private var str
 
-	private var allowed: Bool { purchases.showsAds && (!age.isKid || Ads.adsInKidsMode) && Ads.status.ready }
+	private var allowed: Bool { NativeAds.allowed(purchases: purchases, age: age) }
 
 	var body: some View {
 		if allowed, let ad = NativeAds.shared.ads[slot] {
@@ -276,11 +288,7 @@ private final class NativeAdCardView: NativeAdView {
 		])
 
 		mediaView = media
-		iconView = icon
 		headlineView = headline
-		advertiserView = advertiser
-		bodyView = bodyText
-		callToActionView = action
 	}
 
 	@available(*, unavailable)
@@ -315,6 +323,14 @@ private final class NativeAdCardView: NativeAdView {
 			AttributedString($0, attributes: AttributeContainer([.font: Self.font(.body, bold: true)]))
 		}
 		action.isHidden = ad.callToAction == nil
+
+		// Only the assets this ad has are registered. A hidden view in a stack view is parked outside
+		// the card (the missing icon sat at x = -22), which the AdMob validator flags as
+		// "Advertiser assets outside native ad view".
+		iconView = icon.isHidden ? nil : icon
+		advertiserView = advertiser.isHidden ? nil : advertiser
+		bodyView = bodyText.isHidden ? nil : bodyText
+		callToActionView = action.isHidden ? nil : action
 
 		// Last, once the asset views are filled in: this registers them with the ads SDK.
 		nativeAd = ad
