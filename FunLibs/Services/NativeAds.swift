@@ -12,8 +12,10 @@ import UIKit
 final class NativeAds {
 	static let shared = NativeAds()
 
-	// Google's test unit for native ads. The Expo app has no native unit: create one in AdMob
-	// (Ad units → Native advanced) and put it here before release, like the other units in `Ads`.
+	// Google's test unit for now. The real iOS unit, "Feed native (iOS)" (Native advanced, images and videos):
+	//   native        ca-app-pub-5996643289244524/8121330182
+	// It is swapped in with the other real units in `Ads` before release; it only serves with the real
+	// app ID (GADApplicationIdentifier) and the real bundle ID.
 	static let unit = "ca-app-pub-3940256099942544/3986624511"
 
 	/// Google treats a loaded native ad as expired after an hour; a little sooner leaves room to show it.
