@@ -1,4 +1,5 @@
 import SwiftUI
+import UIKit
 
 /// Playing a story, one word at a time with the story hidden, then the finished story.
 /// Like the Expo app's `src/app/lib/[id].tsx` (the game) and `src/app/story.tsx` (the result).
@@ -25,6 +26,7 @@ struct GameScreen: View {
 	@State private var canWand = false
 	@State private var wandTaps = 0
 	@FocusState private var fieldFocused: Bool
+	@State private var scroll = ScrollPosition(edge: .top)
 
 	private struct FinishedGame: Equatable {
 		var inputs: [String]
@@ -150,6 +152,18 @@ struct GameScreen: View {
 			.frame(maxWidth: .infinity)
 		}
 		.scrollDismissesKeyboard(.never)
+		.scrollPosition($scroll)
+		// The hints sit under the text field, so the keyboard and the Back/Next bar covered them.
+		// Once the keyboard is up, and on every new word while it stays up, scroll down to them.
+		.task {
+			for await _ in NotificationCenter.default.notifications(named: UIResponder.keyboardDidShowNotification) {
+				withAnimation { scroll.scrollTo(edge: .bottom) }
+			}
+		}
+		.onChange(of: pointer) {
+			guard fieldFocused else { return }
+			withAnimation { scroll.scrollTo(edge: .bottom) }
+		}
 		.background(Color.ground)
 		.navigationBarTitleDisplayMode(.inline)
 		.safeAreaInset(edge: .bottom) { controls }
