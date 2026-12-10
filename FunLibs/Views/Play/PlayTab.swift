@@ -162,6 +162,7 @@ struct PlayTab: View {
 						Image(systemName: "magnifyingglass")
 							.font(.body.weight(.semibold))
 						Text(str.play.search)
+							.lineLimit(1)
 						Spacer(minLength: 0)
 					}
 					.foregroundStyle(Color.ink2)
