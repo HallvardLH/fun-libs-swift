@@ -538,6 +538,15 @@ struct AdBanner: View {
 				// The banner's own height for this width, so it's never clipped (an AdMob rule).
 				.frame(height: width > 0 ? currentOrientationAnchoredAdaptiveBanner(width: width).size.height : 60)
 				.onGeometryChange(for: CGFloat.self) { $0.size.width } action: { width = $0 }
+				// A rounded panel in the app's own colours, like the floating tab bar below it, so the ad
+				// sits in the bottom chrome instead of running edge to edge. The ad itself is never clipped:
+				// the padding keeps the rounded corners clear of it.
+				.padding(6)
+				.background(Color.surface, in: .rect(cornerRadius: 20))
+				.overlay { RoundedRectangle(cornerRadius: 20).strokeBorder(Color.track, lineWidth: 1) }
+				.shadow(color: Color.navy.opacity(0.10), radius: 10, y: 4)
+				.padding(.horizontal, 16)
+				.padding(.bottom, 8)
 		}
 	}
 }
