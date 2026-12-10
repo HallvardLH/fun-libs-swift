@@ -110,7 +110,7 @@ struct PlayTab: View {
 			}
 		}
 		.animation(.smooth, value: scrolledDown)
-		.navigationTitle(str.play.title)
+		.navigationBarTitleDisplayMode(.inline)
 		.toolbar { toolbar }
 		.task(id: feedKey) { await loadFeed() }
 		.task { await loadLookups() }
@@ -150,10 +150,17 @@ struct PlayTab: View {
 
 	private var header: some View {
 		VStack(alignment: .leading, spacing: 12) {
-			Text(greeting.uppercased())
-				.font(.footnote.weight(.bold))
-				.foregroundStyle(Color.ink2)
-				.padding(.horizontal, 20)
+			// "Good evening" on top, then the title, like the AI tab's heading.
+			VStack(alignment: .leading, spacing: 4) {
+				Text(greeting.uppercased())
+					.font(.footnote.weight(.bold))
+					.foregroundStyle(Color.ink2)
+				Text(str.play.title)
+					.font(.largeTitle.weight(.heavy))
+					.foregroundStyle(Color.ink)
+					.accessibilityAddTraits(.isHeader)
+			}
+			.padding(.horizontal, 20)
 
 			// Search first, with the sort and filter button beside it, like the Expo app.
 			HStack(spacing: 8) {
@@ -203,10 +210,9 @@ struct PlayTab: View {
 		.frame(maxWidth: .infinity)
 	}
 
+	/// Just "Good evening", without the username.
 	private var greeting: String {
-		let hello = str.play.greeting(Calendar.current.component(.hour, from: .now))
-		if let name { return str.play.greetingName(hello, name) }
-		return hello
+		str.play.greeting(Calendar.current.component(.hour, from: .now))
 	}
 
 	private var filterButton: some View {
