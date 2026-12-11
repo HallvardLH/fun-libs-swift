@@ -129,6 +129,8 @@ struct LegalNotice: View {
 			.foregroundStyle(color)
 			.tint(color)
 			.multilineTextAlignment(.center)
+			// Wraps instead of ending in "…" when the screen is short of room.
+			.fixedSize(horizontal: false, vertical: true)
 			.frame(maxWidth: .infinity)
 			.environment(\.openURL, ParentalGate.externalLinkAction)
 	}

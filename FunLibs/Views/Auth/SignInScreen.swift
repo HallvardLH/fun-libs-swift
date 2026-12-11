@@ -50,6 +50,16 @@ struct SignInScreen: View {
 				.foregroundStyle(Color.navy)
 				.controlSize(.large)
 				.disabled(busy)
+				AppleSignInButton {
+					finishAuth(router: router, authPath: authPath)
+				} onError: { error in
+					alert = .error(error, title: str.common.error)
+				}
+				GoogleSignInButton {
+					finishAuth(router: router, authPath: authPath)
+				} onError: { error in
+					alert = .error(error, title: str.common.error)
+				}
 				HStack(spacing: 4) {
 					Text(str.auth.newHere)
 						.foregroundStyle(Color.ink2)

@@ -1,3 +1,4 @@
+import AuthenticationServices
 import Foundation
 import Observation
 import Supabase
@@ -42,6 +43,28 @@ final class SessionStore {
 
 	func signIn(email: String, password: String) async throws {
 		try await supabase.auth.signIn(email: email.trimmingCharacters(in: .whitespaces).lowercased(), password: password)
+	}
+
+	/// Signs in with the ID token from Sign in with Apple. Apple only gives the name on the first
+	/// sign-in, so it's saved to the account's metadata then.
+	func signInWithApple(idToken: String, nonce: String, fullName: PersonNameComponents?) async throws {
+		try await supabase.auth.signInWithIdToken(credentials: OpenIDConnectCredentials(provider: .apple, idToken: idToken, nonce: nonce))
+		if let fullName {
+			let name = PersonNameComponentsFormatter.localizedString(from: fullName, style: .default)
+			if !name.isEmpty {
+				_ = try? await supabase.auth.update(user: UserAttributes(data: ["full_name": .string(name)]))
+			}
+		}
+	}
+
+	/// Signs in with Google through Supabase's web sign-in, in a system browser sheet that hands the session
+	/// back on `funlibs://auth-callback` (that URL must be in Supabase's allowed redirect URLs).
+	/// The sheet is private (no Safari cookies), which skips iOS's "Fun Libs wants to use <Supabase host>
+	/// to sign in" prompt: iOS always names the host there, and it isn't ours.
+	func signInWithGoogle() async throws {
+		try await supabase.auth.signInWithOAuth(provider: .google, redirectTo: URL(string: "funlibs://auth-callback")!) { session in
+			session.prefersEphemeralWebBrowserSession = true
+		}
 	}
 
 	/// Fetches a fresh session, which picks up an email confirmed since (the account stops being anonymous).

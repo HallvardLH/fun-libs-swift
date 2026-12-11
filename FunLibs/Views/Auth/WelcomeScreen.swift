@@ -34,7 +34,7 @@ private struct WelcomeContent: View {
 	]
 
 	var body: some View {
-		VStack(alignment: .leading, spacing: 28) {
+		VStack(alignment: .leading, spacing: 20) {
 			HStack(spacing: 12) {
 				LogoTile(size: 52)
 				Text(verbatim: "Fun Libs")
@@ -51,6 +51,7 @@ private struct WelcomeContent: View {
 				Text(str.welcome.intro)
 					.font(.title3)
 					.foregroundStyle(Color.authOnHero2)
+					.fixedSize(horizontal: false, vertical: true)
 				HStack(spacing: 12) {
 					RoundedRectangle(cornerRadius: 12, style: .continuous)
 						.fill(Color.marker)
@@ -64,6 +65,7 @@ private struct WelcomeContent: View {
 					Text(aiNew)
 						.font(.subheadline)
 						.foregroundStyle(Color.authOnHero2)
+						.fixedSize(horizontal: false, vertical: true)
 						.frame(maxWidth: .infinity, alignment: .leading)
 				}
 				.padding(.vertical, 12)
@@ -115,10 +117,16 @@ private struct WelcomeContent: View {
 				.tint(Color.marker)
 				.foregroundStyle(Color.navy)
 				.controlSize(.large)
-				Text(str.welcome.freeStories)
-					.font(.footnote.weight(.semibold))
-					.foregroundStyle(Color.authOnHero2)
-					.multilineTextAlignment(.center)
+			}
+			AppleSignInButton(onDark: true) {
+				finishAuth(router: router, authPath: $path)
+			} onError: { error in
+				alert = .error(error, title: str.common.error)
+			}
+			GoogleSignInButton {
+				finishAuth(router: router, authPath: $path)
+			} onError: { error in
+				alert = .error(error, title: str.common.error)
 			}
 			Button {
 				path.append(.signIn)
