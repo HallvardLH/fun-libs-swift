@@ -217,7 +217,7 @@ struct PlayTab: View {
 	private var filterButton: some View {
 		let count = currentFilters.activeCount
 		return Button { filtersOpen = true } label: {
-			Image(systemName: "slider.horizontal.3")
+			Image(systemName: "line.3.horizontal.decrease.circle.fill")
 				.font(.body.weight(.semibold))
 				.frame(width: 28, height: 28)
 		}
