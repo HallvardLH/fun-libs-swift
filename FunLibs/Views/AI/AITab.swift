@@ -39,9 +39,6 @@ struct AITab: View {
 		.onChange(of: purchases.plus) {
 			Task { await loadStatus(force: true) }
 		}
-		.onChange(of: router.aiRetry, initial: true) { _, requested in
-			if requested { handleRetry() }
-		}
 	}
 
 	// MARK: - Guests
@@ -209,17 +206,6 @@ struct AITab: View {
 
 	private func play(_ story: AIStory) {
 		router.push(.play(AIService.lib(story), mode: .ai))
-	}
-
-	/// "Write a different one" from the game comes back to this tab; write another from the last request.
-	private func handleRetry() {
-		guard router.aiRetry else { return }
-		router.aiRetry = false
-		guard let last = ai.last, !session.isGuest else { return }
-		idea = last.idea
-		length = last.length
-		kidFriendly = last.kidFriendly
-		generate(last)
 	}
 
 	private func generate(_ request: AIRequest) {

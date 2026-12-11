@@ -216,15 +216,6 @@ struct GameScreen: View {
 					.accessibilityLabel(str.game.playWithFriends)
 				}
 			}
-			if lib.isAI {
-				ToolbarItem(placement: .topBarTrailing) {
-					Button {
-						router.aiRetry = true; router.go(to: .ai)
-					} label: {
-						Label(str.game.writeDifferent, systemImage: "arrow.clockwise")
-					}
-				}
-			}
 			if lib.pack == nil, !lib.isAI, !age.isKid {
 				ToolbarItem(placement: .topBarTrailing) {
 					LikePill(libID: lib.id)
