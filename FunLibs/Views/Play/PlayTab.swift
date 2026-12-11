@@ -50,7 +50,6 @@ struct PlayTab: View {
 		].joined(separator: "|")
 	}
 
-	private var name: String? { session.isGuest ? nil : session.profile?.username }
 
 	var body: some View {
 		ScrollView {
@@ -302,8 +301,8 @@ struct PlayTab: View {
 				}
 			}
 		}
-		// On a phone the store opens from a labelled button on the left. On iPad it's a tab (`SideBarTabs`),
-		// except in Kids mode, where the gear has the left side and the store stays a bag on the right.
+		// On a phone the store opens from a labelled button at the top right. Profile is a tab, so there's no
+		// avatar button here. On iPad the store is a tab (`SideBarTabs`); Kids mode keeps it as a bag.
 		if age.isKid {
 			ToolbarItem(placement: .topBarTrailing) {
 				Button { router.push(.store) } label: {
@@ -311,7 +310,7 @@ struct PlayTab: View {
 				}
 			}
 		} else if sizeClass != .regular {
-			ToolbarItem(placement: .topBarLeading) {
+			ToolbarItem(placement: .topBarTrailing) {
 				// An icon and the word, as one label: a toolbar shows a plain Label as just its icon.
 				Button { router.push(.store) } label: {
 					HStack(spacing: 6) {
@@ -322,18 +321,6 @@ struct PlayTab: View {
 					.padding(.horizontal, 4)
 				}
 				.accessibilityLabel(str.store.title)
-			}
-		}
-		if !age.isKid {
-			ToolbarItem(placement: .topBarTrailing) {
-				Button { router.tab = .profile } label: {
-					AvatarView(
-						name: name ?? str.common.guest,
-						spec: AvatarSpec(avatar: session.profile?.avatar, avatarURL: session.profile?.avatarURL, username: name ?? str.common.guest),
-						size: 32
-					)
-				}
-				.accessibilityLabel(str.play.yourProfile)
 			}
 		}
 	}
