@@ -12,6 +12,9 @@ final class SessionStore {
 	private(set) var ready = false
 	/// The user's own profile, loaded after sign-in.
 	private(set) var profile: Profile?
+	/// True from the moment a sign-in, sign-up or guest start is sent until the app has switched over.
+	/// The root shows a full-screen loader meanwhile, so the screens popping underneath aren't seen.
+	private(set) var signingIn = false
 
 	var userID: String? { session?.user.id.uuidString.lowercased() }
 	var isGuest: Bool { session == nil || session?.user.isAnonymous == true }
@@ -41,18 +44,48 @@ final class SessionStore {
 		profile = try? await API.profile(userID)
 	}
 
+	/// Runs a sign-in with the full-screen loader up. On success the loader stays until the session has
+	/// arrived and the screens behind it have settled; on failure it goes at once, so the error shows.
+	private func withLoader<T>(_ work: () async throws -> T) async throws -> T {
+		signingIn = true
+		do {
+			let result = try await work()
+			finishSigningIn()
+			return result
+		} catch {
+			signingIn = false
+			throw error
+		}
+	}
+
+	private func finishSigningIn() {
+		Task {
+			var waited = 0
+			while session == nil, waited < 30 {
+				try? await Task.sleep(for: .milliseconds(100))
+				waited += 1
+			}
+			try? await Task.sleep(for: .milliseconds(450))
+			signingIn = false
+		}
+	}
+
 	func signIn(email: String, password: String) async throws {
-		try await supabase.auth.signIn(email: email.trimmingCharacters(in: .whitespaces).lowercased(), password: password)
+		try await withLoader {
+			try await supabase.auth.signIn(email: email.trimmingCharacters(in: .whitespaces).lowercased(), password: password)
+		}
 	}
 
 	/// Signs in with the ID token from Sign in with Apple. Apple only gives the name on the first
 	/// sign-in, so it's saved to the account's metadata then.
 	func signInWithApple(idToken: String, nonce: String, fullName: PersonNameComponents?) async throws {
-		try await supabase.auth.signInWithIdToken(credentials: OpenIDConnectCredentials(provider: .apple, idToken: idToken, nonce: nonce))
-		if let fullName {
-			let name = PersonNameComponentsFormatter.localizedString(from: fullName, style: .default)
-			if !name.isEmpty {
-				_ = try? await supabase.auth.update(user: UserAttributes(data: ["full_name": .string(name)]))
+		try await withLoader {
+			try await supabase.auth.signInWithIdToken(credentials: OpenIDConnectCredentials(provider: .apple, idToken: idToken, nonce: nonce))
+			if let fullName {
+				let name = PersonNameComponentsFormatter.localizedString(from: fullName, style: .default)
+				if !name.isEmpty {
+					_ = try? await supabase.auth.update(user: UserAttributes(data: ["full_name": .string(name)]))
+				}
 			}
 		}
 	}
@@ -62,8 +95,10 @@ final class SessionStore {
 	/// The sheet is private (no Safari cookies), which skips iOS's "Fun Libs wants to use <Supabase host>
 	/// to sign in" prompt: iOS always names the host there, and it isn't ours.
 	func signInWithGoogle() async throws {
-		try await supabase.auth.signInWithOAuth(provider: .google, redirectTo: URL(string: "funlibs://auth-callback")!) { session in
-			session.prefersEphemeralWebBrowserSession = true
+		try await withLoader {
+			try await supabase.auth.signInWithOAuth(provider: .google, redirectTo: URL(string: "funlibs://auth-callback")!) { session in
+				session.prefersEphemeralWebBrowserSession = true
+			}
 		}
 	}
 
@@ -73,11 +108,22 @@ final class SessionStore {
 	}
 
 	func signInAsGuest() async throws {
-		try await supabase.auth.signInAnonymously()
+		try await withLoader {
+			try await supabase.auth.signInAnonymously()
+		}
 	}
 
 	/// Returns true when the account needs email confirmation before it can be used.
 	@MainActor func signUp(email rawEmail: String, username: String, password: String, avatar: AvatarSpec, strings: Strings) async throws -> Bool {
+		let needsConfirm = try await withLoader {
+			try await createAccount(email: rawEmail, username: username, password: password, avatar: avatar, strings: strings)
+		}
+		// Nothing to switch to until the email is confirmed: drop the loader so "Check your inbox" shows.
+		if needsConfirm { signingIn = false }
+		return needsConfirm
+	}
+
+	@MainActor private func createAccount(email rawEmail: String, username: String, password: String, avatar: AvatarSpec, strings: Strings) async throws -> Bool {
 		let email = rawEmail.trimmingCharacters(in: .whitespaces).lowercased()
 		// email_in_use checks without reading anyone's email.
 		let taken: Bool = (try? await supabase.rpc("email_in_use", params: ["p_email": email]).execute().value) ?? false

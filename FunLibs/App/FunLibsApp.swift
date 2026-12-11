@@ -60,8 +60,38 @@ struct RootView: View {
 				MainTabs()
 			}
 		}
+		.overlay {
+			if session.signingIn {
+				SigningInView()
+					.transition(.opacity)
+			}
+		}
 		.animation(.smooth, value: age.band)
 		.animation(.smooth, value: session.session == nil)
+		.animation(.smooth(duration: 0.25), value: session.signingIn)
+	}
+}
+
+/// Covers the whole app while signing in or creating an account, instead of the sign-in screens
+/// visibly sliding away underneath.
+private struct SigningInView: View {
+	@Environment(\.str) private var str
+
+	var body: some View {
+		VStack(spacing: 18) {
+			ProgressView()
+				.controlSize(.large)
+				.tint(Color.ink)
+			Text(str.welcome.oneMoment)
+				.font(.headline)
+				.foregroundStyle(Color.ink2)
+		}
+		.frame(maxWidth: .infinity, maxHeight: .infinity)
+		.background(Color.ground)
+		.ignoresSafeArea()
+		.contentShape(.rect)
+		.accessibilityElement(children: .combine)
+		.accessibilityAddTraits(.updatesFrequently)
 	}
 }
 
