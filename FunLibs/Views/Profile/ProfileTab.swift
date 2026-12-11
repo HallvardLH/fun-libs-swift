@@ -80,10 +80,14 @@ private struct MyProfileView: View {
 	@State private var confirmDelete = false
 	@State private var errorMessage: String?
 	@State private var toast: String?
+	/// The story whose visibility is about to change, for the confirmation.
+	@State private var toChangeVisibility: Lib?
+
+	private var visibility: VisibilityStrings { VisibilityStrings.forLanguage(str.language) }
 
 	init(userID: String) {
 		self.userID = userID
-		_stories = State(initialValue: ProfileLibPager { page in try await API.authorLibs(userID, page: page) })
+		_stories = State(initialValue: ProfileLibPager { page in try await API.ownLibs(userID, page: page) })
 		_liked = State(initialValue: ProfileLibPager { page in try await API.likedLibs(userID: userID, page: page) })
 	}
 
@@ -118,7 +122,7 @@ private struct MyProfileView: View {
 					ForEach(pager.libs) { lib in
 						Group {
 							if tab == .stories {
-								OwnedStoryRow(lib: lib, onEdit: { edit($0) }, onDelete: { askDelete($0) })
+								OwnedStoryRow(lib: lib, onEdit: { edit($0) }, onDelete: { askDelete($0) }, onVisibility: { toChangeVisibility = $0 })
 							} else {
 								NavigationLink(value: Route.play(lib)) {
 									LibCard(lib: lib)
@@ -152,6 +156,19 @@ private struct MyProfileView: View {
 			Button(str.common.cancel, role: .cancel) {}
 		} message: { lib in
 			Text(str.common.deleteStoryMessage(lib.title.isEmpty ? str.profile.thisStory : lib.title))
+		}
+		.alert(
+			toChangeVisibility?.isPrivate == true ? visibility.makePublic : visibility.makePrivate,
+			isPresented: Binding(get: { toChangeVisibility != nil }, set: { if !$0 { toChangeVisibility = nil } }),
+			presenting: toChangeVisibility
+		) { lib in
+			let makePrivate = lib.isPrivate != true
+			Button(makePrivate ? visibility.makePrivate : visibility.makePublic) {
+				Task { await setPrivate(lib, makePrivate) }
+			}
+			Button(str.common.cancel, role: .cancel) {}
+		} message: { lib in
+			Text(lib.isPrivate == true ? visibility.makePublicBody : visibility.makePrivateBody)
 		}
 		.alert(str.common.error, isPresented: Binding(get: { errorMessage != nil }, set: { if !$0 { errorMessage = nil } })) {
 			Button(str.common.close, role: .cancel) {}
@@ -201,9 +218,25 @@ private struct MyProfileView: View {
 			body: LibEngine.reconstruct(lib),
 			tags: lib.tags,
 			kidFriendly: lib.kidFriendly,
-			language: Language(rawValue: lib.language) ?? .en
+			language: Language(rawValue: lib.language) ?? .en,
+			isPrivate: lib.isPrivate ?? false
 		)
 		router.go(to: .create)
+	}
+
+	/// Makes one of your stories private or public again, then updates its row and the feeds.
+	private func setPrivate(_ lib: Lib, _ isPrivate: Bool) async {
+		toChangeVisibility = nil
+		do {
+			try await API.setPrivate(lib.id, isPrivate, strings: str)
+			var changed = lib
+			changed.isPrivate = isPrivate
+			stories.replace(changed)
+			FeedEvents.shared.storiesChanged()
+			if let fresh = try? await API.profileStats(userID) { stats = fresh }
+		} catch {
+			errorMessage = error.localizedDescription
+		}
 	}
 
 	private func askDelete(_ lib: Lib) {
@@ -225,37 +258,54 @@ private struct MyProfileView: View {
 	}
 }
 
-/// One of your own stories: its card, a notice when it's hidden, and edit and delete buttons.
+/// One of your own stories: its card, a notice when it's hidden or private, who can see it, and edit
+/// and delete buttons.
 private struct OwnedStoryRow: View {
 	let lib: Lib
 	let onEdit: @MainActor (Lib) -> Void
 	let onDelete: @MainActor (Lib) -> Void
+	let onVisibility: @MainActor (Lib) -> Void
 	@Environment(\.str) private var str
 
 	var body: some View {
+		let visibility = VisibilityStrings.forLanguage(str.language)
+		let isPrivate = lib.isPrivate == true
 		VStack(alignment: .leading, spacing: 8) {
 			if let reason = lib.hiddenReason, !reason.isEmpty {
 				ProfileHiddenBadge(reason: reason)
+			}
+			if isPrivate {
+				ProfilePrivateBadge()
 			}
 			NavigationLink(value: Route.play(lib)) {
 				LibCard(lib: lib)
 			}
 			.buttonStyle(.plain)
 			HStack(spacing: 10) {
+				// Says who can see it now; tapping asks to switch.
+				Button {
+					onVisibility(lib)
+				} label: {
+					Label(isPrivate ? visibility.privateLabel : visibility.publicLabel, systemImage: isPrivate ? "lock.fill" : "globe")
+						.font(.subheadline.weight(.semibold))
+						.labelStyle(.titleAndIcon)
+				}
+				.accessibilityHint(isPrivate ? visibility.makePublic : visibility.makePrivate)
 				Spacer(minLength: 0)
 				Button {
 					onEdit(lib)
 				} label: {
 					Label(str.card.editStory, systemImage: "pencil")
+						.labelStyle(.iconOnly)
 				}
 				Button(role: .destructive) {
 					onDelete(lib)
 				} label: {
 					Label(str.card.deleteStory, systemImage: "trash")
+						.labelStyle(.iconOnly)
 				}
 			}
 			.buttonStyle(.glass)
-			.labelStyle(.iconOnly)
 		}
 	}
 }

@@ -1,8 +1,9 @@
 import Foundation
 import SwiftUI
 
-/// "Publish this story?": tags, story language and kid-friendly, then publish (or save an edited story).
-/// Like the Expo app's `components/PublishSheet.tsx`.
+/// "Publish this story?": who can see it (everyone, or only me), tags, story language and kid-friendly,
+/// then publish, save privately, or save an edited story. Like the Expo app's `components/PublishSheet.tsx`,
+/// plus the native-only "Only me" choice.
 struct PublishSheet: View {
 	let onTestPlay: () -> Void
 
@@ -23,7 +24,11 @@ struct PublishSheet: View {
 	private struct Done {
 		let title: String
 		let message: String?
+		/// A private story is only on the profile, so that's where to go afterwards.
+		let isPrivate: Bool
 	}
+
+	private var visibility: VisibilityStrings { VisibilityStrings.forLanguage(str.language) }
 
 	/// New stories are tagged with the app language unless the author picks another.
 	private var language: Language { editor.language ?? languages.language }
@@ -39,7 +44,9 @@ struct PublishSheet: View {
 				VStack(alignment: .leading, spacing: 16) {
 					summary(words: words)
 
-					if missing > 0 {
+					visibilityChoice
+
+					if missing > 0, !editor.isPrivate {
 						HStack(alignment: .top, spacing: 10) {
 							Image(systemName: "eye.slash")
 							Text("\(Text(str.publish.onlyYou).bold()) \(str.publish.mostlyBlanks(missing))")
@@ -118,7 +125,7 @@ struct PublishSheet: View {
 									if busy {
 										ProgressView().tint(Color.navy)
 									} else {
-										Label(editing ? str.common.save : str.common.publish, systemImage: "square.and.arrow.up")
+										Label(submitTitle, systemImage: editor.isPrivate ? "lock.fill" : "square.and.arrow.up")
 									}
 								}
 								.font(.headline)
@@ -132,18 +139,11 @@ struct PublishSheet: View {
 						}
 					}
 
-					if !editing {
-						Text(str.publish.appearsInCommunity)
-							.font(.footnote)
-							.foregroundStyle(Color.ink2)
-							.multilineTextAlignment(.center)
-							.frame(maxWidth: .infinity)
-					}
 				}
 				.padding(20)
 			}
 			.background(Color.ground)
-			.navigationTitle(editing ? str.publish.saveQuestion : str.publish.publishQuestion)
+			.navigationTitle(editing ? str.publish.saveQuestion : editor.isPrivate ? visibility.savePrivately : str.publish.publishQuestion)
 			.navigationBarTitleDisplayMode(.inline)
 			.toolbar {
 				ToolbarItem(placement: .topBarTrailing) {
@@ -158,6 +158,28 @@ struct PublishSheet: View {
 		}
 		.presentationDetents([.large])
 		.interactiveDismissDisabled(busy)
+	}
+
+	private var submitTitle: String {
+		if editing { return str.common.save }
+		return editor.isPrivate ? visibility.savePrivately : str.common.publish
+	}
+
+	/// Everyone (Community) or Only me, with what each means underneath.
+	private var visibilityChoice: some View {
+		VStack(alignment: .leading, spacing: 10) {
+			Text(visibility.whoCanSee).font(.headline).foregroundStyle(Color.ink)
+			Picker(visibility.whoCanSee, selection: Binding(get: { editor.isPrivate }, set: { editor.setPrivate($0) })) {
+				Label(visibility.everyone, systemImage: "person.2.fill").tag(false)
+				Label(visibility.onlyMe, systemImage: "lock.fill").tag(true)
+			}
+			.pickerStyle(.segmented)
+			.labelsHidden()
+			Text(editor.isPrivate ? visibility.onlyMeSub : str.publish.appearsInCommunity)
+				.font(.footnote)
+				.foregroundStyle(Color.ink2)
+				.fixedSize(horizontal: false, vertical: true)
+		}
 	}
 
 	private func summary(words: Int) -> some View {
@@ -204,27 +226,31 @@ struct PublishSheet: View {
 		busy = true
 		errorMessage = nil
 		defer { busy = false }
-		let input = API.StoryInput(title: editor.title, body: editor.body, tags: editor.tags, kidFriendly: editor.kidFriendly, language: language)
+		let isPrivate = editor.isPrivate
+		let input = API.StoryInput(title: editor.title, body: editor.body, tags: editor.tags, kidFriendly: editor.kidFriendly, language: language, isPrivate: isPrivate)
 		do {
 			if let id = editor.editingID {
 				try await API.update(id, input, strings: str)
-				done = Done(title: str.publish.saved, message: nil)
+				done = Done(title: str.publish.saved, message: nil, isPrivate: isPrivate)
+			} else if isPrivate {
+				_ = try await API.publish(input, userID: userID, strings: str)
+				done = Done(title: visibility.savedPrivately, message: visibility.savedPrivatelySub, isPrivate: true)
 			} else {
 				_ = try await API.publish(input, userID: userID, strings: str)
-				done = Done(title: str.publish.published, message: str.publish.publishedSub)
+				done = Done(title: str.publish.published, message: str.publish.publishedSub, isPrivate: false)
 			}
 		} catch {
 			errorMessage = error.localizedDescription
 		}
 	}
 
-	/// After publishing: the draft goes, feeds reload and the Play tab opens.
+	/// After publishing: the draft goes, feeds reload and the Play tab opens (the profile, for a private story).
 	private func finish() {
-		guard done != nil else { return }
+		guard let finished = done else { return }
 		done = nil
 		editor.clearAfterPublish()
 		FeedEvents.shared.storiesChanged()
 		dismiss()
-		router.go(to: .play)
+		router.go(to: finished.isPrivate ? .profile : .play)
 	}
 }

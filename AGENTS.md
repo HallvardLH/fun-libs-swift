@@ -8,3 +8,4 @@ Native SwiftUI rewrite of Fun Libs (the Expo app in `../fun-libs-5`), targeting 
 - Liquid Glass is for controls and navigation floating above content (tab bar, toolbars, buttons), not for content cards.
 - Use only APIs available in iOS 26; anything newer goes behind `if #available`. Check Apple's documentation before using an API you're unsure of, especially iOS 27 additions.
 - Roadmap: `README.md`.
+- Private stories need a backend migration that hasn't been written yet: `docs/private-stories.md`.

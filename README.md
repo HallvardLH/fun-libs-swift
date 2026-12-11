@@ -65,6 +65,7 @@ npm run build    # reads ../fun-libs-5; set FUN_LIBS_5 for another path
 Every screen of the Expo app is ported: age gate and Kids mode, welcome, sign in/up and guests, the Play tab (Fun Libs, Community, packs, filters, story languages, menu), search, published plays, playing with hints and the wand, party mode, the finished story and publishing plays, Create with drafts, test play and publishing, AI stories, profiles, other users, stats, avatars, blocked users, account deletion, the store, Fun Libs Plus, purchases (RevenueCat), ads (Google Mobile Ads with consent and tracking prompts) and `funlibs://` links.
 
 Not done yet:
+- [ ] Private stories ("Only me"): the app side is done; the database migration in `fun-libs-5` is not. See [docs/private-stories.md](docs/private-stories.md)
 - [ ] "Download my data" in the menu
 - [ ] Toasts: confirmations show as alerts for now
 - [ ] `https://funlibs.app/…` links: need the associated-domains entitlement and this bundle ID added to the site's `apple-app-site-association` (only `funlibs://` works now)

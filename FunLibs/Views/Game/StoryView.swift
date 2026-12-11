@@ -165,6 +165,8 @@ struct FinishedStoryView: View {
 			VStack(spacing: 10) {
 				if ai {
 					aiActions
+				} else if mode == .test {
+					testActions
 				} else {
 					storyActions
 				}
@@ -233,17 +235,43 @@ struct FinishedStoryView: View {
 				.disabled(published)
 			}
 
-			if mode == .test {
-				iconButton(str.story.backToEditing, systemImage: "pencil") { router.pop() }
-				iconButton(str.common.publish, systemImage: "arrow.up.circle") { router.go(to: .create) }
-			} else {
-				iconButton(isParty ? str.story.newRound : str.story.playAgain, systemImage: "arrow.counterclockwise") {
-					explaining = .playAgain
-				}
-				if lib.pack == nil {
-					iconButton(str.story.share, systemImage: "link") { sharing = true }
-				}
+			iconButton(isParty ? str.story.newRound : str.story.playAgain, systemImage: "arrow.counterclockwise") {
+				explaining = .playAgain
 			}
+			if lib.pack == nil {
+				iconButton(str.story.share, systemImage: "link") { sharing = true }
+			}
+		}
+	}
+
+	/// After a test play of your own story: labelled buttons, since icons alone didn't say that two of them
+	/// leave this screen. Copy (with its explanation) and Back to editing, then Share, which goes back to
+	/// the editor and opens its share sheet.
+	private var testActions: some View {
+		VStack(spacing: 10) {
+			HStack(spacing: 10) {
+				Button { explaining = .copy } label: {
+					Image(systemName: "doc.on.doc")
+						.font(.title3.weight(.semibold))
+						.frame(width: 44, height: 36)
+				}
+				.buttonStyle(.glass)
+				.accessibilityLabel(str.story.copyStory)
+
+				Button { router.pop() } label: {
+					wide(str.story.backToEditing, systemImage: "pencil")
+				}
+				.buttonStyle(.glass)
+			}
+			Button {
+				router.pop()
+				router.openShareSheet = true
+			} label: {
+				wide(str.story.share, systemImage: "square.and.arrow.up")
+			}
+			.buttonStyle(.glassProminent)
+			.tint(Color.marker)
+			.foregroundStyle(Color.navy)
 		}
 	}
 

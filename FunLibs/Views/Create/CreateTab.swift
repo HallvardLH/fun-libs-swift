@@ -128,11 +128,12 @@ private struct StoryEditorView: View {
 			}
 			ToolbarSpacer(.fixed, placement: .topBarTrailing)
 			ToolbarItem(placement: .topBarTrailing) {
+				// Words only: a toolbar shows a Label as just its icon, which read as an unclear share icon.
 				Button {
 					if check() { publishOpen = true }
 				} label: {
-					Label(editing ? str.common.save : str.common.publish, systemImage: "square.and.arrow.up")
-						.labelStyle(.titleAndIcon)
+					Text(editing ? str.common.save : str.story.share)
+						.fontWeight(.bold)
 				}
 				.buttonStyle(.glassProminent)
 				.tint(Color.marker)
@@ -141,6 +142,11 @@ private struct StoryEditorView: View {
 		}
 		.sheet(isPresented: $publishOpen) {
 			PublishSheet(onTestPlay: testPlay)
+		}
+		.onChange(of: router.openShareSheet, initial: true) { _, open in
+			guard open else { return }
+			router.openShareSheet = false
+			if check() { publishOpen = true }
 		}
 		.sheet(isPresented: $generateOpen) {
 			GenerateSheet { toast = EditorToast(title: str.generate.ready, message: str.generate.readySub) }

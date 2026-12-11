@@ -252,6 +252,29 @@ enum API {
 		var tags: [String]
 		var kidFriendly: Bool
 		var language: Language
+		/// "Only me": saved to the account but not shown to anyone else.
+		var isPrivate = false
+	}
+
+	/// Whether the server has the `is_private` column: nil until a call finds out. Private stories need a
+	/// migration in `fun-libs-5` (see `docs/private-stories.md`); until then saving one privately says so.
+	static var privateStoriesAvailable: Bool?
+
+	/// The server has no `is_private` column yet: Postgres's 42703 when reading it, PostgREST's PGRST204
+	/// ("Could not find the 'is_private' column…") when writing it.
+	static func isMissingPrivateColumn(_ error: any Error) -> Bool {
+		guard let error = error as? PostgrestError else { return false }
+		return (error.code == "42703" || error.code == "PGRST204") && error.message.contains("is_private")
+	}
+
+	/// Runs a write that sets `is_private`, turning "no such column" into a message the user can act on.
+	@MainActor private static func writingPrivacy<T>(_ strings: Strings, _ write: () async throws -> T) async throws -> T {
+		do {
+			return try await write()
+		} catch let error where isMissingPrivateColumn(error) {
+			privateStoriesAvailable = false
+			throw MessageError(VisibilityStrings.forLanguage(strings.language).notReady)
+		}
 	}
 
 	/// Validates like the Expo app and throws its message in the app language.
@@ -274,19 +297,37 @@ enum API {
 		]
 	}
 
+	/// Publishes a story, or saves it privately when `input.isPrivate`. A public story leaves `is_private`
+	/// out, so publishing keeps working before the server has the column.
 	@MainActor static func publish(_ input: StoryInput, userID: String, strings: Strings) async throws -> Int {
 		let parsed = try validated(input, strings: strings)
 		var values = row(input, parsed: parsed)
 		values["author"] = .string(userID)
-		let created: IDRow = try await supabase.from("libs").insert(values).select("id").single().execute().value
+		if input.isPrivate { values["is_private"] = .bool(true) }
+		let created: IDRow = try await writingPrivacy(strings) {
+			try await supabase.from("libs").insert(values).select("id").single().execute().value
+		}
 		return created.id
 	}
 
+	/// Saves an edited story. `is_private` is sent when it's being made private, or when the server is
+	/// known to have the column (so making a private story public again works too).
 	@MainActor static func update(_ id: Int, _ input: StoryInput, strings: Strings) async throws {
 		let parsed = try validated(input, strings: strings)
 		var values = row(input, parsed: parsed)
 		values["updated_at"] = .string(ISO8601DateFormatter().string(from: .now))
-		try await supabase.from("libs").update(values).eq("id", value: id).execute()
+		if input.isPrivate || privateStoriesAvailable == true { values["is_private"] = .bool(input.isPrivate) }
+		try await writingPrivacy(strings) {
+			try await supabase.from("libs").update(values).eq("id", value: id).execute()
+		}
+	}
+
+	/// Makes one of your stories private ("Only me") or public again, from the profile.
+	@MainActor static func setPrivate(_ id: Int, _ isPrivate: Bool, strings: Strings) async throws {
+		try await writingPrivacy(strings) {
+			try await supabase.from("libs").update(["is_private": AnyJSON.bool(isPrivate)]).eq("id", value: id).execute()
+		}
+		privateStoriesAvailable = true
 	}
 
 	static func deleteLib(_ id: Int) async throws {
@@ -311,6 +352,21 @@ enum API {
 		let rows: [StatsRow] = try await supabase.rpc("profile_stats", params: ["p_user": id]).execute().value
 		guard let r = rows.first else { return ProfileStats() }
 		return ProfileStats(libs: r.libs.value, plays: r.plays.value, likes: r.likes.value, followers: r.followers.value, following: r.following.value)
+	}
+
+	/// The signed-in user's own stories, with whether each is private. Until the server has the
+	/// `is_private` column (`docs/private-stories.md`) this asks without it, so the profile still loads.
+	static func ownLibs(_ id: String, page p: Int) async throws -> [Lib] {
+		let r = page(p)
+		do {
+			let libs: [Lib] = try await supabase.from("libs_feed").select(feedColumns + ",is_private").eq("author", value: id)
+				.order("plays", ascending: false).range(from: r.from, to: r.to).execute().value
+			privateStoriesAvailable = true
+			return libs
+		} catch let error where isMissingPrivateColumn(error) {
+			privateStoriesAvailable = false
+			return try await authorLibs(id, page: p)
+		}
 	}
 
 	static func authorLibs(_ id: String, page p: Int) async throws -> [Lib] {

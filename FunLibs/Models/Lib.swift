@@ -34,6 +34,9 @@ nonisolated struct Lib: Identifiable, Hashable, Sendable, Codable {
 	var authorPlus: Bool
 	/// "low_quality" or "moderator" when the story is hidden from everyone but its author.
 	var hiddenReason: String?
+	/// True when the author keeps the story to themself ("Only me"). Nil when it wasn't asked for, or the
+	/// server doesn't have the column yet (see `docs/private-stories.md`): treat nil as public.
+	var isPrivate: Bool?
 	/// Set for stories from a story pack.
 	var pack: PackID?
 	/// Set for an unsaved story the AI just wrote.
@@ -56,6 +59,7 @@ nonisolated struct Lib: Identifiable, Hashable, Sendable, Codable {
 		case authorAvatarURL = "author_avatar_url"
 		case authorPlus = "author_plus"
 		case hiddenReason = "hidden_reason"
+		case isPrivate = "is_private"
 		case languageCode = "language_code"
 	}
 
@@ -78,6 +82,7 @@ nonisolated struct Lib: Identifiable, Hashable, Sendable, Codable {
 		authorAvatarURL = try c.decodeIfPresent(String.self, forKey: .authorAvatarURL)
 		authorPlus = try c.decodeIfPresent(Bool.self, forKey: .authorPlus) ?? false
 		hiddenReason = try c.decodeIfPresent(String.self, forKey: .hiddenReason)
+		isPrivate = try c.decodeIfPresent(Bool.self, forKey: .isPrivate)
 		pack = try c.decodeIfPresent(String.self, forKey: .pack).flatMap(PackID.init(rawValue:))
 		languageCode = try c.decodeIfPresent(String.self, forKey: .languageCode)
 		// Pack stories come without author details; they're all by Fun Libs.
@@ -101,6 +106,7 @@ nonisolated struct Lib: Identifiable, Hashable, Sendable, Codable {
 		try c.encodeIfPresent(authorAvatarURL, forKey: .authorAvatarURL)
 		try c.encode(authorPlus, forKey: .authorPlus)
 		try c.encodeIfPresent(hiddenReason, forKey: .hiddenReason)
+		try c.encodeIfPresent(isPrivate, forKey: .isPrivate)
 		try c.encodeIfPresent(pack?.rawValue, forKey: .pack)
 		try c.encodeIfPresent(languageCode, forKey: .languageCode)
 	}
