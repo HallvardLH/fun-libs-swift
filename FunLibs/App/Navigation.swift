@@ -38,6 +38,8 @@ enum Route: Hashable {
 	case blocked
 	case deleteAccount
 	case signIn
+	/// Apple, Google or email; email goes on to `.signUp`.
+	case createAccount
 	case signUp
 }
 
@@ -109,6 +111,7 @@ struct RouteDestination: View {
 		case .blocked: BlockedScreen()
 		case .deleteAccount: DeleteAccountScreen()
 		case .signIn: SignInScreen()
+		case .createAccount: CreateAccountScreen()
 		case .signUp: SignUpScreen()
 		}
 	}

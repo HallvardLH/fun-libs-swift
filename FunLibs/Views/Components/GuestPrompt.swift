@@ -109,7 +109,7 @@ struct GuestPrompt: View {
 	private var buttons: some View {
 		VStack(spacing: 12) {
 			Button {
-				router.push(.signUp)
+				router.push(.createAccount)
 			} label: {
 				Text(str.common.createFreeAccount)
 					.font(.headline)

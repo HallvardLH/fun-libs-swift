@@ -64,7 +64,7 @@ struct SignInScreen: View {
 					Text(str.auth.newHere)
 						.foregroundStyle(Color.ink2)
 					Button {
-						replaceTop(with: .signUp)
+						replaceTop(with: .createAccount)
 					} label: {
 						Text(str.auth.createAccount)
 							.fontWeight(.bold)

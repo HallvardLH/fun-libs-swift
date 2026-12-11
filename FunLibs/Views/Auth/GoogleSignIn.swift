@@ -22,7 +22,7 @@ struct GoogleSignInButton: View {
 				Image("GoogleLogo")
 					.resizable()
 					.frame(width: 18, height: 18)
-				Text(GoogleSignInStrings.continueWithGoogle(str.language))
+				Text(SocialSignInStrings.continueWithGoogle(str.language))
 			}
 			.font(.system(size: 19, weight: .medium))
 			.foregroundStyle(Color(hex: 0x1F1F1F))
@@ -50,38 +50,4 @@ struct GoogleSignInButton: View {
 			}
 		}
 	}
-}
-
-/// Native-only, like `GuestStrings`: the Expo app has no Google sign-in, so this isn't in its `src/i18n`.
-nonisolated enum GoogleSignInStrings {
-	static func continueWithGoogle(_ language: String) -> String {
-		all[language] ?? all["en"]!
-	}
-
-	private static let all: [String: String] = [
-		"en": "Continue with Google",
-		"nb": "Fortsett med Google",
-		"es": "Continuar con Google",
-		"de": "Weiter mit Google",
-		"pt": "Continuar com o Google",
-		"fr": "Continuer avec Google",
-		"sv": "Fortsätt med Google",
-		"da": "Fortsæt med Google",
-		"it": "Continua con Google",
-		"nl": "Doorgaan met Google",
-		"hi": "Google से जारी रखें",
-		"zh": "使用 Google 继续",
-		"ja": "Google で続ける",
-		"id": "Lanjutkan dengan Google",
-		"ko": "Google로 계속하기",
-		"vi": "Tiếp tục với Google",
-		"tr": "Google ile devam et",
-		"bn": "Google দিয়ে চালিয়ে যান",
-		"ru": "Продолжить с Google",
-		"pl": "Kontynuuj z Google",
-		"uk": "Продовжити з Google",
-		"th": "ดำเนินการต่อด้วย Google",
-		"ta": "Google மூலம் தொடரவும்",
-		"ms": "Teruskan dengan Google",
-	]
 }

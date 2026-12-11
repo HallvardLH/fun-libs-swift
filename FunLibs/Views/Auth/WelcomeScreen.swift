@@ -107,7 +107,7 @@ private struct WelcomeContent: View {
 		VStack(spacing: 12) {
 			VStack(spacing: 6) {
 				Button {
-					path.append(.signUp)
+					path.append(.createAccount)
 				} label: {
 					Text(str.common.createFreeAccount)
 						.font(.headline)

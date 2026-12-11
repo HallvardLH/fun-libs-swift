@@ -1,16 +1,20 @@
 # Sign in with Apple and Google: what's left
 
-Added on 11 December 2026. The app code is done, builds, and the buttons show on the welcome and Sign in screens. **Neither sign-in has worked end to end yet.** Both stop at setup that lives outside this repo (Supabase, Google Cloud, Apple Developer). This file lists exactly what is missing, who has to do it, and how to check it.
+Added on 11 December 2026. The app code is done, builds, and the buttons show on the welcome, Sign in and Create account screens. **Neither sign-in has worked end to end yet.** Both stop at setup that lives outside this repo (Supabase, Google Cloud, Apple Developer). This file lists exactly what is missing, who has to do it, and how to check it.
 
 ## What is in the code
 
 | File | What it does |
 |---|---|
 | `FunLibs/Views/Auth/AppleSignIn.swift` | `AppleSignInButton`. Apple's own button. Asks for name and email, sends a hashed nonce. Closing Apple's sheet or its "sign in to your Apple Account" prompt (`ASAuthorizationError` `.canceled` / `.unknown`, error 1000) is logged, not shown. |
-| `FunLibs/Views/Auth/GoogleSignIn.swift` | `GoogleSignInButton` (white, Google "G" from `Assets.xcassets/GoogleLogo`) and `GoogleSignInStrings` ("Continue with Google" in all 24 languages). |
+| `FunLibs/Views/Auth/GoogleSignIn.swift` | `GoogleSignInButton` (white, Google "G" from `Assets.xcassets/GoogleLogo`). |
+| `FunLibs/Views/Auth/CreateAccountScreen.swift` | Route `.createAccount`: "Create your account" with Apple, Google and "Continue with email" (which pushes the old email form, `.signUp`). Every create-account button opens it: "Create a free account" on the welcome screen and on the guest Create, AI and Profile tabs (`GuestPrompt`), and "Create an account" on Sign in. Apple and Google create the account on first sign-in, so they need no form. |
+| `FunLibs/Core/SocialSignInStrings.swift` | "Continue with Google" and "Continue with email" in all 24 languages. |
 | `FunLibs/Services/AppState.swift` | `SessionStore.signInWithApple(idToken:nonce:fullName:)` calls Supabase `signInWithIdToken` with provider `.apple`, then saves Apple's name as `full_name` in user metadata (Apple only sends it the first time). `SessionStore.signInWithGoogle()` calls Supabase `signInWithOAuth(provider: .google, redirectTo: funlibs://auth-callback)` in a **private** `ASWebAuthenticationSession`. |
 | `FunLibs/FunLibs.entitlements` + `project.yml` (`CODE_SIGN_ENTITLEMENTS`) | The `com.apple.developer.applesignin` entitlement. |
 | `WelcomeScreen.swift`, `SignInScreen.swift` | Both buttons, under "Create a free account" / the Sign in button. After sign-in, `finishAuth` goes to Play like the other options. |
+
+So Apple and Google are offered everywhere you can sign in or create an account: welcome, Sign in, and Create account (reached from the welcome screen, the three guest tabs and Sign in). Inside the tabs, `finishAuth` pops the tab back to its root and goes to Play.
 
 Why the Google sheet is private (`prefersEphemeralWebBrowserSession = true`): without it iOS first asks "Fun Libs wants to use eslrohuhvzvuxvueuziv.supabase.co to sign in". iOS always names the host there, and the user didn't want the Supabase name shown. The cost is that the sheet can't use the Google login saved in Safari, so people type their Google email and password. **Don't turn it off** unless Supabase gets a custom domain (see step 6).
 
@@ -72,13 +76,14 @@ Check each of these against the backend in `../fun-libs-5` (`supabase/migrations
 2. **Guests lose their data.** A guest (anonymous user) who taps Apple or Google gets a new account, so their likes and plays are left behind. Email sign-up upgrades the anonymous account instead. To match, link the identity to the anonymous user: for Google, `supabase.auth.linkIdentity(provider: .google, redirectTo:)` (it also takes a `launchFlow` or `configure` closure, like `signInWithOAuth`: keep the sheet private); for Apple, `supabase.auth.linkIdentityWithIdToken(credentials: OpenIDConnectCredentials(provider: .apple, idToken:, nonce:))`. Both exist in the supabase-swift version this app builds with. Manual linking must be turned on in Supabase (Authentication → Settings). If the Apple/Google account already exists, linking fails: fall back to a normal sign-in.
 3. **Kids mode.** Kids never see the welcome screen, so the buttons don't reach them. Keep it that way.
 4. **Account deletion and Apple.** App Store rules require revoking the Apple token when an Apple user deletes their account. `delete-user` (edge function in `fun-libs-5`) doesn't do that yet. It needs the Apple authorization code (from `ASAuthorizationAppleIDCredential.authorizationCode`) or a stored refresh token, plus an Apple private key on the server. Plan this before shipping to the App Store.
-5. **Strings into the Expo app.** "Continue with Google" lives only in `GoogleSignInStrings`. When Android gets social sign-in, copy it into `src/i18n` in `fun-libs-5` and switch to the generated `str`. Apple's button labels itself.
-6. **Android parity.** The Expo app has neither button. Note this in the Android sync notes (`docs/changes-*.md`) for whoever keeps Android in step.
+5. **Strings into the Expo app.** "Continue with Google" and "Continue with email" live only in `SocialSignInStrings`. When Android gets social sign-in, copy it into `src/i18n` in `fun-libs-5` and switch to the generated `str`. Apple's button labels itself.
+6. **Android parity.** The Expo app has neither button, and its "Create a free account" goes straight to the email form (no choice screen). Note this in the Android sync notes (`docs/changes-*.md`) for whoever keeps Android in step.
 
 ## How to test once steps 1–5 are done
 
 - **Apple:** use a real iPhone, or a simulator signed in to an Apple Account in Settings. Errors 1000 on a device usually mean step 1 or 2 is missing.
 - **Google:** works in any simulator. Watch for the sheet closing by itself and the app landing on Play.
 - After each sign-in: the Profile tab shows the user (not the guest view), a username exists, publishing and liking work, and signing out and back in returns the same account.
+- From a guest tab (Create, AI or Profile): "Create a free account" → Apple or Google should land on Play signed in.
 - From a guest: sign in with each and see whether likes and plays carried over (they won't until item 2 is done).
 - Simulator log: `xcrun simctl spawn booted log stream --predicate 'subsystem == "com.asgalb.FunLibs.native"' --level info` shows the `AppleSignIn` and `GoogleSignIn` lines.
