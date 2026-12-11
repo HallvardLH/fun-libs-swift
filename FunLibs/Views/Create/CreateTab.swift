@@ -132,12 +132,14 @@ private struct StoryEditorView: View {
 				Button {
 					if check() { publishOpen = true }
 				} label: {
+					// Colour set on the text: in a toolbar, a prominent glass button ignores the button's own
+					// foreground and draws white text in light mode.
 					Text(str.common.save)
 						.fontWeight(.bold)
+						.foregroundStyle(Color.navy)
 				}
 				.buttonStyle(.glassProminent)
 				.tint(Color.marker)
-				.foregroundStyle(Color.navy)
 			}
 		}
 		.sheet(isPresented: $publishOpen) {

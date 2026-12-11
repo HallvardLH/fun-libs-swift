@@ -206,13 +206,14 @@ struct GameScreen: View {
 					Button {
 						router.push(.partySetup(lib))
 					} label: {
+						// Colour on the label: the toolbar draws a prominent button's text white otherwise.
 						Label(str.game.party, systemImage: "person.2.fill")
 							.labelStyle(.titleAndIcon)
 							.fontWeight(.bold)
+							.foregroundStyle(Color.navy)
 					}
 					.buttonStyle(.glassProminent)
 					.tint(Color.marker)
-					.foregroundStyle(Color.navy)
 					.accessibilityLabel(str.game.playWithFriends)
 				}
 			}
