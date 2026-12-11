@@ -132,7 +132,8 @@ struct StoryMenuButton: View {
 			body: LibEngine.reconstruct(lib),
 			tags: lib.tags,
 			kidFriendly: lib.kidFriendly,
-			language: Language(rawValue: lib.language) ?? .en
+			language: Language(rawValue: lib.language) ?? .en,
+			isPrivate: lib.isPrivate ?? false
 		)
 		router.go(to: .create)
 	}

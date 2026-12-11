@@ -33,6 +33,10 @@ final class EditorStore {
 	var language: Language? = nil {
 		didSet { save() }
 	}
+	/// "Only me" in the share sheet: saved to the account but not shown to anyone else.
+	var isPrivate = false {
+		didSet { save() }
+	}
 	private(set) var drafts: [StoryDraft] = []
 	/// The "How blanks work" tip under the story field, folded to one line so the field gets more room.
 	var hintCollapsed = false {
@@ -54,6 +58,8 @@ final class EditorStore {
 		var kidFriendly: Bool
 		var language: Language?
 		var hintCollapsed: Bool
+		/// Optional so editor state saved before private stories still loads.
+		var isPrivate: Bool?
 	}
 
 	init() {
@@ -69,6 +75,7 @@ final class EditorStore {
 			kidFriendly = saved.kidFriendly
 			language = saved.language
 			hintCollapsed = saved.hintCollapsed
+			isPrivate = saved.isPrivate ?? false
 		}
 	}
 
@@ -82,6 +89,7 @@ final class EditorStore {
 	func setTags(_ value: [String]) { tags = value }
 	func setKidFriendly(_ value: Bool) { kidFriendly = value }
 	func setLanguage(_ value: Language?) { language = value }
+	func setPrivate(_ value: Bool) { isPrivate = value }
 
 	func newStory() {
 		batch {
@@ -92,6 +100,7 @@ final class EditorStore {
 			tags = []
 			kidFriendly = false
 			language = nil
+			isPrivate = false
 		}
 	}
 
@@ -105,6 +114,7 @@ final class EditorStore {
 			tags = []
 			kidFriendly = false
 			language = nil
+			isPrivate = false
 		}
 	}
 
@@ -120,7 +130,7 @@ final class EditorStore {
 	}
 
 	/// Opens a published story for editing. Editing a published story doesn't make a draft.
-	func editPublished(id: Int, title: String, body: String, tags: [String], kidFriendly: Bool, language: Language) {
+	func editPublished(id: Int, title: String, body: String, tags: [String], kidFriendly: Bool, language: Language, isPrivate: Bool) {
 		batch {
 			editingID = id
 			draftID = nil
@@ -129,6 +139,7 @@ final class EditorStore {
 			self.tags = tags
 			self.kidFriendly = kidFriendly
 			self.language = language
+			self.isPrivate = isPrivate
 		}
 	}
 
@@ -153,6 +164,7 @@ final class EditorStore {
 			tags = []
 			kidFriendly = false
 			language = nil
+			isPrivate = false
 		}
 	}
 
@@ -185,7 +197,7 @@ final class EditorStore {
 
 	private func save() {
 		guard !batching else { return }
-		let saved = Saved(drafts: drafts, draftID: draftID, title: title, body: body, editingID: editingID, tags: tags, kidFriendly: kidFriendly, language: language, hintCollapsed: hintCollapsed)
+		let saved = Saved(drafts: drafts, draftID: draftID, title: title, body: body, editingID: editingID, tags: tags, kidFriendly: kidFriendly, language: language, hintCollapsed: hintCollapsed, isPrivate: isPrivate)
 		if let data = try? JSONEncoder().encode(saved) {
 			UserDefaults.standard.set(data, forKey: Self.key)
 		}

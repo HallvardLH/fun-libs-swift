@@ -57,6 +57,8 @@ final class AppRouter {
 	/// Set when the AI tab should write a different story from the same idea (the Expo `/ai?retry=1`).
 	/// The AI tab clears it once handled.
 	var aiRetry = false
+	/// Set by "Save" at the end of a test play: the Create tab opens its share sheet, then clears it.
+	var openShareSheet = false
 	/// Set to open the Play tab's published plays view.
 	var openPlays: (libID: Int?, title: String?)?
 

@@ -121,6 +121,30 @@ final class ProfileLibPager {
 	func remove(_ id: Int) {
 		libs.removeAll { $0.id == id }
 	}
+
+	/// Puts a changed story in place of the one shown.
+	func replace(_ lib: Lib) {
+		if let index = libs.firstIndex(where: { $0.id == lib.id }) { libs[index] = lib }
+	}
+}
+
+/// On one of your own private stories: only you can see it.
+struct ProfilePrivateBadge: View {
+	@Environment(\.str) private var str
+
+	var body: some View {
+		let text = VisibilityStrings.forLanguage(str.language)
+		HStack(spacing: 8) {
+			Image(systemName: "lock.fill")
+			Text("\(Text(text.privateLabel).bold()) · \(text.onlyMe)")
+				.frame(maxWidth: .infinity, alignment: .leading)
+		}
+		.font(.footnote.weight(.semibold))
+		.foregroundStyle(Color.ink2)
+		.padding(10)
+		.background(Color.surface, in: .rect(cornerRadius: 14))
+		.accessibilityElement(children: .combine)
+	}
 }
 
 /// The coloured profile header: avatar, name, Plus badge and a subtitle. Like the Expo app's `ProfileHero`.

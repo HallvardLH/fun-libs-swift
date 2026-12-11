@@ -66,6 +66,7 @@ Every screen of the Expo app is ported: age gate and Kids mode, welcome, sign in
 
 Not done yet:
 - [ ] Sign in with Apple and Google: code done, untested; needs Apple Developer, Google Cloud and Supabase setup, a new CI profile, and profile/guest/deletion follow-ups. Steps: [docs/sign-in-with-apple-and-google.md](docs/sign-in-with-apple-and-google.md)
+- [ ] Private stories ("Only me"): the app side is done; the database migration in `fun-libs-5` is not. See [docs/private-stories.md](docs/private-stories.md)
 - [ ] "Download my data" in the menu
 - [ ] Toasts: confirmations show as alerts for now
 - [ ] `https://funlibs.app/…` links: need the associated-domains entitlement and this bundle ID added to the site's `apple-app-site-association` (only `funlibs://` works now)

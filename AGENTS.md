@@ -9,3 +9,4 @@ Native SwiftUI rewrite of Fun Libs (the Expo app in `../fun-libs-5`), targeting 
 - Use only APIs available in iOS 26; anything newer goes behind `if #available`. Check Apple's documentation before using an API you're unsure of, especially iOS 27 additions.
 - Roadmap: `README.md`.
 - Sign in with Apple and Google are native-only additions and not working end to end yet. Before touching sign-in, read `docs/sign-in-with-apple-and-google.md`: it lists the dashboard setup still missing and the code follow-ups. Until the CI profile there is remade, TestFlight archives fail to sign.
+- Private stories need a backend migration that hasn't been written yet: `docs/private-stories.md`.
