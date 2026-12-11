@@ -132,7 +132,7 @@ private struct StoryEditorView: View {
 				Button {
 					if check() { publishOpen = true }
 				} label: {
-					Text(editing ? str.common.save : str.story.share)
+					Text(str.common.save)
 						.fontWeight(.bold)
 				}
 				.buttonStyle(.glassProminent)

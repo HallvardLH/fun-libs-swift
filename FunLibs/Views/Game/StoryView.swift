@@ -245,7 +245,7 @@ struct FinishedStoryView: View {
 	}
 
 	/// After a test play of your own story: labelled buttons, since icons alone didn't say that two of them
-	/// leave this screen. Copy (with its explanation) and Back to editing, then Share, which goes back to
+	/// leave this screen. Copy (with its explanation) and Back to editing, then Save, which goes back to
 	/// the editor and opens its share sheet.
 	private var testActions: some View {
 		VStack(spacing: 10) {
@@ -267,7 +267,7 @@ struct FinishedStoryView: View {
 				router.pop()
 				router.openShareSheet = true
 			} label: {
-				wide(str.story.share, systemImage: "square.and.arrow.up")
+				wide(str.common.save, systemImage: "square.and.arrow.down")
 			}
 			.buttonStyle(.glassProminent)
 			.tint(Color.marker)
