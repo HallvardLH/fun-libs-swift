@@ -195,6 +195,8 @@ private struct MyProfileView: View {
 				}
 				.pickerStyle(.segmented)
 				.labelsHidden()
+				// The same height as Play's Fun Libs / Community / Packs switch.
+				.controlSize(.large)
 			}
 			.padding(.horizontal, 20)
 		}

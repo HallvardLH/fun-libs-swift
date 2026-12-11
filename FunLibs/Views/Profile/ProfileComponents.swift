@@ -250,38 +250,7 @@ struct StatBlock: View {
 	var body: some View {
 		let s = stats ?? ProfileStats()
 		VStack(spacing: 10) {
-			HStack(spacing: 16) {
-				Image(systemName: "eye.fill")
-					.font(.system(size: 22, weight: .semibold))
-					.foregroundStyle(Color.navy)
-					.frame(width: 48, height: 48)
-					.background(Color.marker, in: .rect(cornerRadius: 16))
-				VStack(alignment: .leading, spacing: 2) {
-					Text(ProfileFormat.number(s.plays, language: str.language))
-						.font(.system(size: 36, weight: .heavy, design: .rounded))
-						.foregroundStyle(Color.white)
-					Text(str.profile.playsAcross(s.libs))
-						.font(.subheadline.weight(.semibold))
-						.foregroundStyle(ProfilePalette.onHero2)
-				}
-				.frame(maxWidth: .infinity, alignment: .leading)
-				.accessibilityElement(children: .combine)
-				if let onStats {
-					Button(action: onStats) {
-						HStack(spacing: 4) {
-							Text(str.profile.stats)
-							Image(systemName: "chevron.right")
-						}
-						.font(.footnote.weight(.bold))
-						.foregroundStyle(Color.white)
-					}
-					.buttonStyle(.glass)
-					.accessibilityAddTraits(.isLink)
-				}
-			}
-			.padding(.vertical, 18)
-			.padding(.horizontal, 20)
-			.background(ProfilePalette.hero, in: .rect(cornerRadius: 24))
+			hero(s)
 
 			HStack(spacing: 10) {
 				MiniStat(systemImage: "heart.fill", value: s.likes, label: str.counts.likesLabel(s.likes), tint: ProfilePalette.rose)
@@ -289,6 +258,74 @@ struct StatBlock: View {
 			}
 		}
 		.opacity(stats == nil ? 0.5 : 1)
+	}
+
+	/// The navy card with the plays. On your own profile the whole card opens the stats, with a "Stats ›"
+	/// line along its bottom edge instead of a separate button inside it.
+	@ViewBuilder
+	private func hero(_ s: ProfileStats) -> some View {
+		if let onStats {
+			Button(action: onStats) {
+				VStack(spacing: 0) {
+					playsRow(s)
+						.padding(.top, 18)
+						.padding(.bottom, 16)
+					Rectangle()
+						.fill(Color.white.opacity(0.12))
+						.frame(height: 1)
+					HStack(spacing: 8) {
+						Image(systemName: "chart.bar.fill")
+						Text(str.profile.stats)
+						Spacer(minLength: 0)
+						Image(systemName: "chevron.right")
+					}
+					.font(.subheadline.weight(.bold))
+					.foregroundStyle(Color.marker)
+					.padding(.vertical, 14)
+				}
+				.padding(.horizontal, 20)
+				.background(ProfilePalette.hero, in: .rect(cornerRadius: 24))
+				.contentShape(.rect(cornerRadius: 24))
+			}
+			.buttonStyle(PressedCardStyle())
+			.accessibilityElement(children: .combine)
+			.accessibilityAddTraits(.isLink)
+		} else {
+			playsRow(s)
+				.padding(.vertical, 18)
+				.padding(.horizontal, 20)
+				.background(ProfilePalette.hero, in: .rect(cornerRadius: 24))
+		}
+	}
+
+	private func playsRow(_ s: ProfileStats) -> some View {
+		HStack(spacing: 16) {
+			Image(systemName: "eye.fill")
+				.font(.system(size: 22, weight: .semibold))
+				.foregroundStyle(Color.navy)
+				.frame(width: 48, height: 48)
+				.background(Color.marker, in: .rect(cornerRadius: 16))
+			VStack(alignment: .leading, spacing: 2) {
+				Text(ProfileFormat.number(s.plays, language: str.language))
+					.font(.system(size: 36, weight: .heavy, design: .rounded))
+					.foregroundStyle(Color.white)
+				Text(str.profile.playsAcross(s.libs))
+					.font(.subheadline.weight(.semibold))
+					.foregroundStyle(ProfilePalette.onHero2)
+			}
+			.frame(maxWidth: .infinity, alignment: .leading)
+			.accessibilityElement(children: .combine)
+		}
+	}
+}
+
+/// A card that dims and shrinks a touch while pressed, so the whole card reads as a button.
+private struct PressedCardStyle: ButtonStyle {
+	func makeBody(configuration: Configuration) -> some View {
+		configuration.label
+			.scaleEffect(configuration.isPressed ? 0.98 : 1)
+			.opacity(configuration.isPressed ? 0.85 : 1)
+			.animation(.smooth(duration: 0.15), value: configuration.isPressed)
 	}
 }
 
