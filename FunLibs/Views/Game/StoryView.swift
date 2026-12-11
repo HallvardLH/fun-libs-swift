@@ -182,15 +182,6 @@ struct FinishedStoryView: View {
 
 	@ViewBuilder
 	private var aiActions: some View {
-		Button {
-			router.aiRetry = true; router.go(to: .ai)
-		} label: {
-			wide(str.story.makeAnother, systemImage: "arrow.clockwise")
-		}
-		.buttonStyle(.glassProminent)
-		.tint(Color.marker)
-		.foregroundStyle(Color.navy)
-
 		HStack(spacing: 10) {
 			Button(action: playAgain) {
 				wide(str.story.playAgain, systemImage: "arrow.counterclockwise")
