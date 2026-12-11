@@ -217,8 +217,8 @@ struct PlayTab: View {
 	private var filterButton: some View {
 		let count = currentFilters.activeCount
 		return Button { filtersOpen = true } label: {
-			Image(systemName: "line.3.horizontal.decrease.circle.fill")
-				.font(.body.weight(.semibold))
+			FilledSlidersIcon()
+				.frame(width: 20, height: 18)
 				.frame(width: 28, height: 28)
 		}
 		.buttonStyle(.glass)
@@ -387,5 +387,27 @@ private struct OtherLanguagesNote: View {
 			.background(PlayPalette.sky, in: .rect(cornerRadius: 20))
 			.padding(.top, 4)
 		}
+	}
+}
+
+/// The filter button's icon: SF Symbols' `slider.horizontal.3` (three lines, each with a knob), but with
+/// the knobs filled in. SF Symbols has no filled version of it. Draws in the current foreground style.
+private struct FilledSlidersIcon: View {
+	/// Where each line's knob sits, from the left: the same staggered look as the symbol.
+	private static let knobs: [CGFloat] = [0.68, 0.3, 0.55]
+
+	var body: some View {
+		Canvas { context, size in
+			let line: CGFloat = 2
+			let knob: CGFloat = min(size.height / 3, 7)
+			for (row, position) in Self.knobs.enumerated() {
+				let y = size.height * (CGFloat(row) + 0.5) / 3
+				let bar = CGRect(x: 0, y: y - line / 2, width: size.width, height: line)
+				context.fill(Path(roundedRect: bar, cornerRadius: line / 2), with: .foreground)
+				let x = knob / 2 + (size.width - knob) * position
+				context.fill(Path(ellipseIn: CGRect(x: x - knob / 2, y: y - knob / 2, width: knob, height: knob)), with: .foreground)
+			}
+		}
+		.accessibilityHidden(true)
 	}
 }

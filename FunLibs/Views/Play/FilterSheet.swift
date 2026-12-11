@@ -202,13 +202,12 @@ struct FilterSheet: View {
 		.accessibilityAddTraits(on ? .isSelected : [])
 	}
 
-	/// Filled symbols. Trending's chart line has no filled version, so it's the one shape without a fill.
 	static func icon(_ sort: SortKey) -> String {
 		switch sort {
 		case .trending: "chart.line.uptrend.xyaxis"
-		case .newest: "clock.fill"
-		case .plays: "eye.fill"
-		case .likes: "heart.fill"
+		case .newest: "clock"
+		case .plays: "eye"
+		case .likes: "heart"
 		}
 	}
 
