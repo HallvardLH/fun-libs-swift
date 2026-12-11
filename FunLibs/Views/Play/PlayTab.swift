@@ -39,11 +39,6 @@ struct PlayTab: View {
 	private var feedTab: FeedTab { shownSegment == .community ? .community : .funlibs }
 	private var currentFilters: FeedFilters { filters[feedTab] ?? FeedFilters() }
 
-	/// Only tags some story has, plus any already picked so they can be turned off.
-	private var chipTags: [String] {
-		Array(allTags.filter { usedTags.contains($0) || currentFilters.tags.contains($0) }.prefix(6))
-	}
-
 	private var feedKey: String {
 		guard shownSegment != .packs else { return "packs" }
 		let f = currentFilters
@@ -203,12 +198,13 @@ struct PlayTab: View {
 			.controlSize(.large)
 			.padding(.horizontal, 20)
 
-			if shownSegment != .packs {
+			if shownSegment != .packs && hasActiveFilters {
 				chips
 			}
 		}
 		.padding(.top, 4)
-		.padding(.bottom, shownSegment == .packs ? 14 : 0)
+		// The chips bring their own space below; without them the header keeps a gap above the first card.
+		.padding(.bottom, shownSegment != .packs && hasActiveFilters ? 0 : 14)
 		.frame(maxWidth: 560, alignment: .leading)
 		.frame(maxWidth: .infinity)
 	}
@@ -241,38 +237,57 @@ struct PlayTab: View {
 		.accessibilityLabel(str.play.sortAndFilter(count))
 	}
 
+	/// Any filter set away from its default (story languages aside: they're one setting for every feed).
+	private var hasActiveFilters: Bool {
+		let f = currentFilters, defaults = FeedFilters()
+		return f.sort != defaults.sort || f.length != defaults.length || !f.tags.isEmpty
+			|| f.followingOnly || f.hidePlayed || f.kidFriendly
+	}
+
+	/// Only the filters that differ from the defaults, each with an x that turns it back off.
+	/// Nothing shows while everything is at its default; the filter button opens the full choice.
 	private var chips: some View {
-		let f = currentFilters
-		let tags = chipTags
+		let f = currentFilters, defaults = FeedFilters()
 		return ScrollView(.horizontal, showsIndicators: false) {
 			HStack(spacing: 8) {
-				FilterChip(label: str.dynamic("filters.sorts.\(f.sort.rawValue).label"), systemImage: FilterSheet.icon(f.sort), marker: true) {
-					filtersOpen = true
+				if f.sort != defaults.sort {
+					removableChip(str.dynamic("filters.sorts.\(f.sort.rawValue).label")) { $0.sort = defaults.sort }
+				}
+				if f.length != defaults.length {
+					removableChip(lengthName(f.length)) { $0.length = defaults.length }
+				}
+				ForEach(f.tags, id: \.self) { tag in
+					removableChip(str.dynamic("tags.\(tag)")) { $0.tags.removeAll { $0 == tag } }
 				}
 				if f.followingOnly {
-					FilterChip(label: str.play.followingChip, systemImage: "xmark", selected: true, voiceLabel: str.play.followingChipLabel) {
-						var next = f
-						next.followingOnly = false
-						filters[feedTab] = next
-					}
+					removableChip(str.play.followingChip, voiceLabel: str.play.followingChipLabel) { $0.followingOnly = false }
 				}
-				if !tags.isEmpty {
-					FilterChip(label: str.play.allTags, selected: f.tags.isEmpty) {
-						var next = f
-						next.tags = []
-						filters[feedTab] = next
-					}
-					ForEach(tags, id: \.self) { tag in
-						FilterChip(label: str.dynamic("tags.\(tag)"), selected: f.tags.contains(tag)) {
-							var next = f
-							if next.tags.contains(tag) { next.tags.removeAll { $0 == tag } } else { next.tags.append(tag) }
-							filters[feedTab] = next
-						}
-					}
+				if f.hidePlayed {
+					removableChip(str.filters.hidePlayed) { $0.hidePlayed = false }
+				}
+				if f.kidFriendly {
+					removableChip(str.filters.kidFriendlyOnly) { $0.kidFriendly = false }
 				}
 			}
 			.padding(.horizontal, 20)
 			.padding(.bottom, 14)
+		}
+	}
+
+	private func removableChip(_ label: String, voiceLabel: String? = nil, remove: @escaping (inout FeedFilters) -> Void) -> some View {
+		FilterChip(label: label, systemImage: "xmark", selected: true, voiceLabel: voiceLabel) {
+			var next = currentFilters
+			remove(&next)
+			withAnimation(.smooth) { filters[feedTab] = next }
+		}
+	}
+
+	private func lengthName(_ length: LengthKey) -> String {
+		switch length {
+		case .any: str.filters.any
+		case .short: str.filters.lengths.short
+		case .medium: str.filters.lengths.medium
+		case .long: str.filters.lengths.long
 		}
 	}
 
@@ -287,12 +302,26 @@ struct PlayTab: View {
 				}
 			}
 		}
-		// On iPad the store is a tab (`MainTabs`), except in Kids mode, which has no tab bar.
-		if sizeClass != .regular || age.isKid {
+		// On a phone the store opens from a labelled button on the left. On iPad it's a tab (`SideBarTabs`),
+		// except in Kids mode, where the gear has the left side and the store stays a bag on the right.
+		if age.isKid {
 			ToolbarItem(placement: .topBarTrailing) {
 				Button { router.push(.store) } label: {
 					Label(str.play.store, systemImage: "bag")
 				}
+			}
+		} else if sizeClass != .regular {
+			ToolbarItem(placement: .topBarLeading) {
+				// An icon and the word, as one label: a toolbar shows a plain Label as just its icon.
+				Button { router.push(.store) } label: {
+					HStack(spacing: 6) {
+						Image(systemName: "bag")
+						Text(str.store.title)
+					}
+					.fontWeight(.semibold)
+					.padding(.horizontal, 4)
+				}
+				.accessibilityLabel(str.store.title)
 			}
 		}
 		if !age.isKid {
