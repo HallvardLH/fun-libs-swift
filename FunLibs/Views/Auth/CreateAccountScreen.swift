@@ -13,6 +13,7 @@ struct CreateAccountScreen: View {
 	var body: some View {
 		ScrollView {
 			VStack(alignment: .leading, spacing: 14) {
+				AuthColumnTitle(title: str.auth.createYourAccount)
 				Text(str.auth.signUpSub)
 					.foregroundStyle(Color.ink2)
 					.fixedSize(horizontal: false, vertical: true)
@@ -38,8 +39,7 @@ struct CreateAccountScreen: View {
 			.frame(maxWidth: .infinity)
 		}
 		.background(Color.ground)
-		.navigationTitle(str.auth.createYourAccount)
-		.navigationBarTitleDisplayMode(.large)
+		.authTitle(str.auth.createYourAccount)
 		.authAlert($alert)
 	}
 

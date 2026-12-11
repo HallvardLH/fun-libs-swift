@@ -21,6 +21,7 @@ struct SignInScreen: View {
 	var body: some View {
 		ScrollView {
 			VStack(alignment: .leading, spacing: 18) {
+				AuthColumnTitle(title: str.auth.welcomeBack)
 				Text(str.auth.signInSub)
 					.foregroundStyle(Color.ink2)
 					.padding(.bottom, 6)
@@ -84,8 +85,7 @@ struct SignInScreen: View {
 		}
 		.scrollDismissesKeyboard(.interactively)
 		.background(Color.ground)
-		.navigationTitle(str.auth.welcomeBack)
-		.navigationBarTitleDisplayMode(.large)
+		.authTitle(str.auth.welcomeBack)
 		.authAlert($alert)
 	}
 

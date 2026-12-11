@@ -8,14 +8,14 @@ struct SignUpScreen: View {
 
 	var body: some View {
 		SignUpForm {
+			AuthColumnTitle(title: str.auth.createYourAccount)
 			Text(str.auth.signUpSub)
 				.foregroundStyle(Color.ink2)
 				.padding(.bottom, 4)
 		} footer: {
 			SignUpSkipLink()
 		}
-		.navigationTitle(str.auth.createYourAccount)
-		.navigationBarTitleDisplayMode(.large)
+		.authTitle(str.auth.createYourAccount)
 	}
 }
 

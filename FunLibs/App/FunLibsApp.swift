@@ -96,9 +96,11 @@ private struct SigningInView: View {
 }
 
 /// The tab bar floats on Liquid Glass and shrinks while scrolling. Kids mode only has Play.
+/// On iPad the bar at the top has room for the store too, between AI and Profile.
 struct MainTabs: View {
 	@Environment(AppRouter.self) private var router
 	@Environment(AgeStore.self) private var age
+	@Environment(\.horizontalSizeClass) private var sizeClass
 	@Environment(\.str) private var str
 
 	var body: some View {
@@ -114,12 +116,21 @@ struct MainTabs: View {
 				Tab(str.tabs.ai, systemImage: "sparkles", value: MainTab.ai) {
 					NavigationStack(path: router.path(for: .ai)) { AITab().withRoutes() }
 				}
+				if sizeClass == .regular {
+					Tab(str.store.title, systemImage: "bag", value: MainTab.store) {
+						NavigationStack(path: router.path(for: .store)) { StoreScreen().withRoutes() }
+					}
+				}
 				Tab(str.tabs.profile, systemImage: "person.crop.circle", value: MainTab.profile) {
 					NavigationStack(path: router.path(for: .profile)) { ProfileTab().withRoutes() }
 				}
 			}
 		}
 		.tabBarMinimizeBehavior(.onScrollDown)
+		.onChange(of: sizeClass) { _, size in
+			// The store tab goes when an iPad window narrows to phone width (Split View, Slide Over).
+			if size != .regular, router.tab == .store { router.tab = .play }
+		}
 		.tint(Color.primaryInk)
 	}
 }

@@ -14,6 +14,7 @@ struct PlayTab: View {
 	@Environment(AgeStore.self) private var age
 	@Environment(LanguageSettings.self) private var languages
 	@Environment(AppRouter.self) private var router
+	@Environment(\.horizontalSizeClass) private var sizeClass
 	@Environment(\.str) private var str
 
 	@State private var segment: PlaySegment = .funlibs
@@ -282,9 +283,12 @@ struct PlayTab: View {
 				Label(str.common.openMenu, systemImage: "line.3.horizontal")
 			}
 		}
-		ToolbarItem(placement: .topBarTrailing) {
-			Button { router.push(.store) } label: {
-				Label(str.play.store, systemImage: "bag")
+		// On iPad the store is a tab (`MainTabs`), except in Kids mode, which has no tab bar.
+		if sizeClass != .regular || age.isKid {
+			ToolbarItem(placement: .topBarTrailing) {
+				Button { router.push(.store) } label: {
+					Label(str.play.store, systemImage: "bag")
+				}
 			}
 		}
 		if !age.isKid {

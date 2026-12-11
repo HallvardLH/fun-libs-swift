@@ -216,3 +216,52 @@ extension SessionStore {
 	router.popToRoot()
 	router.go(to: .play)
 }
+
+// MARK: - Titles
+
+/// The title of a sign-in or sign-up screen. On a phone it's the large navigation title. On iPad the form
+/// is a narrow centred column, and the navigation title would sit alone at the screen's left edge, so
+/// it goes at the top of the column instead (`AuthColumnTitle`).
+private struct AuthTitle: ViewModifier {
+	let title: String
+	@Environment(\.horizontalSizeClass) private var sizeClass
+
+	func body(content: Content) -> some View {
+		if sizeClass == .regular {
+			content
+				.navigationTitle(title)
+				.navigationBarTitleDisplayMode(.inline)
+				.toolbar {
+					// Keeps the title for the back button and the app switcher, without showing it in the bar.
+					ToolbarItem(placement: .principal) { Color.clear.frame(width: 1, height: 1) }
+				}
+		} else {
+			content
+				.navigationTitle(title)
+				.navigationBarTitleDisplayMode(.large)
+		}
+	}
+}
+
+extension View {
+	func authTitle(_ title: String) -> some View {
+		modifier(AuthTitle(title: title))
+	}
+}
+
+/// The screen's title at the top of its column, on iPad only (see `authTitle`).
+struct AuthColumnTitle: View {
+	let title: String
+	@Environment(\.horizontalSizeClass) private var sizeClass
+
+	var body: some View {
+		if sizeClass == .regular {
+			Text(title)
+				.font(.largeTitle.bold())
+				.foregroundStyle(Color.ink)
+				.fixedSize(horizontal: false, vertical: true)
+				.padding(.top, 16)
+				.accessibilityAddTraits(.isHeader)
+		}
+	}
+}

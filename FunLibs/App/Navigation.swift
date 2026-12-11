@@ -44,7 +44,8 @@ enum Route: Hashable {
 }
 
 enum MainTab: Hashable {
-	case play, create, ai, profile, search
+	/// `store` is a tab on iPad only; on a phone the store opens from Play's bag button.
+	case play, create, ai, store, profile, search
 }
 
 /// Programmatic navigation, shared through the environment: `router.push(.user(id: …))`.
