@@ -312,8 +312,10 @@ private struct OwnedStoryRow: View {
 
 // MARK: - Settings
 
-/// The account and app settings: app language, store and Plus, support, blocked users, legal links,
-/// signing out and deleting the account. `navigate` closes the sheet and pushes the route.
+/// The account and app settings: shared plays, app language, store and Plus, support, blocked users,
+/// ad privacy choices, legal links, signing out and deleting the account. `navigate` closes the sheet and
+/// pushes the route. This is also where everything from the Expo app's side menu lives: the native app has
+/// no side menu (Kids mode, which has no profile, has `KidsMenu`).
 struct ProfileSettingsSheet: View {
 	let navigate: @MainActor (Route) -> Void
 	@Environment(SessionStore.self) private var session
@@ -339,6 +341,10 @@ struct ProfileSettingsSheet: View {
 		NavigationStack {
 			Form {
 				Group {
+					Section {
+						row(str.menu.plays, systemImage: "face.smiling") { navigate(.plays(libID: nil, title: nil)) }
+					}
+
 					Section(str.languages.title) {
 						Picker(str.languages.appLanguage, selection: $languages.appLanguagePick) {
 							Text(str.languages.system(Language.device.name)).tag(Language?.none)
@@ -368,6 +374,12 @@ struct ProfileSettingsSheet: View {
 					Section {
 						if !session.isGuest {
 							row(str.menu.blocked, systemImage: "nosign") { navigate(.blocked) }
+						}
+						if Ads.status.privacyOptions {
+							row(str.menu.privacy, systemImage: "hand.raised") {
+								dismiss()
+								Task { await Ads.showPrivacyOptions() }
+							}
 						}
 						row(str.legal.privacy, systemImage: "lock") { openURL(Config.privacyURL) }
 						row(str.legal.terms, systemImage: "checkmark.seal") { openURL(Config.termsURL) }

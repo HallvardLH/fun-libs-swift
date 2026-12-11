@@ -143,7 +143,7 @@ struct PlayTab: View {
 			}
 		}
 		.sheet(isPresented: $menuOpen) {
-			MainMenu(showFollowing: showFollowing)
+			KidsMenu()
 		}
 	}
 
@@ -278,9 +278,13 @@ struct PlayTab: View {
 
 	@ToolbarContentBuilder
 	private var toolbar: some ToolbarContent {
-		ToolbarItem(placement: .topBarLeading) {
-			Button { menuOpen = true } label: {
-				Label(str.common.openMenu, systemImage: "line.3.horizontal")
+		// Kids mode has no profile, so its settings open from here. Everyone else finds them under
+		// Profile's gear: the app has no side menu.
+		if age.isKid {
+			ToolbarItem(placement: .topBarLeading) {
+				Button { menuOpen = true } label: {
+					Label(str.common.openMenu, systemImage: "gearshape")
+				}
 			}
 		}
 		// On iPad the store is a tab (`MainTabs`), except in Kids mode, which has no tab bar.
@@ -318,16 +322,6 @@ struct PlayTab: View {
 	private func loadLookups() async {
 		if let tags = try? await API.cachedUsedTags() { usedTags = tags }
 		if let counts = try? await API.cachedLanguageCounts() { languageCounts = counts }
-	}
-
-	/// From the menu: Community with "Only authors I follow" turned on.
-	private func showFollowing() {
-		var f = filters[.community] ?? FeedFilters()
-		f.followingOnly = true
-		filters[.community] = f
-		segment = .community
-		pack = nil
-		router.popToRoot(.play)
 	}
 }
 
