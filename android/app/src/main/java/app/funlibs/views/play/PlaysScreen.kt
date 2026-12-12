@@ -1,5 +1,7 @@
 package app.funlibs.views.play
 
+import app.funlibs.views.components.HighlightedText
+import app.funlibs.views.components.highlighted
 import androidx.compose.animation.animateContentSize
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.foundation.background
@@ -300,13 +302,13 @@ fun PlayCard(play: PlayItem, liked: Boolean, likeCount: Int, onLike: () -> Unit,
             val story = buildAnnotatedString {
                 LibEngine.segments(play.lib, play.words).forEach { segment ->
                     if (segment is StorySegment.Word) {
-                        withStyle(SpanStyle(background = marker, color = navy, fontWeight = FontWeight.SemiBold)) { append(segment.text) }
+                        highlighted(marker) { withStyle(SpanStyle(color = navy, fontWeight = FontWeight.SemiBold)) { append(segment.text) } }
                     } else {
                         append(segment.text)
                     }
                 }
             }
-            Text(story, fontFamily = FontFamily.Serif, fontSize = 17.sp, lineHeight = 24.sp, color = Fun.colors.ink, modifier = Modifier.padding(end = 8.dp))
+            HighlightedText(story, fontFamily = FontFamily.Serif, fontSize = 17.sp, lineHeight = 24.sp, color = Fun.colors.ink, modifier = Modifier.padding(end = 8.dp))
         }
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp), modifier = Modifier.padding(end = 8.dp)) {
             val whenText = BrowseFormat.timeAgo(play.createdAt, str.language)

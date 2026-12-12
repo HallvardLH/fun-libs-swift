@@ -62,6 +62,8 @@ import app.funlibs.services.gameFreeAILimit
 import app.funlibs.theme.Fun
 import app.funlibs.theme.FunColors
 import app.funlibs.theme.FunType
+import app.funlibs.views.components.HighlightedText
+import app.funlibs.views.components.highlighted
 import app.funlibs.views.play.PlayPalette
 import kotlinx.coroutines.delay
 
@@ -80,15 +82,15 @@ fun StoryTextView(lib: Lib, inputs: List<String>, modifier: Modifier = Modifier,
                 is StorySegment.Word -> {
                     val color = wordColors?.getOrNull(segment.promptIndex)
                     // A narrow no-break space either side keeps the highlight from touching the letters.
-                    withStyle(SpanStyle(background = color ?: marker, color = navy, fontWeight = FontWeight.SemiBold)) {
+                    highlighted(color ?: marker) { withStyle(SpanStyle(color = navy, fontWeight = FontWeight.SemiBold)) {
                         append(" ${segment.text} ")
-                    }
+                    } }
                 }
             }
         }
     }
     SelectionContainer(modifier.fillMaxWidth()) {
-        Text(story, fontFamily = FontFamily.Serif, fontSize = size.sp, lineHeight = (size * 1.6f).sp, color = Fun.colors.ink, maxLines = maxLines)
+        HighlightedText(story, fontFamily = FontFamily.Serif, fontSize = size.sp, lineHeight = (size * 1.6f).sp, color = Fun.colors.ink, maxLines = maxLines)
     }
 }
 

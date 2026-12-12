@@ -1,5 +1,7 @@
 package app.funlibs.views.auth
 
+import app.funlibs.views.components.HighlightedText
+import app.funlibs.views.components.highlighted
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -150,10 +152,10 @@ private fun WelcomeContent(path: app.funlibs.app.BackStack) {
                         Text("Fun Libs", fontSize = 30.sp, fontWeight = FontWeight.Black, color = Color.White)
                     }
                     Spacer(Modifier.weight(1f, fill = true).heightIn(min = 12.dp))
-                    Text(
+                    HighlightedText(
                         buildAnnotatedString {
                             append(str.welcome.fillThe + " ")
-                            withStyle(SpanStyle(color = FunColors.Navy, background = FunColors.Marker)) { append(" " + str.welcome.blanks + " ") }
+                            highlighted(FunColors.Marker) { withStyle(SpanStyle(color = FunColors.Navy)) { append(" " + str.welcome.blanks + " ") } }
                             append(str.welcome.laugh)
                         },
                         fontSize = 46.sp,

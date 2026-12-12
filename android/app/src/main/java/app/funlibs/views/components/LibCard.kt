@@ -162,7 +162,7 @@ fun StoryCover(lib: Lib, height: Dp = 118.dp, tint: Color? = null) {
     val blank = PlayPalette.blankOnTint
     val opening = buildAnnotatedString {
         LibEngine.preview(lib, maxSegments = 11).forEach { piece ->
-            if (piece != null) append(piece) else withStyle(SpanStyle(background = blank)) { append("      ") }
+            if (piece != null) append(piece) else highlighted(blank) { append("      ") }
         }
     }
     // As many lines as fit, like the Expo cover's fixed height.
@@ -175,7 +175,7 @@ fun StoryCover(lib: Lib, height: Dp = 118.dp, tint: Color? = null) {
             .clearAndSetSemantics { }
             .padding(horizontal = 20.dp, vertical = 16.dp),
     ) {
-        Text(
+        HighlightedText(
             opening,
             fontFamily = FontFamily.Serif,
             fontSize = 17.sp,

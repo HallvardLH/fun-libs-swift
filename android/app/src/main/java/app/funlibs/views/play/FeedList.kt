@@ -1,5 +1,7 @@
 package app.funlibs.views.play
 
+import app.funlibs.views.components.HighlightedText
+import app.funlibs.views.components.highlighted
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -289,13 +291,13 @@ fun LabelledOpening(lib: Lib, modifier: Modifier = Modifier, size: Float = 15f) 
                 val raw = lib.prompts.getOrNull(promptIndex)?.label ?: ""
                 promptIndex++
                 val label = LibEngine.displayPrompt(raw.ifEmpty { str.packs.word }).uppercase()
-                withStyle(SpanStyle(fontSize = maxOf(10f, size * 0.72f).sp, fontWeight = FontWeight.Bold, fontFamily = FontFamily.Default, background = blank)) {
+                highlighted(blank, em = maxOf(10f, size * 0.72f).sp) { withStyle(SpanStyle(fontSize = maxOf(10f, size * 0.72f).sp, fontWeight = FontWeight.Bold, fontFamily = FontFamily.Default)) {
                     append(" $label ")
-                }
+                } }
             }
         }
     }
-    Text(
+    HighlightedText(
         opening,
         fontFamily = FontFamily.Serif,
         fontSize = size.sp,

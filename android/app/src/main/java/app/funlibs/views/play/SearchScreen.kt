@@ -1,5 +1,7 @@
 package app.funlibs.views.play
 
+import app.funlibs.views.components.HighlightedText
+import app.funlibs.views.components.addHighlight
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -213,7 +215,10 @@ private fun highlighted(text: String, query: String): AnnotatedString {
     val start = if (query.isEmpty()) -1 else text.indexOf(query, ignoreCase = true)
     return buildAnnotatedString {
         append(text)
-        if (start >= 0) addStyle(SpanStyle(background = marker, color = navy), start, start + query.length)
+        if (start >= 0) {
+            addStyle(SpanStyle(color = navy), start, start + query.length)
+            addHighlight(marker, start, start + query.length)
+        }
     }
 }
 
@@ -253,7 +258,7 @@ private fun SearchAuthorRow(profile: Profile, query: String) {
             horizontalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             AvatarView(profile, size = 48.dp)
-            Text(highlighted(profile.username ?: str.common.unknown, query), style = FunType.headline, color = Fun.colors.ink, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            HighlightedText(highlighted(profile.username ?: str.common.unknown, query), style = FunType.headline, color = Fun.colors.ink, maxLines = 1, overflow = TextOverflow.Ellipsis)
         }
         val f = following
         if (canFollow && f != null) {
@@ -277,7 +282,7 @@ private fun SearchAuthorRow(profile: Profile, query: String) {
 private fun SearchStoryRow(lib: Lib, query: String, onClick: () -> Unit) {
     val str = LocalStrings.current
     ListRow(onClick = onClick, leading = { StoryInitialTile(lib.title, lib.id) }) {
-        Text(highlighted(lib.title, query), style = FunType.headline, color = Fun.colors.ink, maxLines = 2, overflow = TextOverflow.Ellipsis)
+        HighlightedText(highlighted(lib.title, query), style = FunType.headline, color = Fun.colors.ink, maxLines = 2, overflow = TextOverflow.Ellipsis)
         Text(
             str.search.storyRow(lib.authorUsername ?: str.common.unknown, lib.wordCount, BrowseFormat.number(lib.plays, str.language)),
             style = FunType.footnote,

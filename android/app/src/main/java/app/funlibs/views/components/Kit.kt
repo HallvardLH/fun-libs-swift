@@ -1,6 +1,22 @@
 package app.funlibs.views.components
 
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.material3.LocalTextStyle
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.TextLayoutResult
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.unit.TextUnit
+import androidx.compose.ui.unit.isSpecified
+import androidx.compose.ui.unit.sp
+import kotlin.math.abs
 import androidx.compose.foundation.clickable
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
@@ -417,4 +433,82 @@ fun appVersion(): String {
     return androidx.compose.runtime.remember {
         runCatching { context.packageManager.getPackageInfo(context.packageName, 0).versionName }.getOrNull() ?: ""
     }
+}
+
+
+// MARK: Highlighter marks in text
+
+private const val HIGHLIGHT = "funlibs.highlight"
+
+/**
+ * Marks text that `HighlightedText` draws a highlighter stroke behind, like SwiftUI's `backgroundColor` in the iOS
+ * app: as tall as the letters, not the whole line. (A `SpanStyle` background fills the line height, which looks
+ * too tall with the roomy line spacing of the stories.) Give `em` when the marked text has its own font size.
+ */
+fun AnnotatedString.Builder.highlighted(color: Color, em: TextUnit = TextUnit.Unspecified, block: AnnotatedString.Builder.() -> Unit) {
+    pushStringAnnotation(HIGHLIGHT, highlightItem(color, em))
+    block()
+    pop()
+}
+
+/** Like `highlighted`, for a range of text already appended. */
+fun AnnotatedString.Builder.addHighlight(color: Color, start: Int, end: Int, em: TextUnit = TextUnit.Unspecified) {
+    addStringAnnotation(HIGHLIGHT, highlightItem(color, em), start, end)
+}
+
+private fun highlightItem(color: Color, em: TextUnit) = color.value.toString() + if (em.isSpecified) "|" + em.value else ""
+
+/** `Text` that draws the marks added with `highlighted` or `addHighlight` behind the letters. */
+@Composable
+fun HighlightedText(
+    text: AnnotatedString,
+    modifier: Modifier = Modifier,
+    style: TextStyle = LocalTextStyle.current,
+    color: Color = Color.Unspecified,
+    fontSize: TextUnit = TextUnit.Unspecified,
+    fontWeight: FontWeight? = null,
+    fontFamily: FontFamily? = null,
+    lineHeight: TextUnit = TextUnit.Unspecified,
+    overflow: TextOverflow = TextOverflow.Clip,
+    maxLines: Int = Int.MAX_VALUE,
+) {
+    var layout by remember { mutableStateOf<TextLayoutResult?>(null) }
+    val em = when {
+        fontSize.isSpecified -> fontSize
+        style.fontSize.isSpecified -> style.fontSize
+        else -> 16.sp
+    }
+    Text(
+        text,
+        modifier.drawBehind {
+            val result = layout ?: return@drawBehind
+            val length = result.layoutInput.text.length
+            text.getStringAnnotations(HIGHLIGHT, 0, text.length).forEach { mark ->
+                val parts = mark.item.split('|')
+                val fill = Color(parts[0].toULong())
+                val size = (parts.getOrNull(1)?.toFloat()?.sp ?: em).toPx()
+                val end = minOf(mark.end, length)
+                if (mark.start >= end) return@forEach
+                for (line in result.getLineForOffset(mark.start)..result.getLineForOffset(end - 1)) {
+                    val from = maxOf(mark.start, result.getLineStart(line))
+                    val to = minOf(end, result.getLineEnd(line, visibleEnd = true))
+                    if (from >= to) continue
+                    val left = result.getBoundingBox(from).left
+                    val right = result.getBoundingBox(to - 1).right
+                    // The letters' own height around the baseline: ascenders to descenders, as SwiftUI draws it.
+                    val baseline = result.getLineBaseline(line)
+                    drawRect(fill, Offset(minOf(left, right), baseline - 0.95f * size), Size(abs(right - left), 1.22f * size))
+                }
+            }
+        },
+        color = color,
+        fontSize = fontSize,
+        fontWeight = fontWeight,
+        fontFamily = fontFamily,
+        lineHeight = lineHeight,
+        overflow = overflow,
+        maxLines = maxLines,
+        style = style,
+        onTextLayout = { layout = it },
+    )
 }

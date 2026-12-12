@@ -1,5 +1,7 @@
 package app.funlibs.views.ai
 
+import app.funlibs.views.components.HighlightedText
+import app.funlibs.views.components.highlighted
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.fadeIn
@@ -90,10 +92,10 @@ fun AIWritingView(idea: String, onCancel: () -> Unit) {
             Spacer(Modifier.weight(1f))
             Text(str.ai.aboutSeconds.uppercase(), style = FunType.caption, fontWeight = FontWeight.Black, color = muted)
             // "Writing your" with "story" in highlighter.
-            Text(
+            HighlightedText(
                 buildAnnotatedString {
                     withStyle(SpanStyle(color = Color.White)) { append(str.ai.writingYour + " ") }
-                    withStyle(SpanStyle(color = FunColors.Navy, background = FunColors.Marker)) { append(" " + str.ai.story + " ") }
+                    highlighted(FunColors.Marker) { withStyle(SpanStyle(color = FunColors.Navy)) { append(" " + str.ai.story + " ") } }
                 },
                 fontFamily = FontFamily.Serif,
                 fontSize = 42.sp,
