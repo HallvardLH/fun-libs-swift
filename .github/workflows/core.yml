@@ -1,0 +1,38 @@
+name: Core
+
+# The shared game rules and strings: type-check, run the tests, and make sure the generated files committed
+# in ios/ and android/ match core/src (a stale bundle means one app runs different rules or text).
+on:
+  push:
+    paths: ['core/**', 'ios/FunLibs/Resources/FunLibsCore.js', 'ios/FunLibs/Core/Strings.generated.swift', 'android/app/src/main/assets/FunLibsCore.js', 'android/app/src/main/java/app/funlibs/core/StringsGenerated.kt', '.github/workflows/core.yml']
+  pull_request:
+    paths: ['core/**', 'ios/FunLibs/Resources/FunLibsCore.js', 'ios/FunLibs/Core/Strings.generated.swift', 'android/app/src/main/assets/FunLibsCore.js', 'android/app/src/main/java/app/funlibs/core/StringsGenerated.kt', '.github/workflows/core.yml']
+  workflow_dispatch:
+
+concurrency:
+  group: core-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    working-directory: core
+
+jobs:
+  check:
+    name: Rules, strings and generated files
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: core/package-lock.json
+
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - name: Generated files are up to date
+        run: npm run check

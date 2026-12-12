@@ -1,6 +1,6 @@
 # Private stories ("Only me"): what the backend needs
 
-The iOS app lets a writer pick who can see a story in the share sheet: **Everyone** (Community, as before) or **Only me**. Owners can switch a story between the two from their profile. The client side is done on branch `private-stories`. The database is not, and that work belongs in `fun-libs-5`, where the Supabase migrations live. Don't add migrations to this repo.
+Both apps let a writer pick who can see a story in the share sheet: **Everyone** (Community, as before) or **Only me**. Owners can switch a story between the two from their profile. The client side is done in both apps (iOS: `ios/FunLibs/Services/Backend.swift`; Android: `android/app/src/main/java/app/funlibs/services/Backend.kt`, same function names). The database is not: the migration goes in `supabase/migrations/`.
 
 ## What the client already does
 
@@ -12,7 +12,7 @@ The iOS app lets a writer pick who can see a story in the share sheet: **Everyon
 - **Before the migration:** saving privately, or switching visibility, shows "Private stories aren't available yet. Try again after the next update." (`VisibilityStrings.notReady`). Nothing is written. Writes fail with PGRST204 and reads with 42703, and both are caught.
 - **No client-side filtering:** the app does not hide private stories from feeds itself. Hiding them is the server's job, so it covers the Expo app, links and every other reader.
 
-## Migration to write in fun-libs-5
+## Migration to write in supabase/migrations
 
 1. Add the column: `alter table libs add column is_private boolean not null default false;`
 2. Add `is_private` to the `libs_feed` view's columns. The client reads it there.
