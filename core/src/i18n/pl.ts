@@ -1,7 +1,7 @@
 // Polish UI strings, informal "ty". Same keys as ./en.ts.
 // "Plays" are "rozgrywki", "blanks" are "luki", "libs" are "historie".
 // Names and titles are interpolated in the nominative ("Autor: X", "użytkownika X"), never declined.
-import type { PackId } from '../lib/types';
+import type { PackId } from '../types';
 import type { Strings } from './en';
 
 /** Picks the Polish plural form: 1 historia; 2–4, 22–24 historie; 0, 5–21, 12–14, 25… historii. */
@@ -647,5 +647,42 @@ export const pl: Strings = {
 		and: 'i',
 		downloadData: 'Pobierz moje dane',
 		dataEmpty: 'Nie ma jeszcze nic do pobrania.',
+	},
+	/** Shown to guests on the Create, AI and Profile tabs: what an account lets them do there. */
+	guest: {
+		createTitle: 'Pisz własne historie',
+		create: ['Napisz historię z lukami, które wypełnią inni', 'Opublikuj ją w Społeczności, żeby każdy mógł zagrać', 'Szkice zapisują się w trakcie pisania, więc dokończysz później'],
+		aiTitle: 'Stwórz historię z AI',
+		/** The last line counts the free AI stories a month. */
+		ai: (freeLimit: number) => ['Opisz urodziny, wycieczkę klasową albo wasz wewnętrzny żart', 'AI w kilka sekund napisze o tym historię Fun Libs', `Darmowe historie z AI co miesiąc: ${freeLimit}`],
+		profile: ['Zobacz, ile razy twoje historie zagrano i polubiono', 'Znajdź polubione historie w jednym miejscu', 'Wybierz własną nazwę użytkownika i awatar'],
+	},
+	/** What the finished story's icon buttons do, in the sheet each one opens. */
+	storyActions: {
+		copyBody: 'Kopiuje tytuł i całą historię z twoimi słowami, żeby wkleić ją do czatu albo notatki.',
+		playAgainBody: 'Wpisz nowe słowa do tej samej historii. Historia jest ukryta, dopóki nie skończysz.',
+		newRoundBody: 'Zagrajcie kolejną rundę tej historii. Przed startem możesz zmienić graczy.',
+	},
+	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
+	socialSignIn: {
+		continueWithGoogle: 'Kontynuuj z Google',
+		continueWithEmail: 'Kontynuuj z e-mailem',
+	},
+	/** Who can see a story: "Everyone" (Community) or "Only me". */
+	visibility: {
+		whoCanSee: 'Kto może ją zobaczyć?',
+		everyone: 'Wszyscy',
+		onlyMe: 'Tylko ja',
+		onlyMeSub: 'Tylko ty możesz ją zobaczyć i zagrać w nią ze swojego profilu. Później możesz udostępnić ją wszystkim.',
+		savePrivately: 'Zapisz prywatnie',
+		savedPrivately: 'Zapisano prywatnie',
+		savedPrivatelySub: 'Znajdziesz ją wśród swoich historii na profilu.',
+		privateLabel: 'Prywatna',
+		publicLabel: 'Publiczna',
+		makePrivate: 'Ustaw jako prywatną',
+		makePrivateBody: 'Zniknie ze Społeczności i z twojego publicznego profilu. Tylko ty możesz ją zobaczyć i zagrać.',
+		makePublic: 'Udostępnij wszystkim',
+		makePublicBody: 'Pojawi się w Społeczności i na twoim profilu dla wszystkich.',
+		notReady: 'Prywatne historie nie są jeszcze dostępne. Spróbuj ponownie po następnej aktualizacji.',
 	},
 };

@@ -1,6 +1,6 @@
 // Spanish UI strings, neutral and leaning Latin American (tú, no vosotros). Same keys as ./en.ts.
 // "Plays" are "jugadas", "blanks" are "huecos", "libs" are "historias", "packs" are "paquetes (de historias)", "report" is "reportar".
-import type { PackId } from '../lib/types';
+import type { PackId } from '../types';
 import type { Strings } from './en';
 
 const n = (count: number, one: string, many: string) => `${count} ${count === 1 ? one : many}`;
@@ -633,5 +633,42 @@ export const es: Strings = {
 		and: 'y',
 		downloadData: 'Descargar mis datos',
 		dataEmpty: 'Aún no hay nada que descargar.',
+	},
+	/** Shown to guests on the Create, AI and Profile tabs: what an account lets them do there. */
+	guest: {
+		createTitle: 'Escribe tus propias historias',
+		create: ['Escribe una historia con huecos para que otros los rellenen', 'Publícala en Comunidad para que todos la jueguen', 'Los borradores se guardan mientras escribes, para terminar luego'],
+		aiTitle: 'Crea una historia con IA',
+		/** The last line counts the free AI stories a month. */
+		ai: (freeLimit: number) => ['Describe un cumpleaños, una excursión o una broma interna', 'La IA escribe una historia de Fun Libs sobre ello en segundos', `${freeLimit} historias con IA gratis cada mes`],
+		profile: ['Mira cuántas veces se juegan y gustan tus historias', 'Encuentra en un solo lugar las historias que te gustaron', 'Elige tu nombre de usuario y tu avatar'],
+	},
+	/** What the finished story's icon buttons do, in the sheet each one opens. */
+	storyActions: {
+		copyBody: 'Copia el título y la historia completa con tus palabras, para pegarla en un chat o una nota.',
+		playAgainBody: 'Rellena palabras nuevas en la misma historia. La historia sigue oculta hasta que termines.',
+		newRoundBody: 'Juega otra ronda de esta historia. Puedes cambiar los jugadores antes de empezar.',
+	},
+	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
+	socialSignIn: {
+		continueWithGoogle: 'Continuar con Google',
+		continueWithEmail: 'Continuar con correo electrónico',
+	},
+	/** Who can see a story: "Everyone" (Community) or "Only me". */
+	visibility: {
+		whoCanSee: '¿Quién puede verla?',
+		everyone: 'Todos',
+		onlyMe: 'Solo yo',
+		onlyMeSub: 'Solo tú puedes verla y jugarla, desde tu perfil. Puedes compartirla con todos más tarde.',
+		savePrivately: 'Guardar en privado',
+		savedPrivately: 'Guardada en privado',
+		savedPrivatelySub: 'La encontrarás en tus historias, en tu perfil.',
+		privateLabel: 'Privada',
+		publicLabel: 'Pública',
+		makePrivate: 'Hacer privada',
+		makePrivateBody: 'Sale de Comunidad y de tu perfil público. Solo tú puedes verla y jugarla.',
+		makePublic: 'Compartir con todos',
+		makePublicBody: 'Aparece en Comunidad y en tu perfil para todos.',
+		notReady: 'Las historias privadas aún no están disponibles. Inténtalo de nuevo tras la próxima actualización.',
 	},
 };

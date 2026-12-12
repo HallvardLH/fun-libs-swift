@@ -1,7 +1,7 @@
 // Japanese UI strings, friendly です/ます. Same keys as ./en.ts.
 // "Stories" are "ストーリー", "blanks" are "空欄", shared "plays" are "みんなの作品" (a play count is "回プレイ"), "packs" are "パック".
 // Japanese has no plural forms, so counts use counters: "ストーリー 3 件", "空欄 3 個", "3 語". Strings that the screens split around a highlighted word are worded to read well in that order.
-import type { PackId } from '../lib/types';
+import type { PackId } from '../types';
 import type { Strings } from './en';
 
 const words = (count: number) => `${count} 語`;
@@ -636,5 +636,42 @@ export const ja: Strings = {
 		and: 'と',
 		downloadData: 'データをダウンロード',
 		dataEmpty: 'ダウンロードできるデータはまだありません。',
+	},
+	/** Shown to guests on the Create, AI and Profile tabs: what an account lets them do there. */
+	guest: {
+		createTitle: '自分だけのストーリーを書こう',
+		create: ['空欄のあるストーリーを書いて、みんなに埋めてもらおう', 'コミュニティに公開して、みんなに遊んでもらおう', '下書きは入力中に保存されるので、あとで続きを書けます'],
+		aiTitle: 'AIでストーリーを作ろう',
+		/** The last line counts the free AI stories a month. */
+		ai: (freeLimit: number) => ['誕生日やクラス旅行、内輪ネタを説明するだけ', 'AIが数秒でFun Libsのストーリーにします', `毎月${freeLimit}本のAIストーリーが無料`],
+		profile: ['ストーリーが遊ばれた回数やいいねの数がわかります', 'いいねしたストーリーをまとめて見られます', 'ユーザー名とアバターを自由に選べます'],
+	},
+	/** What the finished story's icon buttons do, in the sheet each one opens. */
+	storyActions: {
+		copyBody: 'タイトルとあなたの言葉が入ったストーリー全体をコピーします。チャットやメモに貼り付けられます。',
+		playAgainBody: '同じストーリーに新しい言葉を入れます。終わるまでストーリーは隠れたままです。',
+		newRoundBody: 'このストーリーをもう一度遊びます。始める前にプレイヤーを変更できます。',
+	},
+	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
+	socialSignIn: {
+		continueWithGoogle: 'Google で続ける',
+		continueWithEmail: 'メールで続ける',
+	},
+	/** Who can see a story: "Everyone" (Community) or "Only me". */
+	visibility: {
+		whoCanSee: '公開範囲',
+		everyone: '全員',
+		onlyMe: '自分のみ',
+		onlyMeSub: 'プロフィールから自分だけが見たり遊んだりできます。あとで全員に共有することもできます。',
+		savePrivately: '非公開で保存',
+		savedPrivately: '非公開で保存しました',
+		savedPrivatelySub: 'プロフィールの自分のストーリーにあります。',
+		privateLabel: '非公開',
+		publicLabel: '公開',
+		makePrivate: '非公開にする',
+		makePrivateBody: 'コミュニティと公開プロフィールから外れます。自分だけが見たり遊んだりできます。',
+		makePublic: '全員に共有',
+		makePublicBody: 'コミュニティとプロフィールで全員に表示されます。',
+		notReady: '非公開ストーリーはまだ使えません。次のアップデート後にもう一度お試しください。',
 	},
 };

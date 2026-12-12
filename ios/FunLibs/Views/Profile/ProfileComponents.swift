@@ -133,7 +133,7 @@ struct ProfilePrivateBadge: View {
 	@Environment(\.str) private var str
 
 	var body: some View {
-		let text = VisibilityStrings.forLanguage(str.language)
+		let text = str.visibility
 		HStack(spacing: 8) {
 			Image(systemName: "lock.fill")
 			Text("\(Text(text.privateLabel).bold()) · \(text.onlyMe)")

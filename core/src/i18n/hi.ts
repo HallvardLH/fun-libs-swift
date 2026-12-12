@@ -1,7 +1,7 @@
 // Hindi UI strings, polite "आप". Same keys as ./en.ts.
 // "Stories" are "कहानियाँ", "blanks" are "खाली जगहें", "plays" are "प्ले", "packs" are "पैक".
 // Hindi puts verbs last, so strings that the screens split around a highlighted word are worded to read well in that order.
-import type { PackId } from '../lib/types';
+import type { PackId } from '../types';
 import type { Strings } from './en';
 
 const n = (count: number, one: string, many: string) => `${count} ${count === 1 ? one : many}`;
@@ -634,5 +634,42 @@ export const hi: Strings = {
 		and: 'और',
 		downloadData: 'मेरा डेटा डाउनलोड करें',
 		dataEmpty: 'अभी डाउनलोड करने के लिए कुछ नहीं है।',
+	},
+	/** Shown to guests on the Create, AI and Profile tabs: what an account lets them do there. */
+	guest: {
+		createTitle: 'अपनी कहानियाँ लिखें',
+		create: ['खाली जगहों वाली कहानी लिखें, जिन्हें दूसरे भरें', 'इसे कम्युनिटी में पब्लिश करें ताकि सब खेल सकें', 'लिखते समय ड्राफ़्ट सेव होता रहता है, बाद में पूरा करें'],
+		aiTitle: 'AI से कहानी बनाएँ',
+		/** The last line counts the free AI stories a month. */
+		ai: (freeLimit: number) => ['किसी जन्मदिन, स्कूल ट्रिप या अंदरूनी मज़ाक के बारे में बताएँ', 'AI कुछ ही सेकंड में उस पर Fun Libs कहानी लिखता है', `हर महीने ${freeLimit} मुफ़्त AI कहानियाँ`],
+		profile: ['देखें आपकी कहानियाँ कितनी बार खेली और पसंद की गईं', 'पसंद की गई कहानियाँ एक ही जगह पाएँ', 'अपना यूज़रनेम और अवतार चुनें'],
+	},
+	/** What the finished story's icon buttons do, in the sheet each one opens. */
+	storyActions: {
+		copyBody: 'शीर्षक और आपके शब्दों वाली पूरी कहानी कॉपी करता है, ताकि आप इसे किसी चैट या नोट में पेस्ट कर सकें।',
+		playAgainBody: 'उसी कहानी के लिए नए शब्द भरें। पूरा होने तक कहानी छिपी रहती है।',
+		newRoundBody: 'इस कहानी का एक और राउंड खेलें। शुरू करने से पहले आप खिलाड़ी बदल सकते हैं।',
+	},
+	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
+	socialSignIn: {
+		continueWithGoogle: 'Google से जारी रखें',
+		continueWithEmail: 'ईमेल से जारी रखें',
+	},
+	/** Who can see a story: "Everyone" (Community) or "Only me". */
+	visibility: {
+		whoCanSee: 'इसे कौन देख सकता है?',
+		everyone: 'सभी',
+		onlyMe: 'सिर्फ़ मैं',
+		onlyMeSub: 'सिर्फ़ आप इसे अपनी प्रोफ़ाइल से देख और खेल सकते हैं। आप इसे बाद में सबके साथ साझा कर सकते हैं।',
+		savePrivately: 'निजी रूप से सहेजें',
+		savedPrivately: 'निजी रूप से सहेजा गया',
+		savedPrivatelySub: 'यह आपकी प्रोफ़ाइल पर आपकी कहानियों में मिलेगी।',
+		privateLabel: 'निजी',
+		publicLabel: 'सार्वजनिक',
+		makePrivate: 'निजी बनाएँ',
+		makePrivateBody: 'यह कम्युनिटी और आपकी सार्वजनिक प्रोफ़ाइल से हट जाएगी। सिर्फ़ आप इसे देख और खेल सकते हैं।',
+		makePublic: 'सबके साथ साझा करें',
+		makePublicBody: 'यह कम्युनिटी में और आपकी प्रोफ़ाइल पर सबको दिखेगी।',
+		notReady: 'निजी कहानियाँ अभी उपलब्ध नहीं हैं। अगले अपडेट के बाद फिर कोशिश करें।',
 	},
 };

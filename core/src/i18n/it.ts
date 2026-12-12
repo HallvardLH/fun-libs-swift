@@ -1,6 +1,6 @@
 // Italian UI strings, informal "tu". Same keys as ./en.ts.
 // "Plays" are "partite", "blanks" are "spazi", "libs" are "storie".
-import type { PackId } from '../lib/types';
+import type { PackId } from '../types';
 import type { Strings } from './en';
 
 const n = (count: number, one: string, many: string) => `${count} ${count === 1 ? one : many}`;
@@ -635,5 +635,42 @@ export const it: Strings = {
 		and: 'e la nostra',
 		downloadData: 'Scarica i miei dati',
 		dataEmpty: 'Ancora niente da scaricare.',
+	},
+	/** Shown to guests on the Create, AI and Profile tabs: what an account lets them do there. */
+	guest: {
+		createTitle: 'Scrivi le tue storie',
+		create: ['Scrivi una storia con spazi vuoti che gli altri riempiono', 'Pubblicala nella Community perché tutti possano giocarci', 'Le bozze si salvano mentre scrivi, così puoi finire dopo'],
+		aiTitle: 'Crea una storia con l’IA',
+		/** The last line counts the free AI stories a month. */
+		ai: (freeLimit: number) => ['Descrivi un compleanno, una gita scolastica o una battuta tra amici', 'L’IA ne scrive una storia Fun Libs in pochi secondi', `${freeLimit} storie IA gratis ogni mese`],
+		profile: ['Guarda quante volte le tue storie vengono giocate e apprezzate', 'Ritrova in un unico posto le storie che ti sono piaciute', 'Scegli il tuo nome utente e il tuo avatar'],
+	},
+	/** What the finished story's icon buttons do, in the sheet each one opens. */
+	storyActions: {
+		copyBody: 'Copia il titolo e tutta la storia con le tue parole, da incollare in una chat o in una nota.',
+		playAgainBody: 'Inserisci parole nuove nella stessa storia. La storia resta nascosta finché non hai finito.',
+		newRoundBody: 'Giocate un altro round di questa storia. Puoi cambiare i giocatori prima di iniziare.',
+	},
+	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
+	socialSignIn: {
+		continueWithGoogle: 'Continua con Google',
+		continueWithEmail: 'Continua con l’email',
+	},
+	/** Who can see a story: "Everyone" (Community) or "Only me". */
+	visibility: {
+		whoCanSee: 'Chi può vederla?',
+		everyone: 'Tutti',
+		onlyMe: 'Solo io',
+		onlyMeSub: 'Solo tu puoi vederla e giocarla, dal tuo profilo. Potrai condividerla con tutti più tardi.',
+		savePrivately: 'Salva in privato',
+		savedPrivately: 'Salvata in privato',
+		savedPrivatelySub: 'La trovi tra le tue storie, nel tuo profilo.',
+		privateLabel: 'Privata',
+		publicLabel: 'Pubblica',
+		makePrivate: 'Rendi privata',
+		makePrivateBody: 'Esce dalla Community e dal tuo profilo pubblico. Solo tu puoi vederla e giocarla.',
+		makePublic: 'Condividi con tutti',
+		makePublicBody: 'Compare nella Community e sul tuo profilo per tutti.',
+		notReady: 'Le storie private non sono ancora disponibili. Riprova dopo il prossimo aggiornamento.',
 	},
 };

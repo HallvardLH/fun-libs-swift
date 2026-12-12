@@ -1,7 +1,7 @@
 // Indonesian UI strings, casual "kamu". Same keys as ./en.ts.
 // "Stories" are "cerita", "blanks" are "isian", shared "plays" are "hasil main" (a play count is "kali main"), "packs" are "paket".
 // Indonesian has no plural forms after numbers: "1 cerita", "3 cerita". Strings that the screens split around a highlighted word are worded to read well in that order.
-import type { PackId } from '../lib/types';
+import type { PackId } from '../types';
 import type { Strings } from './en';
 
 const n = (count: number, word: string) => `${count} ${word}`;
@@ -632,5 +632,42 @@ export const id: Strings = {
 		and: 'dan',
 		downloadData: 'Unduh dataku',
 		dataEmpty: 'Belum ada yang bisa diunduh.',
+	},
+	/** Shown to guests on the Create, AI and Profile tabs: what an account lets them do there. */
+	guest: {
+		createTitle: 'Tulis ceritamu sendiri',
+		create: ['Tulis cerita dengan bagian kosong untuk diisi orang lain', 'Terbitkan di Komunitas agar semua orang bisa memainkannya', 'Draf tersimpan saat kamu mengetik, jadi bisa dilanjutkan nanti'],
+		aiTitle: 'Bikin cerita dengan AI',
+		/** The last line counts the free AI stories a month. */
+		ai: (freeLimit: number) => ['Ceritakan ulang tahun, karyawisata kelas, atau lelucon internal', 'AI menulis cerita Fun Libs tentang itu dalam hitungan detik', `${freeLimit} cerita AI gratis setiap bulan`],
+		profile: ['Lihat seberapa sering ceritamu dimainkan dan disukai', 'Temukan cerita yang kamu sukai di satu tempat', 'Pilih nama pengguna dan avatarmu sendiri'],
+	},
+	/** What the finished story's icon buttons do, in the sheet each one opens. */
+	storyActions: {
+		copyBody: 'Menyalin judul dan seluruh cerita dengan kata-katamu, agar bisa ditempel di obrolan atau catatan.',
+		playAgainBody: 'Isi kata-kata baru untuk cerita yang sama. Cerita tetap tersembunyi sampai kamu selesai.',
+		newRoundBody: 'Mainkan satu ronde lagi dari cerita ini. Kamu bisa mengganti pemain sebelum mulai.',
+	},
+	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
+	socialSignIn: {
+		continueWithGoogle: 'Lanjutkan dengan Google',
+		continueWithEmail: 'Lanjutkan dengan email',
+	},
+	/** Who can see a story: "Everyone" (Community) or "Only me". */
+	visibility: {
+		whoCanSee: 'Siapa yang bisa melihatnya?',
+		everyone: 'Semua orang',
+		onlyMe: 'Hanya saya',
+		onlyMeSub: 'Hanya kamu yang bisa melihat dan memainkannya, dari profilmu. Kamu bisa membagikannya ke semua orang nanti.',
+		savePrivately: 'Simpan secara pribadi',
+		savedPrivately: 'Disimpan secara pribadi',
+		savedPrivatelySub: 'Temukan di cerita-ceritamu di profil.',
+		privateLabel: 'Pribadi',
+		publicLabel: 'Publik',
+		makePrivate: 'Jadikan pribadi',
+		makePrivateBody: 'Cerita ini keluar dari Komunitas dan profil publikmu. Hanya kamu yang bisa melihat dan memainkannya.',
+		makePublic: 'Bagikan ke semua orang',
+		makePublicBody: 'Cerita ini muncul di Komunitas dan di profilmu untuk semua orang.',
+		notReady: 'Cerita pribadi belum tersedia. Coba lagi setelah pembaruan berikutnya.',
 	},
 };

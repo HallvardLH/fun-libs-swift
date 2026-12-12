@@ -83,7 +83,7 @@ private struct MyProfileView: View {
 	/// The story whose visibility is about to change, for the confirmation.
 	@State private var toChangeVisibility: Lib?
 
-	private var visibility: VisibilityStrings { VisibilityStrings.forLanguage(str.language) }
+	private var visibility: Strings.VisibilityGroup { str.visibility }
 
 	init(userID: String) {
 		self.userID = userID
@@ -270,7 +270,7 @@ private struct OwnedStoryRow: View {
 	@Environment(\.str) private var str
 
 	var body: some View {
-		let visibility = VisibilityStrings.forLanguage(str.language)
+		let visibility = str.visibility
 		let isPrivate = lib.isPrivate == true
 		VStack(alignment: .leading, spacing: 8) {
 			if let reason = lib.hiddenReason, !reason.isEmpty {

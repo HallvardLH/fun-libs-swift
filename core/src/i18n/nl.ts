@@ -1,6 +1,6 @@
 // Dutch UI strings, informal "je". Same keys as ./en.ts.
 // "Plays" are "rondes", "blanks" are "invulplekken", "libs" are "verhalen".
-import type { PackId } from '../lib/types';
+import type { PackId } from '../types';
 import type { Strings } from './en';
 
 const n = (count: number, one: string, many: string) => `${count} ${count === 1 ? one : many}`;
@@ -633,5 +633,42 @@ export const nl: Strings = {
 		and: 'en ons',
 		downloadData: 'Mijn gegevens downloaden',
 		dataEmpty: 'Er is nog niets om te downloaden.',
+	},
+	/** Shown to guests on the Create, AI and Profile tabs: what an account lets them do there. */
+	guest: {
+		createTitle: 'Schrijf je eigen verhalen',
+		create: ['Schrijf een verhaal met gaten die anderen invullen', 'Publiceer het in de Community zodat iedereen het kan spelen', 'Concepten worden bewaard terwijl je typt, zodat je later verder kunt'],
+		aiTitle: 'Maak een verhaal met AI',
+		/** The last line counts the free AI stories a month. */
+		ai: (freeLimit: number) => ['Beschrijf een verjaardag, een schoolreisje of een interne grap', 'AI schrijft er in een paar seconden een Fun Libs-verhaal over', `${freeLimit} gratis AI-verhalen per maand`],
+		profile: ['Zie hoe vaak je verhalen gespeeld en geliket worden', 'Vind de verhalen die je leuk vond op één plek', 'Kies je eigen gebruikersnaam en avatar'],
+	},
+	/** What the finished story's icon buttons do, in the sheet each one opens. */
+	storyActions: {
+		copyBody: 'Kopieert de titel en het hele verhaal met jouw woorden, zodat je het in een chat of notitie kunt plakken.',
+		playAgainBody: 'Vul nieuwe woorden in voor hetzelfde verhaal. Het verhaal blijft verborgen tot je klaar bent.',
+		newRoundBody: 'Speel nog een ronde van dit verhaal. Je kunt de spelers aanpassen voordat jullie beginnen.',
+	},
+	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
+	socialSignIn: {
+		continueWithGoogle: 'Doorgaan met Google',
+		continueWithEmail: 'Doorgaan met e-mail',
+	},
+	/** Who can see a story: "Everyone" (Community) or "Only me". */
+	visibility: {
+		whoCanSee: 'Wie kan het zien?',
+		everyone: 'Iedereen',
+		onlyMe: 'Alleen ik',
+		onlyMeSub: 'Alleen jij kunt het zien en spelen, via je profiel. Je kunt het later met iedereen delen.',
+		savePrivately: 'Privé opslaan',
+		savedPrivately: 'Privé opgeslagen',
+		savedPrivatelySub: 'Je vindt het bij je verhalen op je profiel.',
+		privateLabel: 'Privé',
+		publicLabel: 'Openbaar',
+		makePrivate: 'Privé maken',
+		makePrivateBody: 'Het verdwijnt uit Community en je openbare profiel. Alleen jij kunt het zien en spelen.',
+		makePublic: 'Met iedereen delen',
+		makePublicBody: 'Het verschijnt voor iedereen in Community en op je profiel.',
+		notReady: 'Privéverhalen zijn nog niet beschikbaar. Probeer het opnieuw na de volgende update.',
 	},
 };

@@ -273,7 +273,7 @@ enum API {
 			return try await write()
 		} catch let error where isMissingPrivateColumn(error) {
 			privateStoriesAvailable = false
-			throw MessageError(VisibilityStrings.forLanguage(strings.language).notReady)
+			throw MessageError(strings.visibility.notReady)
 		}
 	}
 

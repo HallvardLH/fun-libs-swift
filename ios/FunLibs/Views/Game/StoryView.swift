@@ -280,7 +280,7 @@ struct FinishedStoryView: View {
 	// MARK: Explanations
 
 	private func explanation(_ action: ExplainedAction) -> some View {
-		let text = StoryActionStrings.forLanguage(str.language)
+		let text = str.storyActions
 		let (title, systemImage, body): (String, String, String) = switch action {
 		case .copy: (str.story.copyStory, "doc.on.doc", text.copyBody)
 		case .playAgain: isParty

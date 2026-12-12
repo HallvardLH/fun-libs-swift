@@ -22,7 +22,7 @@ struct GoogleSignInButton: View {
 				Image("GoogleLogo")
 					.resizable()
 					.frame(width: 18, height: 18)
-				Text(SocialSignInStrings.continueWithGoogle(str.language))
+				Text(str.socialSignIn.continueWithGoogle)
 			}
 			.font(.system(size: 19, weight: .medium))
 			.foregroundStyle(Color(hex: 0x1F1F1F))

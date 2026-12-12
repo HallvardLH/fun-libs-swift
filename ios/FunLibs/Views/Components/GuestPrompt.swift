@@ -134,7 +134,7 @@ struct GuestPrompt: View {
 
 extension GuestPrompt {
 	static func create(_ str: Strings) -> GuestPrompt {
-		let text = GuestStrings.forLanguage(str.language)
+		let text = str.guest
 		return GuestPrompt(
 			systemImage: "pencil.and.scribble",
 			title: text.createTitle,
@@ -143,16 +143,16 @@ extension GuestPrompt {
 	}
 
 	static func ai(_ str: Strings) -> GuestPrompt {
-		let text = GuestStrings.forLanguage(str.language)
+		let text = str.guest
 		return GuestPrompt(
 			systemImage: "sparkles",
 			title: text.aiTitle,
-			features: zip(["text.bubble.fill", "wand.and.stars", "gift.fill"], text.aiLines(freeLimit: AIService.freeLimit)).map(Feature.init)
+			features: zip(["text.bubble.fill", "wand.and.stars", "gift.fill"], text.ai(AIService.freeLimit)).map(Feature.init)
 		)
 	}
 
 	static func profile(_ str: Strings) -> GuestPrompt {
-		let text = GuestStrings.forLanguage(str.language)
+		let text = str.guest
 		return GuestPrompt(
 			systemImage: "person.crop.circle.badge.plus",
 			title: str.profile.yourProfile,

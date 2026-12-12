@@ -1,7 +1,7 @@
 // Vietnamese UI strings, friendly "bạn". Same keys as ./en.ts.
 // "Stories" are "truyện", "blanks" are "chỗ trống", shared "plays" are "bản chơi" (a play count is "lượt chơi"), "packs" are "gói".
 // Vietnamese has no plural forms after numbers: "1 truyện", "3 truyện". Strings that the screens split around a highlighted word are worded to read well in that order.
-import type { PackId } from '../lib/types';
+import type { PackId } from '../types';
 import type { Strings } from './en';
 
 const n = (count: number, word: string) => `${count} ${word}`;
@@ -632,5 +632,42 @@ export const vi: Strings = {
 		and: 'và',
 		downloadData: 'Tải dữ liệu của tôi',
 		dataEmpty: 'Chưa có gì để tải xuống.',
+	},
+	/** Shown to guests on the Create, AI and Profile tabs: what an account lets them do there. */
+	guest: {
+		createTitle: 'Viết truyện của riêng bạn',
+		create: ['Viết truyện có chỗ trống để người khác điền vào', 'Đăng lên Cộng đồng để ai cũng chơi được', 'Bản nháp tự lưu khi bạn gõ, để viết tiếp sau'],
+		aiTitle: 'Tạo truyện bằng AI',
+		/** The last line counts the free AI stories a month. */
+		ai: (freeLimit: number) => ['Mô tả một sinh nhật, chuyến đi của lớp hay một câu đùa nội bộ', 'AI viết thành truyện Fun Libs chỉ trong vài giây', `${freeLimit} truyện AI miễn phí mỗi tháng`],
+		profile: ['Xem truyện của bạn được chơi và thích bao nhiêu lần', 'Tìm lại truyện bạn đã thích ở một chỗ', 'Tự chọn tên người dùng và ảnh đại diện'],
+	},
+	/** What the finished story's icon buttons do, in the sheet each one opens. */
+	storyActions: {
+		copyBody: 'Sao chép tiêu đề và toàn bộ câu chuyện với các từ của bạn, để dán vào cuộc trò chuyện hoặc ghi chú.',
+		playAgainBody: 'Điền từ mới cho cùng câu chuyện. Câu chuyện sẽ được ẩn cho đến khi bạn điền xong.',
+		newRoundBody: 'Chơi thêm một vòng với câu chuyện này. Bạn có thể đổi người chơi trước khi bắt đầu.',
+	},
+	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
+	socialSignIn: {
+		continueWithGoogle: 'Tiếp tục với Google',
+		continueWithEmail: 'Tiếp tục với email',
+	},
+	/** Who can see a story: "Everyone" (Community) or "Only me". */
+	visibility: {
+		whoCanSee: 'Ai có thể xem?',
+		everyone: 'Mọi người',
+		onlyMe: 'Chỉ mình tôi',
+		onlyMeSub: 'Chỉ bạn có thể xem và chơi nó, từ hồ sơ của bạn. Bạn có thể chia sẻ với mọi người sau.',
+		savePrivately: 'Lưu riêng tư',
+		savedPrivately: 'Đã lưu riêng tư',
+		savedPrivatelySub: 'Bạn sẽ thấy nó trong các câu chuyện trên hồ sơ của mình.',
+		privateLabel: 'Riêng tư',
+		publicLabel: 'Công khai',
+		makePrivate: 'Đặt riêng tư',
+		makePrivateBody: 'Nó sẽ rời khỏi Cộng đồng và hồ sơ công khai của bạn. Chỉ bạn có thể xem và chơi.',
+		makePublic: 'Chia sẻ với mọi người',
+		makePublicBody: 'Nó sẽ hiện trong Cộng đồng và trên hồ sơ của bạn cho mọi người.',
+		notReady: 'Truyện riêng tư chưa khả dụng. Hãy thử lại sau bản cập nhật tới.',
 	},
 };

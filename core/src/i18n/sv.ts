@@ -1,6 +1,6 @@
 // Swedish UI strings, informal "du". Same keys as ./en.ts.
 // "Plays" are "omgångar", "blanks" are "luckor", "libs" are "berättelser".
-import type { PackId } from '../lib/types';
+import type { PackId } from '../types';
 import type { Strings } from './en';
 
 const n = (count: number, one: string, many: string) => `${count} ${count === 1 ? one : many}`;
@@ -633,5 +633,42 @@ export const sv: Strings = {
 		and: 'och vår',
 		downloadData: 'Ladda ner mina uppgifter',
 		dataEmpty: 'Inget att ladda ner än.',
+	},
+	/** Shown to guests on the Create, AI and Profile tabs: what an account lets them do there. */
+	guest: {
+		createTitle: 'Skriv dina egna berättelser',
+		create: ['Skriv en berättelse med luckor som andra fyller i', 'Publicera den i Communityn så att alla kan spela den', 'Utkast sparas medan du skriver, så du kan bli klar senare'],
+		aiTitle: 'Gör en berättelse med AI',
+		/** The last line counts the free AI stories a month. */
+		ai: (freeLimit: number) => ['Beskriv ett kalas, en klassresa eller ett internskämt', 'AI skriver en Fun Libs-berättelse om det på några sekunder', `${freeLimit} gratis AI-berättelser varje månad`],
+		profile: ['Se hur ofta dina berättelser spelas och gillas', 'Hitta berättelserna du gillat på ett ställe', 'Välj ditt eget användarnamn och din avatar'],
+	},
+	/** What the finished story's icon buttons do, in the sheet each one opens. */
+	storyActions: {
+		copyBody: 'Kopierar titeln och hela berättelsen med dina ord, så att du kan klistra in den i en chatt eller anteckning.',
+		playAgainBody: 'Fyll i nya ord i samma berättelse. Berättelsen är dold tills du är klar.',
+		newRoundBody: 'Spela en ny runda av den här berättelsen. Du kan ändra spelarna innan ni börjar.',
+	},
+	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
+	socialSignIn: {
+		continueWithGoogle: 'Fortsätt med Google',
+		continueWithEmail: 'Fortsätt med e-post',
+	},
+	/** Who can see a story: "Everyone" (Community) or "Only me". */
+	visibility: {
+		whoCanSee: 'Vem kan se den?',
+		everyone: 'Alla',
+		onlyMe: 'Bara jag',
+		onlyMeSub: 'Bara du kan se och spela den, från din profil. Du kan dela den med alla senare.',
+		savePrivately: 'Spara privat',
+		savedPrivately: 'Sparad privat',
+		savedPrivatelySub: 'Du hittar den bland dina berättelser på profilen.',
+		privateLabel: 'Privat',
+		publicLabel: 'Offentlig',
+		makePrivate: 'Gör privat',
+		makePrivateBody: 'Den försvinner från Gemenskap och din offentliga profil. Bara du kan se och spela den.',
+		makePublic: 'Dela med alla',
+		makePublicBody: 'Den visas i Gemenskap och på din profil för alla.',
+		notReady: 'Privata berättelser finns inte än. Försök igen efter nästa uppdatering.',
 	},
 };

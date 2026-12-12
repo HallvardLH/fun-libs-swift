@@ -1,7 +1,7 @@
 // Portuguese UI strings, neutral so one version works in Brazil and Portugal (spelling of the 1990 agreement, words both
 // countries use, no gerunds, no "tu" or "você": buttons are infinitives or nouns and commands use the polite form).
 // Same keys as ./en.ts. "Plays" are "partidas", "blanks" are "lacunas", "libs" are "histórias".
-import type { PackId } from '../lib/types';
+import type { PackId } from '../types';
 import type { Strings } from './en';
 
 const n = (count: number, one: string, many: string) => `${count} ${count === 1 ? one : many}`;
@@ -634,5 +634,42 @@ export const pt: Strings = {
 		and: 'e a',
 		downloadData: 'Obter os meus dados',
 		dataEmpty: 'Ainda não há nada para obter.',
+	},
+	/** Shown to guests on the Create, AI and Profile tabs: what an account lets them do there. */
+	guest: {
+		createTitle: 'Escreva as suas próprias histórias',
+		create: ['Escreva uma história com espaços para os outros preencherem', 'Publique-a na Comunidade para todos jogarem', 'Os rascunhos são guardados enquanto escreve, para terminar depois'],
+		aiTitle: 'Crie uma história com IA',
+		/** The last line counts the free AI stories a month. */
+		ai: (freeLimit: number) => ['Descreva um aniversário, uma visita de estudo ou uma piada interna', 'A IA escreve uma história Fun Libs sobre isso em segundos', `${freeLimit} histórias com IA grátis todos os meses`],
+		profile: ['Veja quantas vezes as suas histórias são jogadas e gostadas', 'Encontre num só lugar as histórias de que gostou', 'Escolha o seu nome de utilizador e avatar'],
+	},
+	/** What the finished story's icon buttons do, in the sheet each one opens. */
+	storyActions: {
+		copyBody: 'Copia o título e a história completa com as suas palavras, para colar numa conversa ou nota.',
+		playAgainBody: 'Preencha palavras novas na mesma história. A história fica escondida até terminar.',
+		newRoundBody: 'Joguem outra ronda desta história. Pode mudar os jogadores antes de começar.',
+	},
+	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
+	socialSignIn: {
+		continueWithGoogle: 'Continuar com o Google',
+		continueWithEmail: 'Continuar com e-mail',
+	},
+	/** Who can see a story: "Everyone" (Community) or "Only me". */
+	visibility: {
+		whoCanSee: 'Quem a pode ver?',
+		everyone: 'Todos',
+		onlyMe: 'Só eu',
+		onlyMeSub: 'Só você a pode ver e jogar, a partir do seu perfil. Pode partilhá-la com todos mais tarde.',
+		savePrivately: 'Guardar em privado',
+		savedPrivately: 'Guardada em privado',
+		savedPrivatelySub: 'Encontra-a nas suas histórias, no seu perfil.',
+		privateLabel: 'Privada',
+		publicLabel: 'Pública',
+		makePrivate: 'Tornar privada',
+		makePrivateBody: 'Sai da Comunidade e do seu perfil público. Só você a pode ver e jogar.',
+		makePublic: 'Partilhar com todos',
+		makePublicBody: 'Aparece na Comunidade e no seu perfil para todos.',
+		notReady: 'As histórias privadas ainda não estão disponíveis. Tente de novo após a próxima atualização.',
 	},
 };

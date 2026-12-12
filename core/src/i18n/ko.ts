@@ -3,7 +3,7 @@
 // Korean has no plural forms, so counts use counters: "이야기 3개", "빈칸 3개", "단어 3개", "3번 플레이", "팔로워 3명".
 // Names and titles are never followed by a particle that depends on the final consonant ("님" or a reworded sentence instead).
 // Strings that the screens split around a highlighted word are worded to read well in that order.
-import type { PackId } from '../lib/types';
+import type { PackId } from '../types';
 import type { Strings } from './en';
 
 const words = (count: number) => `단어 ${count}개`;
@@ -638,5 +638,42 @@ export const ko: Strings = {
 		and: '및',
 		downloadData: '내 데이터 다운로드',
 		dataEmpty: '아직 다운로드할 데이터가 없어요.',
+	},
+	/** Shown to guests on the Create, AI and Profile tabs: what an account lets them do there. */
+	guest: {
+		createTitle: '나만의 이야기를 써 보세요',
+		create: ['다른 사람이 채울 빈칸이 있는 이야기를 써요', '커뮤니티에 공개해서 모두가 플레이할 수 있어요', '쓰는 동안 임시 저장되니 나중에 이어서 써요'],
+		aiTitle: 'AI로 이야기 만들기',
+		/** The last line counts the free AI stories a month. */
+		ai: (freeLimit: number) => ['생일, 수학여행, 우리끼리 농담을 설명해 보세요', 'AI가 몇 초 만에 Fun Libs 이야기로 만들어 줘요', `매달 무료 AI 이야기 ${freeLimit}개`],
+		profile: ['내 이야기가 얼마나 플레이되고 좋아요를 받았는지 봐요', '좋아요한 이야기를 한곳에서 찾아요', '사용자 이름과 아바타를 직접 골라요'],
+	},
+	/** What the finished story's icon buttons do, in the sheet each one opens. */
+	storyActions: {
+		copyBody: '제목과 내가 넣은 단어가 담긴 이야기 전체를 복사해서 채팅이나 메모에 붙여 넣을 수 있어요.',
+		playAgainBody: '같은 이야기에 새 단어를 채워요. 다 채울 때까지 이야기는 숨겨져 있어요.',
+		newRoundBody: '이 이야기로 한 라운드 더 해요. 시작하기 전에 플레이어를 바꿀 수 있어요.',
+	},
+	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
+	socialSignIn: {
+		continueWithGoogle: 'Google로 계속하기',
+		continueWithEmail: '이메일로 계속하기',
+	},
+	/** Who can see a story: "Everyone" (Community) or "Only me". */
+	visibility: {
+		whoCanSee: '누가 볼 수 있나요?',
+		everyone: '모두',
+		onlyMe: '나만',
+		onlyMeSub: '프로필에서 나만 보고 플레이할 수 있어요. 나중에 모두에게 공유할 수 있어요.',
+		savePrivately: '비공개로 저장',
+		savedPrivately: '비공개로 저장됨',
+		savedPrivatelySub: '프로필의 내 이야기에서 찾을 수 있어요.',
+		privateLabel: '비공개',
+		publicLabel: '공개',
+		makePrivate: '비공개로 전환',
+		makePrivateBody: '커뮤니티와 공개 프로필에서 사라져요. 나만 보고 플레이할 수 있어요.',
+		makePublic: '모두에게 공유',
+		makePublicBody: '커뮤니티와 내 프로필에서 모두에게 보여요.',
+		notReady: '비공개 이야기는 아직 사용할 수 없어요. 다음 업데이트 후 다시 시도해 주세요.',
 	},
 };

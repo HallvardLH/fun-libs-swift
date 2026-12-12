@@ -1,6 +1,6 @@
 // English UI strings. ./nb.ts must have the same shape, which TypeScript checks.
 // Story text, prompts and the game's hints aren't here: they follow the story's language, not the app's.
-import type { PackId } from '../lib/types';
+import type { PackId } from '../types';
 
 const n = (count: number, one: string, many: string) => `${count} ${count === 1 ? one : many}`;
 
@@ -634,6 +634,43 @@ export const en = {
 		and: 'and',
 		downloadData: 'Download my data',
 		dataEmpty: 'Nothing to download yet.',
+	},
+	/** Shown to guests on the Create, AI and Profile tabs: what an account lets them do there. */
+	guest: {
+		createTitle: 'Write your own stories',
+		create: ['Write a story with blanks for others to fill in', 'Publish it in Community for everyone to play', 'Drafts save as you type, so you can finish later'],
+		aiTitle: 'Make a story with AI',
+		/** The last line counts the free AI stories a month. */
+		ai: (freeLimit: number) => ['Describe a birthday, a class trip or an inside joke', 'AI writes a Fun Libs story about it in seconds', `${freeLimit} free AI stories every month`],
+		profile: ['See how often your stories are played and liked', 'Find the stories you liked in one place', 'Pick your own username and avatar'],
+	},
+	/** What the finished story's icon buttons do, in the sheet each one opens. */
+	storyActions: {
+		copyBody: 'Copies the title and the whole story with your words, so you can paste it into a chat or a note.',
+		playAgainBody: 'Fill in new words for the same story. The story stays hidden until you\'re done.',
+		newRoundBody: 'Play another round of this story. You can change the players before you start.',
+	},
+	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
+	socialSignIn: {
+		continueWithGoogle: 'Continue with Google',
+		continueWithEmail: 'Continue with email',
+	},
+	/** Who can see a story: "Everyone" (Community) or "Only me". */
+	visibility: {
+		whoCanSee: 'Who can see it?',
+		everyone: 'Everyone',
+		onlyMe: 'Only me',
+		onlyMeSub: 'Only you can see and play it, from your profile. You can share it with everyone later.',
+		savePrivately: 'Save privately',
+		savedPrivately: 'Saved privately',
+		savedPrivatelySub: 'Find it under your stories on your profile.',
+		privateLabel: 'Private',
+		publicLabel: 'Public',
+		makePrivate: 'Make private',
+		makePrivateBody: 'It leaves Community and your public profile. Only you can see and play it.',
+		makePublic: 'Share with everyone',
+		makePublicBody: 'It shows up in Community and on your profile for everyone.',
+		notReady: 'Private stories aren\'t available yet. Try again after the next update.',
 	},
 };
 

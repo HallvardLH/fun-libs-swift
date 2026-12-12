@@ -1,7 +1,7 @@
 // Malay (Malaysian standard Bahasa Melayu) UI strings, polite "anda". Same keys as ./en.ts.
 // "Stories" are "cerita", "blanks" are "tempat kosong", shared "plays" are "permainan" (a play count is "kali dimainkan"), "packs" are "pek".
 // Malay has no plural forms after numbers: "1 cerita", "3 cerita". Strings that the screens split around a highlighted word are worded to read well in that order.
-import type { PackId } from '../lib/types';
+import type { PackId } from '../types';
 import type { Strings } from './en';
 
 const n = (count: number, word: string) => `${count} ${word}`;
@@ -632,5 +632,42 @@ export const ms: Strings = {
 		and: 'dan',
 		downloadData: 'Muat turun data saya',
 		dataEmpty: 'Belum ada apa-apa untuk dimuat turun.',
+	},
+	/** Shown to guests on the Create, AI and Profile tabs: what an account lets them do there. */
+	guest: {
+		createTitle: 'Tulis cerita anda sendiri',
+		create: ['Tulis cerita dengan tempat kosong untuk diisi orang lain', 'Terbitkan dalam Komuniti supaya semua orang boleh bermain', 'Draf disimpan semasa anda menaip, jadi boleh habiskan kemudian'],
+		aiTitle: 'Cipta cerita dengan AI',
+		/** The last line counts the free AI stories a month. */
+		ai: (freeLimit: number) => ['Terangkan hari jadi, lawatan kelas atau jenaka dalaman', 'AI menulis cerita Fun Libs tentangnya dalam beberapa saat', `${freeLimit} cerita AI percuma setiap bulan`],
+		profile: ['Lihat berapa kerap cerita anda dimainkan dan disukai', 'Cari cerita yang anda suka di satu tempat', 'Pilih nama pengguna dan avatar anda sendiri'],
+	},
+	/** What the finished story's icon buttons do, in the sheet each one opens. */
+	storyActions: {
+		copyBody: 'Menyalin tajuk dan seluruh cerita dengan perkataan anda, supaya boleh ditampal dalam sembang atau nota.',
+		playAgainBody: 'Isi perkataan baharu untuk cerita yang sama. Cerita kekal tersembunyi sehingga anda selesai.',
+		newRoundBody: 'Main satu pusingan lagi cerita ini. Anda boleh menukar pemain sebelum bermula.',
+	},
+	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
+	socialSignIn: {
+		continueWithGoogle: 'Teruskan dengan Google',
+		continueWithEmail: 'Teruskan dengan e-mel',
+	},
+	/** Who can see a story: "Everyone" (Community) or "Only me". */
+	visibility: {
+		whoCanSee: 'Siapa boleh melihatnya?',
+		everyone: 'Semua orang',
+		onlyMe: 'Saya sahaja',
+		onlyMeSub: 'Hanya anda boleh melihat dan memainkannya, dari profil anda. Anda boleh berkongsinya dengan semua orang kemudian.',
+		savePrivately: 'Simpan secara peribadi',
+		savedPrivately: 'Disimpan secara peribadi',
+		savedPrivatelySub: 'Cari dalam cerita anda di profil.',
+		privateLabel: 'Peribadi',
+		publicLabel: 'Awam',
+		makePrivate: 'Jadikan peribadi',
+		makePrivateBody: 'Ia akan keluar dari Komuniti dan profil awam anda. Hanya anda boleh melihat dan memainkannya.',
+		makePublic: 'Kongsi dengan semua orang',
+		makePublicBody: 'Ia akan muncul dalam Komuniti dan di profil anda untuk semua orang.',
+		notReady: 'Cerita peribadi belum tersedia lagi. Cuba lagi selepas kemas kini seterusnya.',
 	},
 };

@@ -1,7 +1,7 @@
 // Simplified Chinese UI strings, friendly "你". Same keys as ./en.ts.
 // "Stories" are "故事", "blanks" are "空格", shared "plays" are "玩家作品" (a play count is "次游玩"), "packs" are "故事包".
 // Chinese has no plural forms, so counts are just "3 个故事". Strings that the screens split around a highlighted word are worded to read well in that order.
-import type { PackId } from '../lib/types';
+import type { PackId } from '../types';
 import type { Strings } from './en';
 
 const n = (count: number, word: string) => `${count} 个${word}`;
@@ -634,5 +634,42 @@ export const zh: Strings = {
 		and: '和',
 		downloadData: '下载我的数据',
 		dataEmpty: '暂时没有可下载的内容。',
+	},
+	/** Shown to guests on the Create, AI and Profile tabs: what an account lets them do there. */
+	guest: {
+		createTitle: '写你自己的故事',
+		create: ['写一个带空格的故事，让别人来填', '发布到社区，让所有人都能玩', '边写边自动保存草稿，随时回来继续'],
+		aiTitle: '用 AI 写故事',
+		/** The last line counts the free AI stories a month. */
+		ai: (freeLimit: number) => ['描述一个生日、一次班级出游或一个圈内梗', 'AI 几秒钟就能写出一个 Fun Libs 故事', `每月 ${freeLimit} 个免费 AI 故事`],
+		profile: ['查看你的故事被玩和被点赞了多少次', '在一个地方找到你点赞过的故事', '选择你自己的用户名和头像'],
+	},
+	/** What the finished story's icon buttons do, in the sheet each one opens. */
+	storyActions: {
+		copyBody: '复制标题和填入你的词语的完整故事，方便粘贴到聊天或备忘录中。',
+		playAgainBody: '为同一个故事填入新的词语。完成之前故事会一直隐藏。',
+		newRoundBody: '再玩一轮这个故事。开始前可以更换玩家。',
+	},
+	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
+	socialSignIn: {
+		continueWithGoogle: '使用 Google 继续',
+		continueWithEmail: '使用电子邮件继续',
+	},
+	/** Who can see a story: "Everyone" (Community) or "Only me". */
+	visibility: {
+		whoCanSee: '谁可以看到？',
+		everyone: '所有人',
+		onlyMe: '仅自己',
+		onlyMeSub: '只有你能在个人主页上查看和玩这个故事。你之后可以再分享给所有人。',
+		savePrivately: '私密保存',
+		savedPrivately: '已私密保存',
+		savedPrivatelySub: '可以在个人主页的故事中找到它。',
+		privateLabel: '私密',
+		publicLabel: '公开',
+		makePrivate: '设为私密',
+		makePrivateBody: '它会从社区和你的公开主页中移除。只有你能查看和玩。',
+		makePublic: '分享给所有人',
+		makePublicBody: '所有人都能在社区和你的主页上看到它。',
+		notReady: '私密故事暂不可用。请在下次更新后再试。',
 	},
 };

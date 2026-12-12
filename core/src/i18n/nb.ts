@@ -1,5 +1,5 @@
 // Norwegian (Bokmål) UI strings. Same keys as ./en.ts.
-import type { PackId } from '../lib/types';
+import type { PackId } from '../types';
 import type { Strings } from './en';
 
 const n = (count: number, one: string, many: string) => `${count} ${count === 1 ? one : many}`;
@@ -631,5 +631,42 @@ export const nb: Strings = {
 		and: 'og',
 		downloadData: 'Last ned dataene mine',
 		dataEmpty: 'Ingenting å laste ned ennå.',
+	},
+	/** Shown to guests on the Create, AI and Profile tabs: what an account lets them do there. */
+	guest: {
+		createTitle: 'Skriv dine egne historier',
+		create: ['Skriv en historie med tomrom som andre fyller inn', 'Publiser den i Fellesskap så alle kan spille den', 'Utkast lagres mens du skriver, så du kan fullføre senere'],
+		aiTitle: 'Lag en historie med KI',
+		/** The last line counts the free AI stories a month. */
+		ai: (freeLimit: number) => ['Beskriv en bursdag, en klassetur eller en intern spøk', 'KI skriver en Fun Libs-historie om det på sekunder', `${freeLimit} gratis KI-historier hver måned`],
+		profile: ['Se hvor ofte historiene dine blir spilt og likt', 'Finn historiene du har likt på ett sted', 'Velg ditt eget brukernavn og avatar'],
+	},
+	/** What the finished story's icon buttons do, in the sheet each one opens. */
+	storyActions: {
+		copyBody: 'Kopierer tittelen og hele historien med ordene dine, så du kan lime den inn i en chat eller et notat.',
+		playAgainBody: 'Fyll inn nye ord i den samme historien. Historien er skjult til du er ferdig.',
+		newRoundBody: 'Spill en ny runde av denne historien. Du kan endre spillerne før dere starter.',
+	},
+	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
+	socialSignIn: {
+		continueWithGoogle: 'Fortsett med Google',
+		continueWithEmail: 'Fortsett med e-post',
+	},
+	/** Who can see a story: "Everyone" (Community) or "Only me". */
+	visibility: {
+		whoCanSee: 'Hvem kan se den?',
+		everyone: 'Alle',
+		onlyMe: 'Bare meg',
+		onlyMeSub: 'Bare du kan se og spille den, fra profilen din. Du kan dele den med alle senere.',
+		savePrivately: 'Lagre privat',
+		savedPrivately: 'Lagret privat',
+		savedPrivatelySub: 'Du finner den under historiene dine på profilen.',
+		privateLabel: 'Privat',
+		publicLabel: 'Offentlig',
+		makePrivate: 'Gjør privat',
+		makePrivateBody: 'Den forsvinner fra Fellesskap og den offentlige profilen din. Bare du kan se og spille den.',
+		makePublic: 'Del med alle',
+		makePublicBody: 'Den vises i Fellesskap og på profilen din for alle.',
+		notReady: 'Private historier er ikke tilgjengelige ennå. Prøv igjen etter neste oppdatering.',
 	},
 };

@@ -28,7 +28,7 @@ struct PublishSheet: View {
 		let isPrivate: Bool
 	}
 
-	private var visibility: VisibilityStrings { VisibilityStrings.forLanguage(str.language) }
+	private var visibility: Strings.VisibilityGroup { str.visibility }
 
 	/// New stories are tagged with the app language unless the author picks another.
 	private var language: Language { editor.language ?? languages.language }

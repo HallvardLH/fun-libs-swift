@@ -2,7 +2,7 @@
 // "Stories" are "เรื่อง", "blanks" are "ช่องว่าง", shared "plays" are "ผลงาน" (a play count is "ครั้ง"), "packs" are "แพ็ก".
 // Thai has no plural forms, so counts are just "3 เรื่อง". Thai has no full stop either: sentences are separated by a space.
 // Strings that the screens split around a highlighted word are worded to read well in that order.
-import type { PackId } from '../lib/types';
+import type { PackId } from '../types';
 import type { Strings } from './en';
 
 const n = (count: number, word: string) => `${count} ${word}`;
@@ -635,5 +635,42 @@ export const th: Strings = {
 		and: 'และ',
 		downloadData: 'ดาวน์โหลดข้อมูลของฉัน',
 		dataEmpty: 'ยังไม่มีข้อมูลให้ดาวน์โหลด',
+	},
+	/** Shown to guests on the Create, AI and Profile tabs: what an account lets them do there. */
+	guest: {
+		createTitle: 'เขียนเรื่องของคุณเอง',
+		create: ['เขียนเรื่องที่มีช่องว่างให้คนอื่นเติม', 'เผยแพร่ในชุมชนให้ทุกคนเล่นได้', 'ฉบับร่างบันทึกอัตโนมัติขณะพิมพ์ กลับมาเขียนต่อได้'],
+		aiTitle: 'สร้างเรื่องด้วย AI',
+		/** The last line counts the free AI stories a month. */
+		ai: (freeLimit: number) => ['เล่าถึงวันเกิด ทริปกับเพื่อนร่วมชั้น หรือมุกในกลุ่ม', 'AI จะเขียนเป็นเรื่อง Fun Libs ให้ในไม่กี่วินาที', `เรื่อง AI ฟรี ${freeLimit} เรื่องทุกเดือน`],
+		profile: ['ดูว่าเรื่องของคุณถูกเล่นและถูกใจกี่ครั้ง', 'เจอเรื่องที่คุณถูกใจได้ในที่เดียว', 'เลือกชื่อผู้ใช้และอวาตาร์ของคุณเอง'],
+	},
+	/** What the finished story's icon buttons do, in the sheet each one opens. */
+	storyActions: {
+		copyBody: 'คัดลอกชื่อเรื่องและเรื่องทั้งหมดพร้อมคำของคุณ เพื่อนำไปวางในแชตหรือโน้ต',
+		playAgainBody: 'เติมคำใหม่ให้เรื่องเดิม เรื่องจะถูกซ่อนไว้จนกว่าคุณจะเติมเสร็จ',
+		newRoundBody: 'เล่นเรื่องนี้อีกรอบ คุณเปลี่ยนผู้เล่นได้ก่อนเริ่ม',
+	},
+	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
+	socialSignIn: {
+		continueWithGoogle: 'ดำเนินการต่อด้วย Google',
+		continueWithEmail: 'ดำเนินการต่อด้วยอีเมล',
+	},
+	/** Who can see a story: "Everyone" (Community) or "Only me". */
+	visibility: {
+		whoCanSee: 'ใครดูได้บ้าง?',
+		everyone: 'ทุกคน',
+		onlyMe: 'เฉพาะฉัน',
+		onlyMeSub: 'มีแค่คุณที่ดูและเล่นได้จากโปรไฟล์ของคุณ คุณแชร์ให้ทุกคนได้ภายหลัง',
+		savePrivately: 'บันทึกแบบส่วนตัว',
+		savedPrivately: 'บันทึกแบบส่วนตัวแล้ว',
+		savedPrivatelySub: 'ดูได้ในเรื่องของคุณบนโปรไฟล์',
+		privateLabel: 'ส่วนตัว',
+		publicLabel: 'สาธารณะ',
+		makePrivate: 'ตั้งเป็นส่วนตัว',
+		makePrivateBody: 'เรื่องนี้จะหายจากชุมชนและโปรไฟล์สาธารณะของคุณ มีแค่คุณที่ดูและเล่นได้',
+		makePublic: 'แชร์ให้ทุกคน',
+		makePublicBody: 'เรื่องนี้จะแสดงในชุมชนและบนโปรไฟล์ของคุณให้ทุกคนเห็น',
+		notReady: 'ยังใช้เรื่องส่วนตัวไม่ได้ ลองอีกครั้งหลังการอัปเดตครั้งถัดไป',
 	},
 };

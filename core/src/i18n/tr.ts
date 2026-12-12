@@ -2,7 +2,7 @@
 // "Stories" are "hikâye", "blanks" are "boşluk", shared "plays" are "oynanış" (a play count is "oynanma"), "packs" are "paket".
 // Turkish uses singular nouns after numbers: "1 hikâye", "3 hikâye". Names and titles never take a case ending directly (vowel harmony):
 // the strings use "Yazan: X", "X adlı kullanıcı" or "X hikâyesi" instead. Strings that the screens split around a highlighted word are worded to read well in that order.
-import type { PackId } from '../lib/types';
+import type { PackId } from '../types';
 import type { Strings } from './en';
 
 const n = (count: number, word: string) => `${count} ${word}`;
@@ -638,5 +638,42 @@ export const tr: Strings = {
 		and: 've',
 		downloadData: 'Verilerimi indir',
 		dataEmpty: 'Henüz indirilecek bir şey yok.',
+	},
+	/** Shown to guests on the Create, AI and Profile tabs: what an account lets them do there. */
+	guest: {
+		createTitle: 'Kendi hikâyelerini yaz',
+		create: ['Başkalarının dolduracağı boşluklu bir hikâye yaz', 'Herkes oynayabilsin diye Topluluk’ta yayımla', 'Taslaklar sen yazarken kaydedilir, sonra bitirebilirsin'],
+		aiTitle: 'AI ile hikâye yap',
+		/** The last line counts the free AI stories a month. */
+		ai: (freeLimit: number) => ['Bir doğum gününü, sınıf gezisini ya da bir iç şakayı anlat', 'AI saniyeler içinde bunu bir Fun Libs hikâyesine çevirir', `Her ay ${freeLimit} ücretsiz AI hikâyesi`],
+		profile: ['Hikâyelerinin ne kadar oynandığını ve beğenildiğini gör', 'Beğendiğin hikâyeleri tek yerde bul', 'Kendi kullanıcı adını ve avatarını seç'],
+	},
+	/** What the finished story's icon buttons do, in the sheet each one opens. */
+	storyActions: {
+		copyBody: 'Başlığı ve senin kelimelerinle tüm hikâyeyi kopyalar; bir sohbete ya da nota yapıştırabilirsin.',
+		playAgainBody: 'Aynı hikâyeye yeni kelimeler yaz. Hikâye sen bitirene kadar gizli kalır.',
+		newRoundBody: 'Bu hikâyeyle bir tur daha oynayın. Başlamadan önce oyuncuları değiştirebilirsin.',
+	},
+	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
+	socialSignIn: {
+		continueWithGoogle: 'Google ile devam et',
+		continueWithEmail: 'E-posta ile devam et',
+	},
+	/** Who can see a story: "Everyone" (Community) or "Only me". */
+	visibility: {
+		whoCanSee: 'Kimler görebilir?',
+		everyone: 'Herkes',
+		onlyMe: 'Yalnızca ben',
+		onlyMeSub: 'Yalnızca sen profilinden görebilir ve oynayabilirsin. Daha sonra herkesle paylaşabilirsin.',
+		savePrivately: 'Gizli kaydet',
+		savedPrivately: 'Gizli kaydedildi',
+		savedPrivatelySub: 'Profilindeki hikâyelerinde bulabilirsin.',
+		privateLabel: 'Gizli',
+		publicLabel: 'Herkese açık',
+		makePrivate: 'Gizli yap',
+		makePrivateBody: 'Topluluk\'tan ve herkese açık profilinden kalkar. Yalnızca sen görebilir ve oynayabilirsin.',
+		makePublic: 'Herkesle paylaş',
+		makePublicBody: 'Topluluk\'ta ve profilinde herkese görünür.',
+		notReady: 'Gizli hikâyeler henüz kullanılamıyor. Bir sonraki güncellemeden sonra tekrar dene.',
 	},
 };

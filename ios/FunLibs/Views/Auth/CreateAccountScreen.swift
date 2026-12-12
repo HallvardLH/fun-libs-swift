@@ -21,7 +21,7 @@ struct CreateAccountScreen: View {
 				AppleSignInButton(onSignedIn: done, onError: show)
 				GoogleSignInButton(onSignedIn: done, onError: show)
 				Button(action: continueWithEmail) {
-					Label(SocialSignInStrings.continueWithEmail(str.language), systemImage: "envelope.fill")
+					Label(str.socialSignIn.continueWithEmail, systemImage: "envelope.fill")
 						.font(.system(size: 19, weight: .medium))
 						.frame(maxWidth: .infinity)
 				}

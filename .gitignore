@@ -8,5 +8,19 @@ DerivedData/
 *.p8
 .DS_Store
 xcuserdata/
-tools/core/node_modules/
+
 FunLibs/Info.plist
+core/node_modules/
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/.kotlin/
+android/captures/
+*.apk
+*.aab
+*.jks
+*.keystore

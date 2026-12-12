@@ -1,7 +1,7 @@
 // Russian UI strings, informal "ты". Same keys as ./en.ts.
 // "Plays" are "партии", "blanks" are "пропуски", "libs" are "истории".
 // Names and titles are interpolated in the nominative ("Автор: X", "пользователя X"), never declined.
-import type { PackId } from '../lib/types';
+import type { PackId } from '../types';
 import type { Strings } from './en';
 
 /** Picks the Russian plural form: 1, 21 история; 2–4, 22 истории; 5–20, 11–14 историй. */
@@ -647,5 +647,42 @@ export const ru: Strings = {
 		and: 'и',
 		downloadData: 'Скачать мои данные',
 		dataEmpty: 'Пока нечего скачивать.',
+	},
+	/** Shown to guests on the Create, AI and Profile tabs: what an account lets them do there. */
+	guest: {
+		createTitle: 'Пиши свои истории',
+		create: ['Напиши историю с пропусками, которые заполнят другие', 'Опубликуй её в Сообществе, чтобы все могли играть', 'Черновики сохраняются по ходу, можно закончить позже'],
+		aiTitle: 'Создай историю с ИИ',
+		/** The last line counts the free AI stories a month. */
+		ai: (freeLimit: number) => ['Опиши день рождения, школьную поездку или шутку для своих', 'ИИ за секунды напишет об этом историю Fun Libs', `Бесплатные истории с ИИ каждый месяц: ${freeLimit}`],
+		profile: ['Смотри, сколько раз твои истории сыграли и лайкнули', 'Все понравившиеся истории в одном месте', 'Выбери своё имя пользователя и аватар'],
+	},
+	/** What the finished story's icon buttons do, in the sheet each one opens. */
+	storyActions: {
+		copyBody: 'Копирует название и всю историю с вашими словами, чтобы вставить её в чат или заметку.',
+		playAgainBody: 'Впишите новые слова в ту же историю. История скрыта, пока вы не закончите.',
+		newRoundBody: 'Сыграйте ещё один раунд этой истории. Перед началом можно изменить игроков.',
+	},
+	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
+	socialSignIn: {
+		continueWithGoogle: 'Продолжить с Google',
+		continueWithEmail: 'Продолжить с эл. почтой',
+	},
+	/** Who can see a story: "Everyone" (Community) or "Only me". */
+	visibility: {
+		whoCanSee: 'Кто может видеть?',
+		everyone: 'Все',
+		onlyMe: 'Только я',
+		onlyMeSub: 'Только вы можете видеть и играть в неё — в своём профиле. Позже можно поделиться со всеми.',
+		savePrivately: 'Сохранить приватно',
+		savedPrivately: 'Сохранено приватно',
+		savedPrivatelySub: 'Она будет среди ваших историй в профиле.',
+		privateLabel: 'Приватная',
+		publicLabel: 'Публичная',
+		makePrivate: 'Сделать приватной',
+		makePrivateBody: 'Она исчезнет из Сообщества и вашего публичного профиля. Только вы сможете видеть и играть в неё.',
+		makePublic: 'Поделиться со всеми',
+		makePublicBody: 'Она появится в Сообществе и в вашем профиле для всех.',
+		notReady: 'Приватные истории пока недоступны. Попробуйте после следующего обновления.',
 	},
 };

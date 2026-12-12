@@ -32,7 +32,7 @@ const LANGUAGES: { code: Exclude<GameLanguage, 'en'>; name: string }[] = [
 ];
 
 for (const { code, name } of LANGUAGES) {
-	const raw = readFileSync(join(__dirname, `../../../supabase/official/${code}.md`), 'utf8').replace(/\r\n/g, '\n');
+	const raw = readFileSync(join(__dirname, `../../../../supabase/official/${code}.md`), 'utf8').replace(/\r\n/g, '\n');
 	const stories = raw
 		.split(/^## /m)
 		.slice(1)

@@ -3,7 +3,7 @@
 // Buttons use the polite "-வும்" form (சேமிக்கவும்), sentences the "-ங்கள்" form (முயலுங்கள்).
 // Tamil puts verbs last, so strings that the screens split around a highlighted word are worded to read well in that order.
 // Interpolated names never take a case ending: they stand alone after a colon, or before "என்பவரை" and the like.
-import type { PackId } from '../lib/types';
+import type { PackId } from '../types';
 import type { Strings } from './en';
 
 const n = (count: number, one: string, many: string) => `${count} ${count === 1 ? one : many}`;
@@ -647,5 +647,42 @@ export const ta: Strings = {
 		and: 'மற்றும்',
 		downloadData: 'என் தரவைப் பதிவிறக்கு',
 		dataEmpty: 'இப்போது பதிவிறக்க எதுவும் இல்லை.',
+	},
+	/** Shown to guests on the Create, AI and Profile tabs: what an account lets them do there. */
+	guest: {
+		createTitle: 'உங்கள் சொந்தக் கதைகளை எழுதுங்கள்',
+		create: ['மற்றவர்கள் நிரப்ப இடைவெளிகளுடன் ஒரு கதையை எழுதுங்கள்', 'எல்லோரும் விளையாட அதைச் சமூகத்தில் வெளியிடுங்கள்', 'தட்டச்சு செய்யும்போதே வரைவு சேமிக்கப்படும், பிறகு முடிக்கலாம்'],
+		aiTitle: 'AI மூலம் கதை உருவாக்குங்கள்',
+		/** The last line counts the free AI stories a month. */
+		ai: (freeLimit: number) => ['ஒரு பிறந்தநாள், பள்ளிச் சுற்றுலா அல்லது உங்களுக்குள்ளான நகைச்சுவையை விவரியுங்கள்', 'AI சில நொடிகளில் அதைப் பற்றி ஒரு Fun Libs கதை எழுதும்', `ஒவ்வொரு மாதமும் ${freeLimit} இலவச AI கதைகள்`],
+		profile: ['உங்கள் கதைகள் எத்தனை முறை விளையாடப்பட்டன, விரும்பப்பட்டன என்று பாருங்கள்', 'நீங்கள் விரும்பிய கதைகளை ஒரே இடத்தில் காணுங்கள்', 'உங்கள் பயனர்பெயரையும் அவதாரத்தையும் தேர்ந்தெடுங்கள்'],
+	},
+	/** What the finished story's icon buttons do, in the sheet each one opens. */
+	storyActions: {
+		copyBody: 'தலைப்பையும் உங்கள் சொற்களுடன் முழுக் கதையையும் நகலெடுக்கிறது, அரட்டையிலோ குறிப்பிலோ ஒட்டலாம்.',
+		playAgainBody: 'அதே கதைக்குப் புதிய சொற்களை நிரப்புங்கள். முடிக்கும் வரை கதை மறைந்திருக்கும்.',
+		newRoundBody: 'இந்தக் கதையை இன்னொரு சுற்று விளையாடுங்கள். தொடங்கும் முன் வீரர்களை மாற்றலாம்.',
+	},
+	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
+	socialSignIn: {
+		continueWithGoogle: 'Google மூலம் தொடரவும்',
+		continueWithEmail: 'மின்னஞ்சல் மூலம் தொடரவும்',
+	},
+	/** Who can see a story: "Everyone" (Community) or "Only me". */
+	visibility: {
+		whoCanSee: 'யார் பார்க்கலாம்?',
+		everyone: 'அனைவரும்',
+		onlyMe: 'நான் மட்டும்',
+		onlyMeSub: 'உங்கள் சுயவிவரத்திலிருந்து நீங்கள் மட்டுமே இதைப் பார்த்து விளையாடலாம். பின்னர் அனைவருடனும் பகிரலாம்.',
+		savePrivately: 'தனிப்பட்டதாகச் சேமி',
+		savedPrivately: 'தனிப்பட்டதாகச் சேமிக்கப்பட்டது',
+		savedPrivatelySub: 'உங்கள் சுயவிவரத்தில் உங்கள் கதைகளில் இதைக் காணலாம்.',
+		privateLabel: 'தனிப்பட்டது',
+		publicLabel: 'பொது',
+		makePrivate: 'தனிப்பட்டதாக்கு',
+		makePrivateBody: 'இது சமூகம் மற்றும் உங்கள் பொது சுயவிவரத்திலிருந்து நீக்கப்படும். நீங்கள் மட்டுமே பார்த்து விளையாடலாம்.',
+		makePublic: 'அனைவருடனும் பகிர்',
+		makePublicBody: 'இது சமூகத்திலும் உங்கள் சுயவிவரத்திலும் அனைவருக்கும் தெரியும்.',
+		notReady: 'தனிப்பட்ட கதைகள் இன்னும் கிடைக்கவில்லை. அடுத்த புதுப்பிப்புக்குப் பிறகு மீண்டும் முயலவும்.',
 	},
 };

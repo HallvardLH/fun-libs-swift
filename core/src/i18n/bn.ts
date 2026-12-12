@@ -2,7 +2,7 @@
 // "Stories" are "গল্প", "blanks" are "ফাঁকা ঘর", "plays" are "প্লে", "packs" are "প্যাক". Counts take the classifier: "3টি গল্প".
 // Bengali puts verbs last, so strings that the screens split around a highlighted word are worded to read well in that order.
 // Case endings after an interpolated name or title are hyphenated ("X-এর", "X-কে").
-import type { PackId } from '../lib/types';
+import type { PackId } from '../types';
 import type { Strings } from './en';
 
 const n = (count: number, word: string) => `${count}টি ${word}`;
@@ -635,5 +635,42 @@ export const bn: Strings = {
 		and: 'আর',
 		downloadData: 'আমার ডেটা ডাউনলোড করো',
 		dataEmpty: 'এখনও ডাউনলোড করার মতো কিছু নেই।',
+	},
+	/** Shown to guests on the Create, AI and Profile tabs: what an account lets them do there. */
+	guest: {
+		createTitle: 'নিজের গল্প লেখো',
+		create: ['ফাঁকা জায়গাসহ গল্প লেখো, যা অন্যরা পূরণ করবে', 'কমিউনিটিতে প্রকাশ করো, যাতে সবাই খেলতে পারে', 'লেখার সময়ই খসড়া সেভ হয়, পরে শেষ করতে পারো'],
+		aiTitle: 'AI দিয়ে গল্প বানাও',
+		/** The last line counts the free AI stories a month. */
+		ai: (freeLimit: number) => ['একটা জন্মদিন, ক্লাস ট্রিপ বা নিজেদের মজার কথা বলো', 'AI কয়েক সেকেন্ডে তা নিয়ে Fun Libs গল্প লিখে দেয়', `প্রতি মাসে ${freeLimit}টি ফ্রি AI গল্প`],
+		profile: ['দেখো তোমার গল্প কতবার খেলা ও লাইক করা হয়েছে', 'লাইক করা গল্পগুলো এক জায়গায় পাও', 'নিজের ইউজারনেম আর অবতার বেছে নাও'],
+	},
+	/** What the finished story's icon buttons do, in the sheet each one opens. */
+	storyActions: {
+		copyBody: 'শিরোনাম আর তোমার শব্দসহ পুরো গল্পটি কপি করে, যাতে কোনো চ্যাট বা নোটে পেস্ট করতে পারো।',
+		playAgainBody: 'একই গল্পে নতুন শব্দ বসাও। শেষ না হওয়া পর্যন্ত গল্পটি লুকানো থাকে।',
+		newRoundBody: 'এই গল্পের আরেকটি রাউন্ড খেলো। শুরু করার আগে খেলোয়াড় বদলাতে পারো।',
+	},
+	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
+	socialSignIn: {
+		continueWithGoogle: 'Google দিয়ে চালিয়ে যান',
+		continueWithEmail: 'ইমেল দিয়ে চালিয়ে যান',
+	},
+	/** Who can see a story: "Everyone" (Community) or "Only me". */
+	visibility: {
+		whoCanSee: 'কে দেখতে পারবে?',
+		everyone: 'সবাই',
+		onlyMe: 'শুধু আমি',
+		onlyMeSub: 'শুধু আপনি আপনার প্রোফাইল থেকে এটি দেখতে ও খেলতে পারবেন। পরে সবার সাথে শেয়ার করতে পারবেন।',
+		savePrivately: 'ব্যক্তিগতভাবে সংরক্ষণ করুন',
+		savedPrivately: 'ব্যক্তিগতভাবে সংরক্ষিত',
+		savedPrivatelySub: 'আপনার প্রোফাইলে আপনার গল্পগুলোর মধ্যে এটি পাবেন।',
+		privateLabel: 'ব্যক্তিগত',
+		publicLabel: 'সর্বজনীন',
+		makePrivate: 'ব্যক্তিগত করুন',
+		makePrivateBody: 'এটি কমিউনিটি ও আপনার সর্বজনীন প্রোফাইল থেকে সরে যাবে। শুধু আপনি দেখতে ও খেলতে পারবেন।',
+		makePublic: 'সবার সাথে শেয়ার করুন',
+		makePublicBody: 'এটি কমিউনিটিতে ও আপনার প্রোফাইলে সবার কাছে দেখাবে।',
+		notReady: 'ব্যক্তিগত গল্প এখনও উপলব্ধ নয়। পরের আপডেটের পরে আবার চেষ্টা করুন।',
 	},
 };

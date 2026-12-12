@@ -1,7 +1,7 @@
 // Ukrainian UI strings, informal "ти". Same keys as ./en.ts.
 // "Plays" are "партії", "blanks" are "пропуски", "libs" are "історії", AI is "ШІ".
 // Names and titles are interpolated in the nominative ("Автор: X", "користувача X"), never declined.
-import type { PackId } from '../lib/types';
+import type { PackId } from '../types';
 import type { Strings } from './en';
 
 /** Picks the Ukrainian plural form: 1, 21 історія; 2–4, 22 історії; 5–20, 11–14 історій. */
@@ -647,5 +647,42 @@ export const uk: Strings = {
 		and: 'і',
 		downloadData: 'Завантажити мої дані',
 		dataEmpty: 'Поки нічого завантажувати.',
+	},
+	/** Shown to guests on the Create, AI and Profile tabs: what an account lets them do there. */
+	guest: {
+		createTitle: 'Пиши власні історії',
+		create: ['Напиши історію з пропусками, які заповнять інші', 'Опублікуй її в Спільноті, щоб усі могли грати', 'Чернетки зберігаються під час писання, тож можна закінчити пізніше'],
+		aiTitle: 'Створи історію з ШІ',
+		/** The last line counts the free AI stories a month. */
+		ai: (freeLimit: number) => ['Опиши день народження, шкільну поїздку чи жарт для своїх', 'ШІ за секунди напише про це історію Fun Libs', `Безкоштовні історії з ШІ щомісяця: ${freeLimit}`],
+		profile: ['Дивись, скільки разів твої історії зіграли й вподобали', 'Усі вподобані історії в одному місці', 'Обери власне ім’я користувача й аватар'],
+	},
+	/** What the finished story's icon buttons do, in the sheet each one opens. */
+	storyActions: {
+		copyBody: 'Копіює назву й усю історію з вашими словами, щоб вставити її в чат або нотатку.',
+		playAgainBody: 'Впишіть нові слова в ту саму історію. Історія прихована, доки ви не закінчите.',
+		newRoundBody: 'Зіграйте ще один раунд цієї історії. Перед початком можна змінити гравців.',
+	},
+	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
+	socialSignIn: {
+		continueWithGoogle: 'Продовжити з Google',
+		continueWithEmail: 'Продовжити з ел. поштою',
+	},
+	/** Who can see a story: "Everyone" (Community) or "Only me". */
+	visibility: {
+		whoCanSee: 'Хто може бачити?',
+		everyone: 'Усі',
+		onlyMe: 'Лише я',
+		onlyMeSub: 'Лише ви можете бачити її та грати в неї — у своєму профілі. Пізніше можна поділитися з усіма.',
+		savePrivately: 'Зберегти приватно',
+		savedPrivately: 'Збережено приватно',
+		savedPrivatelySub: 'Вона буде серед ваших історій у профілі.',
+		privateLabel: 'Приватна',
+		publicLabel: 'Публічна',
+		makePrivate: 'Зробити приватною',
+		makePrivateBody: 'Вона зникне зі Спільноти та вашого публічного профілю. Лише ви зможете бачити її та грати.',
+		makePublic: 'Поділитися з усіма',
+		makePublicBody: 'Вона з\'явиться у Спільноті та у вашому профілі для всіх.',
+		notReady: 'Приватні історії поки недоступні. Спробуйте після наступного оновлення.',
 	},
 };

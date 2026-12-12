@@ -1,6 +1,6 @@
 // Danish UI strings, informal "du". Same keys as ./en.ts.
 // "Plays" are "spil" ("Delte spil" for the list of shared ones), "blanks" are "huller", "libs" are "historier", "packs" are "pakker"/"historiepakker".
-import type { PackId } from '../lib/types';
+import type { PackId } from '../types';
 import type { Strings } from './en';
 
 const n = (count: number, one: string, many: string) => `${count} ${count === 1 ? one : many}`;
@@ -635,5 +635,42 @@ export const da: Strings = {
 		and: 'og vores',
 		downloadData: 'Download mine data',
 		dataEmpty: 'Intet at downloade endnu.',
+	},
+	/** Shown to guests on the Create, AI and Profile tabs: what an account lets them do there. */
+	guest: {
+		createTitle: 'Skriv dine egne historier',
+		create: ['Skriv en historie med huller, som andre udfylder', 'Udgiv den i Fællesskabet, så alle kan spille den', 'Kladder gemmes, mens du skriver, så du kan gøre den færdig senere'],
+		aiTitle: 'Lav en historie med AI',
+		/** The last line counts the free AI stories a month. */
+		ai: (freeLimit: number) => ['Beskriv en fødselsdag, en klassetur eller en intern joke', 'AI skriver en Fun Libs-historie om det på få sekunder', `${freeLimit} gratis AI-historier hver måned`],
+		profile: ['Se hvor tit dine historier bliver spillet og liket', 'Find de historier, du har liket, ét sted', 'Vælg dit eget brugernavn og din avatar'],
+	},
+	/** What the finished story's icon buttons do, in the sheet each one opens. */
+	storyActions: {
+		copyBody: 'Kopierer titlen og hele historien med dine ord, så du kan indsætte den i en chat eller en note.',
+		playAgainBody: 'Udfyld nye ord i den samme historie. Historien er skjult, indtil du er færdig.',
+		newRoundBody: 'Spil en ny runde af denne historie. Du kan ændre spillerne, før I starter.',
+	},
+	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
+	socialSignIn: {
+		continueWithGoogle: 'Fortsæt med Google',
+		continueWithEmail: 'Fortsæt med e-mail',
+	},
+	/** Who can see a story: "Everyone" (Community) or "Only me". */
+	visibility: {
+		whoCanSee: 'Hvem kan se den?',
+		everyone: 'Alle',
+		onlyMe: 'Kun mig',
+		onlyMeSub: 'Kun du kan se og spille den, fra din profil. Du kan dele den med alle senere.',
+		savePrivately: 'Gem privat',
+		savedPrivately: 'Gemt privat',
+		savedPrivatelySub: 'Du finder den under dine historier på din profil.',
+		privateLabel: 'Privat',
+		publicLabel: 'Offentlig',
+		makePrivate: 'Gør privat',
+		makePrivateBody: 'Den forsvinder fra Fællesskab og din offentlige profil. Kun du kan se og spille den.',
+		makePublic: 'Del med alle',
+		makePublicBody: 'Den vises i Fællesskab og på din profil for alle.',
+		notReady: 'Private historier er ikke tilgængelige endnu. Prøv igen efter næste opdatering.',
 	},
 };

@@ -5,7 +5,7 @@ import { displayPrompt, getPromptDescription, hasAvailableFill, parseTextToLib, 
 
 // The story packs (supabase/packs/<pack>.md for English, supabase/packs/<language>/<pack>.md for the rest, turned into SQL by
 // scripts/packs-sql.mjs) only use blanks that language's rules know, so every one gets a hint and wand words.
-const ROOT = join(__dirname, '../../../supabase/packs');
+const ROOT = join(__dirname, '../../../../supabase/packs');
 const LANGUAGES: { code: GameLanguage; dir: string }[] = [
 	{ code: 'en', dir: ROOT },
 	...(['nb', 'es', 'de', 'pt', 'fr', 'sv', 'da', 'it', 'nl', 'hi', 'zh', 'ja', 'id', 'ko', 'vi', 'tr', 'bn', 'ru', 'pl', 'uk', 'th', 'ta', 'ms'] as const).map((code) => ({ code, dir: join(ROOT, code) })),

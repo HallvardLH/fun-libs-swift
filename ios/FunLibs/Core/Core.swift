@@ -1,8 +1,8 @@
 import Foundation
 import JavaScriptCore
 
-/// Runs `FunLibsCore.js`: the Expo app's game rules (`src/game`) and UI strings (`src/i18n`), bundled by
-/// `tools/core/build.mjs`. One source of truth for the word rules and translations of all 24 languages.
+/// Runs `FunLibsCore.js`: the shared game rules (`core/src/game`) and UI strings (`core/src/i18n`), bundled by
+/// `core/build.mjs`. Android runs the same bundle in QuickJS. One source of truth for the 24 languages.
 final class Core {
 	static let shared = Core()
 
@@ -60,7 +60,7 @@ final class Core {
 	}
 }
 
-/// The UI strings in one language, like the Expo app's `useStrings()`. The typed accessors
+/// The UI strings in one language. The typed accessors
 /// (`str.common.back`, `str.game.wordOf(1, 5)`) are generated into `Strings.generated.swift`.
 nonisolated struct Strings: Sendable, Equatable {
 	let language: String

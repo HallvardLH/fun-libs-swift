@@ -1,0 +1,21 @@
+{
+  "name": "fun-libs-core",
+  "private": true,
+  "type": "module",
+  "description": "The game rules and UI strings both apps share. build.mjs bundles them into FunLibsCore.js for iOS (JavaScriptCore) and Android (QuickJS) and generates the typed string accessors for Swift and Kotlin.",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node build.mjs --check",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "compromise": "^14.17.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "typescript": "~6.0.3",
+    "@types/node": "^24.0.0",
+    "vitest": "^4.0.0"
+  }
+}
