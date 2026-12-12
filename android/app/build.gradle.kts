@@ -11,18 +11,16 @@ android {
     }
 
     defaultConfig {
-        // While in development: a separate Play app, so the live Expo app (com.asgalb.FunLibs) is untouched.
-        // Matches the iOS app's com.asgalb.FunLibs.native. Switch to com.asgalb.FunLibs when this app replaces
-        // the Expo one, with a versionCode above the Expo app's (67 in fun-libs-5/app.json).
-        applicationId = "com.asgalb.FunLibs.nativeapp"
+        // The live Fun Libs listing: this app ships as the next version of the Expo app (fun-libs-5), signed with
+        // the same upload key, so version codes must stay above the Expo app's last one (67).
+        applicationId = "com.asgalb.FunLibs"
         minSdk = 24
         targetSdk = 36
-        // CI passes the run number in (like the iOS build number, 1000 + run); local builds are 1.
-        versionCode = (System.getenv("VERSION_CODE") ?: "1").toInt()
-        versionName = "1.0.0"
-        // Google's sample AdMob app ID, which only serves test ads. The real one, for the real application ID:
-        // ca-app-pub-5996643289244524~6253739428
-        manifestPlaceholders["admobAppId"] = "ca-app-pub-3940256099942544~3347511713"
+        // CI passes the run number in (like the iOS build number, 1000 + run); local builds are 100.
+        versionCode = (System.getenv("VERSION_CODE") ?: "100").toInt()
+        versionName = "6.0.0"
+        // The Expo app's AdMob app. Debug builds still request Google's test ad units (Ads.kt, NativeAds.kt).
+        manifestPlaceholders["admobAppId"] = "ca-app-pub-5996643289244524~6253739428"
     }
 
     signingConfigs {

@@ -1,5 +1,6 @@
 package app.funlibs.services
 
+import app.funlibs.BuildConfig
 import android.content.Context
 import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
@@ -42,10 +43,9 @@ import com.google.android.gms.ads.MediaAspectRatio
  * app's own style, so the ad looks like it belongs in light and dark mode.
  */
 object NativeAds {
-    // Google's test unit for now. The real Android unit (fun-libs-5 `src/lib/ads.native.ts`):
-    //   native        ca-app-pub-5996643289244524/7929758499
-    // It is swapped in with the other real units in `Ads` before release.
-    private const val unit = "ca-app-pub-3940256099942544/2247696110"
+    // The Expo app's Android unit in release builds, Google's test unit in debug builds (like `Ads`).
+    private val unit =
+        if (BuildConfig.DEBUG) "ca-app-pub-3940256099942544/2247696110" else "ca-app-pub-5996643289244524/7929758499"
 
     /** Google treats a loaded native ad as expired after an hour; a little sooner leaves room to show it. */
     private const val maxAge = 55L * 60 * 1000

@@ -21,6 +21,6 @@ The Kotlin app (Jetpack Compose, Material 3 Expressive). Read the root `AGENTS.m
 
 Material components instead of Liquid Glass; Material icons instead of SF Symbols; bottom sheets instead of iOS sheets; Apple and Google sign-in both via Supabase OAuth in a Custom Tab; Google Play Billing through RevenueCat; UMP consent instead of ATT. The full list is in `docs/parity.md`. Anything else should behave exactly like iOS.
 
-## Setup still needed for release
+## Release
 
-See `android/README.md` (Play Console app, upload key secrets, RevenueCat Android app, real AdMob IDs, Supabase redirect URL, `assetlinks.json`).
+The application ID is the live listing's, `com.asgalb.FunLibs`: this app replaces the Expo one and reuses its upload key, RevenueCat app and AdMob units. Debug builds use Google's test ad units, release builds the real ones. Signing and services: `android/README.md`.

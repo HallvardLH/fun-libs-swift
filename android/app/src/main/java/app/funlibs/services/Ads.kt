@@ -1,5 +1,6 @@
 package app.funlibs.services
 
+import app.funlibs.BuildConfig
 import android.app.Activity
 import app.funlibs.app.FunLibsApplication
 import android.content.Context
@@ -51,14 +52,14 @@ import kotlin.math.pow
 object Ads {
     // MARK: Ad units
 
-    // Google's test units for now. The real Android units (fun-libs-5 `src/lib/ads.native.ts`):
-    //   interstitial  ca-app-pub-5996643289244524/1001412743
-    //   rewarded      ca-app-pub-5996643289244524/1033202334
-    //   app open      ca-app-pub-5996643289244524/8708300348
-    // They only serve with the real app ID (admobAppId in app/build.gradle.kts) and the real application ID.
-    private const val interstitialUnit = "ca-app-pub-3940256099942544/1033173712"
-    private const val rewardedUnit = "ca-app-pub-3940256099942544/5224354917"
-    private const val appOpenUnit = "ca-app-pub-3940256099942544/9257395921"
+    // The Expo app's Android units (fun-libs-5 `src/lib/ads.native.ts`) in release builds. Debug builds use
+    // Google's test units, so taps while developing never count against the real account.
+    private val interstitialUnit =
+        if (BuildConfig.DEBUG) "ca-app-pub-3940256099942544/1033173712" else "ca-app-pub-5996643289244524/1001412743"
+    private val rewardedUnit =
+        if (BuildConfig.DEBUG) "ca-app-pub-3940256099942544/5224354917" else "ca-app-pub-5996643289244524/1033202334"
+    private val appOpenUnit =
+        if (BuildConfig.DEBUG) "ca-app-pub-3940256099942544/9257395921" else "ca-app-pub-5996643289244524/8708300348"
 
     /** Like the iOS app: child-directed, non-personalised ads in Kids mode. */
     const val adsInKidsMode = true
