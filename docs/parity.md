@@ -9,7 +9,7 @@ These follow each platform's conventions. The behaviour behind them (what happen
 | Area | iOS | Android |
 | --- | --- | --- |
 | Controls | Liquid Glass buttons and bars (`.glass`, `.glassProminent`) | Material 3 Expressive buttons (`SecondaryButton`, `ProminentButton` in `Kit.kt`) |
-| Icons | SF Symbols | Material icons (closest match) |
+| Icons | SF Symbols | Material icons (closest match). Where Material has none, draw the symbol as an `ImageVector`: `FunLibsMark` (in `Avatar.kt`) is `text.badge.star`, the Fun Libs account's avatar and the share sheet's tile. |
 | Sheets | `.sheet` with detents (`fittedSheet`) | `ModalBottomSheet` (`FunSheet`) |
 | Alerts | `.alert` | `AlertDialog` (`FunAlert`, `ConfirmDialog`) |
 | Menus | `Menu` | `DropdownMenu` |

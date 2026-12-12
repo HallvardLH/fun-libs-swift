@@ -37,7 +37,6 @@ import androidx.compose.material.icons.filled.Share
 import androidx.compose.material.icons.outlined.Delete
 import androidx.compose.material.icons.outlined.FavoriteBorder
 import androidx.compose.material.icons.outlined.Person
-import androidx.compose.material.icons.outlined.StarOutline
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CircularProgressIndicator
@@ -94,6 +93,7 @@ import app.funlibs.services.gameAIStatus
 import app.funlibs.theme.Fun
 import app.funlibs.theme.FunColors
 import app.funlibs.theme.FunType
+import app.funlibs.views.components.FunLibsMark
 import app.funlibs.views.components.AvatarView
 import app.funlibs.views.components.Byline
 import app.funlibs.views.components.FunScreen
@@ -394,7 +394,7 @@ fun StoryShareSheet(lib: Lib, onDismiss: () -> Unit) {
                         horizontalArrangement = Arrangement.spacedBy(12.dp),
                     ) {
                         Box(Modifier.size(44.dp).background(FunColors.Marker, RoundedCornerShape(12.dp)), contentAlignment = Alignment.Center) {
-                            Icon(Icons.Outlined.StarOutline, contentDescription = null, tint = FunColors.Navy, modifier = Modifier.size(22.dp))
+                            Icon(FunLibsMark, contentDescription = null, tint = FunColors.Navy, modifier = Modifier.size(22.dp))
                         }
                         Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
                             Text(lib.title, style = FunType.headline, color = Fun.colors.ink, maxLines = 1, overflow = TextOverflow.Ellipsis)

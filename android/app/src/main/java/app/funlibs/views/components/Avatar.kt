@@ -11,7 +11,6 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.AutoAwesome
 import androidx.compose.material.icons.filled.Bedtime
 import androidx.compose.material.icons.filled.Bolt
 import androidx.compose.material.icons.filled.Favorite
@@ -23,7 +22,10 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.path
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.text.font.FontWeight
@@ -62,6 +64,35 @@ fun hexColor(hex: String): Color {
 }
 
 /**
+ * The official Fun Libs mark on avatars and the share sheet: lines of text with a star, drawn like the SF Symbol
+ * `text.badge.star` the iOS app uses (Material has no such icon).
+ */
+val FunLibsMark: ImageVector by lazy {
+    ImageVector.Builder("FunLibsMark", 24.dp, 24.dp, 24f, 24f).apply {
+        val ink = SolidColor(Color.Black)
+        // Three lines of text; the first is short to leave room for the star.
+        path(stroke = ink, strokeLineWidth = 2.6f, strokeLineCap = StrokeCap.Round) {
+            moveTo(3.5f, 6.5f); lineTo(10.5f, 6.5f)
+            moveTo(3.5f, 12.5f); lineTo(20.5f, 12.5f)
+            moveTo(3.5f, 18.5f); lineTo(20.5f, 18.5f)
+        }
+        // A five-pointed star at the top right.
+        path(fill = ink) {
+            val cx = 17.5f
+            val cy = 5.6f
+            for (i in 0 until 10) {
+                val r = if (i % 2 == 0) 4.6f else 2.0f
+                val a = Math.toRadians(-90.0 + i * 36.0)
+                val x = cx + r * Math.cos(a).toFloat()
+                val y = cy + r * Math.sin(a).toFloat()
+                if (i == 0) moveTo(x, y) else lineTo(x, y)
+            }
+            close()
+        }
+    }.build()
+}
+
+/**
  * A round profile picture: a colour with the name's initial or a symbol. The official Fun Libs account
  * gets the highlighter-yellow mark. Like the iOS `AvatarView`.
  */
@@ -77,7 +108,7 @@ fun AvatarView(name: String?, spec: AvatarSpec, size: Dp = 36.dp, official: Bool
             .clearAndSetSemantics { contentDescription = label },
         contentAlignment = Alignment.Center,
     ) {
-        val icon = if (official) Icons.Filled.AutoAwesome else avatarIcon(spec.symbol)
+        val icon = if (official) FunLibsMark else avatarIcon(spec.symbol)
         if (icon != null) {
             Icon(icon, contentDescription = null, tint = FunColors.Navy, modifier = Modifier.size(size * 0.5f))
         } else {
