@@ -461,26 +461,37 @@ enum API {
 	}
 
 	/// Hides a story from everyone but its author, or brings it back.
-	static func setLibHidden(_ libID: Int, hidden: Bool) async throws {
-		let params: [String: AnyJSON] = ["p_lib": .integer(libID), "p_hidden": .bool(hidden)]
+	static func setLibHidden(_ libID: Int, hidden: Bool, reportID: Int?) async throws {
+		let params: [String: AnyJSON] = ["p_lib": .integer(libID), "p_hidden": .bool(hidden), "p_report": reportID.map(AnyJSON.integer) ?? .null]
 		try await supabase.rpc("moderation_set_lib_hidden", params: params).execute()
 	}
 
 	/// Hides a published play from everyone but its player, or brings it back.
-	static func setPlayHidden(_ playID: Int, hidden: Bool) async throws {
-		let params: [String: AnyJSON] = ["p_play": .integer(playID), "p_hidden": .bool(hidden)]
+	static func setPlayHidden(_ playID: Int, hidden: Bool, reportID: Int?) async throws {
+		let params: [String: AnyJSON] = ["p_play": .integer(playID), "p_hidden": .bool(hidden), "p_report": reportID.map(AnyJSON.integer) ?? .null]
 		try await supabase.rpc("moderation_set_play_hidden", params: params).execute()
 	}
 
 	/// Bans a user (their stories and plays are hidden from everyone else) or unbans them.
-	static func setBanned(_ userID: String, banned: Bool) async throws {
-		let params: [String: AnyJSON] = ["p_user": .string(userID), "p_banned": .bool(banned)]
+	static func setBanned(_ userID: String, banned: Bool, reportID: Int?) async throws {
+		let params: [String: AnyJSON] = ["p_user": .string(userID), "p_banned": .bool(banned), "p_report": reportID.map(AnyJSON.integer) ?? .null]
 		try await supabase.rpc("moderation_set_banned", params: params).execute()
 	}
 
 	static func setReportResolved(_ reportID: Int, resolved: Bool) async throws {
 		let params: [String: AnyJSON] = ["p_report": .integer(reportID), "p_resolved": .bool(resolved)]
 		try await supabase.rpc("moderation_set_resolved", params: params).execute()
+	}
+
+	/// Everything moderators and admins have done, newest first.
+	static func moderationLog(offset: Int) async throws -> [ModerationLogEntry] {
+		let params: [String: AnyJSON] = ["p_limit": .integer(moderationPageSize), "p_offset": .integer(offset)]
+		return try await supabase.rpc("moderation_log_entries", params: params).execute().value
+	}
+
+	/// Undoes a log entry: puts back what it changed. The undo is logged too.
+	static func revertModeration(_ entryID: Int) async throws {
+		try await supabase.rpc("moderation_revert", params: ["p_entry": entryID]).execute()
 	}
 
 	/// Moderators and admins. Admins only.

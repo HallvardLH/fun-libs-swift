@@ -926,5 +926,22 @@ extension Strings {
 		var makeAdmin: String { core.t("moderation.makeAdmin") }
 		var removeFromTeam: String { core.t("moderation.removeFromTeam") }
 		var teamNote: String { core.t("moderation.teamNote") }
+		var log: String { core.t("moderation.log") }
+		var logEmpty: String { core.t("moderation.logEmpty") }
+		var undo: String { core.t("moderation.undo") }
+		var undoQuestion: String { core.t("moderation.undoQuestion") }
+		var undoBody: String { core.t("moderation.undoBody") }
+		func undoneBy(_ a0: Any) -> String { core.t("moderation.undoneBy", [a0]) }
+		func didHideLib(_ a0: Any, _ a1: Any) -> String { core.t("moderation.didHideLib", [a0, a1]) }
+		func didRestoreLib(_ a0: Any, _ a1: Any) -> String { core.t("moderation.didRestoreLib", [a0, a1]) }
+		func didHidePlay(_ a0: Any, _ a1: Any) -> String { core.t("moderation.didHidePlay", [a0, a1]) }
+		func didRestorePlay(_ a0: Any, _ a1: Any) -> String { core.t("moderation.didRestorePlay", [a0, a1]) }
+		func didBan(_ a0: Any, _ a1: Any) -> String { core.t("moderation.didBan", [a0, a1]) }
+		func didUnban(_ a0: Any, _ a1: Any) -> String { core.t("moderation.didUnban", [a0, a1]) }
+		func didResolve(_ a0: Any) -> String { core.t("moderation.didResolve", [a0]) }
+		func didReopen(_ a0: Any) -> String { core.t("moderation.didReopen", [a0]) }
+		func didMakeModerator(_ a0: Any, _ a1: Any) -> String { core.t("moderation.didMakeModerator", [a0, a1]) }
+		func didMakeAdmin(_ a0: Any, _ a1: Any) -> String { core.t("moderation.didMakeAdmin", [a0, a1]) }
+		func didRemoveFromTeam(_ a0: Any, _ a1: Any) -> String { core.t("moderation.didRemoveFromTeam", [a0, a1]) }
 	}
 }

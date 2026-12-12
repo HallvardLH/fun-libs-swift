@@ -347,3 +347,61 @@ nonisolated struct StaffMember: Identifiable, Hashable, Sendable, Decodable {
 		case avatarURL = "avatar_url"
 	}
 }
+
+/// An entry in the moderation log, from the `moderation_log_entries` function: who did what to which story,
+/// play or person, and whether it has been undone.
+nonisolated struct ModerationLogEntry: Identifiable, Hashable, Sendable, Decodable {
+	let id: Int
+	let action: String
+	let createdAt: String?
+	let actorID: String?
+	let actorUsername: String?
+	let actorAvatar: String?
+	let actorAvatarURL: String?
+	let libTitle: String?
+	let targetUserID: String?
+	let targetUsername: String?
+	/// For role changes: the role it gave ("moderator", "admin"), or nil when it took the role away.
+	let newRole: String?
+	let revertedByUsername: String?
+	let revertedAt: String?
+	let canRevert: Bool
+
+	var reverted: Bool { revertedAt != nil }
+	var actor: Profile? { actorID.map { Profile(id: $0, username: actorUsername, avatarURL: actorAvatarURL, avatar: actorAvatar) } }
+
+	private struct State: Decodable { let role: String? }
+
+	enum CodingKeys: String, CodingKey {
+		case id, action, after
+		case createdAt = "created_at"
+		case actorID = "actor_id"
+		case actorUsername = "actor_username"
+		case actorAvatar = "actor_avatar"
+		case actorAvatarURL = "actor_avatar_url"
+		case libTitle = "lib_title"
+		case targetUserID = "target_user_id"
+		case targetUsername = "target_username"
+		case revertedByUsername = "reverted_by_username"
+		case revertedAt = "reverted_at"
+		case canRevert = "can_revert"
+	}
+
+	init(from decoder: any Decoder) throws {
+		let c = try decoder.container(keyedBy: CodingKeys.self)
+		id = try c.decode(Int.self, forKey: .id)
+		action = try c.decode(String.self, forKey: .action)
+		createdAt = try c.decodeIfPresent(String.self, forKey: .createdAt)
+		actorID = try c.decodeIfPresent(String.self, forKey: .actorID)
+		actorUsername = try c.decodeIfPresent(String.self, forKey: .actorUsername)
+		actorAvatar = try c.decodeIfPresent(String.self, forKey: .actorAvatar)
+		actorAvatarURL = try c.decodeIfPresent(String.self, forKey: .actorAvatarURL)
+		libTitle = try c.decodeIfPresent(String.self, forKey: .libTitle)
+		targetUserID = try c.decodeIfPresent(String.self, forKey: .targetUserID)
+		targetUsername = try c.decodeIfPresent(String.self, forKey: .targetUsername)
+		newRole = (try? c.decodeIfPresent(State.self, forKey: .after))?.role
+		revertedByUsername = try c.decodeIfPresent(String.self, forKey: .revertedByUsername)
+		revertedAt = try c.decodeIfPresent(String.self, forKey: .revertedAt)
+		canRevert = try c.decodeIfPresent(Bool.self, forKey: .canRevert) ?? false
+	}
+}

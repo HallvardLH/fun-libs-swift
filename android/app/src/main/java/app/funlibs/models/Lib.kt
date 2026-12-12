@@ -239,3 +239,31 @@ data class StaffMember(
 ) {
     val profile: Profile get() = Profile(userID, username, avatarURL, avatar)
 }
+
+/**
+ * An entry in the moderation log, from the `moderation_log_entries` function: who did what to which story,
+ * play or person, and whether it has been undone.
+ */
+@Serializable
+data class ModerationLogEntry(
+    val id: Int,
+    val action: String,
+    @SerialName("created_at") val createdAt: String? = null,
+    @SerialName("actor_id") val actorID: String? = null,
+    @SerialName("actor_username") val actorUsername: String? = null,
+    @SerialName("actor_avatar") val actorAvatar: String? = null,
+    @SerialName("actor_avatar_url") val actorAvatarURL: String? = null,
+    @SerialName("lib_title") val libTitle: String? = null,
+    @SerialName("target_user_id") val targetUserID: String? = null,
+    @SerialName("target_username") val targetUsername: String? = null,
+    val after: JsonObject? = null,
+    @SerialName("reverted_by_username") val revertedByUsername: String? = null,
+    @SerialName("reverted_at") val revertedAt: String? = null,
+    @SerialName("can_revert") val canRevert: Boolean = false,
+) {
+    val reverted: Boolean get() = revertedAt != null
+    val actor: Profile? get() = actorID?.let { Profile(it, actorUsername, actorAvatarURL, actorAvatar) }
+
+    /** For role changes: the role it gave ("moderator", "admin"), or null when it took the role away. */
+    val newRole: String? get() = (after?.get("role") as? JsonPrimitive)?.takeIf { it.isString }?.content
+}

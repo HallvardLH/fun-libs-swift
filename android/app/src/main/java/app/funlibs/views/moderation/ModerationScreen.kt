@@ -22,6 +22,7 @@ import androidx.compose.material.icons.filled.MoreHoriz
 import androidx.compose.material.icons.filled.Warning
 import androidx.compose.material.icons.outlined.CheckCircle
 import androidx.compose.material.icons.outlined.Group
+import androidx.compose.material.icons.outlined.History
 import androidx.compose.material.icons.outlined.PersonOff
 import androidx.compose.material.icons.outlined.Verified
 import androidx.compose.material.icons.outlined.VerifiedUser
@@ -83,7 +84,8 @@ import kotlinx.coroutines.launch
 /**
  * Reports for moderators and admins: open ones to act on, resolved ones to look back at. Each card shows
  * who reported what, the story, play or user it's about, and the actions: hide or bring back the story or
- * play, ban or unban the person, mark resolved. Admins also get the Team screen from the top bar.
+ * play, ban or unban the person, mark resolved. The top bar opens the Log, where any of it can be undone,
+ * and for admins the Team screen.
  * Opened from the profile settings, which only show it to moderators and admins. Like the iOS `ModerationScreen`.
  */
 @Composable
@@ -130,19 +132,19 @@ fun ModerationScreen() {
                     ModerationAction.hideLib, ModerationAction.restoreLib -> {
                         val libID = report.libID ?: return@launch
                         val hidden = action == ModerationAction.hideLib
-                        API.setLibHidden(libID, hidden)
+                        API.setLibHidden(libID, hidden, report.id)
                         update { if (it.libID == libID) it.copy(libHiddenReason = if (hidden) "moderator" else null) else it }
                     }
                     ModerationAction.hidePlay, ModerationAction.restorePlay -> {
                         val playID = report.playID ?: return@launch
                         val hidden = action == ModerationAction.hidePlay
-                        API.setPlayHidden(playID, hidden)
+                        API.setPlayHidden(playID, hidden, report.id)
                         update { if (it.playID == playID) it.copy(playHiddenReason = if (hidden) "moderator" else null) else it }
                     }
                     ModerationAction.ban, ModerationAction.unban -> {
                         val userID = report.subjectID ?: return@launch
                         val banned = action == ModerationAction.ban
-                        API.setBanned(userID, banned)
+                        API.setBanned(userID, banned, report.id)
                         update { if (it.subjectID == userID) it.copy(subjectBanned = banned) else it }
                     }
                     ModerationAction.resolve, ModerationAction.reopen -> {
@@ -178,6 +180,7 @@ fun ModerationScreen() {
     FunScreen(
         str.moderation.title,
         actions = {
+            IconButton(onClick = { router.push(Route.ModerationLog) }) { Icon(Icons.Outlined.History, contentDescription = str.moderation.log, tint = Fun.colors.ink) }
             if (session.isAdmin) {
                 IconButton(onClick = { router.push(Route.Team) }) { Icon(Icons.Outlined.Group, contentDescription = str.moderation.team, tint = Fun.colors.ink) }
             }

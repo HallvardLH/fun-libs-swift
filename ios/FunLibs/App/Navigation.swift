@@ -38,6 +38,7 @@ enum Route: Hashable {
 	case blocked
 	/// Moderators and admins only: reports, and (admins) the team.
 	case moderation
+	case moderationLog
 	case team
 	case deleteAccount
 	case signIn
@@ -113,6 +114,7 @@ struct RouteDestination: View {
 		case .avatar: AvatarPickerScreen()
 		case .blocked: BlockedScreen()
 		case .moderation: ModerationScreen()
+		case .moderationLog: ModerationLogScreen()
 		case .team: TeamScreen()
 		case .deleteAccount: DeleteAccountScreen()
 		case .signIn: SignInScreen()

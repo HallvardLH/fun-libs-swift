@@ -2,7 +2,8 @@ import SwiftUI
 
 /// Reports for moderators and admins: open ones to act on, resolved ones to look back at. Each card shows
 /// who reported what, the story, play or user it's about, and the actions: hide or bring back the story or
-/// play, ban or unban the person, mark resolved. Admins also get the Team screen from the toolbar.
+/// play, ban or unban the person, mark resolved. The toolbar opens the Log, where any of it can be undone,
+/// and for admins the Team screen.
 /// Opened from the profile settings, which only show it to moderators and admins.
 struct ModerationScreen: View {
 	@Environment(SessionStore.self) private var session
@@ -70,6 +71,9 @@ struct ModerationScreen: View {
 		.navigationTitle(str.moderation.title)
 		.navigationBarTitleDisplayMode(.inline)
 		.toolbar {
+			ToolbarItem(placement: .primaryAction) {
+				Button(str.moderation.log, systemImage: "clock.arrow.circlepath") { router.push(.moderationLog) }
+			}
 			if session.isAdmin {
 				ToolbarItem(placement: .primaryAction) {
 					Button(str.moderation.team, systemImage: "person.2") { router.push(.team) }
@@ -128,17 +132,17 @@ struct ModerationScreen: View {
 				case .hideLib, .restoreLib:
 					guard let libID = report.libID else { return }
 					let hidden = action == .hideLib
-					try await API.setLibHidden(libID, hidden: hidden)
+					try await API.setLibHidden(libID, hidden: hidden, reportID: report.id)
 					update { if $0.libID == libID { $0.libHidden = hidden } }
 				case .hidePlay, .restorePlay:
 					guard let playID = report.playID else { return }
 					let hidden = action == .hidePlay
-					try await API.setPlayHidden(playID, hidden: hidden)
+					try await API.setPlayHidden(playID, hidden: hidden, reportID: report.id)
 					update { if $0.playID == playID { $0.playHidden = hidden } }
 				case .ban, .unban:
 					guard let userID = report.subject?.id else { return }
 					let banned = action == .ban
-					try await API.setBanned(userID, banned: banned)
+					try await API.setBanned(userID, banned: banned, reportID: report.id)
 					update { if $0.subject?.id == userID { $0.subjectBanned = banned } }
 				case .resolve, .reopen:
 					try await API.setReportResolved(report.id, resolved: action == .resolve)

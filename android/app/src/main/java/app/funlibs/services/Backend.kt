@@ -6,6 +6,7 @@ import app.funlibs.core.create
 import app.funlibs.core.visibility
 import app.funlibs.game.LibEngine
 import app.funlibs.models.Lib
+import app.funlibs.models.ModerationLogEntry
 import app.funlibs.models.ModerationReport
 import app.funlibs.models.PackID
 import app.funlibs.models.PlayItem
@@ -516,22 +517,31 @@ object API {
         ).decodeList()
 
     /** Hides a story from everyone but its author, or brings it back. */
-    suspend fun setLibHidden(libID: Int, hidden: Boolean) {
-        supabase.postgrest.rpc("moderation_set_lib_hidden", buildJsonObject { put("p_lib", libID); put("p_hidden", hidden) })
+    suspend fun setLibHidden(libID: Int, hidden: Boolean, reportID: Int?) {
+        supabase.postgrest.rpc("moderation_set_lib_hidden", buildJsonObject { put("p_lib", libID); put("p_hidden", hidden); put("p_report", reportID) })
     }
 
     /** Hides a published play from everyone but its player, or brings it back. */
-    suspend fun setPlayHidden(playID: Int, hidden: Boolean) {
-        supabase.postgrest.rpc("moderation_set_play_hidden", buildJsonObject { put("p_play", playID); put("p_hidden", hidden) })
+    suspend fun setPlayHidden(playID: Int, hidden: Boolean, reportID: Int?) {
+        supabase.postgrest.rpc("moderation_set_play_hidden", buildJsonObject { put("p_play", playID); put("p_hidden", hidden); put("p_report", reportID) })
     }
 
     /** Bans a user (their stories and plays are hidden from everyone else) or unbans them. */
-    suspend fun setBanned(userID: String, banned: Boolean) {
-        supabase.postgrest.rpc("moderation_set_banned", buildJsonObject { put("p_user", userID); put("p_banned", banned) })
+    suspend fun setBanned(userID: String, banned: Boolean, reportID: Int?) {
+        supabase.postgrest.rpc("moderation_set_banned", buildJsonObject { put("p_user", userID); put("p_banned", banned); put("p_report", reportID) })
     }
 
     suspend fun setReportResolved(reportID: Int, resolved: Boolean) {
         supabase.postgrest.rpc("moderation_set_resolved", buildJsonObject { put("p_report", reportID); put("p_resolved", resolved) })
+    }
+
+    /** Everything moderators and admins have done, newest first. */
+    suspend fun moderationLog(offset: Int): List<ModerationLogEntry> =
+        supabase.postgrest.rpc("moderation_log_entries", buildJsonObject { put("p_limit", moderationPageSize); put("p_offset", offset) }).decodeList()
+
+    /** Undoes a log entry: puts back what it changed. The undo is logged too. */
+    suspend fun revertModeration(entryID: Int) {
+        supabase.postgrest.rpc("moderation_revert", buildJsonObject { put("p_entry", entryID) })
     }
 
     /** Moderators and admins. Admins only. */
