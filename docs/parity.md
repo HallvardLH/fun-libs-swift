@@ -32,6 +32,5 @@ These follow each platform's conventions. The behaviour behind them (what happen
 | Gap | Where | What's needed |
 | --- | --- | --- |
 | The Android app has never run on a device or emulator | `android/` | Install `app-debug.apk` and go through every screen next to the iOS app. Compose layout, sizes and spacing were ported from the Swift code but not checked by eye. |
-| iOS changes made while setting up the monorepo aren't compiled yet | `ios/FunLibs/Services/NativeAds.swift` (`str.common.adLabel`), the new `socialSignIn.continueWithApple` string | Push and check **iOS / Compile check**. |
 | `https://funlibs.app/…` links | both | iOS: associated-domains entitlement and AASA. Android: `assetlinks.json` on funlibs.app with the release key's SHA-256. Only `funlibs://` works today on both. |
 | "Download my data" | both | Not built on either platform (README roadmap). |
