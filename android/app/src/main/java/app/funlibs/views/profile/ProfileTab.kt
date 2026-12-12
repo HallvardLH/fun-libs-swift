@@ -35,7 +35,6 @@ import androidx.compose.material.icons.outlined.Settings
 import androidx.compose.material.icons.outlined.ShoppingBag
 import androidx.compose.material.icons.outlined.StarOutline
 import androidx.compose.material.icons.outlined.Verified
-import androidx.compose.material.icons.outlined.VerifiedUser
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.FilledTonalIconButton
 import androidx.compose.material3.Icon
@@ -71,7 +70,6 @@ import app.funlibs.core.counts
 import app.funlibs.core.languages
 import app.funlibs.core.legal
 import app.funlibs.core.menu
-import app.funlibs.core.moderation
 import app.funlibs.core.profile
 import app.funlibs.core.tabs
 import app.funlibs.core.visibility
@@ -340,7 +338,6 @@ fun ProfileSettingsSheet(onDismiss: () -> Unit, navigate: (Route) -> Unit) {
         SheetTitleBar(str.tabs.profile, str.common.close, onClose = onDismiss)
         Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(horizontal = 16.dp)) {
             ListSection { Row(str.menu.plays, Icons.Outlined.SentimentSatisfied) { navigate(Route.Plays(null, null)) } }
-            if (session.isModerator) ListSection { Row(str.moderation.title, Icons.Outlined.VerifiedUser) { navigate(Route.Moderation) } }
             ListSection(str.languages.title) {
                 ListRow(onClick = { languageOpen = true }, leading = { Icon(Icons.Outlined.Language, contentDescription = null, tint = Fun.colors.ink) }) {
                     Text(str.languages.appLanguage, style = FunType.body, color = Fun.colors.ink)

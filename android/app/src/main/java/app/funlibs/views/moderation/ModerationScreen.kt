@@ -86,7 +86,7 @@ import kotlinx.coroutines.launch
  * who reported what, the story, play or user it's about, and the actions: hide or bring back the story or
  * play, ban or unban the person, mark resolved. The top bar opens the Log, where any of it can be undone,
  * and for admins the Team screen.
- * Opened from the profile settings, which only show it to moderators and admins. Like the iOS `ModerationScreen`.
+ * Opened from the shield at the top left of Play, shown only to moderators and admins. Like the iOS `ModerationScreen`.
  */
 @Composable
 fun ModerationScreen() {

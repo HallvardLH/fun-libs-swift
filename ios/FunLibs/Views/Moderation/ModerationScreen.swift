@@ -4,7 +4,7 @@ import SwiftUI
 /// who reported what, the story, play or user it's about, and the actions: hide or bring back the story or
 /// play, ban or unban the person, mark resolved. The toolbar opens the Log, where any of it can be undone,
 /// and for admins the Team screen.
-/// Opened from the profile settings, which only show it to moderators and admins.
+/// Opened from the shield at the top left of Play, shown only to moderators and admins.
 struct ModerationScreen: View {
 	@Environment(SessionStore.self) private var session
 	@Environment(AppRouter.self) private var router

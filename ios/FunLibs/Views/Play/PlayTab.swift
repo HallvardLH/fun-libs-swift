@@ -293,11 +293,17 @@ struct PlayTab: View {
 	@ToolbarContentBuilder
 	private var toolbar: some ToolbarContent {
 		// Kids mode has no profile, so its settings open from here. Everyone else finds them under
-		// Profile's gear: the app has no side menu.
+		// Profile's gear: the app has no side menu. Moderators and admins get the moderation screen here instead.
 		if age.isKid {
 			ToolbarItem(placement: .topBarLeading) {
 				Button { menuOpen = true } label: {
 					Label(str.common.openMenu, systemImage: "gearshape")
+				}
+			}
+		} else if session.isModerator {
+			ToolbarItem(placement: .topBarLeading) {
+				Button { router.push(.moderation) } label: {
+					Label(str.moderation.title, systemImage: "checkmark.shield")
 				}
 			}
 		}
