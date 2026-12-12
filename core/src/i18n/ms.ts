@@ -650,6 +650,7 @@ export const ms: Strings = {
 	},
 	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
 	socialSignIn: {
+		continueWithApple: 'Teruskan dengan Apple',
 		continueWithGoogle: 'Teruskan dengan Google',
 		continueWithEmail: 'Teruskan dengan e-mel',
 	},

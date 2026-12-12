@@ -124,7 +124,7 @@ struct NativeAdSlot: View {
 
 	var body: some View {
 		if allowed, let ad = NativeAds.shared.ads[slot] {
-			NativeAdCard(ad: ad, label: Self.adLabel(str.language))
+			NativeAdCard(ad: ad, label: str.common.adLabel)
 				.clipShape(.rect(cornerRadius: 26))
 				.shadow(color: Color.navy.opacity(0.08), radius: 14, x: 0, y: 8)
 		} else {
@@ -134,36 +134,6 @@ struct NativeAdSlot: View {
 				.padding(.top, -16)
 				.onAppear { if allowed { NativeAds.shared.load(slot) } }
 				.onChange(of: allowed) { if allowed { NativeAds.shared.load(slot) } }
-		}
-	}
-
-	/// The ad label Google requires on native ads, in the app language.
-	// TODO: move to the Expo app's `src/i18n` as a UI string and regenerate the core, so it's translated
-	// in one place with the rest.
-	static func adLabel(_ language: String) -> String {
-		switch language {
-		case "nb": "Annonse"
-		case "es": "Anuncio"
-		case "de": "Anzeige"
-		case "pt": "Anúncio"
-		case "fr": "Annonce"
-		case "sv": "Annons"
-		case "da": "Annonce"
-		case "it": "Annuncio"
-		case "nl": "Advertentie"
-		case "hi": "विज्ञापन"
-		case "zh": "广告"
-		case "ja": "広告"
-		case "id", "ms": "Iklan"
-		case "ko": "광고"
-		case "vi": "Quảng cáo"
-		case "tr": "Reklam"
-		case "bn": "বিজ্ঞাপন"
-		case "ru", "uk": "Реклама"
-		case "pl": "Reklama"
-		case "th": "โฆษณา"
-		case "ta": "விளம்பரம்"
-		default: "Ad"
 		}
 	}
 }

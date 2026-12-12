@@ -656,6 +656,7 @@ export const ko: Strings = {
 	},
 	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
 	socialSignIn: {
+		continueWithApple: 'Apple로 계속하기',
 		continueWithGoogle: 'Google로 계속하기',
 		continueWithEmail: '이메일로 계속하기',
 	},

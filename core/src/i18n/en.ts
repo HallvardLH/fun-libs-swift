@@ -652,6 +652,8 @@ export const en = {
 	},
 	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
 	socialSignIn: {
+		/** Android only: iOS uses Apple's own button, which labels itself. */
+		continueWithApple: 'Continue with Apple',
 		continueWithGoogle: 'Continue with Google',
 		continueWithEmail: 'Continue with email',
 	},

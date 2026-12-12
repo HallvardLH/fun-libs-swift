@@ -653,6 +653,7 @@ export const bn: Strings = {
 	},
 	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
 	socialSignIn: {
+		continueWithApple: 'Apple দিয়ে চালিয়ে যান',
 		continueWithGoogle: 'Google দিয়ে চালিয়ে যান',
 		continueWithEmail: 'ইমেল দিয়ে চালিয়ে যান',
 	},

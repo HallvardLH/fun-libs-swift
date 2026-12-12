@@ -665,6 +665,7 @@ export const pl: Strings = {
 	},
 	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
 	socialSignIn: {
+		continueWithApple: 'Kontynuuj z Apple',
 		continueWithGoogle: 'Kontynuuj z Google',
 		continueWithEmail: 'Kontynuuj z e-mailem',
 	},

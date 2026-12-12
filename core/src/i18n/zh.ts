@@ -652,6 +652,7 @@ export const zh: Strings = {
 	},
 	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
 	socialSignIn: {
+		continueWithApple: '通过 Apple 继续',
 		continueWithGoogle: '使用 Google 继续',
 		continueWithEmail: '使用电子邮件继续',
 	},

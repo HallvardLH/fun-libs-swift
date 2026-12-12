@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.FunLibs" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/ground</item>
+    </style>
+    <!-- The launch screen: the logo on navy, like the iOS LaunchBackground and the Expo splash. -->
+    <style name="Theme.FunLibs.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splashscreen_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.FunLibs</item>
+    </style>
+</resources>

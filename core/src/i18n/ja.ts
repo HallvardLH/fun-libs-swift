@@ -654,6 +654,7 @@ export const ja: Strings = {
 	},
 	/** The Google and email choices on the sign-in and create-account screens. Apple's button labels itself. */
 	socialSignIn: {
+		continueWithApple: 'Appleで続ける',
 		continueWithGoogle: 'Google で続ける',
 		continueWithEmail: 'メールで続ける',
 	},

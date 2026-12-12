@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The 24 app languages, for Android's per-app language setting. Same list as core/src/i18n/index.ts. -->
+<locale-config xmlns:android="http://schemas.android.com/apk/res/android">
+    <locale android:name="en" />
+    <locale android:name="nb" />
+    <locale android:name="es" />
+    <locale android:name="de" />
+    <locale android:name="pt" />
+    <locale android:name="fr" />
+    <locale android:name="sv" />
+    <locale android:name="da" />
+    <locale android:name="it" />
+    <locale android:name="nl" />
+    <locale android:name="hi" />
+    <locale android:name="zh" />
+    <locale android:name="ja" />
+    <locale android:name="id" />
+    <locale android:name="ko" />
+    <locale android:name="vi" />
+    <locale android:name="tr" />
+    <locale android:name="bn" />
+    <locale android:name="ru" />
+    <locale android:name="pl" />
+    <locale android:name="uk" />
+    <locale android:name="th" />
+    <locale android:name="ta" />
+    <locale android:name="ms" />
+</locale-config>

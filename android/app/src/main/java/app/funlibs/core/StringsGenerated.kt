@@ -837,6 +837,7 @@ class StoryActionsGroup(private val s: Strings) {
 
 val Strings.socialSignIn: SocialSignInGroup get() = SocialSignInGroup(this)
 class SocialSignInGroup(private val s: Strings) {
+    val continueWithApple: String get() = s.t("socialSignIn.continueWithApple")
     val continueWithGoogle: String get() = s.t("socialSignIn.continueWithGoogle")
     val continueWithEmail: String get() = s.t("socialSignIn.continueWithEmail")
 }

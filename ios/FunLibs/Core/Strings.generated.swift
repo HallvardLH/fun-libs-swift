@@ -866,6 +866,7 @@ extension Strings {
 	var socialSignIn: SocialSignInGroup { SocialSignInGroup(core: core) }
 	struct SocialSignInGroup {
 		let core: Strings
+		var continueWithApple: String { core.t("socialSignIn.continueWithApple") }
 		var continueWithGoogle: String { core.t("socialSignIn.continueWithGoogle") }
 		var continueWithEmail: String { core.t("socialSignIn.continueWithEmail") }
 	}
