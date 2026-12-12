@@ -181,3 +181,61 @@ fun JsonElement?.flexibleInt(): Int {
     val p = this as? JsonPrimitive ?: return 0
     return p.intOrNull ?: p.doubleOrNull?.toInt() ?: p.contentOrNull?.toIntOrNull() ?: 0
 }
+
+/**
+ * A report on the moderation screen, from the `moderation_reports` function: who reported it, the story,
+ * play or user it's about, and whether those are hidden or banned. `subject` is the person a ban applies
+ * to: the reported user, or the author of the reported story or play.
+ */
+@Serializable
+data class ModerationReport(
+    val id: Int,
+    val reason: String = "other",
+    val details: String? = null,
+    val status: String = "open",
+    @SerialName("created_at") val createdAt: String? = null,
+    @SerialName("resolved_at") val resolvedAt: String? = null,
+    @SerialName("resolved_by_username") val resolvedByUsername: String? = null,
+    @SerialName("reporter_id") val reporterID: String? = null,
+    @SerialName("reporter_username") val reporterUsername: String? = null,
+    @SerialName("reporter_avatar") val reporterAvatar: String? = null,
+    @SerialName("reporter_avatar_url") val reporterAvatarURL: String? = null,
+    @SerialName("lib_id") val libID: Int? = null,
+    @SerialName("lib_title") val libTitle: String? = null,
+    @SerialName("lib_text") val libText: List<String>? = null,
+    @SerialName("lib_prompts") @Serializable(with = PromptsSerializer::class) val libPrompts: List<Prompt> = emptyList(),
+    @SerialName("lib_language") val libLanguage: String? = null,
+    @SerialName("lib_hidden_reason") val libHiddenReason: String? = null,
+    @SerialName("play_id") val playID: Int? = null,
+    @SerialName("play_inputs") val playInputs: List<String>? = null,
+    @SerialName("play_hidden_reason") val playHiddenReason: String? = null,
+    @SerialName("subject_id") val subjectID: String? = null,
+    @SerialName("subject_username") val subjectUsername: String? = null,
+    @SerialName("subject_avatar") val subjectAvatar: String? = null,
+    @SerialName("subject_avatar_url") val subjectAvatarURL: String? = null,
+    @SerialName("subject_banned") val subjectBanned: Boolean = false,
+    @SerialName("subject_role") val subjectRole: String? = null,
+    @SerialName("subject_report_count") val subjectReportCount: Int = 0,
+) {
+    val resolved: Boolean get() = status != "open"
+    val libHidden: Boolean get() = libHiddenReason == "moderator"
+    val playHidden: Boolean get() = playHiddenReason == "moderator"
+    val reporter: Profile? get() = reporterID?.let { Profile(it, reporterUsername, reporterAvatarURL, reporterAvatar) }
+    val subject: Profile? get() = subjectID?.let { Profile(it, subjectUsername, subjectAvatarURL, subjectAvatar) }
+
+    /** The reported story, for showing its text (with the play's words, when a play was reported). */
+    val lib: Lib?
+        get() = libID?.let { Lib.make(id = it, author = subjectID ?: "", title = libTitle ?: "", parsedText = libText ?: emptyList(), prompts = libPrompts, languageCode = libLanguage) }
+}
+
+/** A moderator or admin, from the `moderation_staff` function. */
+@Serializable
+data class StaffMember(
+    @SerialName("user_id") val userID: String,
+    val username: String? = null,
+    val avatar: String? = null,
+    @SerialName("avatar_url") val avatarURL: String? = null,
+    val role: String,
+) {
+    val profile: Profile get() = Profile(userID, username, avatarURL, avatar)
+}

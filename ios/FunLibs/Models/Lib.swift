@@ -227,3 +227,123 @@ nonisolated struct PlayItem: Identifiable, Hashable, Sendable, Decodable {
 		languageCode = try c.decodeIfPresent(String.self, forKey: .languageCode)
 	}
 }
+
+/// A report on the moderation screen, from the `moderation_reports` function: who reported it, the story,
+/// play or user it's about, and whether those are hidden or banned. `subject` is the person a ban applies
+/// to: the reported user, or the author of the reported story or play.
+nonisolated struct ModerationReport: Identifiable, Hashable, Sendable, Decodable {
+	let id: Int
+	let reason: String
+	let details: String?
+	let status: String
+	let createdAt: String?
+	let resolvedAt: String?
+	let resolvedByUsername: String?
+	let reporter: Profile?
+	let libID: Int?
+	let libTitle: String?
+	let libText: [String]
+	let libPrompts: [Prompt]
+	let libLanguage: String?
+	var libHidden: Bool
+	let playID: Int?
+	let playInputs: [String]
+	var playHidden: Bool
+	let subject: Profile?
+	var subjectBanned: Bool
+	let subjectRole: String?
+	let subjectReportCount: Int
+
+	var resolved: Bool { status != "open" }
+
+	/// The reported story, for showing its text (with the play's words, when a play was reported).
+	var lib: Lib? {
+		guard let libID else { return nil }
+		return Lib(id: libID, author: subject?.id ?? "", title: libTitle ?? "", parsedText: libText, prompts: libPrompts, languageCode: libLanguage)
+	}
+
+	enum CodingKeys: String, CodingKey {
+		case id, reason, details, status
+		case createdAt = "created_at"
+		case resolvedAt = "resolved_at"
+		case resolvedByUsername = "resolved_by_username"
+		case reporterID = "reporter_id"
+		case reporterUsername = "reporter_username"
+		case reporterAvatar = "reporter_avatar"
+		case reporterAvatarURL = "reporter_avatar_url"
+		case libID = "lib_id"
+		case libTitle = "lib_title"
+		case libText = "lib_text"
+		case libPrompts = "lib_prompts"
+		case libLanguage = "lib_language"
+		case libHiddenReason = "lib_hidden_reason"
+		case playID = "play_id"
+		case playInputs = "play_inputs"
+		case playHiddenReason = "play_hidden_reason"
+		case subjectID = "subject_id"
+		case subjectUsername = "subject_username"
+		case subjectAvatar = "subject_avatar"
+		case subjectAvatarURL = "subject_avatar_url"
+		case subjectBanned = "subject_banned"
+		case subjectRole = "subject_role"
+		case subjectReportCount = "subject_report_count"
+	}
+
+	init(from decoder: any Decoder) throws {
+		let c = try decoder.container(keyedBy: CodingKeys.self)
+		id = try c.decode(Int.self, forKey: .id)
+		reason = try c.decodeIfPresent(String.self, forKey: .reason) ?? "other"
+		details = try c.decodeIfPresent(String.self, forKey: .details)
+		status = try c.decodeIfPresent(String.self, forKey: .status) ?? "open"
+		createdAt = try c.decodeIfPresent(String.self, forKey: .createdAt)
+		resolvedAt = try c.decodeIfPresent(String.self, forKey: .resolvedAt)
+		resolvedByUsername = try c.decodeIfPresent(String.self, forKey: .resolvedByUsername)
+		reporter = try c.decodeIfPresent(String.self, forKey: .reporterID).map { id in
+			Profile(
+				id: id,
+				username: try c.decodeIfPresent(String.self, forKey: .reporterUsername),
+				avatarURL: try c.decodeIfPresent(String.self, forKey: .reporterAvatarURL),
+				avatar: try c.decodeIfPresent(String.self, forKey: .reporterAvatar)
+			)
+		}
+		libID = try c.decodeIfPresent(Int.self, forKey: .libID)
+		libTitle = try c.decodeIfPresent(String.self, forKey: .libTitle)
+		libText = try c.decodeIfPresent([String].self, forKey: .libText) ?? []
+		let raw = try c.decodeIfPresent([[String: [Int]]].self, forKey: .libPrompts) ?? []
+		libPrompts = raw.compactMap { entry in entry.first.map { Prompt(label: $0.key, positions: $0.value) } }
+		libLanguage = try c.decodeIfPresent(String.self, forKey: .libLanguage)
+		libHidden = try c.decodeIfPresent(String.self, forKey: .libHiddenReason) == "moderator"
+		playID = try c.decodeIfPresent(Int.self, forKey: .playID)
+		playInputs = try c.decodeIfPresent([String].self, forKey: .playInputs) ?? []
+		playHidden = try c.decodeIfPresent(String.self, forKey: .playHiddenReason) == "moderator"
+		subject = try c.decodeIfPresent(String.self, forKey: .subjectID).map { id in
+			Profile(
+				id: id,
+				username: try c.decodeIfPresent(String.self, forKey: .subjectUsername),
+				avatarURL: try c.decodeIfPresent(String.self, forKey: .subjectAvatarURL),
+				avatar: try c.decodeIfPresent(String.self, forKey: .subjectAvatar)
+			)
+		}
+		subjectBanned = try c.decodeIfPresent(Bool.self, forKey: .subjectBanned) ?? false
+		subjectRole = try c.decodeIfPresent(String.self, forKey: .subjectRole)
+		subjectReportCount = try c.decodeIfPresent(Int.self, forKey: .subjectReportCount) ?? 0
+	}
+}
+
+/// A moderator or admin, from the `moderation_staff` function.
+nonisolated struct StaffMember: Identifiable, Hashable, Sendable, Decodable {
+	let userID: String
+	let username: String?
+	let avatar: String?
+	let avatarURL: String?
+	let role: String
+
+	var id: String { userID }
+	var profile: Profile { Profile(id: userID, username: username, avatarURL: avatarURL, avatar: avatar) }
+
+	enum CodingKeys: String, CodingKey {
+		case username, avatar, role
+		case userID = "user_id"
+		case avatarURL = "avatar_url"
+	}
+}

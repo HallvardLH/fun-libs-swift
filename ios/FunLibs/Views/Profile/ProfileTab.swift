@@ -347,6 +347,12 @@ struct ProfileSettingsSheet: View {
 						row(str.menu.plays, systemImage: "face.smiling") { navigate(.plays(libID: nil, title: nil)) }
 					}
 
+					if session.isModerator {
+						Section {
+							row(str.moderation.title, systemImage: "checkmark.shield") { navigate(.moderation) }
+						}
+					}
+
 					Section(str.languages.title) {
 						Picker(str.languages.appLanguage, selection: $languages.appLanguagePick) {
 							Text(str.languages.system(Language.device.name)).tag(Language?.none)

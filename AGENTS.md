@@ -57,7 +57,7 @@ Paths under `ios/FunLibs/` and `android/app/src/main/java/app/funlibs/`. Names m
 | `Theme/Theme.swift` | `theme/Theme.kt` |
 | `Views/Components/*` (`FittedSheet.swift` = sheet sizing) | `views/components/*`; shared buttons, sheets, dialogs and screen scaffold are in `Kit.kt` |
 | `Views/Auth/AppleSignIn.swift`, `GoogleSignIn.swift` | `views/auth/SocialSignIn.kt` |
-| `Views/Auth/*`, `Play/*`, `Game/*`, `Create/*`, `AI/*`, `Profile/*`, `Store/*` | `views/auth/*`, `play/*`, `game/*`, `create/*`, `ai/*`, `profile/*`, `store/*`, one file per Swift file |
+| `Views/Auth/*`, `Play/*`, `Game/*`, `Create/*`, `AI/*`, `Profile/*`, `Store/*`, `Moderation/*` | `views/auth/*`, `play/*`, `game/*`, `create/*`, `ai/*`, `profile/*`, `store/*`, `moderation/*`, one file per Swift file |
 
 Inside a file, keep the same order and names of views/composables and helpers as the twin (`PlayCard`, `StatBlock`, `ProfileLibPager`…), so diffs line up.
 

@@ -445,6 +445,55 @@ enum API {
 		try await supabase.from("reports").insert(values).execute()
 	}
 
+	// MARK: Moderation
+
+	static let moderationPageSize = 30
+
+	/// The signed-in user's role: "moderator", "admin" or nil.
+	static func myRole() async throws -> String? {
+		try await supabase.rpc("my_role").execute().value
+	}
+
+	/// Open or resolved reports, newest first. Only moderators and admins get any.
+	static func moderationReports(resolved: Bool, offset: Int) async throws -> [ModerationReport] {
+		let params: [String: AnyJSON] = ["p_resolved": .bool(resolved), "p_limit": .integer(moderationPageSize), "p_offset": .integer(offset)]
+		return try await supabase.rpc("moderation_reports", params: params).execute().value
+	}
+
+	/// Hides a story from everyone but its author, or brings it back.
+	static func setLibHidden(_ libID: Int, hidden: Bool) async throws {
+		let params: [String: AnyJSON] = ["p_lib": .integer(libID), "p_hidden": .bool(hidden)]
+		try await supabase.rpc("moderation_set_lib_hidden", params: params).execute()
+	}
+
+	/// Hides a published play from everyone but its player, or brings it back.
+	static func setPlayHidden(_ playID: Int, hidden: Bool) async throws {
+		let params: [String: AnyJSON] = ["p_play": .integer(playID), "p_hidden": .bool(hidden)]
+		try await supabase.rpc("moderation_set_play_hidden", params: params).execute()
+	}
+
+	/// Bans a user (their stories and plays are hidden from everyone else) or unbans them.
+	static func setBanned(_ userID: String, banned: Bool) async throws {
+		let params: [String: AnyJSON] = ["p_user": .string(userID), "p_banned": .bool(banned)]
+		try await supabase.rpc("moderation_set_banned", params: params).execute()
+	}
+
+	static func setReportResolved(_ reportID: Int, resolved: Bool) async throws {
+		let params: [String: AnyJSON] = ["p_report": .integer(reportID), "p_resolved": .bool(resolved)]
+		try await supabase.rpc("moderation_set_resolved", params: params).execute()
+	}
+
+	/// Moderators and admins. Admins only.
+	static func staff() async throws -> [StaffMember] {
+		try await supabase.rpc("moderation_staff").execute().value
+	}
+
+	/// Makes a user a moderator or admin, or takes their role away (nil). Admins only.
+	static func setRole(_ userID: String, role: String?) async throws {
+		let params: [String: AnyJSON] = ["p_user": .string(userID), "p_role": role.map(AnyJSON.string) ?? .null]
+		try await supabase.rpc("admin_set_role", params: params).execute()
+	}
+
 	// MARK: Published plays
 
 	/// Published plays of stories in the given languages, or all plays of one story.

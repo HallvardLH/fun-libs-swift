@@ -59,6 +59,10 @@ class SessionStore {
     var profile: Profile? by mutableStateOf(null)
         private set
 
+    /** "moderator" or "admin" for the people who can open the moderation screen; null for everyone else. */
+    var role: String? by mutableStateOf(null)
+        private set
+
     /**
      * True from the moment a sign-in, sign-up or guest start is sent until the app has switched over.
      * The root shows a full-screen loader meanwhile, so the screens popping underneath aren't seen.
@@ -68,6 +72,8 @@ class SessionStore {
 
     val user: UserInfo? get() = session?.user
     val userID: String? get() = user?.id?.lowercase()
+    val isModerator: Boolean get() = role != null
+    val isAdmin: Boolean get() = role == "admin"
     val isAnonymous: Boolean get() = user?.isAnonymous == true
     val isGuest: Boolean get() = session == null || isAnonymous
     val email: String? get() = user?.email?.takeIf { it.isNotEmpty() }
@@ -117,9 +123,11 @@ class SessionStore {
         val id = userID
         if (id == null || isGuest) {
             profile = null
+            role = null
             return
         }
         profile = runCatching { API.profile(id) }.getOrNull()
+        role = runCatching { API.myRole() }.getOrNull()
     }
 
     /**

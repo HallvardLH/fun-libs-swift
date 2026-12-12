@@ -26,6 +26,8 @@ import app.funlibs.views.create.DraftsScreen
 import app.funlibs.views.game.GameScreen
 import app.funlibs.views.game.LibLoaderScreen
 import app.funlibs.views.game.PartySetupScreen
+import app.funlibs.views.moderation.ModerationScreen
+import app.funlibs.views.moderation.TeamScreen
 import app.funlibs.views.play.PlayTab
 import app.funlibs.views.play.PlaysScreen
 import app.funlibs.views.play.SearchScreen
@@ -72,6 +74,9 @@ sealed interface Route {
     data object Plus : Route
     data object Avatar : Route
     data object Blocked : Route
+    /** Moderators and admins only: reports, and (admins) the team. */
+    data object Moderation : Route
+    data object Team : Route
     data object DeleteAccount : Route
     data object SignIn : Route
 
@@ -199,6 +204,8 @@ fun RouteDestination(route: Route) {
         Route.Plus -> PlusScreen()
         Route.Avatar -> AvatarPickerScreen()
         Route.Blocked -> BlockedScreen()
+        Route.Moderation -> ModerationScreen()
+        Route.Team -> TeamScreen()
         Route.DeleteAccount -> DeleteAccountScreen()
         Route.SignIn -> SignInScreen()
         Route.CreateAccount -> CreateAccountScreen()

@@ -888,4 +888,43 @@ extension Strings {
 		var makePublicBody: String { core.t("visibility.makePublicBody") }
 		var notReady: String { core.t("visibility.notReady") }
 	}
+	var moderation: ModerationGroup { ModerationGroup(core: core) }
+	struct ModerationGroup {
+		let core: Strings
+		var title: String { core.t("moderation.title") }
+		var `open`: String { core.t("moderation.open") }
+		var resolved: String { core.t("moderation.resolved") }
+		var emptyOpen: String { core.t("moderation.emptyOpen") }
+		var emptyOpenSub: String { core.t("moderation.emptyOpenSub") }
+		var emptyResolved: String { core.t("moderation.emptyResolved") }
+		func reportedBy(_ a0: Any) -> String { core.t("moderation.reportedBy", [a0]) }
+		func resolvedBy(_ a0: Any) -> String { core.t("moderation.resolvedBy", [a0]) }
+		func storyBy(_ a0: Any) -> String { core.t("moderation.storyBy", [a0]) }
+		func playedBy(_ a0: Any) -> String { core.t("moderation.playedBy", [a0]) }
+		func reportsAbout(_ a0: Any) -> String { core.t("moderation.reportsAbout", [a0]) }
+		var hidden: String { core.t("moderation.hidden") }
+		var banned: String { core.t("moderation.banned") }
+		var hideStory: String { core.t("moderation.hideStory") }
+		var restoreStory: String { core.t("moderation.restoreStory") }
+		var hidePlay: String { core.t("moderation.hidePlay") }
+		var restorePlay: String { core.t("moderation.restorePlay") }
+		var ban: String { core.t("moderation.ban") }
+		var unban: String { core.t("moderation.unban") }
+		var resolve: String { core.t("moderation.resolve") }
+		var reopen: String { core.t("moderation.reopen") }
+		var hideStoryBody: String { core.t("moderation.hideStoryBody") }
+		var hidePlayBody: String { core.t("moderation.hidePlayBody") }
+		func banQuestion(_ a0: Any) -> String { core.t("moderation.banQuestion", [a0]) }
+		var banBody: String { core.t("moderation.banBody") }
+		var gone: String { core.t("moderation.gone") }
+		var team: String { core.t("moderation.team") }
+		var moderator: String { core.t("moderation.moderator") }
+		var admin: String { core.t("moderation.admin") }
+		var addToTeam: String { core.t("moderation.addToTeam") }
+		var searchUsers: String { core.t("moderation.searchUsers") }
+		var makeModerator: String { core.t("moderation.makeModerator") }
+		var makeAdmin: String { core.t("moderation.makeAdmin") }
+		var removeFromTeam: String { core.t("moderation.removeFromTeam") }
+		var teamNote: String { core.t("moderation.teamNote") }
+	}
 }

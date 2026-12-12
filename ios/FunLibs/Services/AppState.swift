@@ -12,11 +12,15 @@ final class SessionStore {
 	private(set) var ready = false
 	/// The user's own profile, loaded after sign-in.
 	private(set) var profile: Profile?
+	/// "moderator" or "admin" for the people who can open the moderation screen; nil for everyone else.
+	private(set) var role: String?
 	/// True from the moment a sign-in, sign-up or guest start is sent until the app has switched over.
 	/// The root shows a full-screen loader meanwhile, so the screens popping underneath aren't seen.
 	private(set) var signingIn = false
 
 	var userID: String? { session?.user.id.uuidString.lowercased() }
+	var isModerator: Bool { role != nil }
+	var isAdmin: Bool { role == "admin" }
 	var isGuest: Bool { session == nil || session?.user.isAnonymous == true }
 	var email: String? { session?.user.email }
 	/// A guest who has signed up but not yet confirmed their email. Supabase keeps the account
@@ -39,9 +43,11 @@ final class SessionStore {
 	func loadProfile() async {
 		guard let userID, !isGuest else {
 			profile = nil
+			role = nil
 			return
 		}
 		profile = try? await API.profile(userID)
+		role = try? await API.myRole()
 	}
 
 	/// Runs a sign-in with the full-screen loader up. On success the loader stays until the session has

@@ -6,10 +6,12 @@ import app.funlibs.core.create
 import app.funlibs.core.visibility
 import app.funlibs.game.LibEngine
 import app.funlibs.models.Lib
+import app.funlibs.models.ModerationReport
 import app.funlibs.models.PackID
 import app.funlibs.models.PlayItem
 import app.funlibs.models.Profile
 import app.funlibs.models.ProfileStats
+import app.funlibs.models.StaffMember
 import app.funlibs.models.flexibleInt
 import app.funlibs.models.promptsToJson
 import io.github.jan.supabase.SupabaseClient
@@ -494,6 +496,50 @@ object API {
             ),
         )
         supabase.from("reports").insert(values)
+    }
+
+    // MARK: Moderation
+
+    const val moderationPageSize = 30
+
+    /** The signed-in user's role: "moderator", "admin" or null. */
+    suspend fun myRole(): String? {
+        val body = supabase.postgrest.rpc("my_role").data
+        return (Json.parseToJsonElement(body) as? JsonPrimitive)?.takeIf { it.isString }?.content
+    }
+
+    /** Open or resolved reports, newest first. Only moderators and admins get any. */
+    suspend fun moderationReports(resolved: Boolean, offset: Int): List<ModerationReport> =
+        supabase.postgrest.rpc(
+            "moderation_reports",
+            buildJsonObject { put("p_resolved", resolved); put("p_limit", moderationPageSize); put("p_offset", offset) },
+        ).decodeList()
+
+    /** Hides a story from everyone but its author, or brings it back. */
+    suspend fun setLibHidden(libID: Int, hidden: Boolean) {
+        supabase.postgrest.rpc("moderation_set_lib_hidden", buildJsonObject { put("p_lib", libID); put("p_hidden", hidden) })
+    }
+
+    /** Hides a published play from everyone but its player, or brings it back. */
+    suspend fun setPlayHidden(playID: Int, hidden: Boolean) {
+        supabase.postgrest.rpc("moderation_set_play_hidden", buildJsonObject { put("p_play", playID); put("p_hidden", hidden) })
+    }
+
+    /** Bans a user (their stories and plays are hidden from everyone else) or unbans them. */
+    suspend fun setBanned(userID: String, banned: Boolean) {
+        supabase.postgrest.rpc("moderation_set_banned", buildJsonObject { put("p_user", userID); put("p_banned", banned) })
+    }
+
+    suspend fun setReportResolved(reportID: Int, resolved: Boolean) {
+        supabase.postgrest.rpc("moderation_set_resolved", buildJsonObject { put("p_report", reportID); put("p_resolved", resolved) })
+    }
+
+    /** Moderators and admins. Admins only. */
+    suspend fun staff(): List<StaffMember> = supabase.postgrest.rpc("moderation_staff").decodeList()
+
+    /** Makes a user a moderator or admin, or takes their role away (null). Admins only. */
+    suspend fun setRole(userID: String, role: String?) {
+        supabase.postgrest.rpc("admin_set_role", buildJsonObject { put("p_user", userID); put("p_role", role) })
     }
 
     // MARK: Published plays
