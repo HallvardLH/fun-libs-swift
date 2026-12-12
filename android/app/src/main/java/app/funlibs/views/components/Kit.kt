@@ -1,6 +1,9 @@
 package app.funlibs.views.components
 
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.clickable
+import androidx.compose.ui.semantics.selected
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -21,6 +24,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
@@ -305,3 +309,112 @@ fun Modifier.surfaceCard(radius: Dp = 20.dp): Modifier = this.background(Fun.col
 
 @Composable
 fun VSpace(height: Dp) = Spacer(Modifier.size(height))
+
+/** A screen-filling message for empty or failed lists (iOS `ContentUnavailableView`). */
+@Composable
+fun EmptyState(
+    title: String,
+    icon: androidx.compose.ui.graphics.vector.ImageVector? = null,
+    description: String? = null,
+    modifier: Modifier = Modifier,
+    action: (@Composable () -> Unit)? = null,
+) {
+    Column(
+        modifier.fillMaxWidth().padding(horizontal = 32.dp, vertical = 48.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(10.dp),
+    ) {
+        if (icon != null) Icon(icon, contentDescription = null, tint = Fun.colors.ink3, modifier = Modifier.size(44.dp))
+        Text(title, style = FunType.title3, fontWeight = FontWeight.Bold, color = Fun.colors.ink, textAlign = androidx.compose.ui.text.style.TextAlign.Center)
+        if (description != null) Text(description, style = FunType.subheadline, color = Fun.colors.ink2, textAlign = androidx.compose.ui.text.style.TextAlign.Center)
+        if (action != null) Box(Modifier.padding(top = 6.dp)) { action() }
+    }
+}
+
+/** A centred spinner that fills its space. */
+@Composable
+fun LoadingBox(modifier: Modifier = Modifier) {
+    Box(modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+        CircularProgressIndicator(color = Fun.colors.ink2)
+    }
+}
+
+/** Two buttons side by side in a bar under the content (iOS `safeAreaInset(edge: .bottom)` with a glass container). */
+@Composable
+fun BottomBar(maxWidth: Dp = 520.dp, content: @Composable ColumnScope.() -> Unit) {
+    Box(Modifier.fillMaxWidth().background(Fun.colors.ground), contentAlignment = Alignment.Center) {
+        Column(
+            Modifier.widthIn(max = maxWidth).fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 12.dp, bottom = 16.dp).navigationBarsPadding(),
+            verticalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(8.dp),
+            content = content,
+        )
+    }
+}
+
+/** A grouped list section on the card colour (iOS `Section` in an inset grouped `List`/`Form`). */
+@Composable
+fun ListSection(
+    title: String? = null,
+    footer: (@Composable () -> Unit)? = null,
+    modifier: Modifier = Modifier,
+    content: @Composable ColumnScope.() -> Unit,
+) {
+    Column(modifier.fillMaxWidth().padding(vertical = 8.dp)) {
+        if (title != null) {
+            Text(title, style = FunType.footnote, fontWeight = FontWeight.SemiBold, color = Fun.colors.ink2, modifier = Modifier.padding(start = 16.dp, bottom = 6.dp))
+        }
+        Column(Modifier.fillMaxWidth().background(Fun.colors.surface, RoundedCornerShape(16.dp)).padding(vertical = 4.dp), content = content)
+        if (footer != null) {
+            Box(Modifier.padding(start = 16.dp, end = 16.dp, top = 6.dp)) { footer() }
+        }
+    }
+}
+
+/** A tappable row in a `ListSection`, with an optional icon and a check or trailing content. */
+@Composable
+fun ListRow(
+    onClick: (() -> Unit)?,
+    modifier: Modifier = Modifier,
+    selected: Boolean? = null,
+    leading: (@Composable () -> Unit)? = null,
+    trailing: (@Composable () -> Unit)? = null,
+    content: @Composable ColumnScope.() -> Unit,
+) {
+    androidx.compose.foundation.layout.Row(
+        modifier
+            .fillMaxWidth()
+            .heightIn(min = 48.dp)
+            .then(if (onClick != null) Modifier.clickable(onClick = onClick) else Modifier)
+            .then(if (selected != null) Modifier.semantics { this.selected = selected } else Modifier)
+            .padding(horizontal = 16.dp, vertical = 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(12.dp),
+    ) {
+        leading?.invoke()
+        Column(Modifier.weight(1f), verticalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(2.dp), content = content)
+        if (selected == true) Icon(androidx.compose.material.icons.Icons.Filled.Check, contentDescription = null, tint = Fun.colors.ink)
+        trailing?.invoke()
+    }
+}
+
+/** A sheet with a title bar: a close button on the left and an optional action on the right (iOS sheet with `NavigationStack`). */
+@Composable
+fun SheetTitleBar(title: String, closeLabel: String, onClose: () -> Unit, action: (@Composable () -> Unit)? = null) {
+    androidx.compose.foundation.layout.Row(
+        Modifier.fillMaxWidth().padding(horizontal = 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        TextButton(onClick = onClose) { Text(closeLabel, color = Fun.colors.ink) }
+        Text(title, style = FunType.headline, color = Fun.colors.ink, textAlign = androidx.compose.ui.text.style.TextAlign.Center, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f))
+        Box(Modifier.widthIn(min = 64.dp), contentAlignment = Alignment.CenterEnd) { action?.invoke() }
+    }
+}
+
+/** The app's version name, for menus. */
+@Composable
+fun appVersion(): String {
+    val context = androidx.compose.ui.platform.LocalContext.current
+    return androidx.compose.runtime.remember {
+        runCatching { context.packageManager.getPackageInfo(context.packageName, 0).versionName }.getOrNull() ?: ""
+    }
+}

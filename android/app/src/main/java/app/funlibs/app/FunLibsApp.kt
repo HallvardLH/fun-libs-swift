@@ -287,8 +287,12 @@ fun MainTabs() {
         ),
         containerColor = c.ground,
     ) {
-        holder.SaveableStateProvider(router.tab) {
-            StackHost(router.stack(router.tab))
+        androidx.compose.runtime.key(router.tab) {
+            holder.SaveableStateProvider(router.tab) {
+                androidx.compose.runtime.CompositionLocalProvider(LocalWide provides wide) {
+                    StackHost(router.stack(router.tab))
+                }
+            }
         }
     }
 }

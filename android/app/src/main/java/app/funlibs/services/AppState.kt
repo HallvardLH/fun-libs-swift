@@ -331,7 +331,7 @@ class PurchaseStore {
 /** Pack stories unlocked for a day by watching a rewarded ad, kept on this device. */
 class StoryPassStore(private val prefs: SharedPreferences) {
     /** When each pack story's pass runs out (milliseconds), by story id. */
-    private val expires = mutableStateMapOf<Int, Long>().apply {
+    val expires = mutableStateMapOf<Int, Long>().apply {
         prefs.getString(KEY, null)?.split(",")?.forEach { entry ->
             val (id, at) = entry.split(":").takeIf { it.size == 2 } ?: return@forEach
             val i = id.toIntOrNull() ?: return@forEach

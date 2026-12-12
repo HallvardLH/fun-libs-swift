@@ -133,12 +133,21 @@ class AppRouter {
         while (stack.size > 1) stack.removeAt(stack.lastIndex)
     }
 
+    /** Every tab back to its first screen, on Play: for whoever uses the app next (after deleting an account). */
+    fun reset() {
+        MainTab.entries.forEach { popToRoot(it) }
+        tab = MainTab.play
+    }
+
     /** Switches tab and clears its stack, like `router.replace('/play')`. */
     fun go(to: MainTab) {
         popToRoot(to)
         tab = to
     }
 }
+
+/** True on tablets and wide windows, where the store is a tab (iOS regular size class). */
+val LocalWide = compositionLocalOf { false }
 
 val LocalRouter = staticCompositionLocalOf<AppRouter> { error("No AppRouter") }
 
